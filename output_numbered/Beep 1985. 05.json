@@ -1,0 +1,393 @@
+{
+  "bib": {
+    "identifier": "I5",
+    "title": "BEEP",
+    "volume": 5,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A138",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "やっぱりファミコンてかぁッ",
+      "page": 7
+    },
+    {
+      "identifier": "A139",
+      "category": [
+        "strategy"
+      ],
+      "title": "バンゲリングベイ",
+      "lead": "ようこそBEEP国海軍士官学校へ！",
+      "page": 8
+    },
+    {
+      "identifier": "A140",
+      "category": [
+        "strategy"
+      ],
+      "title": "ギャラガ",
+      "lead": "チャレンジング・ステージ大公開！",
+      "page": 14
+    },
+    {
+      "identifier": "A141",
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼビウス",
+      "lead": "保存版・全エリアマップ＆キャラクター一挙公開!!",
+      "page": 16
+    },
+    {
+      "identifier": "A142",
+      "category": [
+        "misc"
+      ],
+      "title": "バルーンファイト",
+      "lead": "女の子にバカうけ！その魅力をさぐる",
+      "page": 22
+    },
+    {
+      "identifier": "A143",
+      "category": [
+        "strategy"
+      ],
+      "title": "アーバンチャンピオン",
+      "lead": "ストリートファイトでカッカッカッ",
+      "page": 26
+    },
+    {
+      "identifier": "A144",
+      "category": [
+        "advance"
+      ],
+      "title": "フォーメーションZ",
+      "lead": "いま壮大なスペースゲームのときが始まる！",
+      "page": 29
+    },
+    {
+      "identifier": "A145",
+      "category": [
+        "strategy"
+      ],
+      "title": "チャンピオンシップ・ロードランナー",
+      "page": 32
+    },
+    {
+      "identifier": "A146",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション／ロードランナー",
+      "page": 34
+    },
+    {
+      "identifier": "A147",
+      "category": [
+        "review"
+      ],
+      "title": "ファミリーベーシックV3テスト報告",
+      "page": 36
+    },
+    {
+      "identifier": "A148",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンリスト打出し術",
+      "lead": "こいつは助かる！",
+      "page": 38
+    },
+    {
+      "identifier": "A149",
+      "category": [
+        "interview"
+      ],
+      "description": "発見!!おもしろデジタリアン［2］",
+      "creator": [
+        "大月ちずる"
+      ],
+      "title": "ビデオゲームデザイナー岡本吉起さんは神のお告げを待つナニワのイタコだった",
+      "interviewee": [
+        "岡本吉起"
+      ],
+      "page": 42
+    },
+    {
+      "identifier": "A150",
+      "category": [
+        "misc"
+      ],
+      "creator": [
+        "亜蘭仁"
+      ],
+      "title": "きみもなれる!?ゲーム評論家入門",
+      "page": 46
+    },
+    {
+      "identifier": "A151",
+      "category": [
+        "misc"
+      ],
+      "title": "接近!!レーザーディスクゲーム",
+      "page": 49
+    },
+    {
+      "identifier": "A152",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 57
+    },
+    {
+      "identifier": "A153",
+      "category": [
+        "advance"
+      ],
+      "title": "TITANIA〈タイタニア〉",
+      "lead": "新たな感覚を求め、いま出航するシミュレーションゲーム第2弾",
+      "page": 58
+    },
+    {
+      "identifier": "A154",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "地縁士"
+      ],
+      "title": "プリンス・ゴルフ探偵局〈5〉",
+      "page": 72
+    },
+    {
+      "identifier": "A155",
+      "category": [
+        "submission"
+      ],
+      "title": "投稿スペース",
+      "lead": "がんばれ！モックん〈MSX〉",
+      "page": 74
+    },
+    {
+      "identifier": "A156",
+      "category": [
+        "misc"
+      ],
+      "title": "Quiz Panic",
+      "page": 77
+    },
+    {
+      "identifier": "A157",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ザ・ファイヤー・クリスタル モンスター・マニュアル",
+      "page": 81
+    },
+    {
+      "identifier": "A158",
+      "category": [
+        "strategy"
+      ],
+      "title": "MEGA ORBIS版図⑤",
+      "page": 88
+    },
+    {
+      "identifier": "A159",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム・ラボ",
+      "title": "ドラゴンバスター／ロードランナー—バンゲリング帝国の逆襲",
+      "page": 90
+    },
+    {
+      "identifier": "A160",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・レビュー",
+      "lead": "ツインビー／イー・アル・カンフー／侍日本一／スプレンダーブラスト／スパルタンX／エグゼド・エグゼス",
+      "page": 97
+    },
+    {
+      "identifier": "A161",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム人気10",
+      "page": 102
+    },
+    {
+      "identifier": "A162",
+      "category": [
+        "misc"
+      ],
+      "description": "オリジナル・プログラム満載",
+      "title": "BeepLoad",
+      "page": 103
+    },
+    {
+      "identifier": "A163",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "岩本久則"
+      ],
+      "title": "パソコンおじんの三言五語〈5〉",
+      "page": 121
+    },
+    {
+      "identifier": "A164",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 122
+    },
+    {
+      "identifier": "A165",
+      "category": [
+        "misc"
+      ],
+      "description": "「野球狂」VS「ベストナインプロ野球」でペナントレースを占っちゃえ！",
+      "title": "春だ！野球だ！ペナントレース大予想",
+      "page": 124
+    },
+    {
+      "identifier": "A166",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室",
+      "page": 134
+    },
+    {
+      "identifier": "A167",
+      "category": [
+        "misc"
+      ],
+      "title": "ぴーぴんぐルーム",
+      "page": 136
+    },
+    {
+      "identifier": "A168",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 140
+    },
+    {
+      "identifier": "A169",
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "ELIZA"
+      ],
+      "title": "ファンタスティックR.P.G.ナイト［5］ Go Forward!",
+      "page": 142
+    },
+    {
+      "identifier": "A170",
+      "category": [
+        "column"
+      ],
+      "description": "ここが嫌いだ！〈4〉",
+      "creator": [
+        "松沢孝治"
+      ],
+      "title": "わたしはアドベンチャーゲームが嫌いだ！",
+      "page": 144
+    },
+    {
+      "identifier": "A171",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信〈3〉",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "ボクがパイナップルを始めたわけ",
+      "page": 146
+    },
+    {
+      "identifier": "A172",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A173",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 149
+    },
+    {
+      "identifier": "A174",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A175",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビゲーム TOPチャート",
+      "page": 152
+    },
+    {
+      "identifier": "A176",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "謎の頭脳集団に立ち向かえ！",
+      "page": 153
+    },
+    {
+      "identifier": "A177",
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "lead": "チャンピオン／スペランカー／サッカーバルダー／ダッシュ／アイスクライマー",
+      "page": 163
+    },
+    {
+      "identifier": "A178",
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉一のレビューBOX7",
+      "page": 170
+    },
+    {
+      "identifier": "A179",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 172
+    }
+  ]
+}

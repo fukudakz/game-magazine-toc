@@ -1,0 +1,135 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Issue",
+    "type": "object",
+    "properties": {
+      "bib": {
+        "$ref": "#/$defs/BibType"
+      },
+      "article": {
+        "type": "array",
+        "description": "目次（記事のリスト）",
+        "items": {
+          "$ref": "#/$defs/ArticleType"
+        },
+        "minItems": 1
+      },
+      "gameIndex": {
+        "type": "array",
+        "description": "ゲーム索引（省略可能）",
+        "items": {
+          "$ref": "#/$defs/GameType"
+        },
+        "minItems": 1
+      }
+    },
+    "required": ["bib", "article"],
+    "additionalProperties": false,
+    "$defs": {
+      "BibType": {
+        "type": "object",
+        "description": "書誌情報",
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "pattern": "^RCGSa[0-9]{7}$",
+            "description": "「RCGSa」+「数値7桁」で構成され、最初の画像（そこから抽出したテキスト）に記録される個別資料IDを記録する。"
+          },
+          "title": {
+            "type": "string"
+          },
+          "volume": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "issued": {
+            "type": "string",
+            "pattern": "^[0-9]{4}$",
+            "description": "発行年（西暦4桁、xs:gYear相当）"
+          },
+          "llm-model": {
+            "type": "string"
+          }
+        },
+        "required": ["identifier", "title", "volume", "issued", "llm-model"],
+        "additionalProperties": false
+      },
+      "ArticleType": {
+        "type": "object",
+        "description": "記事情報",
+        "properties": {
+          "category": {
+            "type": "array",
+            "description": "対象記事に該当する区分だけを記録する。複数可。",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "strategy",
+                "interview",
+                "submission",
+                "advance",
+                "review",
+                "misc",
+                "column",
+                "comic"
+              ]
+            }
+          },
+          "description": {
+            "type": "string",
+            "description": "記事タイトルの前に置かれた文言。"
+          },
+          "creator": {
+            "type": "array",
+            "description": "執筆者・漫画家・ライター名（省略可能 / 複数人対応）",
+            "items": {
+              "type": "string"
+            }
+          },
+          "title": {
+            "type": "string"
+          },
+          "lead": {
+            "type": "string",
+            "description": "リード文。"
+          },
+          "interviewee": {
+            "type": "array",
+            "description": "インタビュー対象者（省略可能 / 複数人対応）",
+            "items": {
+              "type": "string"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": ["category", "title", "page"],
+        "additionalProperties": false
+      },
+      "GameType": {
+        "type": "object",
+        "description": "ゲーム項目",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "page": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": ["page"],
+        "additionalProperties": false
+      }
+    }
+  }

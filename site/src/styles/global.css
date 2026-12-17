@@ -1,0 +1,115 @@
+:root {
+  color: #1c1915;
+  background: #f3efe6;
+  font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+}
+
+a { color: #8d2a2a; }
+
+a:hover { color: #5c1515; }
+
+.wrap {
+  width: min(880px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid #d9d1c3;
+  background: #f7f4ee;
+}
+
+.site-header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.9rem 0;
+}
+
+.mast a {
+  color: inherit;
+  text-decoration: none;
+  font-family: "Iowan Old Style", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+
+nav { display: flex; gap: 1rem; }
+
+nav a { text-decoration: none; }
+
+main { padding: 1.6rem 0 3rem; }
+
+h1, h2 {
+  font-family: "Iowan Old Style", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+h1 { font-size: 1.8rem; margin: 0.3rem 0 0.8rem; }
+
+.kicker {
+  margin: 0;
+  color: #6b6258;
+  font-size: 0.92rem;
+}
+
+.lead {
+  font-size: 1.05rem;
+}
+
+.id {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid #1c1915;
+  font-family: ui-monospace, "SFMono-Regular", monospace;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: inherit;
+  background: #fffdf8;
+}
+
+.meta, .chips { display: flex; flex-wrap: wrap; gap: 0.4rem 0.7rem; align-items: center; }
+
+.chip {
+  border-radius: 999px;
+  padding: 0.05rem 0.55rem;
+  background: #e7e0d4;
+  color: #3f3832;
+  font-size: 0.82rem;
+}
+
+.issue-list, .article-list { list-style: none; padding: 0; margin: 1rem 0 0; }
+
+.issue-list a, .article-list a {
+  display: grid;
+  gap: 0.2rem 0.8rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid #e0d8cc;
+  text-decoration: none;
+  color: inherit;
+}
+
+.issue-list a { grid-template-columns: 4rem 1fr auto; align-items: baseline; }
+
+.article-list a { grid-template-columns: 3.2rem 4.5rem 1fr; align-items: baseline; }
+
+.article-list .kicker { display: block; }
+
+.page-no {
+  font-variant-numeric: tabular-nums;
+  color: #6b6258;
+}
+
+.title { font-weight: 600; }
+
+.back { margin-top: 1.6rem; }
+
+#search { margin-top: 1rem; }

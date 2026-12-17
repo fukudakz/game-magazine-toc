@@ -1,0 +1,385 @@
+{
+  "bib": {
+    "identifier": "I4",
+    "title": "Beep",
+    "volume": 4,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A96",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "ビデオゲーム・グラフィティ",
+      "page": 10
+    },
+    {
+      "identifier": "A97",
+      "category": [
+        "misc"
+      ],
+      "description": "キミは何問正解できる？",
+      "title": "隠れキャラクイズ",
+      "page": 24
+    },
+    {
+      "identifier": "A98",
+      "category": [
+        "misc"
+      ],
+      "description": "ビデオゲーム制作現場ルポ［セガの場合］",
+      "title": "秘密のベールに包まれた開発現場直撃取材！",
+      "page": 28
+    },
+    {
+      "identifier": "A99",
+      "category": [
+        "misc"
+      ],
+      "title": "VDゲームがビデオゲームを変える？",
+      "page": 31
+    },
+    {
+      "identifier": "A100",
+      "category": [
+        "strategy"
+      ],
+      "description": "特別付録",
+      "title": "懐かしのピンポンゲームで遊ぼう",
+      "page": 34
+    },
+    {
+      "identifier": "A101",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミリーコンピュータ",
+      "title": "戦え！エクセリオンの勇士たち",
+      "lead": "2月末日“ファイターEX”のビームがはじける!!",
+      "page": 37
+    },
+    {
+      "identifier": "A102",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション—ロードランナー",
+      "page": 40
+    },
+    {
+      "identifier": "A103",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 41
+    },
+    {
+      "identifier": "A104",
+      "category": [
+        "strategy"
+      ],
+      "description": "シミュレーションゲーム",
+      "title": "TITANIA〈タイタニア〉",
+      "lead": "シミュレーションゲーム第2弾！ギルダーの最新型艦タイタニアは、新たな鉱脈を求め、いま出航する。",
+      "page": 45
+    },
+    {
+      "identifier": "A105",
+      "category": [
+        "column"
+      ],
+      "title": "プリンス・コルマ探偵局〈4〉 消えた冷凍冬眠装置",
+      "creator": [
+        "地緑士"
+      ],
+      "page": 60
+    },
+    {
+      "identifier": "A106",
+      "category": [
+        "misc"
+      ],
+      "title": "貿易商ギルダー",
+      "lead": "ギルダーを築いた人々／ギルダーの商品",
+      "page": 62
+    },
+    {
+      "identifier": "A107",
+      "category": [
+        "submission"
+      ],
+      "title": "投稿スペース",
+      "page": 70
+    },
+    {
+      "identifier": "A108",
+      "category": [
+        "submission"
+      ],
+      "title": "トリガープログラム（PC-8801／mkII）",
+      "page": 75
+    },
+    {
+      "identifier": "A109",
+      "category": [
+        "submission"
+      ],
+      "title": "ジェーン・プラネット［改造版］（X1）",
+      "page": 75
+    },
+    {
+      "identifier": "A110",
+      "category": [
+        "submission"
+      ],
+      "title": "イラスト",
+      "page": 75
+    },
+    {
+      "identifier": "A111",
+      "category": [
+        "misc"
+      ],
+      "title": "MEGA ORBIS版図④",
+      "page": 88
+    },
+    {
+      "identifier": "A112",
+      "category": [
+        "interview"
+      ],
+      "description": "トークレビュー④",
+      "title": "激突！ファミコンvsパソコン",
+      "lead": "ゲームランドは大さわぎ",
+      "page": 77
+    },
+    {
+      "identifier": "A113",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究シリーズ",
+      "title": "ウイングマン",
+      "page": 81
+    },
+    {
+      "identifier": "A114",
+      "category": [
+        "misc"
+      ],
+      "description": "速報！",
+      "title": "アミューズメント・エキスポ",
+      "page": 91
+    },
+    {
+      "identifier": "A115",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲームラボ",
+      "title": "ドラゴンバスター ほか",
+      "page": 92
+    },
+    {
+      "identifier": "A116",
+      "category": [
+        "misc"
+      ],
+      "description": "オリジナル・プログラム満載",
+      "title": "Beep Load",
+      "page": 97
+    },
+    {
+      "identifier": "A117",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミリーベーシックつめこみ講座",
+      "page": 116
+    },
+    {
+      "identifier": "A118",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室「ボビーに首ったけ」",
+      "page": 120
+    },
+    {
+      "identifier": "A119",
+      "category": [
+        "misc"
+      ],
+      "title": "Quiz Panic",
+      "page": 122
+    },
+    {
+      "identifier": "A120",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 126
+    },
+    {
+      "identifier": "A121",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 130
+    },
+    {
+      "identifier": "A122",
+      "category": [
+        "misc"
+      ],
+      "title": "コンシューマー・エレクトロニクス・ショー",
+      "lead": "MSX、ファミコンも参入／最新アメリカゲームマシン情報",
+      "page": 133
+    },
+    {
+      "identifier": "A123",
+      "category": [
+        "misc"
+      ],
+      "description": "開幕目前！",
+      "title": "科学万博エンジョイ術",
+      "page": 136
+    },
+    {
+      "identifier": "A124",
+      "category": [
+        "column"
+      ],
+      "title": "パソコンおじんの三言五言〈4〉",
+      "creator": [
+        "岩本久則"
+      ],
+      "page": 140
+    },
+    {
+      "identifier": "A125",
+      "category": [
+        "column"
+      ],
+      "title": "ファンタスティックRPGナイト〈4〉",
+      "page": 141
+    },
+    {
+      "identifier": "A126",
+      "category": [
+        "column"
+      ],
+      "title": "ULTIMAに夜はふけて",
+      "creator": [
+        "ELIZA"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A127",
+      "category": [
+        "column"
+      ],
+      "description": "ここが嫌いだ！〈3〉",
+      "title": "わたしはパソコン少年が嫌いだ！",
+      "creator": [
+        "松沢孝治"
+      ],
+      "page": 144
+    },
+    {
+      "identifier": "A128",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A129",
+      "category": [
+        "misc"
+      ],
+      "description": "次号予告",
+      "title": "GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A130",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 149
+    },
+    {
+      "identifier": "A131",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A132",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビゲーム・トップチャート",
+      "page": 152
+    },
+    {
+      "identifier": "A133",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "謎の頭脳集団の挑戦に立ち向かえ！",
+      "page": 153
+    },
+    {
+      "identifier": "A134",
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲームレビュー",
+      "page": 162
+    },
+    {
+      "identifier": "A135",
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉一のレビューBOX7",
+      "page": 168
+    },
+    {
+      "identifier": "A136",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "待ちに待った新作ゲームが勢ぞろい！",
+      "page": 170
+    },
+    {
+      "identifier": "A137",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

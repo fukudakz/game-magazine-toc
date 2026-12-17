@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+const base = import.meta.env.BASE_URL;
+---
+<Base title="検索 — 雑誌目次" description="号と記事を検索する">
+  <h1>検索</h1>
+  <p class="kicker">タイトル、リード、ID で探せます。</p>
+  <link rel="stylesheet" href={`${base}pagefind/pagefind-ui.css`} />
+  <div id="search"></div>
+  <script is:inline define:vars={{ base }}>
+    const box = document.querySelector("#search");
+    const script = document.createElement("script");
+    script.src = base + "pagefind/pagefind-ui.js";
+    script.onload = () => {
+      new PagefindUI({
+        element: "#search",
+        bundlePath: base + "pagefind/",
+        showSubResults: true,
+        translations: {
+          placeholder: "タイトル、リード、ID",
+          zero_results: "「[SEARCH_TERM]」に一致するページはありません",
+        },
+      });
+    };
+    script.onerror = () => {
+      box.textContent = "検索索引はビルド後に使えます。";
+    };
+    document.body.append(script);
+  </script>
+</Base>

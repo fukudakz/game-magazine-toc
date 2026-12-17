@@ -1,0 +1,5 @@
+input/
+llm_results/
+ocr_results/
+__pycache__/
+luna-key.txt

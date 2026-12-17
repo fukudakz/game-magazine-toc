@@ -1,0 +1,14 @@
+{
+  "name": "game-magazine-toc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.16.0",
+    "pagefind": "^1.4.0"
+  }
+}

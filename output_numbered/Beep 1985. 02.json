@@ -1,0 +1,301 @@
+{
+  "bib": {
+    "identifier": "I2",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A31",
+      "category": [
+        "review"
+      ],
+      "description": "緊急“試乗”レポート",
+      "title": "F1レースに大旋風!!",
+      "lead": "ファミリーコンピュータF1レース徹底研究！",
+      "page": 8
+    },
+    {
+      "identifier": "A32",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "なぜアップルなの？",
+      "page": 15
+    },
+    {
+      "identifier": "A33",
+      "category": [
+        "interview"
+      ],
+      "title": "ユーザーに聞いてみよう",
+      "page": 16
+    },
+    {
+      "identifier": "A34",
+      "category": [
+        "misc"
+      ],
+      "title": "さわってみようアップル",
+      "lead": "東京アップル STREET ここならさわれる全国アップル・ショップ",
+      "page": 18
+    },
+    {
+      "identifier": "A35",
+      "category": [
+        "misc"
+      ],
+      "title": "かじってみようアップル",
+      "lead": "これがNEWアップルだ!! アップル神話を支えるソフトウェアハウス ブローダーバンドの場合／もうすぐキミのマシンでも楽しめるアップル移植予定ソフト／今すぐ楽しめる移植版カタログ",
+      "page": 24
+    },
+    {
+      "identifier": "A36",
+      "category": [
+        "misc"
+      ],
+      "title": "味わってみようアップル",
+      "lead": "アップルフリークは陽気なリンゴ",
+      "creator": [
+        "村岡隆夫"
+      ],
+      "page": 38
+    },
+    {
+      "identifier": "A37",
+      "category": [
+        "advance"
+      ],
+      "title": "最新アメリカアップル通信",
+      "page": 41
+    },
+    {
+      "identifier": "A38",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "lead": "壮大なスケールで展開する宇宙殺戮譚。そのストーリーをつくるのはキミだ!!",
+      "page": 44
+    },
+    {
+      "identifier": "A39",
+      "category": [
+        "misc"
+      ],
+      "title": "プリンス・コルマ探偵局",
+      "page": 50
+    },
+    {
+      "identifier": "A40",
+      "category": [
+        "misc"
+      ],
+      "title": "デミフォンの逆襲",
+      "lead": "イラスト・ストーリー／プログラム（PC-8801/mkII）",
+      "page": 52
+    },
+    {
+      "identifier": "A41",
+      "category": [
+        "misc"
+      ],
+      "title": "ジューシー・プラネット",
+      "lead": "プログラム（MSX用）",
+      "page": 71
+    },
+    {
+      "identifier": "A42",
+      "category": [
+        "interview"
+      ],
+      "description": "発見！面白デジタリアン〈1〉",
+      "title": "女子高生の制服にこだわる驚見クンは、意外に明るいパソコン少年であったのだ",
+      "page": 78
+    },
+    {
+      "identifier": "A43",
+      "category": [
+        "submission"
+      ],
+      "description": "オリジナルプログラム満載",
+      "title": "BeepLoad",
+      "page": 81
+    },
+    {
+      "identifier": "A44",
+      "category": [
+        "misc"
+      ],
+      "title": "MEGA ORBIS版図②",
+      "page": 88
+    },
+    {
+      "identifier": "A45",
+      "category": [
+        "column"
+      ],
+      "title": "TINYANのアイデアファイル〈2〉",
+      "page": 116
+    },
+    {
+      "identifier": "A46",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper 試写室「メトロポリス」",
+      "page": 120
+    },
+    {
+      "identifier": "A47",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 123
+    },
+    {
+      "identifier": "A48",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 126
+    },
+    {
+      "identifier": "A49",
+      "category": [
+        "strategy"
+      ],
+      "description": "BEEPERにシーズン・オフなんてない",
+      "title": "熱闘!!ザ・スポーツゲーム",
+      "lead": "VSゲーム編／球技編／番外リング編",
+      "page": 129
+    },
+    {
+      "identifier": "A50",
+      "category": [
+        "column"
+      ],
+      "description": "パソコンおじんの三言五言〈2〉",
+      "title": "キーボードの外は別宇宙",
+      "creator": [
+        "岩本久則"
+      ],
+      "page": 136
+    },
+    {
+      "identifier": "A51",
+      "category": [
+        "interview"
+      ],
+      "description": "トークレビュー〈2〉",
+      "title": "パソコンとギャルは仲よくできるの？",
+      "lead": "シンコクにしてハチャメチャなトークレビュー。その結末は——。",
+      "page": 138
+    },
+    {
+      "identifier": "A52",
+      "category": [
+        "strategy"
+      ],
+      "description": "ホビーマシンで手作りゲーム〈2〉",
+      "title": "ホビーマシンで手作りゲーム",
+      "lead": "セガSC・SGシリーズ BASIC LEVEL II編",
+      "creator": [
+        "澤田利康"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A53",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファンタスティックR.P.G.ガイド〈2〉",
+      "title": "ROLEってROLLなの？",
+      "creator": [
+        "ELIZA"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A54",
+      "category": [
+        "column"
+      ],
+      "description": "ここが嫌いだ！〈2〉",
+      "title": "わたしはいま話題のエミーが嫌いだ！",
+      "creator": [
+        "松沢学治"
+      ],
+      "page": 148
+    },
+    {
+      "identifier": "A55",
+      "category": [
+        "misc"
+      ],
+      "title": "Quiz Panic",
+      "lead": "バグさがし／しりとり城からの脱出",
+      "page": 150
+    },
+    {
+      "identifier": "A56",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "ゲームソフトなんでもドーンと来い！",
+      "page": 153
+    },
+    {
+      "identifier": "A57",
+      "category": [
+        "review"
+      ],
+      "description": "いまおいしいのはこれだ!!",
+      "title": "ベストヒット21",
+      "page": 154
+    },
+    {
+      "identifier": "A58",
+      "category": [
+        "review"
+      ],
+      "title": "アミューズメントゲーム人気10／ホビーマシンゲームトップ10",
+      "page": 156
+    },
+    {
+      "identifier": "A59",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "謎の頭脳集団の挑戦に立ち向かえ!!",
+      "page": 157
+    },
+    {
+      "identifier": "A60",
+      "category": [
+        "review"
+      ],
+      "description": "テレビゲームはますますエキサイト！",
+      "title": "ホビーソフト・レビュー",
+      "page": 166
+    },
+    {
+      "identifier": "A61",
+      "category": [
+        "advance"
+      ],
+      "description": "新作ソフト勢ぞろい",
+      "title": "デビューあべにゅう",
+      "page": 172
+    }
+  ]
+}

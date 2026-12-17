@@ -1,0 +1,316 @@
+{
+  "bib": {
+    "identifier": "I3",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A62",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "テレビゲーム大作戦",
+      "lead": "“テレビゲーム”―ボクらは、ホビーマシンゲームをこう呼びたい。ますます充実のテレビゲームのおもしろ大作戦",
+      "page": 10
+    },
+    {
+      "identifier": "A63",
+      "category": [
+        "strategy"
+      ],
+      "title": "注目ソフトでこだわりプレイ",
+      "page": 12
+    },
+    {
+      "identifier": "A64",
+      "category": [
+        "strategy"
+      ],
+      "title": "いじわるしましょ",
+      "lead": "マリオブラザーズ編／デビルワールド編",
+      "page": 26
+    },
+    {
+      "identifier": "A65",
+      "category": [
+        "strategy"
+      ],
+      "title": "“通”はシンプルを好む ゴルゴ13",
+      "page": 30
+    },
+    {
+      "identifier": "A66",
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP流学習ソフト利用術",
+      "page": 31
+    },
+    {
+      "identifier": "A67",
+      "category": [
+        "review"
+      ],
+      "title": "「思考型」だからウレシイね オセロ／Q・バート",
+      "page": 32
+    },
+    {
+      "identifier": "A68",
+      "category": [
+        "misc"
+      ],
+      "title": "ボクたちテレビホビー族",
+      "page": 33
+    },
+    {
+      "identifier": "A69",
+      "category": [
+        "review"
+      ],
+      "title": "ベーシックを比べちゃえ！ ファミリーベーシックVSベーシックレベルⅢ",
+      "page": 34
+    },
+    {
+      "identifier": "A70",
+      "category": [
+        "advance"
+      ],
+      "title": "ニューソフトホット情報",
+      "lead": "今後発売予定のソフトに注目！",
+      "page": 36
+    },
+    {
+      "identifier": "A71",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビゲーム・カタログ",
+      "page": 37
+    },
+    {
+      "identifier": "A72",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 42
+    },
+    {
+      "identifier": "A73",
+      "category": [
+        "misc"
+      ],
+      "title": "プリンス・コルマ探偵局〈3〉 消えた娘を求めて今",
+      "creator": [
+        "地縁士"
+      ],
+      "page": 45
+    },
+    {
+      "identifier": "A74",
+      "category": [
+        "misc"
+      ],
+      "title": "風の杖の物語",
+      "lead": "トラディションに伝わる3本の魔法の杖。そのなかの1本、風の杖をめぐる、メガ・オービス初のアドベンチャー・ゲーム！",
+      "creator": [
+        "大月ちずる"
+      ],
+      "page": 49
+    },
+    {
+      "identifier": "A75",
+      "category": [
+        "strategy"
+      ],
+      "title": "MEGA ORBIS版図③",
+      "page": 90
+    },
+    {
+      "identifier": "A76",
+      "category": [
+        "interview"
+      ],
+      "description": "トーク・レビュー③",
+      "title": "君はホビー派それともコンピュータ派",
+      "lead": "シミュレーションゲーム・ロールプレイングゲームの歴史と未来",
+      "page": 77
+    },
+    {
+      "identifier": "A77",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ブラック・オニキス LEGACY & LEGENDS シナリオ I ある戦士からの伝言",
+      "page": 81
+    },
+    {
+      "identifier": "A78",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム集中講座",
+      "title": "エグゼド・エグゼス",
+      "page": 95
+    },
+    {
+      "identifier": "A79",
+      "category": [
+        "misc"
+      ],
+      "description": "オリジナル・プログラム満載",
+      "title": "Beep Load",
+      "page": 101
+    },
+    {
+      "identifier": "A80",
+      "category": [
+        "column"
+      ],
+      "description": "ファンタスティックRPGナイト〈3〉",
+      "title": "なんたってウィザードリィ",
+      "creator": [
+        "ELIZA"
+      ],
+      "page": 122
+    },
+    {
+      "identifier": "A81",
+      "category": [
+        "review"
+      ],
+      "description": "Beeper試写室",
+      "title": "「ネバーエンディング・ストーリー」",
+      "page": 124
+    },
+    {
+      "identifier": "A82",
+      "category": [
+        "misc"
+      ],
+      "title": "Quiz Panic",
+      "page": 126
+    },
+    {
+      "identifier": "A83",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 130
+    },
+    {
+      "identifier": "A84",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 134
+    },
+    {
+      "identifier": "A85",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 136
+    },
+    {
+      "identifier": "A86",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ロボゲーム",
+      "lead": "ロボットはゲームのヒーローになれるか!?",
+      "page": 137
+    },
+    {
+      "identifier": "A87",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信",
+      "title": "知ってほしいな、コモドール",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 150
+    },
+    {
+      "identifier": "A88",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 152
+    },
+    {
+      "identifier": "A89",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いまオイシイのはこれだ!!",
+      "page": 154
+    },
+    {
+      "identifier": "A90",
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲーム・トップ10",
+      "page": 156
+    },
+    {
+      "identifier": "A91",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "謎の頭脳集団の挑戦に立ち向かえ！",
+      "page": 157
+    },
+    {
+      "identifier": "A92",
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲーム・レビュー",
+      "page": 166
+    },
+    {
+      "identifier": "A93",
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉一のレビューBOX7",
+      "page": 172
+    },
+    {
+      "identifier": "A94",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "待ちに待った新作ゲームソフトが勢ぞろい！",
+      "page": 174
+    },
+    {
+      "identifier": "A95",
+      "category": [
+        "column"
+      ],
+      "title": "パソコンおじんの二言五言",
+      "lead": "偉人、神様にビッヒビッヒ",
+      "creator": [
+        "岩本久則"
+      ],
+      "page": 178
+    }
+  ]
+}

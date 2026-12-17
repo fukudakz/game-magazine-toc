@@ -1,0 +1,276 @@
+{
+  "bib": {
+    "identifier": "I1",
+    "title": "Beep",
+    "volume": 1,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1",
+      "category": [
+        "misc"
+      ],
+      "description": "特集 Beeperの冬休み",
+      "title": "ゲームでワクワク熱くなれ!!",
+      "page": 9
+    },
+    {
+      "identifier": "A2",
+      "category": [
+        "misc"
+      ],
+      "description": "東京ディズニーランドでワクワク体験",
+      "title": "アウトドアはBeeperのゲームベースだ!!",
+      "page": 10
+    },
+    {
+      "identifier": "A3",
+      "category": [
+        "strategy"
+      ],
+      "description": "ここで差をつけろ!! 冬休みの熱中講座 PART 1",
+      "title": "目指せ!!ゲームチャンピオン 最新アミューズメントゲーム必勝法",
+      "page": 20
+    },
+    {
+      "identifier": "A4",
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "description": "ここで差をつけろ!! 冬休みの熱中講座 PART 2",
+      "title": "野呂山先生のロールプレイングゲーム特訓塾 秘宝「ブラックオニキス」攻略への道",
+      "page": 25
+    },
+    {
+      "identifier": "A5",
+      "category": [
+        "misc"
+      ],
+      "description": "友達3人集まれば",
+      "title": "ウレシ楽しの盤ゲームナイト",
+      "page": 30
+    },
+    {
+      "identifier": "A6",
+      "category": [
+        "misc"
+      ],
+      "creator": [
+        "浮田利康"
+      ],
+      "title": "ホビーマシンで手作りゲーム〔ファミリーベーシック編〕",
+      "page": 35
+    },
+    {
+      "identifier": "A7",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "lead": "壮大なスケールで展開する宇宙叙事詩 そのストーリーをつくるのはキミだ!!",
+      "page": 42
+    },
+    {
+      "identifier": "A8",
+      "category": [
+        "misc"
+      ],
+      "title": "プリンス・コルマ探偵局①",
+      "page": 50
+    },
+    {
+      "identifier": "A9",
+      "category": [
+        "misc"
+      ],
+      "title": "オペレーション アルバトロス",
+      "page": 52
+    },
+    {
+      "identifier": "A10",
+      "category": [
+        "misc"
+      ],
+      "title": "ジューシー・プラネット",
+      "page": 74
+    },
+    {
+      "identifier": "A11",
+      "category": [
+        "misc"
+      ],
+      "title": "〈まんがのなぞときずみ〉",
+      "page": 80
+    },
+    {
+      "identifier": "A12",
+      "category": [
+        "misc"
+      ],
+      "title": "MEGA ORBIS 版図",
+      "page": 92
+    },
+    {
+      "identifier": "A13",
+      "category": [
+        "misc"
+      ],
+      "description": "オリジナル・プログラム満載ページ",
+      "title": "BeepLoad",
+      "page": 101
+    },
+    {
+      "identifier": "A14",
+      "category": [
+        "column"
+      ],
+      "title": "TINYANのアイデアファイル",
+      "page": 123
+    },
+    {
+      "identifier": "A15",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 129
+    },
+    {
+      "identifier": "A16",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 132
+    },
+    {
+      "identifier": "A17",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep創刊記念特別プレゼント",
+      "page": 134
+    },
+    {
+      "identifier": "A18",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "松沢孝治"
+      ],
+      "description": "シリーズ「ここが嫌いだ」",
+      "title": "私はピンボールゲームが嫌いだ",
+      "page": 138
+    },
+    {
+      "identifier": "A19",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "岩本久則"
+      ],
+      "title": "パソコンおじんの二言三言",
+      "page": 144
+    },
+    {
+      "identifier": "A20",
+      "category": [
+        "misc"
+      ],
+      "description": "ファンタスティックR.P.G.ナイト",
+      "title": "ROLE PLAYING GAMEって何？",
+      "page": 145
+    },
+    {
+      "identifier": "A21",
+      "category": [
+        "review"
+      ],
+      "description": "トーク・レビュー",
+      "title": "’84ゲーム総決算《ゲームを斬る》",
+      "page": 148
+    },
+    {
+      "identifier": "A22",
+      "category": [
+        "misc"
+      ],
+      "title": "頭脳性×立体性＝ロボ",
+      "page": 152
+    },
+    {
+      "identifier": "A23",
+      "category": [
+        "advance"
+      ],
+      "title": "Beeper試写室",
+      "page": 154
+    },
+    {
+      "identifier": "A24",
+      "category": [
+        "column"
+      ],
+      "title": "Quiz Panic",
+      "page": 157
+    },
+    {
+      "identifier": "A25",
+      "category": [
+        "review"
+      ],
+      "description": "いま、オイシイのはこれだ!!",
+      "title": "今月のベストヒット21",
+      "page": 162
+    },
+    {
+      "identifier": "A26",
+      "category": [
+        "review"
+      ],
+      "title": "ホビーマシンゲーム トップ10",
+      "page": 164
+    },
+    {
+      "identifier": "A27",
+      "category": [
+        "review"
+      ],
+      "title": "アミューズメントゲーム 人気10",
+      "page": 165
+    },
+    {
+      "identifier": "A28",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 166
+    },
+    {
+      "identifier": "A29",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "謎の頭脳集団の挑戦に立ち向かえ!!",
+      "page": 169
+    },
+    {
+      "identifier": "A30",
+      "category": [
+        "review"
+      ],
+      "title": "ホビーソフト・レビュー",
+      "page": 178
+    }
+  ]
+}

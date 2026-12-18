@@ -1,0 +1,348 @@
+{
+  "bib": {
+    "identifier": "I10",
+    "title": "Beep",
+    "volume": 10,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A355",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "ゲームデザイナーの頭脳を解剖する",
+      "page": 12
+    },
+    {
+      "identifier": "A356",
+      "category": [
+        "interview"
+      ],
+      "description": "ハイドライド作者",
+      "title": "内藤時浩クンのライト感覚ゲームデザイン",
+      "interviewee": [
+        "内藤時浩"
+      ],
+      "page": 14
+    },
+    {
+      "identifier": "A357",
+      "category": [
+        "misc"
+      ],
+      "description": "図解",
+      "title": "ボクのゲーム構成術",
+      "page": 18
+    },
+    {
+      "identifier": "A358",
+      "category": [
+        "interview"
+      ],
+      "description": "ロードランナー作者、ダグ・スミスに聞く",
+      "title": "アメリカン・ゲームデザイナー事情",
+      "interviewee": [
+        "ダグ・スミス"
+      ],
+      "page": 27
+    },
+    {
+      "identifier": "A359",
+      "category": [
+        "interview"
+      ],
+      "title": "対決!! ゲーマー対ゲームデザイナー",
+      "page": 30
+    },
+    {
+      "identifier": "A360",
+      "category": [
+        "misc"
+      ],
+      "description": "だれでもなれる(!?)わけじゃない",
+      "title": "ゲームデザイナーへの道",
+      "page": 34
+    },
+    {
+      "identifier": "A361",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームデザイナー68人アンケート",
+      "lead": "ゲームデザイナーは、何を食い、何を夢見て、今日も眠りにつくのか!?",
+      "page": 38
+    },
+    {
+      "identifier": "A362",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンロボット",
+      "page": 49
+    },
+    {
+      "identifier": "A363",
+      "category": [
+        "comic"
+      ],
+      "description": "人気爆発!!",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 54
+    },
+    {
+      "identifier": "A364",
+      "category": [
+        "comic"
+      ],
+      "title": "帝国秘話――ロリアナ姫の巻",
+      "page": 56
+    },
+    {
+      "identifier": "A365",
+      "category": [
+        "comic"
+      ],
+      "title": "氷の惑星",
+      "page": 58
+    },
+    {
+      "identifier": "A366",
+      "category": [
+        "misc"
+      ],
+      "title": "判定!!――今月の勝敗――",
+      "page": 68
+    },
+    {
+      "identifier": "A367",
+      "category": [
+        "submission"
+      ],
+      "title": "読者からのお便り",
+      "page": 70
+    },
+    {
+      "identifier": "A368",
+      "category": [
+        "column"
+      ],
+      "title": "GAMEジョッキー",
+      "page": 74
+    },
+    {
+      "identifier": "A369",
+      "category": [
+        "column"
+      ],
+      "title": "つかさちゃんの倉庫番日記",
+      "page": 78
+    },
+    {
+      "identifier": "A370",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ウルティマII",
+      "page": 81
+    },
+    {
+      "identifier": "A371",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "パイナップル通信〈8〉",
+      "page": 86
+    },
+    {
+      "identifier": "A372",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 88
+    },
+    {
+      "identifier": "A373",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 101
+    },
+    {
+      "identifier": "A374",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep Load",
+      "page": 102
+    },
+    {
+      "identifier": "A375",
+      "category": [
+        "comic"
+      ],
+      "description": "TINYANの悪のシリーズ",
+      "title": "THE 悪人",
+      "page": 106
+    },
+    {
+      "identifier": "A376",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室",
+      "page": 120
+    },
+    {
+      "identifier": "A377",
+      "category": [
+        "review"
+      ],
+      "title": "ファミコン・ゲーム",
+      "page": 121
+    },
+    {
+      "identifier": "A378",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション・ロードランナー【8】",
+      "page": 128
+    },
+    {
+      "identifier": "A379",
+      "category": [
+        "misc"
+      ],
+      "creator": [
+        "KAZ"
+      ],
+      "title": "ファミリーベーシック講座",
+      "lead": "ゲーム●KICK THE BALL",
+      "page": 131
+    },
+    {
+      "identifier": "A380",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム●テレビボーイ族のひろばほか",
+      "page": 134
+    },
+    {
+      "identifier": "A381",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームミュージック・エキスプレス",
+      "page": 141
+    },
+    {
+      "identifier": "A382",
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ",
+      "creator": [
+        "遠藤行一"
+      ],
+      "title": "サイファイおじさんのSFのススメ【1】",
+      "page": 142
+    },
+    {
+      "identifier": "A383",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "title": "R.P.G.幻想辞典【3】",
+      "page": 144
+    },
+    {
+      "identifier": "A384",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A385",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 149
+    },
+    {
+      "identifier": "A386",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21――いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A387",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 152
+    },
+    {
+      "identifier": "A388",
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "page": 163
+    },
+    {
+      "identifier": "A389",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーTOPチャート",
+      "page": 166
+    },
+    {
+      "identifier": "A390",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 168
+    },
+    {
+      "identifier": "A391",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "identifier": "A392",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

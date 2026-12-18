@@ -1,0 +1,256 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "Beep",
+    "volume": 12,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "review"
+      ],
+      "description": "緊急レポート I",
+      "title": "テグザー",
+      "page": 12
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "緊急レポート II",
+      "title": "カラテカ",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特集 I",
+      "title": "ペーパーゲームで遊ぼう",
+      "page": 17
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "人気ゲームキャラクターで遊ぼう",
+      "title": "どすこい紙相撲",
+      "page": 18
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "ひいきの力士を作り上げていくのが紙相撲の面白さですね",
+      "interviewee": [
+        "徳川義幸"
+      ],
+      "page": 24
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボードゲームで遊ぶ",
+      "title": "ドルアーガの塔",
+      "page": 25
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ペーパーアドベンチャー・コンストラクション",
+      "lead": "だれでもかんたんにできるペーパーアドベンチャーの作り方・楽しみ方",
+      "page": 29
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ペーパーテスト共通一次（クロスワード編）（一般常識編）",
+      "page": 32
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "さよなら1985",
+      "title": "BEEP読者が選んだゲームBest50",
+      "page": 38
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "速報！",
+      "title": "アミューズメントマシン・ショー",
+      "page": 45
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "特集 II",
+      "title": "ファミコン・ゲーム",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 I",
+      "title": "モール・モール",
+      "page": 63
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "TINYANの悪のシリーズ",
+      "title": "新幹部？ター・イナン",
+      "page": 71
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 81
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "YATATA WARS",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "page": 94
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 II",
+      "title": "ザナドゥ",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信〈10〉",
+      "title": "夢のATARI 520ST登場",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 126
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "セガmkIII登場",
+      "title": "ハング・オン／テディーボーイ・ブルース",
+      "page": 128
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション・ロードランナー〈10〉",
+      "creator": [
+        "家族電算機"
+      ],
+      "page": 134
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "Beep Load",
+      "title": "ファミリーベーシック・マスター〈ファミリーベーシック〉",
+      "page": 136
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サイファイおじさんのSFのススメ［3］",
+      "creator": [
+        "遠藤行一"
+      ],
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "R.P.G.幻想辞典［5］武器",
+      "creator": [
+        "早川浩"
+      ],
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 153
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット?1 —いまおいしいのはこれだ!!",
+      "page": 154
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 156
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "テレホビーレビュー",
+      "title": "ポップ＆チップス",
+      "page": 166
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲーム10チャート",
+      "page": 170
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

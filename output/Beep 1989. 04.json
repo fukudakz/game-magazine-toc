@@ -1,0 +1,286 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000054",
+    "title": "BEEP",
+    "volume": 5,
+    "issued": "1989",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集1",
+      "title": "これからのメガドライブ",
+      "lead": "メガドライブがおもしろくなるぞ！／参入メーカーなど最新情報がいっぱい",
+      "page": 33
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "ゲーム雑誌のここがスキ！ここがキライ！",
+      "lead": "がんばれゲームメーカー！／負けるなゲーム雑誌！",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン",
+      "title": "徹底マスター",
+      "lead": "ローリングサンダー／シーザーズ（前編）／ハイドライド３（後編）",
+      "page": 97
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ファミコン",
+      "title": "新作スクランブル",
+      "lead": "うしろに立つ少女／スウィートホーム／ウィロー／キテレツ大百科／光GENJIローラーパニック／コズミックウォーズ／ダウンタウン熱血物語／ウルティマIII聖者への道",
+      "page": 7
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "PCエンジン",
+      "title": "徹底マスター",
+      "lead": "改造町人シュビビンマン／究極タイガー",
+      "page": 65
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "PCエンジン",
+      "title": "新作スクランブル",
+      "lead": "凄ノ王伝説／エナジー／P☆47／死霊戦線／アウトライブ／サイバークロス／ナグザットオープン／F-1パイロット／ディープブルー～海底神話",
+      "page": 9
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "徹底マスター",
+      "lead": "ファンタシースターII（中編）／スーパーリーグ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "マークIIIバックアップシステム（3）",
+      "page": 83
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "新作スクランブル",
+      "lead": "ファンタシースターII／スーパーリーグ／スーパー大戦略",
+      "page": 11
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドマーケット／コンビニエンス・ミュージック講座",
+      "creator": [
+        "高西圭主"
+      ],
+      "page": 28
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "今月のAVレビュー",
+      "creator": [
+        "島津泰彦"
+      ],
+      "page": 22
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "大原まり子のマリオに片想い",
+      "creator": [
+        "大原まり子"
+      ],
+      "page": 32
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "FM TOWNS登場！／ゲームボーイ最新情報！",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "パソコン",
+      "title": "徹底マスター",
+      "lead": "FORTRESS／ゲームコレクション1～4＋番外編",
+      "page": 121
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "パソコン",
+      "title": "新作スクランブル",
+      "lead": "ファンタジーゾーンII～オパオパの涙／ルパン3世～バビロンの黄金伝説／テストドライブ／クレアスター／釣りキチ三平～釣り仙人編／モンモンモンスター／Disc PAC／D.C.コネクション",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム",
+      "title": "徹底マスター",
+      "lead": "四川省／セイントドラゴン／レッスルウォー／ターボアウトラン",
+      "page": 128
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "今月のおすすめガイド",
+      "lead": "ファミコン：ホーリーダイヴァー／爆笑！人生劇場／オペレーションウルフ／松本亨の株式必勝学II。メガドライブ：スーパー大戦略。PCエンジン：コブラ／ワンダーモモ／魔界八犬伝～SHIADA",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "「ドラゴンクエストIV」最新情報・2",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アニマル浜口のTVゲーム進化論",
+      "creator": [
+        "浜口男"
+      ],
+      "page": 85
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カリフォルニア通信",
+      "creator": [
+        "長谷川匡"
+      ],
+      "page": 27
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP UP NEWS",
+      "page": 26
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レトロ帝国の逆襲",
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "page": 64
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "なんたってCD!",
+      "title": "最新テクノロジーA to Z",
+      "creator": [
+        "阿木二百"
+      ],
+      "page": 62
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "読者が選んだ待望の新作ベスト10",
+      "page": 115
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作ソフト発売日スケジュール表",
+      "lead": "全機種の発売日スケジュールがすぐわかる",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中！",
+      "lead": "パソコン・ファミコン・セガ・PCエンジン・ビデオゲーム人気チャート",
+      "page": 118
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "スポーツBEEP・激突！2大野球ゲーム大会",
+      "page": 113
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 88
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか豆版",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 51
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 120
+    }
+  ]
+}

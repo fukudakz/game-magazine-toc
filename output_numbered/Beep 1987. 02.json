@@ -1,0 +1,386 @@
+{
+  "bib": {
+    "identifier": "I28",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1053",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "コンピュータとボードのあぶなぁ〜い関係",
+      "page": 16
+    },
+    {
+      "identifier": "A1054",
+      "category": [
+        "interview"
+      ],
+      "description": "こりゃめでたい新年玉手箱対談",
+      "title": "コとボはどっちがオモシロイかよ〜く考えてみよう",
+      "page": 18
+    },
+    {
+      "identifier": "A1055",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンバスター",
+      "page": 20
+    },
+    {
+      "identifier": "A1056",
+      "category": [
+        "misc"
+      ],
+      "title": "ファンタ",
+      "page": 24
+    },
+    {
+      "identifier": "A1057",
+      "category": [
+        "misc"
+      ],
+      "title": "アート・オブ・ウォー",
+      "page": 28
+    },
+    {
+      "identifier": "A1058",
+      "category": [
+        "misc"
+      ],
+      "title": "地球防衛軍",
+      "page": 31
+    },
+    {
+      "identifier": "A1059",
+      "category": [
+        "misc"
+      ],
+      "title": "パットンVSパットン",
+      "page": 34
+    },
+    {
+      "identifier": "A1060",
+      "category": [
+        "misc"
+      ],
+      "title": "現代大戦略 マップコンストラクション",
+      "page": 38
+    },
+    {
+      "identifier": "A1061",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム参考書",
+      "page": 42
+    },
+    {
+      "identifier": "A1062",
+      "category": [
+        "misc"
+      ],
+      "title": "GOOD or EVIL「イカルゲの逆襲」",
+      "page": 44
+    },
+    {
+      "identifier": "A1063",
+      "category": [
+        "submission"
+      ],
+      "description": "帰ってきたファミベー",
+      "title": "「ファミコントリオの大冒険」",
+      "page": 48
+    },
+    {
+      "identifier": "A1064",
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "ファミん子塾",
+      "lead": "誌面充実！ファミコンゲーム・コーナー",
+      "page": 53
+    },
+    {
+      "identifier": "A1065",
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンバスター",
+      "page": 54
+    },
+    {
+      "identifier": "A1066",
+      "category": [
+        "review"
+      ],
+      "title": "スーパースターフォース",
+      "page": 60
+    },
+    {
+      "identifier": "A1067",
+      "category": [
+        "review"
+      ],
+      "title": "ディープダンジョン",
+      "page": 62
+    },
+    {
+      "identifier": "A1068",
+      "category": [
+        "strategy"
+      ],
+      "description": "ルール説明",
+      "title": "★特別付録＝BeepオリジナルRPG GOOD or EVIL",
+      "page": 65
+    },
+    {
+      "identifier": "A1069",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "lead": "インフォメーション",
+      "page": 73
+    },
+    {
+      "identifier": "A1070",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "サイドアーム／ブレイウッド／恋のホットロック／快傑ヤンチャ丸／ギガスII／ディード・オブほか",
+      "page": 77
+    },
+    {
+      "identifier": "A1071",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム人気10",
+      "page": 77
+    },
+    {
+      "identifier": "A1072",
+      "category": [
+        "misc"
+      ],
+      "title": "雑誌編集部対抗「アウトラン」ゲーム大会",
+      "page": 93
+    },
+    {
+      "identifier": "A1073",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン・ゴルフトーナメント接近",
+      "page": 94
+    },
+    {
+      "identifier": "A1074",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "lead": "読者が作るページだよ〜ん",
+      "page": 95
+    },
+    {
+      "identifier": "A1075",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 102
+    },
+    {
+      "identifier": "A1076",
+      "category": [
+        "misc"
+      ],
+      "title": "セガレポート",
+      "lead": "グレートテニス／阿修羅／アレックスキッドのミラクルワールド／ハイスクール！奇面組",
+      "page": 105
+    },
+    {
+      "identifier": "A1077",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "摩訶迦羅",
+      "page": 110
+    },
+    {
+      "identifier": "A1078",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集3",
+      "title": "MSXランド◆少し高密度進撃版",
+      "lead": "三国志／キングコング2／Qバート／ハイドライド2／アルカノイド／アルフォスほか",
+      "page": 114
+    },
+    {
+      "identifier": "A1079",
+      "category": [
+        "comic"
+      ],
+      "description": "バグ猫たいにゃん(4)",
+      "title": "たいにゃんは……",
+      "page": 122
+    },
+    {
+      "identifier": "A1080",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲームハイテク情報",
+      "page": 124
+    },
+    {
+      "identifier": "A1081",
+      "category": [
+        "column"
+      ],
+      "description": "辛のビタミンD／第7回",
+      "creator": [
+        "氷水羊吉"
+      ],
+      "title": "危険物を安全に遊ぶ",
+      "page": 126
+    },
+    {
+      "identifier": "A1082",
+      "category": [
+        "column"
+      ],
+      "description": "サウンドクラブ(6)",
+      "creator": [
+        "富田 文"
+      ],
+      "title": "ツインビー編",
+      "page": 128
+    },
+    {
+      "identifier": "A1083",
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザインアイデアノート(13)",
+      "creator": [
+        "米平 申"
+      ],
+      "title": "RPGって何者だ―RPGを作る(下)",
+      "page": 130
+    },
+    {
+      "identifier": "A1084",
+      "category": [
+        "column"
+      ],
+      "description": "続・RPG幻想辞典",
+      "creator": [
+        "広木克哉"
+      ],
+      "title": "RPGを楽しむために見るファンタジー映画",
+      "page": 133
+    },
+    {
+      "identifier": "A1085",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "あちらのパソコン情報誌は？",
+      "page": 138
+    },
+    {
+      "identifier": "A1086",
+      "category": [
+        "misc"
+      ],
+      "description": "次号予告",
+      "title": "GAME OVER",
+      "page": 140
+    },
+    {
+      "identifier": "A1087",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新ソフト情報満載",
+      "page": 141
+    },
+    {
+      "identifier": "A1088",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはこれだ!!",
+      "page": 142
+    },
+    {
+      "identifier": "A1089",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "九玉伝／ストーム／VAXOL／ARGO／扉を開けて",
+      "page": 144
+    },
+    {
+      "identifier": "A1090",
+      "category": [
+        "column"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "トップルジップ／シルフィード",
+      "page": 151
+    },
+    {
+      "identifier": "A1091",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 154
+    },
+    {
+      "identifier": "A1092",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 156
+    },
+    {
+      "identifier": "A1093",
+      "category": [
+        "misc"
+      ],
+      "title": "最新ファミコンゲームお買い得情報／テレホビーニュース／テレホビーTOPチャート",
+      "page": 161
+    },
+    {
+      "identifier": "A1094",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 167
+    }
+  ]
+}

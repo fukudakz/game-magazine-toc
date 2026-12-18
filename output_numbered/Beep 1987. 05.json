@@ -1,0 +1,307 @@
+{
+  "bib": {
+    "identifier": "I31",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1166",
+      "category": [
+        "misc"
+      ],
+      "description": "緊急レポート",
+      "title": "ファミリージョッキー",
+      "lead": "ファミリーコンピュータ",
+      "page": 14
+    },
+    {
+      "identifier": "A1167",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "冒険遊戯がうんとこしょっ！",
+      "page": 16
+    },
+    {
+      "identifier": "A1168",
+      "category": [
+        "misc"
+      ],
+      "title": "そして今、アドベンチャーは新たな過渡期に入った!?",
+      "page": 18
+    },
+    {
+      "identifier": "A1169",
+      "category": [
+        "advance"
+      ],
+      "title": "超新作を巻きこんで冒険嵐上陸！",
+      "page": 20
+    },
+    {
+      "identifier": "A1170",
+      "category": [
+        "column"
+      ],
+      "title": "芋のビタミンADV",
+      "page": 33
+    },
+    {
+      "identifier": "A1171",
+      "category": [
+        "misc"
+      ],
+      "title": "衝撃のAIDS検査",
+      "page": 34
+    },
+    {
+      "identifier": "A1172",
+      "category": [
+        "submission"
+      ],
+      "title": "読者とソフトハウスを結ぶ特設糸電話・つんつく生中継",
+      "page": 38
+    },
+    {
+      "identifier": "A1173",
+      "category": [
+        "interview"
+      ],
+      "title": "ゆるり、のっそりアドベンチャーゲーム対談",
+      "interviewee": [
+        "堀井雄二",
+        "鈴木理香"
+      ],
+      "page": 42
+    },
+    {
+      "identifier": "A1174",
+      "category": [
+        "interview"
+      ],
+      "title": "USAアドベンチャーゲームの新たな展開",
+      "lead": "シェラ・オン・ライン社長ケン・ウィリアムスに聞く",
+      "interviewee": [
+        "ケン・ウィリアムス"
+      ],
+      "page": 46
+    },
+    {
+      "identifier": "A1175",
+      "category": [
+        "misc"
+      ],
+      "title": "ペーパーアドベンチャー とっとと王冠探し出せ!!",
+      "page": 48
+    },
+    {
+      "identifier": "A1176",
+      "category": [
+        "column"
+      ],
+      "title": "ビー・プレス エクスターナルズ(3)",
+      "creator": [
+        "阿木二言"
+      ],
+      "page": 52
+    },
+    {
+      "identifier": "A1177",
+      "category": [
+        "column"
+      ],
+      "description": "短期集中連載",
+      "title": "格子力イラスト研究所／第2回：外字作成のノウハウ",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 54
+    },
+    {
+      "identifier": "A1178",
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "春らんまん!! セガレポート",
+      "page": 57
+    },
+    {
+      "identifier": "A1179",
+      "category": [
+        "comic"
+      ],
+      "title": "TINYANのTHE悪人（番外編）あと1秒",
+      "page": 72
+    },
+    {
+      "identifier": "A1180",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版インフォメーション",
+      "page": 74
+    },
+    {
+      "identifier": "A1181",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "AOUショーレポート／ラスタンサーガ／妖怪道中記／魂斗羅／ワンダーモモ／スーパーピエロ／サイコ・ソルジャー。特別企画 セガマークIIIお買い得ゲーム虎の巻",
+      "page": 77
+    },
+    {
+      "identifier": "A1182",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "lead": "読者が作るページだよ〜ん",
+      "page": 93
+    },
+    {
+      "identifier": "A1183",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "地球防衛軍",
+      "page": 101
+    },
+    {
+      "identifier": "A1184",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミん子塾",
+      "lead": "さんまの名探偵／アルゴスの戦士／魔界島",
+      "page": 106
+    },
+    {
+      "identifier": "A1185",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ〈9〉 ゼルダの伝説／リンクの冒険",
+      "creator": [
+        "富田文"
+      ],
+      "page": 120
+    },
+    {
+      "identifier": "A1186",
+      "category": [
+        "column"
+      ],
+      "title": "芋のビタミンD 第10回 野外でTVゲームを",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 122
+    },
+    {
+      "identifier": "A1187",
+      "category": [
+        "review"
+      ],
+      "title": "ゲーセンジョッキー",
+      "lead": "ドラゴンクエストII vsエスパードリーム ＆ パズルゲームAWARI",
+      "page": 124
+    },
+    {
+      "identifier": "A1188",
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典 第5回 中国のモンスター",
+      "creator": [
+        "我流子"
+      ],
+      "page": 129
+    },
+    {
+      "identifier": "A1189",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信 やっぱりAMIGA",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 134
+    },
+    {
+      "identifier": "A1190",
+      "category": [
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 136
+    },
+    {
+      "identifier": "A1191",
+      "category": [
+        "advance"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新ソフト情報満載",
+      "page": 137
+    },
+    {
+      "identifier": "A1192",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21 — いま、オモシロざかりっ！",
+      "page": 138
+    },
+    {
+      "identifier": "A1193",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "大戦略II／魔界復活 ファンタジーII／ラプラスの魔／エルスリード／デスフォース／ブレインズ",
+      "page": 140
+    },
+    {
+      "identifier": "A1194",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "火の鳥／VAXOL／ロボレス2001／ア・ナ・ザ／うっでいぽこ／ホールインワン・スペシャル",
+      "page": 151
+    },
+    {
+      "identifier": "A1195",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう 今月登場ソフト一覧",
+      "page": 156
+    },
+    {
+      "identifier": "A1196",
+      "category": [
+        "review"
+      ],
+      "title": "最新ファミコンゲームお買い得情報",
+      "lead": "テレビゲームニュース／テレビゲームTOPチャート",
+      "page": 160
+    },
+    {
+      "identifier": "A1197",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 165
+    }
+  ]
+}

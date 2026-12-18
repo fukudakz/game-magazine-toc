@@ -1,0 +1,342 @@
+{
+  "bib": {
+    "identifier": "I45",
+    "title": "BEEP",
+    "volume": 6,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1628",
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1629",
+      "category": [
+        "review"
+      ],
+      "description": "今月のバイルドライバー",
+      "title": "ファンタジーゾーン（PCエンジン）",
+      "page": 14
+    },
+    {
+      "identifier": "A1630",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 19
+    },
+    {
+      "identifier": "A1631",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE（PCエンジン）",
+      "page": 20
+    },
+    {
+      "identifier": "A1632",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE（MSX）",
+      "page": 24
+    },
+    {
+      "identifier": "A1633",
+      "category": [
+        "interview"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "interviewee": [
+        "小林茂"
+      ],
+      "page": 29
+    },
+    {
+      "identifier": "A1634",
+      "category": [
+        "column"
+      ],
+      "title": "ミスターMのサウンドクラブ",
+      "creator": [
+        "ミスターM"
+      ],
+      "page": 32
+    },
+    {
+      "identifier": "A1635",
+      "category": [
+        "column"
+      ],
+      "title": "午前零時のネットワーカー",
+      "creator": [
+        "YAS"
+      ],
+      "page": 34
+    },
+    {
+      "identifier": "A1636",
+      "category": [
+        "column"
+      ],
+      "title": "最新・地球ソフトウェア報告",
+      "page": 36
+    },
+    {
+      "identifier": "A1637",
+      "category": [
+        "column"
+      ],
+      "title": "マニアック浜口のTVゲーム進化論",
+      "creator": [
+        "浜口勇"
+      ],
+      "page": 38
+    },
+    {
+      "identifier": "A1638",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1",
+      "title": "ゲームをやるならこのマシン!!",
+      "page": 41
+    },
+    {
+      "identifier": "A1639",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底解剖！ゲームマシンの条件",
+      "page": 42
+    },
+    {
+      "identifier": "A1640",
+      "category": [
+        "strategy"
+      ],
+      "title": "忘れちゃいけないアミーガ",
+      "page": 47
+    },
+    {
+      "identifier": "A1641",
+      "category": [
+        "strategy"
+      ],
+      "title": "予想！スーパーファミコン＆セガマークV",
+      "page": 50
+    },
+    {
+      "identifier": "A1642",
+      "category": [
+        "strategy"
+      ],
+      "title": "買って得する？このマシン!?",
+      "page": 52
+    },
+    {
+      "identifier": "A1643",
+      "category": [
+        "strategy"
+      ],
+      "title": "スペハリ3Dはなぜワク付きか？",
+      "page": 62
+    },
+    {
+      "identifier": "A1644",
+      "category": [
+        "strategy"
+      ],
+      "title": "ハチハチ買うならこのマシン！",
+      "page": 64
+    },
+    {
+      "identifier": "A1645",
+      "category": [
+        "strategy"
+      ],
+      "title": "中古きょう体購入法",
+      "page": 66
+    },
+    {
+      "identifier": "A1646",
+      "category": [
+        "strategy"
+      ],
+      "title": "究極のゲームマシン！",
+      "page": 68
+    },
+    {
+      "identifier": "A1647",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON！の自分のヒジョーッ!!",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A1648",
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "一刀両断!! 当世セガ事情",
+      "page": 73
+    },
+    {
+      "identifier": "A1649",
+      "category": [
+        "column"
+      ],
+      "title": "Dr. KILLのマルチターゲット",
+      "page": 84
+    },
+    {
+      "identifier": "A1650",
+      "category": [
+        "misc"
+      ],
+      "title": "熱気あんあんっ!! ファンタシースターII企画会議レポート",
+      "page": 86
+    },
+    {
+      "identifier": "A1651",
+      "category": [
+        "comic"
+      ],
+      "title": "シムレグント王族記外伝 MOON DANCER 第6回",
+      "page": 87
+    },
+    {
+      "identifier": "A1652",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "page": 94
+    },
+    {
+      "identifier": "A1653",
+      "category": [
+        "column"
+      ],
+      "title": "らくしょにこじまの どこからでもかかってきなさい〈2〉",
+      "page": 96
+    },
+    {
+      "identifier": "A1654",
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る！",
+      "page": 98
+    },
+    {
+      "identifier": "A1655",
+      "category": [
+        "review"
+      ],
+      "title": "徹底研究スペシャル",
+      "page": 101
+    },
+    {
+      "identifier": "A1656",
+      "category": [
+        "misc"
+      ],
+      "title": "コナミ主催 編集部対抗“激ペナ大会”",
+      "page": 110
+    },
+    {
+      "identifier": "A1657",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中！",
+      "page": 114
+    },
+    {
+      "identifier": "A1658",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 116
+    },
+    {
+      "identifier": "A1659",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました",
+      "page": 117
+    },
+    {
+      "identifier": "A1660",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 120
+    },
+    {
+      "identifier": "A1661",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 126
+    },
+    {
+      "identifier": "A1662",
+      "category": [
+        "misc",
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 128
+    },
+    {
+      "identifier": "A1663",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE（ビデオゲーム）",
+      "page": 129
+    },
+    {
+      "identifier": "A1664",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE（パソコン）",
+      "page": 136
+    },
+    {
+      "identifier": "A1665",
+      "category": [
+        "review"
+      ],
+      "title": "新作SCRAMBLE（ファミコン）",
+      "page": 142
+    },
+    {
+      "identifier": "A1666",
+      "category": [
+        "column"
+      ],
+      "title": "新連載／ピンボール・グラフィティ BALL1：F14トムキャット",
+      "page": 146
+    }
+  ]
+}

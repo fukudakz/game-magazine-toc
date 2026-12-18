@@ -1,0 +1,296 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000033",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート〈17〉 特別編：ゲーム製作現場の秘密",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 12
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 14
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "忍者くん 阿修羅ノ章／ストリート・ファイター／レジオン／ドラゴンスピリット／SDI／ビデオゲーム人気ベスト10",
+      "page": 17
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ドラゴンスレイヤーIV／太平洋艦隊",
+      "lead": "ドラゴンスレイヤーIV（ファミリーコンピュータ）／太平洋艦隊（PC-98/88VA）",
+      "page": 13
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "血湧き、指おどる 対マン勝負",
+      "page": 18
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "なぐりこみ青山球場 ファミスタ激戦中継",
+      "lead": "BEEP vs. 永井事務所",
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "最新VSゲームで大爆発!!",
+      "lead": "ファミリーボクシング（ファミリーコンピュータ）／スマッシュピンポン（ファミリーコンピュータ）",
+      "page": 26
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "知力・体力大激突!!",
+      "lead": "グレートフットボール（セガマークIII）／ロッキー（セガマークIII）",
+      "page": 33
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ライバルに負けるな！",
+      "lead": "コンバット・スクール（ビデオゲーム）",
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ピンボール・チャンプを賭けて",
+      "lead": "STRANGE SCIENCE 盤上の戦い",
+      "page": 41
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "舌で勝つボードゲーム",
+      "lead": "マキヤベリほか",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "それいけやれいけBEEPERS!! 初公式戦",
+      "lead": "BEEP vs ビクター音産",
+      "page": 48
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "新連載新版：明解ナム語辞典〈1〉 源平討魔伝の巻",
+      "creator": [
+        "らくしょーにしじま"
+      ],
+      "page": 52
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん 第7回 なぜか冒険",
+      "page": 54
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "疾風怒濤のセガ・レポート",
+      "lead": "ついに発見!! スペハリ戦闘機コマンド／赤い光弾ジリオン／魔界列伝／アドベンチャー教室",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ファンタジーII／オーガ",
+      "lead": "ファンタジーII（PC-98シリーズ）／オーガ（PC-88シリーズ／X1シリーズ）",
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "セガマークIII用音源ボード企画提案書",
+      "creator": [
+        "芋吉馬琴"
+      ],
+      "page": 99
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 102
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "幸のビタミンD 第12回 格闘技で人の痛みを知る",
+      "creator": [
+        "芋吉馬琴"
+      ],
+      "page": 110
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミン子塾",
+      "lead": "迷宮寺院ダババ／勇士の紋章 ディープダンジョン／リフレクトワールド／TAKE ON／の一撃離脱",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ビー・プレス・エクスターナルズ〈5〉",
+      "creator": [
+        "阿木二百"
+      ],
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ〈11〉 ドラゴンクエストII編",
+      "creator": [
+        "富田 文"
+      ],
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 132
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典 第7回 中国のモンスター PART II",
+      "creator": [
+        "我流子"
+      ],
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈28〉 個性的な天才たち",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "最新パソコンゲーム情報満載",
+      "page": 45
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロさがっ！",
+      "page": 46
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "Ys／ソフィア／ルーン／サイキック・ウォー／女子大生交際図巻／タッチ／キングスナイト・スペシャル",
+      "page": 48
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "わたしが悪うございました。",
+      "lead": "ジーザス／ザ・マン・アイ・ラブ",
+      "page": 51
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "魔城伝説II ガリウスの迷宮／エイリアン2／大戦略／ビンのマルチ・ターゲット",
+      "page": 52
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "今月登場ソフト一覧",
+      "page": 53
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "テレホビーニュース",
+      "lead": "最新ファミコン・ゲーム情報／今月のハマリソフト／テレホビーTOPチャート",
+      "page": 54
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 56
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    }
+  ]
+}

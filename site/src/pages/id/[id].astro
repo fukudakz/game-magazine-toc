@@ -1,35 +1,79 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { allArticles, allIssues, articleById, issueById, label } from "../../lib/catalog";
-import type { Article, Issue } from "../../lib/catalog";
+import {
+  allArticles,
+  allIssues,
+  allSeries,
+  articleById,
+  issueById,
+  issuesBySeries,
+  label,
+  seriesById,
+} from "../../lib/catalog";
+import type { Article, Issue, Series } from "../../lib/catalog";
 
 export function getStaticPaths() {
   return [
+    ...allSeries().map((series) => ({ params: { id: series.identifier }, props: { kind: "series" as const } })),
     ...allIssues().map((issue) => ({ params: { id: issue.identifier }, props: { kind: "issue" as const } })),
     ...allArticles().map((article) => ({ params: { id: article.identifier }, props: { kind: "article" as const } })),
   ];
 }
 
 interface Props {
-  kind: "issue" | "article";
+  kind: "series" | "issue" | "article";
 }
 
 const { id } = Astro.params;
 const { kind } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const issue: Issue | undefined = kind === "issue" ? issueById(id!) : issueById(articleById(id!)!.issueId);
+const series: Series | undefined = kind === "series" ? seriesById(id!) : undefined;
 const article: Article | undefined = kind === "article" ? articleById(id!) : undefined;
-if (!issue || (kind === "article" && !article)) {
-  throw new Error(`ページがありません: ${id}`);
-}
+const issue: Issue | undefined =
+  kind === "issue" ? issueById(id!) : kind === "article" ? issueById(article?.issueId ?? "") : undefined;
+const relatedSeries: Series | undefined = series ?? (issue ? seriesById(issue.seriesId) : undefined);
+if (kind === "series" && !series) throw new Error(`ページがありません: ${id}`);
+if (kind === "issue" && !issue) throw new Error(`ページがありません: ${id}`);
+if (kind === "article" && (!article || !issue)) throw new Error(`ページがありません: ${id}`);
+const seriesIssues = series ? issuesBySeries(series.identifier) : [];
 const pageTitle = article
   ? `${article.identifier} ${article.title}`
-  : `${issue.identifier} ${issue.title} ${issue.issued}`;
+  : issue
+    ? `${issue.identifier} ${issue.title} ${issue.issued}`
+    : `${series!.identifier} ${series!.name}`;
+const description = article?.lead ?? article?.title ?? series?.description ?? (issue ? `${issue.title} ${issue.issued}` : "");
 ---
-<Base title={`${pageTitle} — 雑誌目次`} description={article?.lead ?? article?.title ?? `${issue.title} ${issue.issued}`}>
-  {article ? (
+<Base title={`${pageTitle} — 雑誌目次`} description={description}>
+  {series ? (
+    <article data-pagefind-body data-pagefind-filter="種別:シリーズ">
+      <p class="meta">
+        <span class="id" data-pagefind-meta={`identifier:${series.identifier}`}>{series.identifier}</span>
+        {series.alternateName && <span>{series.alternateName}</span>}
+        <span>{seriesIssues.length}号</span>
+      </p>
+      <h1>{series.name}</h1>
+      {series.description && <p class="lead">{series.description}</p>}
+      {series.wikipediaUrl && (
+        <p><a href={series.wikipediaUrl}>Wikipedia</a></p>
+      )}
+      <ul class="issue-list" data-pagefind-ignore>
+        {seriesIssues.map((item) => (
+          <li>
+            <a href={`${base}id/${item.identifier}/`}>
+              <span class="id">{item.identifier}</span>
+              <span class="title">{item.title} {item.issued}</span>
+              <span class="page-no">第{item.volume}巻 · {item.articles.length}記事</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </article>
+  ) : article && issue ? (
     <article data-pagefind-body data-pagefind-filter="種別:記事">
       <p class="kicker">
+        {relatedSeries && (
+          <a class="id" href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.identifier}</a>
+        )}
         <a class="id" href={`${base}id/${issue.identifier}/`}>{issue.identifier}</a>
         {issue.title} {issue.issued} · 第{issue.volume}巻 · p.{article.page}
       </p>
@@ -44,10 +88,14 @@ const pageTitle = article
       {article.interviewee && <p>インタビュー: {article.interviewee.join("、")}</p>}
       <p class="back"><a href={`${base}id/${issue.identifier}/`}>{issue.identifier} の目次へ</a></p>
     </article>
-  ) : (
+  ) : issue && (
     <article data-pagefind-body data-pagefind-filter="種別:号">
       <p class="meta">
         <span class="id" data-pagefind-meta={`identifier:${issue.identifier}`}>{issue.identifier}</span>
+        {relatedSeries && (
+          <a class="id" href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.identifier}</a>
+        )}
+        {relatedSeries && <a href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.name}</a>}
         <span>{issue.issued}</span>
         <span>第{issue.volume}巻</span>
         <span>{issue.articles.length}記事</span>

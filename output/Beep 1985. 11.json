@@ -1,0 +1,397 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000011",
+    "title": "Beep",
+    "volume": 11,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "モータースポーツでぶっとばせ!!",
+      "page": 12
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "モータースポーツゲーム特別クイズ",
+      "title": "キミはゲームソフト名を答えられるか!? クラッシュ編／コックピット編",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "カーチェイス",
+      "title": "シティコネクション",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "カーチェイス",
+      "title": "ルート16ターボ",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "爆走バギー一発野郎",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "ハイパーラリー",
+      "page": 24
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "ロードファイター",
+      "page": 25
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スプリント",
+      "title": "スーパーデッドヒート",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スプリント",
+      "title": "TX-1 V.8",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "ハング・オン",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "マッハ7",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "バリバリ伝説",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "コンストラクション",
+      "title": "GPワールド",
+      "page": 39
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "コンストラクション",
+      "title": "エキサイトバイク",
+      "page": 42
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "モータースポーツゲーム特別クイズ",
+      "title": "ミュージック編",
+      "page": 44
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "読者参加・Beepグランプリ／ハイスコアコンテストのお知らせ",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "特別クイズ・解答",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ファミリーベーシック講座・特別編",
+      "creator": [
+        "KAZ"
+      ],
+      "title": "モトクロス＆ファミベープログラムテクニックVol.2",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ドルアーガの塔徹底研究編",
+      "page": 49
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "スーパーマリオブラザーズ",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "対戦将棋／ファミコンvsMSX",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ファミコンストラクション ロードランナー[9]",
+      "page": 59
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ファミコン磁気ディスク・ネットワークシステム",
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "好きだから見せてあげる50面",
+      "title": "チャンピオンシップ・ロードランナー",
+      "page": 64
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "TINYANの悪のシリーズ",
+      "title": "THE 悪人—悪は栄えるか",
+      "page": 71
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "Beeper試写室",
+      "page": 78
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 81
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 94
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "これまでの経過",
+      "page": 98
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "ソリリスストーリー 増殖コロニー横領作戦",
+      "page": 99
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "エンタープライズのいちゃもん",
+      "page": 105
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "PX新装開店／カフェ・ド・インターステラーズ",
+      "page": 106
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "判定 今月の勝敗",
+      "page": 112
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "コンピューターパラエティショー／GAMEジョッキー",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "クイズ・パニック",
+      "page": 120
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "レリクス",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信(9)",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "なつかしのアップルゲーム第2弾",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Beep Load",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ぴーぴんぐルーム",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ[2]",
+      "creator": [
+        "遠藤行一"
+      ],
+      "title": "サイファイおじさんのSFのススメ",
+      "page": 141
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "R.P.G.幻想辞典[4]",
+      "creator": [
+        "早川浩"
+      ],
+      "title": "トラップおよび迷路の歩き方",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 149
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲームレビュー",
+      "page": 163
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 168
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

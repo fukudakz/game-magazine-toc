@@ -1,0 +1,381 @@
+{
+  "bib": {
+    "identifier": "I17",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A609",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "なんてったってRPG",
+      "lead": "—BEEP流RPGのススメ—",
+      "page": 10
+    },
+    {
+      "identifier": "A610",
+      "category": [
+        "misc"
+      ],
+      "title": "人生ゲームこそRPGだ！",
+      "page": 12
+    },
+    {
+      "identifier": "A611",
+      "category": [
+        "strategy"
+      ],
+      "title": "人気パソコンRPG大解剖！",
+      "lead": "“急がば回れ”楽しむ心が大切だ",
+      "page": 14
+    },
+    {
+      "identifier": "A612",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンユーザーのためのRPG入門",
+      "page": 23
+    },
+    {
+      "identifier": "A613",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム版RPG「ガントレット」",
+      "page": 29
+    },
+    {
+      "identifier": "A614",
+      "category": [
+        "misc"
+      ],
+      "title": "RPGの中の魔法使いたち",
+      "page": 32
+    },
+    {
+      "identifier": "A615",
+      "category": [
+        "misc"
+      ],
+      "title": "オリジナルファミコン語RPG",
+      "page": 36
+    },
+    {
+      "identifier": "A616",
+      "category": [
+        "misc"
+      ],
+      "title": "オリジナルパソコンRPG TREASURE SEEKER",
+      "page": 39
+    },
+    {
+      "identifier": "A617",
+      "category": [
+        "misc"
+      ],
+      "description": "特別付録",
+      "title": "ボードゲームで遊ぼう ブラックオニキス",
+      "page": 42
+    },
+    {
+      "identifier": "A618",
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "それいけ！ファミコン・セガ",
+      "lead": "—最新ゲームのすべて—",
+      "page": 49
+    },
+    {
+      "identifier": "A619",
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンクエスト／アトランチスの謎／ゼルダの伝説／グラディウス",
+      "page": 49
+    },
+    {
+      "identifier": "A620",
+      "category": [
+        "review"
+      ],
+      "title": "忍者ハットリくん",
+      "page": 50
+    },
+    {
+      "identifier": "A621",
+      "category": [
+        "review"
+      ],
+      "title": "マイティ・ボンジャック",
+      "page": 52
+    },
+    {
+      "identifier": "A622",
+      "category": [
+        "advance"
+      ],
+      "title": "速報！ファミコンが学習マシンに!!",
+      "page": 55
+    },
+    {
+      "identifier": "A623",
+      "category": [
+        "review"
+      ],
+      "title": "ディグダグII",
+      "page": 56
+    },
+    {
+      "identifier": "A624",
+      "category": [
+        "review"
+      ],
+      "title": "忍者プリンセス",
+      "page": 58
+    },
+    {
+      "identifier": "A625",
+      "category": [
+        "review"
+      ],
+      "title": "サーカス・チャーリー",
+      "page": 60
+    },
+    {
+      "identifier": "A626",
+      "category": [
+        "review"
+      ],
+      "title": "バルトロン",
+      "page": 62
+    },
+    {
+      "identifier": "A627",
+      "category": [
+        "review"
+      ],
+      "title": "グーニーズ",
+      "page": 64
+    },
+    {
+      "identifier": "A628",
+      "category": [
+        "misc"
+      ],
+      "title": "夢が現実に!? ファミコン通信",
+      "page": 66
+    },
+    {
+      "identifier": "A629",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "スペランカー／ASO／怒／アーガス",
+      "page": 77
+    },
+    {
+      "identifier": "A630",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム ハイテク情報",
+      "page": 89
+    },
+    {
+      "identifier": "A631",
+      "category": [
+        "misc"
+      ],
+      "creator": [
+        "御厨さと美",
+        "MIC MACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 90
+    },
+    {
+      "identifier": "A632",
+      "category": [
+        "strategy"
+      ],
+      "description": "緊急レポート",
+      "title": "ウイングマン2",
+      "page": 109
+    },
+    {
+      "identifier": "A633",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "タイムエンパイア",
+      "page": 112
+    },
+    {
+      "identifier": "A634",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信 第13回",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "続・アミーガ・シンドローム",
+      "page": 116
+    },
+    {
+      "identifier": "A635",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 121
+    },
+    {
+      "identifier": "A636",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep Load ペキンダックハント〈ファミリーベーシック〉",
+      "page": 128
+    },
+    {
+      "identifier": "A637",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 130
+    },
+    {
+      "identifier": "A638",
+      "category": [
+        "column"
+      ],
+      "description": "新・ここがキライだシリーズ（4）",
+      "creator": [
+        "松岡 正"
+      ],
+      "title": "わたしはボードゲームがキライだ!!",
+      "page": 132
+    },
+    {
+      "identifier": "A639",
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザイン アイデアノート（4）",
+      "creator": [
+        "米平 申"
+      ],
+      "title": "続・ディベロップメントって何？",
+      "page": 134
+    },
+    {
+      "identifier": "A640",
+      "category": [
+        "column"
+      ],
+      "description": "RPG幻想辞典（9）",
+      "creator": [
+        "早川 浩"
+      ],
+      "title": "キャラクターの特徴",
+      "page": 137
+    },
+    {
+      "identifier": "A641",
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ（7）",
+      "creator": [
+        "遠藤行一"
+      ],
+      "title": "キミは長編派？ 短編派？",
+      "page": 142
+    },
+    {
+      "identifier": "A642",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    },
+    {
+      "identifier": "A643",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE（ソフトジャングル）",
+      "page": 145
+    },
+    {
+      "identifier": "A644",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはコレだ!!",
+      "page": 146
+    },
+    {
+      "identifier": "A645",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 148
+    },
+    {
+      "identifier": "A646",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBox7",
+      "page": 156
+    },
+    {
+      "identifier": "A647",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう—新作ソフトが勢ぞろい—",
+      "page": 158
+    },
+    {
+      "identifier": "A648",
+      "category": [
+        "advance"
+      ],
+      "title": "テレビホビーニュース",
+      "page": 162
+    },
+    {
+      "identifier": "A649",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビホビーTOPチャート",
+      "page": 163
+    },
+    {
+      "identifier": "A650",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 165
+    }
+  ]
+}

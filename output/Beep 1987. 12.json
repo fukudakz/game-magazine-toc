@@ -1,0 +1,273 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000038",
+    "title": "Beep",
+    "volume": 12,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートI",
+      "title": "日本上陸 エレクトロニックアーツの最新作揃いぶみ",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートII",
+      "title": "これが4Mの迫力！アフターバーナーマークIII版",
+      "page": 17
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "RPGがおもしろくなってきた！",
+      "page": 18
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "わがままレビュー以外できない“ティル・ナ・ノーグ”",
+      "page": 20
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "魔法重視の“ソーサリアン”には職業選択の自由もあるのさ！",
+      "page": 24
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "まるでその世界で生活しているような感覚それが“ハイドライド3”",
+      "page": 28
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "このシステムは見のがせない！“かわいそう物語”",
+      "page": 32
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "RPGの新しい流れ＋RPGの超越した流れ",
+      "page": 35
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "座談会「コンピュータRPGのおかしな世界」",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "RPGのおもしろさって何？",
+      "page": 44
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "RPG特集番外編 遅ればせのドラゴンクエストIII情報",
+      "page": 46
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "たわわに実ったセガレポート",
+      "page": 49
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "新版・明解ナム語辞典",
+      "lead": "第6回／ファミスタ神士録の巻",
+      "page": 62
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "’87 AMショーレポート",
+      "page": 65
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 69
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信（33）",
+      "lead": "アミーが広がるアートの世界",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "リバイバー",
+      "page": 80
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ファミコンあ・ら・かると",
+      "page": 85
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "最終回／忍者を探る",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "汗と涙のエンジンルーム",
+      "lead": "これがウワサのPCエンジン用CDと液晶テレビだ!!",
+      "page": 97
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 105
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ゲームジョッキー",
+      "lead": "グラディウス2＆ゲームデザイン実践編",
+      "page": 111
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第11回／街を破壊せよ",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ！",
+      "lead": "第5回／古くて、安くて、おもしろい!!",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 116
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ［15］",
+      "lead": "ジーザス編",
+      "creator": [
+        "富田文"
+      ],
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ビー・プレス・エクスターナルズ",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE・ソフトジャングル",
+      "page": 125
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロざかりっ！",
+      "page": 126
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 128
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました。",
+      "lead": "今月の材料：コムサイト／ルクソール",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 145
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "bib": {
+    "identifier": "I44",
+    "title": "BEEP",
+    "volume": 5,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1591",
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1592",
+      "category": [
+        "advance"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "グラディウスII",
+      "page": 12
+    },
+    {
+      "identifier": "A1593",
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 16
+    },
+    {
+      "identifier": "A1594",
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "遊々人生／戦国麻雀／BタイプII／ワードナの森／ワールドスタジアム／パワーリーグ",
+      "page": 17
+    },
+    {
+      "identifier": "A1595",
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "テスタメント／マンハッタン・レクイエム／ディープ・ダンジョンII／スケータード／ドーン・パトロール／ハッカー／魔神宮／アレスタ／陽当たり良好",
+      "page": 22
+    },
+    {
+      "identifier": "A1596",
+      "category": [
+        "column"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "川村万梨阿の巻",
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "page": 29
+    },
+    {
+      "identifier": "A1597",
+      "category": [
+        "column"
+      ],
+      "title": "ミスターMのサウンドクラブ",
+      "lead": "人間味ある音を求めて",
+      "creator": [
+        "ミスターM"
+      ],
+      "page": 32
+    },
+    {
+      "identifier": "A1598",
+      "category": [
+        "column"
+      ],
+      "title": "午前零時のネットワーカー",
+      "lead": "ミッドナイトラリーで遊ぶ",
+      "creator": [
+        "YAS"
+      ],
+      "page": 34
+    },
+    {
+      "identifier": "A1599",
+      "category": [
+        "column"
+      ],
+      "title": "最新・地球ソフトウェア報告",
+      "lead": "ププソツールとEAの新作",
+      "creator": [
+        "桃園隆太"
+      ],
+      "page": 36
+    },
+    {
+      "identifier": "A1600",
+      "category": [
+        "column"
+      ],
+      "title": "マニアック浜口のTVゲーム進化論",
+      "lead": "巨大化する妖精たち。スプライトとバックグラウンドの関係とは!?",
+      "creator": [
+        "浜口勇"
+      ],
+      "page": 38
+    },
+    {
+      "identifier": "A1601",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1",
+      "title": "失われた歴史への招待",
+      "page": 41
+    },
+    {
+      "identifier": "A1602",
+      "category": [
+        "strategy"
+      ],
+      "title": "序章 少女に襲いかかる危機",
+      "page": 42
+    },
+    {
+      "identifier": "A1603",
+      "category": [
+        "strategy"
+      ],
+      "title": "第一章 武田信玄",
+      "page": 44
+    },
+    {
+      "identifier": "A1604",
+      "category": [
+        "strategy"
+      ],
+      "title": "第二章 スーパー大戦略",
+      "page": 48
+    },
+    {
+      "identifier": "A1605",
+      "category": [
+        "strategy"
+      ],
+      "title": "第三章 忍者",
+      "page": 51
+    },
+    {
+      "identifier": "A1606",
+      "category": [
+        "strategy"
+      ],
+      "title": "第四章 フライトトレーナー",
+      "page": 54
+    },
+    {
+      "identifier": "A1607",
+      "category": [
+        "strategy"
+      ],
+      "title": "第五章 ナポレオン戦記",
+      "page": 56
+    },
+    {
+      "identifier": "A1608",
+      "category": [
+        "strategy"
+      ],
+      "title": "第六章 フリートコマンダー",
+      "page": 58
+    },
+    {
+      "identifier": "A1609",
+      "category": [
+        "strategy"
+      ],
+      "title": "終章 ザ・黒幕",
+      "page": 60
+    },
+    {
+      "identifier": "A1610",
+      "category": [
+        "interview"
+      ],
+      "title": "歴史ゲーム思い入れ対談―光栄インタビュー―",
+      "page": 65
+    },
+    {
+      "identifier": "A1611",
+      "category": [
+        "misc"
+      ],
+      "title": "歴史ゲームお買い得情報",
+      "page": 68
+    },
+    {
+      "identifier": "A1612",
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る!!",
+      "lead": "第4回／ロックマンの巻",
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "page": 69
+    },
+    {
+      "identifier": "A1613",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2",
+      "title": "愛して育てる セガ・スペシャル",
+      "lead": "星をさがして／剣聖伝／忍―シノビ／キャプテンシルバー／アルゴスの十字剣",
+      "page": 73
+    },
+    {
+      "identifier": "A1614",
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 84
+    },
+    {
+      "identifier": "A1615",
+      "category": [
+        "comic"
+      ],
+      "title": "シムルグント王族記伝 MOON DANCER",
+      "lead": "第5回",
+      "page": 85
+    },
+    {
+      "identifier": "A1616",
+      "category": [
+        "comic"
+      ],
+      "title": "バク猫だしにゃん",
+      "lead": "第15回／もし",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 92
+    },
+    {
+      "identifier": "A1617",
+      "category": [
+        "comic"
+      ],
+      "description": "らくしょーにしぢまの",
+      "title": "どこからでもかかってきなさい〈1〉",
+      "page": 94
+    },
+    {
+      "identifier": "A1618",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON! の自分のドヒョーッ!!",
+      "lead": "第10回／バットで一分",
+      "creator": [
+        "TAKE ON."
+      ],
+      "page": 96
+    },
+    {
+      "identifier": "A1619",
+      "category": [
+        "interview"
+      ],
+      "title": "すぎやまこういちvs冨田勲のサウンドクラブは不滅である",
+      "description": "サウンドクラブ特別編",
+      "interviewee": [
+        "すぎやまこういち",
+        "冨田勲"
+      ],
+      "page": 98
+    },
+    {
+      "identifier": "A1620",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究スペシャル",
+      "title": "コンチネンタル・サーカス／スペースハリアー3D／ロード・オブ・ウォーズ／ファイティング・ゴルフ",
+      "page": 101
+    },
+    {
+      "identifier": "A1621",
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "’88 AOUショー見聞録―各社出展情報",
+      "page": 129
+    },
+    {
+      "identifier": "A1622",
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "YS II／ソーサリアン（98版）／アークス／VIETNAM-1968／殺意の接吻／Rタイプ",
+      "page": 133
+    },
+    {
+      "identifier": "A1623",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "ナムコクラシック／ザ・クエスト・オブ・カイ／メタファイト／スーパーチャンク",
+      "page": 141
+    },
+    {
+      "identifier": "A1624",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 117
+    },
+    {
+      "identifier": "A1625",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました。",
+      "lead": "今月の材料：DOME",
+      "page": 124
+    },
+    {
+      "identifier": "A1626",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 126
+    },
+    {
+      "identifier": "A1627",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 128
+    }
+  ]
+}

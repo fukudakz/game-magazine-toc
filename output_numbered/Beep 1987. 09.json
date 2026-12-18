@@ -1,0 +1,307 @@
+{
+  "bib": {
+    "identifier": "I35",
+    "title": "Beep",
+    "volume": 9,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1294",
+      "category": [
+        "misc"
+      ],
+      "description": "緊急レポート",
+      "title": "WINGMAN Special／ワールド・ゴルフ・II／夢工場スーパーゲーム接近遭遇レポート／沙羅曼蛇／女神転生",
+      "page": 11
+    },
+    {
+      "identifier": "A1295",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "寝た子を起こす MSX特集",
+      "page": 18
+    },
+    {
+      "identifier": "A1296",
+      "category": [
+        "submission"
+      ],
+      "title": "あなたのMSX見せてください",
+      "lead": "MSXユーザーアンケートより",
+      "page": 20
+    },
+    {
+      "identifier": "A1297",
+      "category": [
+        "advance"
+      ],
+      "title": "人もうらやむ新作ゲーム",
+      "lead": "メタルギア／グラディウス2／ドラゴンスレイヤーIV／アマランス／ゴルベリアス／ウィルウィンドウ／ハイスクール奇面組／プロジェクトA2／生命惑星M36",
+      "page": 22
+    },
+    {
+      "identifier": "A1298",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!のMSX人生",
+      "lead": "MSXに賭けた青春",
+      "page": 36
+    },
+    {
+      "identifier": "A1299",
+      "category": [
+        "submission"
+      ],
+      "title": "BEEP読者が選ぶ好きなゲーム、嫌いなゲーム ほか",
+      "page": 38
+    },
+    {
+      "identifier": "A1300",
+      "category": [
+        "interview"
+      ],
+      "title": "コナミのMSXはなぜおもしろい？",
+      "lead": "コナミ開発部に聞く",
+      "page": 41
+    },
+    {
+      "identifier": "A1301",
+      "category": [
+        "misc"
+      ],
+      "title": "ああ！憧れのX68000",
+      "page": 44
+    },
+    {
+      "identifier": "A1302",
+      "category": [
+        "column"
+      ],
+      "title": "新版・明解ゲーム語辞典〈3〉",
+      "lead": "つまみ食いの巻",
+      "creator": [
+        "らくしょーにしちま"
+      ],
+      "page": 46
+    },
+    {
+      "identifier": "A1303",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ！",
+      "lead": "連載第2回　パワーアップにだまされて？",
+      "page": 48
+    },
+    {
+      "identifier": "A1304",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート〈18〉",
+      "lead": "シミュレーションゲームの動と静",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 50
+    },
+    {
+      "identifier": "A1305",
+      "category": [
+        "submission"
+      ],
+      "title": "格子カイラスト研究所",
+      "lead": "最終回：読者のギャラリー",
+      "creator": [
+        "氷水亭吉"
+      ],
+      "page": 53
+    },
+    {
+      "identifier": "A1306",
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "豪華絢爛!!セガレポート",
+      "lead": "ファンタジーゾーンII／体感ゲーム第6弾衝撃のデビュー アフターバーナー／BMXトライアル アレックスキッド／マスターズゴルフ／あんみつ姫／ライター対抗マークIIIレースゲーム大会／Dr. KILLのマルチターゲット／新作情報・ソノシート曲目紹介",
+      "page": 56
+    },
+    {
+      "identifier": "A1307",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "プレイザー／パレット／バトランティス／エクスターミネーション／Rタイプ／ダブルドラゴン／ブラックパンサー／キャプテンシルバー／ハイホー／ビデオゲーム人気ベスト10",
+      "page": 77
+    },
+    {
+      "identifier": "A1308",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 I",
+      "title": "イース（PC-88SR以降）",
+      "page": 90
+    },
+    {
+      "identifier": "A1309",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 II",
+      "title": "ガンダーラ（PC-88SR以降）",
+      "page": 90
+    },
+    {
+      "identifier": "A1310",
+      "category": [
+        "interview"
+      ],
+      "title": "我超伝道インタビュー",
+      "lead": "第2回／天野喜孝",
+      "interviewee": [
+        "天野喜孝"
+      ],
+      "page": 100
+    },
+    {
+      "identifier": "A1311",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミん子塾",
+      "lead": "魔城伝説II 大魔司教ガリウス／オホーツクに消ゆ／チェスターフィールド／シェラザード／ハイウェイスター／カリーンの剣／ファミリーマージャン",
+      "page": 102
+    },
+    {
+      "identifier": "A1312",
+      "category": [
+        "misc"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 116
+    },
+    {
+      "identifier": "A1313",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 124
+    },
+    {
+      "identifier": "A1314",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム・ジョッキー",
+      "lead": "三国志＆プロゴルファー猿＆キャラクターエディタ",
+      "page": 126
+    },
+    {
+      "identifier": "A1315",
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "第9回／直接攻撃用武器あれこれ（1）",
+      "creator": [
+        "我流子"
+      ],
+      "page": 131
+    },
+    {
+      "identifier": "A1316",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈30〉",
+      "lead": "ツール充実AMIGA情報",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 136
+    },
+    {
+      "identifier": "A1317",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 138
+    },
+    {
+      "identifier": "A1318",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新ゲーム情報満載",
+      "page": 139
+    },
+    {
+      "identifier": "A1319",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロさがりっ！",
+      "page": 140
+    },
+    {
+      "identifier": "A1320",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "スペースハリアー／T.D.F.／ウルティマIV／新玉取物語／アドレナリンパニック／ドラゴンバスター／ガイアの紋章／レジェンド",
+      "page": 142
+    },
+    {
+      "identifier": "A1321",
+      "category": [
+        "column"
+      ],
+      "description": "辛口連載",
+      "title": "私が悪うございました",
+      "lead": "今月の材料 プロデュース",
+      "creator": [
+        "山村モヘップ"
+      ],
+      "page": 152
+    },
+    {
+      "identifier": "A1322",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "今月登場ソフト一覧",
+      "page": 154
+    },
+    {
+      "identifier": "A1323",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーニュース",
+      "lead": "今月のハマリソフト／最新ファミコンゲームお買い得情報／テレホビーTOPチャート",
+      "page": 158
+    },
+    {
+      "identifier": "A1324",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 163
+    }
+  ]
+}

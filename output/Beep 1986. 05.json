@@ -1,0 +1,346 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "月刊Beep",
+    "volume": 5,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "緊急レポートⅠ",
+      "title": "グラディウス／ハイドライド・スペシャル",
+      "page": 11
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "ちょっと待って！ファミコン",
+      "lead": "拝啓 ファミコン・ゲームメーカー様",
+      "page": 16
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "拝復 ファミコンユーザー様",
+      "page": 18
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "最新ゲーム斬り捨て御免",
+      "page": 20
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "芋吉・SHOTAN・炎上ぎりぎりリアルタイム交換日記レビュー",
+      "page": 26
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンがあぶない!?",
+      "page": 28
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "これぞファミコンゲーム!!不朽の名作10選",
+      "page": 32
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "意外におもしろいぞ、このゲーム",
+      "lead": "BEEPライターからのおススメ—ヴォルガードII／スペランカー／ルナーボール／ぺんぎんくんWARS／レッキングクルー／ロードファイター／スターラスター",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンゲームのカッコイイ買い方・選び方",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "お買い得ファミコンゲーム一覧",
+      "page": 38
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "待ってられない！ファミコン＆セガ",
+      "page": 45
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "キャッスル・エクセレント／コスモジェネシス／ソロモンの鍵",
+      "page": 45
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "マイティ・ボンジャック",
+      "page": 46
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "セクロス",
+      "page": 48
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "タッグチーム・プロレスリング",
+      "page": 50
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "忍者プリンセス／セガ・ニューソフト情報",
+      "page": 52
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スパイvsスパイ",
+      "page": 55
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アトランチスの謎",
+      "page": 56
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アーガス／影の伝説",
+      "page": 57
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゼルダの伝説",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼルダの伝説・ジグソーマップ／マイティ・ボンジャック・書きこみマップ",
+      "page": 60
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TINYANの狂の時代",
+      "lead": "PC-98シリーズ、88シリーズ、80mkIIシリーズ、60／mkII／SR、66／SR、FM-7／77シリーズ、X1シリーズ",
+      "page": 62
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザイン アイデアノート（5）アイデア実践編",
+      "page": 69
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "遠藤弥一"
+      ],
+      "title": "サイファイおじさんのSFのススメ（7）",
+      "page": 72
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "AOUショーレポート",
+      "lead": "最新ビデオゲーム情報",
+      "page": 74
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "カルテット／怒／マンハッタン24分署／大列車強盗／ASO、ビデオゲーム・ハイテク情報、ビデオゲーム人気10",
+      "page": 77
+    },
+    {
+      "category": [
+        "column",
+        "submission"
+      ],
+      "creator": [
+        "御厨さと美",
+        "MIC MACプロ"
+      ],
+      "title": "YATATA WARS",
+      "lead": "エンタープライズストーリー—よくわかるヤタタ宇宙の構造／カフェ・ド・インターステラーズ／Readers Fleet's Command（読者艦隊戦）／読者投稿ストーリーヤタタ神のおもちゃ箱",
+      "page": 94
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "新・ここがキライだシリーズ（5）わたしは最近のファミコンがキライだ!!",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション＆ミニミニBeeper試写室",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートII",
+      "title": "北斗の拳",
+      "page": 117
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究リグラス",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ユーザー必見MSXの新作でぃ！",
+      "page": 124
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集3",
+      "title": "人気アメリカン・ゲーム情報",
+      "lead": "APPLE・ATARI・COMMODORE—アルタネイト・リアリティー／メビウス／バース・テイル／グレート・アメリカン・C.C.ロード・レース／ゲームス／ステルス／レーシング・デストラクション・セット／ビーチヘッドII",
+      "page": 125
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ぴーびんぐルーム",
+      "page": 134
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "title": "RPG幻想辞典（10）魔法応用編",
+      "page": 141
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "creator": [
+        "桃園陸夫"
+      ],
+      "title": "パイナップル通信（14）アミーガ、アタリ520ST最新情報",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 149
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、おいしいのはコレだ!!",
+      "page": 150
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "SeeNa／グロブダー／コナン／チャンピオンシップ・ロードランナー／MOLE MOLE II／オートデュエル",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギョックくんのレビューBOX7",
+      "page": 160
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう—新作ソフトが勢ぞろい—",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレビニュース／テレビトップチャート",
+      "page": 166
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 169
+    }
+  ]
+}

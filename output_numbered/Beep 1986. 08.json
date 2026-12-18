@@ -1,0 +1,446 @@
+{
+  "bib": {
+    "identifier": "I22",
+    "title": "BEEP",
+    "volume": 8,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A810",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "沙羅曼蛇／がんばれゴエモン！からくり道中",
+      "page": 14
+    },
+    {
+      "identifier": "A811",
+      "category": [
+        "interview"
+      ],
+      "description": "特集1",
+      "title": "遠藤雅伸さんとつくったBEEP",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 18
+    },
+    {
+      "identifier": "A812",
+      "category": [
+        "interview"
+      ],
+      "description": "BIOGRAPHY",
+      "title": "まずは、ボクの生いたち、自作のことからしゃべろうか。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 20
+    },
+    {
+      "identifier": "A813",
+      "category": [
+        "interview"
+      ],
+      "description": "VIDEO GAME",
+      "title": "アタリのゲームは、作り手の感覚が映画に近いので好き。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 26
+    },
+    {
+      "identifier": "A814",
+      "category": [
+        "interview"
+      ],
+      "description": "BOARD GAME",
+      "title": "モノポリー、スクラブルの必勝法を教えようか。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 30
+    },
+    {
+      "identifier": "A815",
+      "category": [
+        "interview"
+      ],
+      "description": "OUTDOOR GAME",
+      "title": "カンケリは戦略ゲームだ！",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 34
+    },
+    {
+      "identifier": "A816",
+      "category": [
+        "interview"
+      ],
+      "description": "MUSIC",
+      "title": "ゲームの音もロックも、聞き慣れてしまうと心地よいものになるね。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 37
+    },
+    {
+      "identifier": "A817",
+      "category": [
+        "interview"
+      ],
+      "description": "ANIMATION",
+      "title": "ゼビウスは、アニメ「イデオン」の影響をうけて作ったんだ。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 40
+    },
+    {
+      "identifier": "A818",
+      "category": [
+        "interview"
+      ],
+      "description": "MOVIE & VIDEO",
+      "title": "ドルアーガの塔は、映画「E.T.」に触発されてできたゲームだ。",
+      "interviewee": [
+        "遠藤雅伸"
+      ],
+      "page": 42
+    },
+    {
+      "identifier": "A819",
+      "category": [
+        "interview"
+      ],
+      "description": "ミラー対談",
+      "title": "ところで、ファミコンはどうなるんだろう。",
+      "interviewee": [
+        "みうらじゅん"
+      ],
+      "page": 44
+    },
+    {
+      "identifier": "A820",
+      "category": [
+        "interview"
+      ],
+      "description": "ゲーセン対談",
+      "title": "これからのビデオゲームは、ぼくら制作プロダクションの時代だ！",
+      "interviewee": [
+        "上田和敏"
+      ],
+      "page": 49
+    },
+    {
+      "identifier": "A821",
+      "category": [
+        "advance"
+      ],
+      "description": "特別企画",
+      "title": "イシターの復活／アストロチューブ",
+      "page": 51
+    },
+    {
+      "identifier": "A822",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "ファミコンだ！ ヤリコンだ！ アナコンだ！",
+      "page": 53
+    },
+    {
+      "identifier": "A823",
+      "category": [
+        "advance"
+      ],
+      "title": "スターソルジャー",
+      "page": 53
+    },
+    {
+      "identifier": "A824",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーマリオブラザーズ2",
+      "page": 56
+    },
+    {
+      "identifier": "A825",
+      "category": [
+        "advance"
+      ],
+      "title": "ソロモンの鍵",
+      "page": 60
+    },
+    {
+      "identifier": "A826",
+      "category": [
+        "advance"
+      ],
+      "title": "スクーン",
+      "page": 62
+    },
+    {
+      "identifier": "A827",
+      "category": [
+        "advance"
+      ],
+      "title": "ナムコ超新作勢ぞろい",
+      "lead": "バベルの塔／ワルキューレの冒険／スカイキッド",
+      "page": 63
+    },
+    {
+      "identifier": "A828",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーチャイニーズ",
+      "page": 64
+    },
+    {
+      "identifier": "A829",
+      "category": [
+        "review"
+      ],
+      "title": "まとめて3本サクッと紹介",
+      "lead": "東海道五十三次／魔界村／チョップリフター",
+      "page": 66
+    },
+    {
+      "identifier": "A830",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビボーイ族のひろば／ビデオゲーム ハイテク情報",
+      "page": 68
+    },
+    {
+      "identifier": "A831",
+      "category": [
+        "column"
+      ],
+      "title": "ヤタタ ストリート",
+      "page": 72
+    },
+    {
+      "identifier": "A832",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 78
+    },
+    {
+      "identifier": "A833",
+      "category": [
+        "strategy"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "ザ・リターン・オブ・イシター／アルゴスの戦士／アクションファイター／妖獣伝説／ビデオゲーム人気10",
+      "page": 81
+    },
+    {
+      "identifier": "A834",
+      "category": [
+        "advance"
+      ],
+      "description": "特集3",
+      "title": "セガの時代だ！ メガとびだすぜ！",
+      "page": 92
+    },
+    {
+      "identifier": "A835",
+      "category": [
+        "advance"
+      ],
+      "title": "ファンタジーゾーン／北斗の拳／極悪同盟ダンプ松本",
+      "page": 93
+    },
+    {
+      "identifier": "A836",
+      "category": [
+        "strategy"
+      ],
+      "title": "TINYANの狂の時代 PART3 NYANZARDRY",
+      "page": 100
+    },
+    {
+      "identifier": "A837",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 109
+    },
+    {
+      "identifier": "A838",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究 北斗の拳",
+      "page": 113
+    },
+    {
+      "identifier": "A839",
+      "category": [
+        "advance"
+      ],
+      "title": "まいど～MSXの新作で～す！",
+      "lead": "ザナック／スペランカー／ジャイロダイン",
+      "page": 118
+    },
+    {
+      "identifier": "A840",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "パイナップル通信（17） またまた出たぞアミーガ情報",
+      "page": 122
+    },
+    {
+      "identifier": "A841",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 125
+    },
+    {
+      "identifier": "A842",
+      "category": [
+        "comic"
+      ],
+      "title": "芋のビタミンD 第1回 おにごっこ",
+      "page": 132
+    },
+    {
+      "identifier": "A843",
+      "category": [
+        "column"
+      ],
+      "title": "夢吉飛脚便 第3便 ソニー→BEEPER",
+      "page": 134
+    },
+    {
+      "identifier": "A844",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "松岡正",
+        "安藤創造"
+      ],
+      "title": "新・ここがキライだシリーズ（8） わたしは「ここがキライだ」がキライだ!!",
+      "page": 136
+    },
+    {
+      "identifier": "A845",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "米平申"
+      ],
+      "title": "ゲームデザイン アイデアノート（8） 企画書を書くには……",
+      "page": 138
+    },
+    {
+      "identifier": "A846",
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "title": "RPG幻想辞典（13） モンスター総合編 PART1",
+      "page": 141
+    },
+    {
+      "identifier": "A847",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A848",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE（ソフトジャングル）",
+      "page": 149
+    },
+    {
+      "identifier": "A849",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはコレだ!!",
+      "page": 149
+    },
+    {
+      "identifier": "A850",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "キャル／夢幻戦士ヴァリス／ロストパワー／GAMMA5／1000年王国／バトルシティ",
+      "page": 150
+    },
+    {
+      "identifier": "A851",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 152
+    },
+    {
+      "identifier": "A852",
+      "category": [
+        "review"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "ウィングマン2／メルヘンヴェールII",
+      "page": 164
+    },
+    {
+      "identifier": "A853",
+      "category": [
+        "advance"
+      ],
+      "title": "テレビゲームあべにゅう—新作ソフトが勢ぞろい—",
+      "page": 167
+    },
+    {
+      "identifier": "A854",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビビーTOPチャート／テレビビー・ニュース",
+      "page": 170
+    },
+    {
+      "identifier": "A855",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 172
+    }
+  ]
+}

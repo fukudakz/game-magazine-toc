@@ -55,6 +55,8 @@ h1, h2 {
 
 h1 { font-size: 1.8rem; margin: 0.3rem 0 0.8rem; }
 
+h2 { font-size: 1.25rem; margin: 1.8rem 0 0; }
+
 .kicker {
   margin: 0;
   color: #6b6258;

@@ -1,0 +1,237 @@
+{
+  "bib": {
+    "identifier": "RCGSa0176596",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ウルティマIV（パソコン版）／女神転生（パソコン版）／アテナ（ファミコン）",
+      "page": 13
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "やっぱり、きっぱりナムコ特集",
+      "page": 18
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "巨大迷路に地獄を見た!!",
+      "lead": "景清、ギル、パックマンのきみつ探偵記",
+      "page": 20
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "妖怪道中記—安駄婆の声が聞こえる—",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "週刊ナムコットスポーツ",
+      "lead": "ファミリージョッキー／ファミリースタジアム",
+      "page": 28
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "さんまの名探偵",
+      "page": 32
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "わたしは見た！ナムコ開発部!!",
+      "page": 34
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "本邦初公開!! これがNG編集室だ",
+      "lead": "ゲームだけじゃないぞ!!",
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろナムコ図鑑",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キミのナムコ度チェック!!",
+      "page": 44
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "芋吉のナムコ青春日記",
+      "page": 46
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "イタ・トマぷくぷく座談会",
+      "title": "ナムコへのボクらのラブコール",
+      "page": 49
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新版・明解ナム語辞典",
+      "page": 52
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "パワー全開!! セガレポート",
+      "lead": "エンデューロレーサー／Dr.KILLのマルチターゲット／スーパーワンダーボーイ／ブラックオニキス／ロッキー",
+      "page": 53
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "幸のビタミンD 第11回",
+      "lead": "スズメになって遊ぶ",
+      "page": 66
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん 第6回 買い物ねこ",
+      "page": 68
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 70
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "エイリアンシンドローム／スーパー・ハング・オン／妖怪道中記／小僧隊ガッチョ／臥竜列伝／ラスタンサーガ／ビデオゲーム人気BEST10",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特大版・徹底研究",
+      "title": "ディーヴァ5機種串ざし攻略法",
+      "lead": "PC-88、FM-77AV、X1、MSX2、ファミコン",
+      "page": 77
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザインアイデアノート〈16〉",
+      "title": "シミュレーションゲームをシミュレートする③",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコン子塾",
+      "title": "聖剣サイコカリバー／うってぃぼこ／愛戦士ニコル",
+      "page": 87
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "サウンドクラブ〈10〉",
+      "title": "いきなりミュージシャン編",
+      "page": 89
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "ビー・プレス・エクスターナルズ〈4〉",
+      "title": "ビー・プレス・エクスターナルズ",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "短期集中連載",
+      "title": "格子カイラスト研究所 第3回 ADVANCED KNOW-HOW",
+      "creator": [
+        "氷水幸吉"
+      ],
+      "page": 93
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "続・RPG幻想事典 第6回",
+      "title": "ミドルアースに活躍したアイテムほか",
+      "page": 95
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "パイナップル通信〈27〉",
+      "title": "PDSで楽しもう",
+      "page": 97
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新ソフト情報満載",
+      "page": 101
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 135
+    }
+  ]
+}

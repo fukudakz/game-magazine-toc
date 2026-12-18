@@ -1,0 +1,316 @@
+{
+  "bib": {
+    "identifier": "I26",
+    "title": "Beep",
+    "volume": 13,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A986",
+      "category": [
+        "misc"
+      ],
+      "description": "緊急レポート",
+      "title": "WEC LE MAN 24（ウェック ル・マン 24）",
+      "page": 14
+    },
+    {
+      "identifier": "A987",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集",
+      "title": "とりあえず最終画面まで行ける気にさせる特集",
+      "page": 16
+    },
+    {
+      "identifier": "A988",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロールプレイングゲーム",
+      "lead": "エリュシオン／覇邪の封印／ファンタジー",
+      "page": 18
+    },
+    {
+      "identifier": "A989",
+      "category": [
+        "strategy"
+      ],
+      "title": "アドベンチャーゲーム",
+      "lead": "殺人倶楽部／デッドゾーン／リバース／カサブランカに愛を",
+      "page": 30
+    },
+    {
+      "identifier": "A990",
+      "category": [
+        "strategy"
+      ],
+      "title": "パズルゲーム",
+      "lead": "ザ・キャッスル／キャッスル・エクセレント",
+      "page": 43
+    },
+    {
+      "identifier": "A991",
+      "category": [
+        "strategy"
+      ],
+      "title": "シミュレーションゲーム",
+      "lead": "大戦略88／信長の野望・全国版",
+      "page": 46
+    },
+    {
+      "identifier": "A992",
+      "category": [
+        "strategy"
+      ],
+      "title": "スポーツゲーム",
+      "lead": "プロレス",
+      "page": 54
+    },
+    {
+      "identifier": "A993",
+      "category": [
+        "strategy"
+      ],
+      "title": "シューティングゲーム",
+      "lead": "スーパースターフォース／銀河伝承／沙羅曼蛇",
+      "page": 56
+    },
+    {
+      "identifier": "A994",
+      "category": [
+        "strategy"
+      ],
+      "title": "アクションゲーム",
+      "lead": "悪魔城ドラキュラ／XANADU II／長ぐつをはいた猫／アキーノの予言",
+      "page": 67
+    },
+    {
+      "identifier": "A995",
+      "category": [
+        "strategy"
+      ],
+      "title": "新作フォーメーション攻撃っ！",
+      "page": 79
+    },
+    {
+      "identifier": "A996",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム・ラボ スペシャル",
+      "lead": "AMショーレポート／源平討魔伝／ダンガー／妖魔忍法帖／アレスの翼／ロードランナー 帝国からの脱出／特殊部隊ジャッカルほか。ビデオゲーム人気10。",
+      "page": 81
+    },
+    {
+      "identifier": "A997",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲームハイテク情報",
+      "page": 98
+    },
+    {
+      "identifier": "A998",
+      "category": [
+        "misc"
+      ],
+      "description": "年末恒例",
+      "title": "BEEP読者が選んだ1986ゲームBEST20",
+      "lead": "テレホビーゲーム編／パソコンゲーム編／ビデオゲーム編",
+      "page": 100
+    },
+    {
+      "identifier": "A999",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 106
+    },
+    {
+      "identifier": "A1000",
+      "category": [
+        "misc"
+      ],
+      "description": "徹底研究スペシャル I",
+      "title": "「ディーヴァ」は新しいジャンルを確立できるか!?",
+      "page": 109
+    },
+    {
+      "identifier": "A1001",
+      "category": [
+        "misc"
+      ],
+      "description": "徹底研究スペシャル II",
+      "title": "ソフトハウスの壁を越えて「ガルフォース」が生まれた",
+      "page": 114
+    },
+    {
+      "identifier": "A1002",
+      "category": [
+        "advance"
+      ],
+      "description": "セガレポート",
+      "title": "アクションファイター／阿修羅／アレックスキッド",
+      "page": 117
+    },
+    {
+      "identifier": "A1003",
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 122
+    },
+    {
+      "identifier": "A1004",
+      "category": [
+        "column"
+      ],
+      "description": "サウンドクラブ〈4〉",
+      "title": "音源チップのおはなし",
+      "creator": [
+        "富田文"
+      ],
+      "page": 128
+    },
+    {
+      "identifier": "A1005",
+      "category": [
+        "column"
+      ],
+      "description": "羊のビタミンD〈5〉",
+      "title": "４人ピンポン",
+      "creator": [
+        "水永芋吉"
+      ],
+      "page": 130
+    },
+    {
+      "identifier": "A1006",
+      "category": [
+        "column"
+      ],
+      "description": "夢吉飛脚便／第7便",
+      "title": "システムソフト↔BEEPER",
+      "page": 132
+    },
+    {
+      "identifier": "A1007",
+      "category": [
+        "column"
+      ],
+      "description": "新・ここがキライだシリーズ〈12〉",
+      "title": "わたしはコンピュータゲームがキライだ!!",
+      "creator": [
+        "松岡正"
+      ],
+      "page": 134
+    },
+    {
+      "identifier": "A1008",
+      "category": [
+        "column"
+      ],
+      "description": "RPG幻想辞典〈17〉",
+      "title": "コンピュータRPGとボード版RPG",
+      "creator": [
+        "早川浩"
+      ],
+      "page": 137
+    },
+    {
+      "identifier": "A1009",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信〈21〉",
+      "title": "ゲームマシン今昔物語",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A1010",
+      "category": [
+        "misc",
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    },
+    {
+      "identifier": "A1011",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストヒット21",
+      "page": 146
+    },
+    {
+      "identifier": "A1012",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "うっでい・ぽこ／グーニーズ／シルフィード／スターシンフォニー／夢幻戦士ヴァリス／めぞん一刻／スーパービットフォール",
+      "page": 148
+    },
+    {
+      "identifier": "A1013",
+      "category": [
+        "review"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "ブラスティー／ウイバーン",
+      "page": 154
+    },
+    {
+      "identifier": "A1014",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 156
+    },
+    {
+      "identifier": "A1015",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよー！",
+      "lead": "悪魔城ドラキュラ／ガルフォース／トランプエイド",
+      "page": 158
+    },
+    {
+      "identifier": "A1016",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "年内発売予定ソフト一挙掲載",
+      "page": 161
+    },
+    {
+      "identifier": "A1017",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーTOPチャート／テレホビーニュース",
+      "page": 168
+    },
+    {
+      "identifier": "A1018",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 173
+    }
+  ]
+}

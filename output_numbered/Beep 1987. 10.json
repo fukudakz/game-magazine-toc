@@ -1,0 +1,335 @@
+{
+  "bib": {
+    "identifier": "I36",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1325",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "PC Engine登場／抜忍伝説",
+      "page": 10
+    },
+    {
+      "identifier": "A1326",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "急加速セガ・パワフルレポート",
+      "page": 14
+    },
+    {
+      "identifier": "A1327",
+      "category": [
+        "review"
+      ],
+      "title": "アフターバーナー徹底レポート",
+      "page": 16
+    },
+    {
+      "identifier": "A1328",
+      "category": [
+        "advance"
+      ],
+      "title": "超先取り!! YASのマークIII大作戦",
+      "page": 20
+    },
+    {
+      "identifier": "A1329",
+      "category": [
+        "column"
+      ],
+      "title": "“周辺機器”人生相談",
+      "page": 33
+    },
+    {
+      "identifier": "A1330",
+      "category": [
+        "misc"
+      ],
+      "title": "体感ゲームきょう体解剖講座",
+      "page": 34
+    },
+    {
+      "identifier": "A1331",
+      "category": [
+        "misc"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 36
+    },
+    {
+      "identifier": "A1332",
+      "category": [
+        "misc"
+      ],
+      "title": "正しくない、セガ会社訪問のしかた",
+      "page": 38
+    },
+    {
+      "identifier": "A1333",
+      "category": [
+        "misc"
+      ],
+      "title": "雅のかぶりつき変態体プレイ",
+      "page": 44
+    },
+    {
+      "identifier": "A1334",
+      "category": [
+        "column"
+      ],
+      "description": "新版",
+      "title": "明解ナム語辞典",
+      "lead": "第4回／「けこけこ」の「毒」の巻",
+      "page": 46
+    },
+    {
+      "identifier": "A1335",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON! の自分のドヒョーッ！",
+      "lead": "第3回／いまごろハマって何が悪いっ！",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 48
+    },
+    {
+      "identifier": "A1336",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ[13]",
+      "lead": "ゲームサウンドQ&A編",
+      "creator": [
+        "富田 文"
+      ],
+      "page": 50
+    },
+    {
+      "identifier": "A1337",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たんにゃん",
+      "lead": "第9回",
+      "page": 52
+    },
+    {
+      "identifier": "A1338",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート",
+      "lead": "最終回／未来のゲームはどんなゲーム？",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 54
+    },
+    {
+      "identifier": "A1339",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2／オペレーションフラスタ―",
+      "title": "光線銃作戦・南海の戦い",
+      "page": 57
+    },
+    {
+      "identifier": "A1340",
+      "category": [
+        "misc"
+      ],
+      "title": "コミケット32 ちょーえーっ突撃道中記",
+      "page": 69
+    },
+    {
+      "identifier": "A1341",
+      "category": [
+        "interview"
+      ],
+      "title": "我超伝道インタビュー",
+      "lead": "第3回／大原まり子の巻",
+      "interviewee": [
+        "大原まり子"
+      ],
+      "page": 72
+    },
+    {
+      "identifier": "A1342",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 74
+    },
+    {
+      "identifier": "A1343",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "ブレイザー／クエスター／ブラックアタック／イグジーザス／サイコニクス・オスカー／ワンダーボーイ モンスターランド／オパオパ／1943ハイテク情報／タッチダウンフィーバー／ビデオゲーム人気ベスト10",
+      "page": 77
+    },
+    {
+      "identifier": "A1344",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ウルティマIV／イース（後編）",
+      "page": 86
+    },
+    {
+      "identifier": "A1345",
+      "category": [
+        "misc"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 95
+    },
+    {
+      "identifier": "A1346",
+      "category": [
+        "review"
+      ],
+      "description": "特集3",
+      "title": "コナミがあるから夏バテしてらんねえーよな",
+      "lead": "ドラキュラ2／アルマナの奇跡／沙羅曼蛇",
+      "page": 96
+    },
+    {
+      "identifier": "A1347",
+      "category": [
+        "review"
+      ],
+      "title": "ファミん子塾",
+      "lead": "女神転生／夢幻戦士ヴァリス／SWAT",
+      "page": 103
+    },
+    {
+      "identifier": "A1348",
+      "category": [
+        "column"
+      ],
+      "title": "ビー・プレス・エクスターナルズ",
+      "creator": [
+        "阿木二百百"
+      ],
+      "page": 111
+    },
+    {
+      "identifier": "A1349",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 112
+    },
+    {
+      "identifier": "A1350",
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "第10回／メソポタミア・バビロニア神話",
+      "page": 113
+    },
+    {
+      "identifier": "A1351",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈31〉",
+      "lead": "SIDECAR CAMIGA",
+      "creator": [
+        "根園隆夫"
+      ],
+      "page": 121
+    },
+    {
+      "identifier": "A1352",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 130
+    },
+    {
+      "identifier": "A1353",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロさがりっ！",
+      "page": 117
+    },
+    {
+      "identifier": "A1354",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "リバイバー／リターン・オブ・イシュター／神羅万象／ルクソール",
+      "page": 119
+    },
+    {
+      "identifier": "A1355",
+      "category": [
+        "review"
+      ],
+      "title": "MSXの新作だよ〜！",
+      "lead": "グラディウス2／スーパーレイドック／スクランブル・フォーメーション／フェアリーランドストーリー／ラビリンス／二連星",
+      "page": 123
+    },
+    {
+      "identifier": "A1356",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました。",
+      "lead": "今月の材料：マンハッタン・レクイエム",
+      "creator": [
+        "山村キヘップ"
+      ],
+      "page": 127
+    },
+    {
+      "identifier": "A1357",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "今月登場ソフト一覧",
+      "page": 131
+    },
+    {
+      "identifier": "A1358",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーニュース",
+      "lead": "今月のハマリソフト／最新ファミコンゲームお買い得情報／テレホビーTOPチャート",
+      "page": 133
+    },
+    {
+      "identifier": "A1359",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 143
+    }
+  ]
+}

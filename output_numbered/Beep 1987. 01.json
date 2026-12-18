@@ -1,0 +1,324 @@
+{
+  "bib": {
+    "identifier": "I27",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1019",
+      "category": [
+        "review"
+      ],
+      "description": "特集1",
+      "title": "セガマークIII vs ファミコン 紅白ゲーム合戦",
+      "page": 20
+    },
+    {
+      "identifier": "A1020",
+      "category": [
+        "review"
+      ],
+      "description": "話題作対決",
+      "title": "スペースハリアー（セガ）VS 燃えろツインビー シナモン博士を救え（ファミコン）",
+      "page": 22
+    },
+    {
+      "identifier": "A1021",
+      "category": [
+        "review"
+      ],
+      "description": "本格戦争アクション対決",
+      "title": "阿修羅（セガ）VS 怒（ファミコン）",
+      "page": 32
+    },
+    {
+      "identifier": "A1022",
+      "category": [
+        "review"
+      ],
+      "description": "新感覚のパズルでちょっとひと息",
+      "title": "きね子",
+      "page": 35
+    },
+    {
+      "identifier": "A1023",
+      "category": [
+        "review"
+      ],
+      "description": "コミカルキャラ対決",
+      "title": "メトロクロス（ファミコン）VS アレックスキッド（セガ）",
+      "page": 38
+    },
+    {
+      "identifier": "A1024",
+      "category": [
+        "review"
+      ],
+      "title": "マークIII vs ファミコン自慢合戦",
+      "page": 41
+    },
+    {
+      "identifier": "A1025",
+      "category": [
+        "review"
+      ],
+      "description": "スポーツゲーム対決",
+      "title": "ファミリースタジアム（ファミコン）VS グレートテニス（セガ）欠場",
+      "page": 44
+    },
+    {
+      "identifier": "A1026",
+      "category": [
+        "interview"
+      ],
+      "description": "ファミコンゲームはこうして作られる",
+      "title": "奇々怪界開発スタッフに聞く",
+      "page": 48
+    },
+    {
+      "identifier": "A1027",
+      "category": [
+        "review"
+      ],
+      "description": "日米人気キャラ対決",
+      "title": "キングコング2（ファミコン）VS 忍者（セガ）",
+      "page": 50
+    },
+    {
+      "identifier": "A1028",
+      "category": [
+        "misc"
+      ],
+      "description": "大好評ソノシート第2弾！",
+      "title": "ビデオゲーム・ミュージック",
+      "lead": "ダライアス／テラクレスタ／アレスの翼",
+      "page": 53
+    },
+    {
+      "identifier": "A1029",
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "この冬、MSXに注目!!",
+      "lead": "レリクス／ドラゴンクエスト／ダンジョンマスター／夢大陸アドベンチャー／スーパートリトーン／ガルフォース ほか",
+      "page": 57
+    },
+    {
+      "identifier": "A1030",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲームハイテク情報",
+      "page": 72
+    },
+    {
+      "identifier": "A1031",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "ファイヤートラップ／源平討魔伝／怒号層圏／バブルボブル／ダンガー／奇々怪界／ビデオゲーム人気10",
+      "page": 77
+    },
+    {
+      "identifier": "A1032",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン版",
+      "title": "ディーヴァ実践講座",
+      "page": 90
+    },
+    {
+      "identifier": "A1033",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫だいにゃん（3）物取りい",
+      "page": 93
+    },
+    {
+      "identifier": "A1034",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 97
+    },
+    {
+      "identifier": "A1035",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "エリュシオン",
+      "page": 101
+    },
+    {
+      "identifier": "A1036",
+      "category": [
+        "misc"
+      ],
+      "title": "創刊2周年記念ビッグプレゼント",
+      "page": 106
+    },
+    {
+      "identifier": "A1037",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ライレーン／獣神ローガス",
+      "page": 110
+    },
+    {
+      "identifier": "A1038",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 114
+    },
+    {
+      "identifier": "A1039",
+      "category": [
+        "column"
+      ],
+      "description": "幸のビタミンD 第6回",
+      "title": "東京かくれんぼ",
+      "creator": [
+        "氷水芹吉"
+      ],
+      "page": 120
+    },
+    {
+      "identifier": "A1040",
+      "category": [
+        "column"
+      ],
+      "description": "夢吉飛脚便／最終便",
+      "title": "テクモ↔BEEPER",
+      "page": 122
+    },
+    {
+      "identifier": "A1041",
+      "category": [
+        "column"
+      ],
+      "description": "サウンドクラブ（5）",
+      "title": "ドラゴンクエスト編",
+      "creator": [
+        "冨田文"
+      ],
+      "page": 124
+    },
+    {
+      "identifier": "A1042",
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザインアイデアノート（12）",
+      "title": "RPGって何者だ—RPGを作る（上）—",
+      "creator": [
+        "米平申"
+      ],
+      "page": 126
+    },
+    {
+      "identifier": "A1043",
+      "category": [
+        "strategy"
+      ],
+      "description": "続・RPG幻想事典",
+      "title": "ボードゲームのマスターになるには",
+      "creator": [
+        "早川浩"
+      ],
+      "page": 129
+    },
+    {
+      "identifier": "A1044",
+      "category": [
+        "misc"
+      ],
+      "description": "パイナップル通信",
+      "title": "アミーガ最新情報",
+      "creator": [
+        "桃園隆大"
+      ],
+      "page": 134
+    },
+    {
+      "identifier": "A1045",
+      "category": [
+        "misc",
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 136
+    },
+    {
+      "identifier": "A1046",
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 137
+    },
+    {
+      "identifier": "A1047",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、おいしいのはこれだ!!",
+      "page": 138
+    },
+    {
+      "identifier": "A1048",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "ディープ・フォレスト／ラプラスの魔／夢幻戦士ヴァリス／バビロン／めぞん一刻／超戦士ザイダー・大惑星ユング",
+      "page": 140
+    },
+    {
+      "identifier": "A1049",
+      "category": [
+        "column"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "グラディウス／高橋名人の冒険島",
+      "page": 149
+    },
+    {
+      "identifier": "A1050",
+      "category": [
+        "review"
+      ],
+      "title": "キョッくんのレビューBOX7",
+      "page": 152
+    },
+    {
+      "identifier": "A1051",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 154
+    },
+    {
+      "identifier": "A1052",
+      "category": [
+        "misc",
+        "review"
+      ],
+      "title": "最新ファミコンゲームお買い得情報／テレホビーニュース／テレホビーTOPチャート",
+      "page": 160
+    }
+  ]
+}

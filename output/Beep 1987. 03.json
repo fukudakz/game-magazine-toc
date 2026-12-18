@@ -1,0 +1,271 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000029",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "J・E・S・U・S（ジーザス）",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "大波コナミ刈りまくりっ!!",
+      "page": 16
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "10倍楽しい",
+      "title": "最新ゲームコーナー",
+      "page": 18
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "幸のコナミ訪問記",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "コナミMSXゲーム㊙コマンド集",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コナミってKan?Da",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ドキュメント!! グラディウス",
+      "page": 48
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コナミ雑学・スケルトンパズル",
+      "page": 50
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コナミ・インフォメーション",
+      "page": 51
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "爆走!! セガレポート",
+      "page": 53
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "㊙情報満載！",
+      "title": "テレホビー族のひろば＋ハイテクMSX",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "新連載！",
+      "title": "ビー・プレス エクスターナルズ",
+      "page": 66
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "幸のビタミンD／第8回",
+      "title": "自転車でバイク気分を味わうには",
+      "page": 68
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "サウンドクラブ(7)",
+      "title": "ドルアーガの塔編",
+      "page": 70
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特集3",
+      "title": "こいつぁ春からファミン子塾",
+      "page": 89
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん(5) あんまりだぁ",
+      "page": 103
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ほかほか瓦版",
+      "title": "インフォメーション",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "SFの風がD-PHOTONに向かって流れ始めた",
+      "page": 109
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "めぞん一刻／ウィザードリィII",
+      "page": 110
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "lead": "読者が作るページだよーん",
+      "page": 118
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザインアイデアノート(14)",
+      "title": "シミュレーションゲームをシミュレートする",
+      "page": 125
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 128
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "続・RPG幻想事典",
+      "title": "魔法：コンピュータRPGとボードRPGの場合",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信",
+      "title": "AMIGA対APPLE IIGS",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc",
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 140
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "最新ソフト情報満載",
+      "title": "SOFT JUNGLE",
+      "page": 141
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "トリトーンII／A.I.R.／マテリアル／少年マイクのひとり旅／敵は海賊・海賊版",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "アルゴー",
+      "page": 158
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ～ん",
+      "lead": "迷宮神話／は～りぃふぉっくす／トップルジップほか",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 167
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "最新ファミコンゲームお買い得情報",
+      "lead": "テレホビー・ニュース／テレホビーTOPチャート",
+      "page": 167
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "bib": {
+    "identifier": "I40",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1451",
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1452",
+      "category": [
+        "review"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "サンダーブレード（ビデオゲーム）",
+      "page": 4
+    },
+    {
+      "identifier": "A1453",
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 9
+    },
+    {
+      "identifier": "A1454",
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "邪聖剣ネクロマンサー／Rタイプ",
+      "page": 10
+    },
+    {
+      "identifier": "A1455",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "独眼竜政宗／メタルギア／キャリバン／釣りキチ三平／飛龍の拳2",
+      "page": 13
+    },
+    {
+      "identifier": "A1456",
+      "category": [
+        "advance"
+      ],
+      "title": "セガ",
+      "lead": "スーパーワンダーボーイ・モンスターワールド／メイズウォーカー",
+      "page": 16
+    },
+    {
+      "identifier": "A1457",
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "子連れ狼／ヘビーバレル／バックファイヤー／テクモボールほか",
+      "page": 20
+    },
+    {
+      "identifier": "A1458",
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "LINKS NET通信ゲーム（ディーヴァ／ガーリーブロック／ダイレス）／忍者／ドラゴンバスター／沙羅曼蛇",
+      "page": 24
+    },
+    {
+      "identifier": "A1459",
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "ハイパニア／Mr.プロ野球ドーム／シャティ／ゼリーワード／蒼き狼と白き牝鹿／ツインビー／アリカナイド2／マンハッタン・レクイエム",
+      "page": 125
+    },
+    {
+      "identifier": "A1460",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "title": "遠藤雅伸のランダムトーク〈2〉",
+      "lead": "国本佳宏の巻",
+      "page": 29
+    },
+    {
+      "identifier": "A1461",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "浜口勇"
+      ],
+      "title": "マニアック浜口のTVゲーム進化論〈2〉",
+      "lead": "ダウィンも説明しなかった!? ハング・オンからアウトランへの進化の話",
+      "page": 32
+    },
+    {
+      "identifier": "A1462",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "富田文"
+      ],
+      "title": "サウンドクラブ’88〈2〉",
+      "lead": "もう一度聴かせてもらいます",
+      "page": 34
+    },
+    {
+      "identifier": "A1463",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "YAS"
+      ],
+      "title": "午前零時のネットワーカー〈2〉",
+      "lead": "鉄腕宅テム!?の巻",
+      "page": 36
+    },
+    {
+      "identifier": "A1464",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "最新・地球ソフトウェア報告〈2〉",
+      "lead": "ショートサーキット／アメーバ／スカルプト3D／アルカノイド",
+      "page": 38
+    },
+    {
+      "identifier": "A1465",
+      "category": [
+        "misc"
+      ],
+      "title": "ゆらめき、ときめきファンタジーゲーム特集",
+      "lead": "ファンタジースター（セガ・マークIII）／ファイナルファンタジー（ファミコン）／ファンタジーナイト（パソコン）",
+      "page": 41
+    },
+    {
+      "identifier": "A1466",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "堀越人"
+      ],
+      "title": "シムルグント王族記外伝 MOON DANCER 第2回",
+      "page": 53
+    },
+    {
+      "identifier": "A1467",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "TAKE ON!"
+      ],
+      "title": "TAKE ON!の自分のヒーローッ!! 第7回／セガ全機種ファンに捧げるチンコンカ",
+      "page": 60
+    },
+    {
+      "identifier": "A1468",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん 第13回／新竹取物語",
+      "page": 62
+    },
+    {
+      "identifier": "A1469",
+      "category": [
+        "column"
+      ],
+      "title": "新版・明解ナム語辞典 第8回／一家まるまるPCエンジンの巻",
+      "page": 64
+    },
+    {
+      "identifier": "A1470",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "title": "ドクトルだみおのデザインで見る！〈2〉覇邪の封印の巻",
+      "page": 66
+    },
+    {
+      "identifier": "A1471",
+      "category": [
+        "misc"
+      ],
+      "title": "新春バラエティゲーム特集なのだよ",
+      "page": 69
+    },
+    {
+      "identifier": "A1472",
+      "category": [
+        "misc"
+      ],
+      "description": "ヨヨヨイ ヨヨヨイ めでてえな ボン！",
+      "title": "BEEPライター対抗新春紅白大運動会（第1部）",
+      "lead": "ファミトレ大運動会／エキサイティング・ボクシング",
+      "page": 70
+    },
+    {
+      "identifier": "A1473",
+      "category": [
+        "misc"
+      ],
+      "title": "新春に占う 新興宗教教祖様大予言",
+      "page": 76
+    },
+    {
+      "identifier": "A1474",
+      "category": [
+        "misc"
+      ],
+      "title": "第1回千代田区一周ウルトラクゲームクイズ",
+      "page": 78
+    },
+    {
+      "identifier": "A1475",
+      "category": [
+        "misc"
+      ],
+      "description": "新春特別歴史巨編",
+      "title": "「大平洋の嵐」",
+      "page": 83
+    },
+    {
+      "identifier": "A1476",
+      "category": [
+        "misc"
+      ],
+      "title": "億万長者になりたいな…あるサラリーマンの場合",
+      "page": 86
+    },
+    {
+      "identifier": "A1477",
+      "category": [
+        "misc"
+      ],
+      "title": "BEEPライター対抗新春紅白大運動会（第2部）",
+      "lead": "ファミリースタジアム’87／ファミリーテニス／ファミリーサーキット／サイドポケット",
+      "page": 89
+    },
+    {
+      "identifier": "A1478",
+      "category": [
+        "misc"
+      ],
+      "title": "TAKE ON! vs KILL 新春かくし芸大会",
+      "lead": "「ウラ技大激突」",
+      "page": 94
+    },
+    {
+      "identifier": "A1479",
+      "category": [
+        "interview"
+      ],
+      "title": "新春討論会ゲームセンターの帝王",
+      "page": 96
+    },
+    {
+      "identifier": "A1480",
+      "category": [
+        "column"
+      ],
+      "title": "編集長の挨拶",
+      "page": 98
+    },
+    {
+      "identifier": "A1481",
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 99
+    },
+    {
+      "identifier": "A1482",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "I 妖怪道中記（PCエンジン）／II レインボーアイランド（ビデオゲーム）／III シャロム（MSX）",
+      "page": 101
+    },
+    {
+      "identifier": "A1483",
+      "category": [
+        "column"
+      ],
+      "description": "辛口連載",
+      "creator": [
+        "山村モヘップ"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "今月の材料：M.U.L.E（BPS）／ONE-ON-ONE（EA）",
+      "page": 113
+    },
+    {
+      "identifier": "A1484",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 116
+    },
+    {
+      "identifier": "A1485",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 122
+    },
+    {
+      "identifier": "A1486",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVERほか",
+      "page": 124
+    },
+    {
+      "identifier": "A1487",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今ヒット中!!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気ランキング",
+      "page": 131
+    },
+    {
+      "identifier": "A1488",
+      "category": [
+        "misc"
+      ],
+      "title": "創刊3.1周年大読者プレゼント",
+      "page": 134
+    }
+  ]
+}

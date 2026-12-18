@@ -1,0 +1,280 @@
+{
+  "bib": {
+    "identifier": "I53",
+    "title": "Beep",
+    "volume": 52,
+    "issued": "1989",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1888",
+      "category": [
+        "advance"
+      ],
+      "description": "特集1　BEEPが占う、1989年のゲームシーン　さて、今年はどうなる!?",
+      "title": "今年のゲーム界を大予言する!",
+      "page": 33
+    },
+    {
+      "identifier": "A1889",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2　ここいらできちんとRPGを考えたい",
+      "title": "RPGをもう1度!",
+      "page": 58
+    },
+    {
+      "identifier": "A1890",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン",
+      "title": "徹底マスター",
+      "page": 137
+    },
+    {
+      "identifier": "A1891",
+      "category": [
+        "advance"
+      ],
+      "description": "ファミコン",
+      "title": "新作スクランブル",
+      "page": 7
+    },
+    {
+      "identifier": "A1892",
+      "category": [
+        "strategy"
+      ],
+      "description": "PCエンジン",
+      "title": "徹底マスター",
+      "page": 73
+    },
+    {
+      "identifier": "A1893",
+      "category": [
+        "advance"
+      ],
+      "description": "PCエンジン",
+      "title": "新作スクランブル",
+      "page": 12
+    },
+    {
+      "identifier": "A1894",
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "徹底マスター",
+      "page": 81
+    },
+    {
+      "identifier": "A1895",
+      "category": [
+        "misc"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "SSTバンド初ライブ／GMIに新しい風が吹く",
+      "page": 92
+    },
+    {
+      "identifier": "A1896",
+      "category": [
+        "advance"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "新作スクランブル",
+      "page": 10
+    },
+    {
+      "identifier": "A1897",
+      "category": [
+        "column"
+      ],
+      "title": "コンビニエンス・ミュージック講座",
+      "creator": [
+        "高西 主"
+      ],
+      "page": 30
+    },
+    {
+      "identifier": "A1898",
+      "category": [
+        "review"
+      ],
+      "title": "今月のサウンドレビュー",
+      "creator": [
+        "島津泰彦"
+      ],
+      "page": 30
+    },
+    {
+      "identifier": "A1899",
+      "category": [
+        "column"
+      ],
+      "title": "グルマン樋口のゲーセン グルメくいしんぼバンザイ天国",
+      "creator": [
+        "樋口 尋"
+      ],
+      "page": 107
+    },
+    {
+      "identifier": "A1900",
+      "category": [
+        "strategy"
+      ],
+      "description": "パソコン",
+      "title": "徹底マスター",
+      "page": 137
+    },
+    {
+      "identifier": "A1901",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコン",
+      "title": "新作スクランブル",
+      "page": 14
+    },
+    {
+      "identifier": "A1902",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム",
+      "title": "徹底マスター",
+      "page": 133
+    },
+    {
+      "identifier": "A1903",
+      "category": [
+        "review"
+      ],
+      "title": "今月のおすすめガイド",
+      "page": 16
+    },
+    {
+      "identifier": "A1904",
+      "category": [
+        "misc"
+      ],
+      "title": "中華民國的電玩雜誌事情",
+      "page": 104
+    },
+    {
+      "identifier": "A1905",
+      "category": [
+        "column"
+      ],
+      "title": "マニア浜口のTVゲーム進化論",
+      "creator": [
+        "浜口 勇"
+      ],
+      "page": 129
+    },
+    {
+      "identifier": "A1906",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON/の自分のビデオーツ!!",
+      "lead": "第19回／歌詞付きゲーム特集",
+      "creator": [
+        "TAKE ON/"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A1907",
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 93
+    },
+    {
+      "identifier": "A1908",
+      "category": [
+        "column"
+      ],
+      "title": "シムルグント王族記セクト伝 MOON DANCER",
+      "creator": [
+        "堀 成人"
+      ],
+      "page": 94
+    },
+    {
+      "identifier": "A1909",
+      "category": [
+        "misc"
+      ],
+      "title": "読者が選んだ待望の新作ベスト10",
+      "page": 72
+    },
+    {
+      "identifier": "A1910",
+      "category": [
+        "advance"
+      ],
+      "title": "新作ソフト発売日スケジュール",
+      "lead": "全機種の発売日スケジュールがすぐわかる",
+      "page": 26
+    },
+    {
+      "identifier": "A1911",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム 人気BEST9",
+      "page": 134
+    },
+    {
+      "identifier": "A1912",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たんにゃん",
+      "lead": "第24回／海はいいなあ",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 102
+    },
+    {
+      "identifier": "A1913",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 98
+    },
+    {
+      "identifier": "A1914",
+      "category": [
+        "column"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 132
+    },
+    {
+      "identifier": "A1915",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 128
+    },
+    {
+      "identifier": "A1916",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 136
+    }
+  ]
+}

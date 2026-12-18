@@ -1,0 +1,267 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "Beep",
+    "volume": 10,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "比較研究イース",
+      "lead": "ファミコンVSセガ",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 17
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "サウンドクラブ",
+      "lead": "ゲーム音楽業界座談会",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 33
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "午前零時のネットワーカー",
+      "lead": "チャットで現状を語る!?",
+      "creator": [
+        "YAS"
+      ],
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "最新地球ソフトウェア報告",
+      "lead": "おしゃべりソフトとニューミュージックゲーム",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 38
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マニュアル浜口のTVゲーム進化論",
+      "lead": "コンピュータゲームとボードゲームの関係",
+      "creator": [
+        "浜口 勇"
+      ],
+      "page": 40
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 43
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バリバリのビデオゲーム大特集",
+      "page": 45
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "第1章／近ごろのゲーム",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "第2章／新しいグラフィック技術",
+      "lead": "パワードリフトの画面処理",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "第3章／ビデオゲームの買い方・使い方",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "第4章／新・傾向と対策 スバリ合格！BEEP模試",
+      "page": 78
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "第5章／プログラマー",
+      "lead": "マーク・サニー VS 遠藤雅伸",
+      "page": 80
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "シムルグント王談記外伝",
+      "lead": "MOON DANCER 第10回",
+      "creator": [
+        "堀えん"
+      ],
+      "page": 83
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "らくしょよにしちまの",
+      "lead": "どつかれてもかってきなさい(6)",
+      "creator": [
+        "らくしょにしち"
+      ],
+      "page": 90
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第0回「水どかーん」",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 92
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る!!",
+      "lead": "第9回トップシークレット・ヒットラーの復活",
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "page": 94
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究スペシャル",
+      "title": "エイリアン・クラッシュ",
+      "page": 97
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究スペシャル",
+      "title": "アンジェラス",
+      "page": 97
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究スペシャル",
+      "title": "アクロジェット",
+      "page": 97
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究スペシャル",
+      "title": "孔雀王",
+      "page": 97
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ATTACK'88 in 鈴鹿",
+      "page": 116
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ!!",
+      "lead": "第15回 アクションゲーム-うしろくるべし!",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 128
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ただ今、ヒット中!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 150
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ピンボール・グラフィティ",
+      "lead": "BALL5：GENESIS",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 154
+    }
+  ]
+}

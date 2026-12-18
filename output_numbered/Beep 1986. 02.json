@@ -1,0 +1,350 @@
+{
+  "bib": {
+    "identifier": "I15",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A536",
+      "category": [
+        "misc"
+      ],
+      "description": "特集I",
+      "title": "ビデオゲームでエキサイト!!",
+      "page": 14
+    },
+    {
+      "identifier": "A537",
+      "category": [
+        "misc"
+      ],
+      "title": "ムービングシートで敵を撃ちまくれ!!",
+      "lead": "スペース・ハリアー（セガ）",
+      "page": 20
+    },
+    {
+      "identifier": "A538",
+      "category": [
+        "misc"
+      ],
+      "title": "立体映像でゲームを楽しもう",
+      "lead": "バトルバード（アイレム）／3D体験メガネ付",
+      "page": 24
+    },
+    {
+      "identifier": "A539",
+      "category": [
+        "misc"
+      ],
+      "title": "トラックボールでエキサイティングサッカー",
+      "lead": "ワールドカップ（テーカン）",
+      "page": 30
+    },
+    {
+      "identifier": "A540",
+      "category": [
+        "interview"
+      ],
+      "title": "ゲーマー座談会",
+      "page": 34
+    },
+    {
+      "identifier": "A541",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲームはどこへ行く?!",
+      "page": 38
+    },
+    {
+      "identifier": "A542",
+      "category": [
+        "strategy"
+      ],
+      "title": "ビデオゲーム㊙ハイテク術",
+      "lead": "この技でキミもゲーセンのヒーローになれる!!",
+      "page": 38
+    },
+    {
+      "identifier": "A543",
+      "category": [
+        "misc"
+      ],
+      "title": "パーフェクトを狙え!! ゲームクイズQ&A",
+      "page": 41
+    },
+    {
+      "identifier": "A544",
+      "category": [
+        "misc"
+      ],
+      "title": "保存版1985 ALL GAME CATALOGUE",
+      "page": 44
+    },
+    {
+      "identifier": "A545",
+      "category": [
+        "misc"
+      ],
+      "title": "芋吉の勝手にゲーム大賞",
+      "page": 46
+    },
+    {
+      "identifier": "A546",
+      "category": [
+        "misc"
+      ],
+      "title": "全国津々浦々おもしろゲームセンター情報部",
+      "page": 48
+    },
+    {
+      "identifier": "A547",
+      "category": [
+        "misc",
+        "advance",
+        "review"
+      ],
+      "description": "特集II",
+      "title": "テレビゲーム",
+      "lead": "ファミコン・セガ。ボンバーマン／バイナリーランド／マグマックス／1942／オバケのQ太郎／ツインビー／アストロフラッシュ／サテライト7／ポートピア連続殺人事件／ヴォルガードIIほか。ファミコン・ディスクシステム新ゲーム／ディスクシステム紹介。",
+      "page": 49
+    },
+    {
+      "identifier": "A548",
+      "category": [
+        "column"
+      ],
+      "description": "TINYANの悪のシリーズ第5回",
+      "title": "THE 悪人 悪に終わりはない",
+      "lead": "PC-98シリーズ、88シリーズ、80mkII/SR、60mkII/SR、66SR、FM-7シリーズ",
+      "page": 68
+    },
+    {
+      "identifier": "A549",
+      "category": [
+        "column"
+      ],
+      "description": "新・ここが嫌いだシリーズ第2回",
+      "title": "わたしはゲームセンターが嫌いだ!!",
+      "creator": [
+        "松岡 正"
+      ],
+      "page": 78
+    },
+    {
+      "identifier": "A550",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "テラクレスタ／ASO／シューティングマスター／ガンスモーク／ロードランナー魔神の復活／ビデオゲーム人気10",
+      "page": 81
+    },
+    {
+      "identifier": "A551",
+      "category": [
+        "column"
+      ],
+      "title": "YATATA WARS",
+      "creator": [
+        "御厨さと美",
+        "MIC MACプロ"
+      ],
+      "lead": "ソラリス・ストーリー／失われた姫を求めて／カフェ・ド・インターステラーズ／GAMEジョッキー",
+      "page": 94
+    },
+    {
+      "identifier": "A552",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室",
+      "page": 114
+    },
+    {
+      "identifier": "A553",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "identifier": "A554",
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザイン・アイデアノート",
+      "title": "第2回／ドルアーガの塔の発想を分析する",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 118
+    },
+    {
+      "identifier": "A555",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "夢幻の心臓II",
+      "page": 121
+    },
+    {
+      "identifier": "A556",
+      "category": [
+        "misc"
+      ],
+      "description": "緊急レポート",
+      "title": "ジェムストーンウォーリア",
+      "page": 126
+    },
+    {
+      "identifier": "A557",
+      "category": [
+        "submission"
+      ],
+      "description": "Beep Land",
+      "title": "ファミリースゴロク〈ファミリー・ベーシック〉",
+      "page": 130
+    },
+    {
+      "identifier": "A558",
+      "category": [
+        "misc"
+      ],
+      "title": "Book",
+      "page": 132
+    },
+    {
+      "identifier": "A559",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 133
+    },
+    {
+      "identifier": "A560",
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ（5）",
+      "title": "美少女になるためのタイプ別SF",
+      "creator": [
+        "遠藤行一"
+      ],
+      "page": 140
+    },
+    {
+      "identifier": "A561",
+      "category": [
+        "column"
+      ],
+      "description": "RPG幻想辞典（7）",
+      "title": "魔法基本編",
+      "creator": [
+        "早川 浩"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A562",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信（12）",
+      "title": "EAとパイナップル",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A563",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A564",
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "ソフトジャングル",
+      "page": 149
+    },
+    {
+      "identifier": "A565",
+      "category": [
+        "review"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A566",
+      "category": [
+        "advance"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "おもしろソフト情報局",
+      "lead": "地球戦士ライーザ／HOT DOG／英雄ヤマトタケル／ジェネシスイーガー皇帝の逆襲／セイバー／ランボー／ギャラプラス",
+      "page": 152
+    },
+    {
+      "identifier": "A567",
+      "category": [
+        "review"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "ギョッくんのレビューBOX 7",
+      "page": 162
+    },
+    {
+      "identifier": "A568",
+      "category": [
+        "advance"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "デビューあべにゅう",
+      "lead": "新作ソフトが勢ぞろい",
+      "page": 164
+    },
+    {
+      "identifier": "A569",
+      "category": [
+        "review"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "テレホビーレビュー",
+      "lead": "ピットポット／トントンボール",
+      "page": 169
+    },
+    {
+      "identifier": "A570",
+      "category": [
+        "misc"
+      ],
+      "description": "SOFT JUNGLE",
+      "title": "テレホビーデビューあべにゅう／テレホビーTOPチャート",
+      "page": 172
+    },
+    {
+      "identifier": "A571",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

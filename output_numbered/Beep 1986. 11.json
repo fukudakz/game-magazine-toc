@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "I25",
+    "title": "Beep",
+    "volume": 12,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A947",
+      "category": [
+        "advance"
+      ],
+      "title": "緊急レポート A.I.R.",
+      "page": 14
+    },
+    {
+      "identifier": "A948",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "爆発！セガパワー",
+      "page": 16
+    },
+    {
+      "identifier": "A949",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ!! 今ベールをぬいだセガ体感ゲーム第4弾",
+      "title": "ドライビングゲーム「アウトラン」",
+      "page": 18
+    },
+    {
+      "identifier": "A950",
+      "category": [
+        "advance"
+      ],
+      "title": "セガレポート",
+      "lead": "アクションファイター／ザ・サーキット／チャンピオンビリヤード／ザ・キャッスル",
+      "page": 21
+    },
+    {
+      "identifier": "A951",
+      "category": [
+        "misc"
+      ],
+      "title": "ワクワク気分でやってきた",
+      "lead": "山村モヘップ（12）のセガ訪問記",
+      "page": 31
+    },
+    {
+      "identifier": "A952",
+      "category": [
+        "strategy"
+      ],
+      "description": "オリジナルルールで楽しむ",
+      "title": "超高速光線銃「ジリオン」の世界",
+      "page": 37
+    },
+    {
+      "identifier": "A953",
+      "category": [
+        "misc"
+      ],
+      "description": "テレホビー",
+      "title": "「セガ」ハイテク大全集",
+      "page": 40
+    },
+    {
+      "identifier": "A954",
+      "category": [
+        "misc"
+      ],
+      "title": "1日まるごとセガずくめ",
+      "page": 45
+    },
+    {
+      "identifier": "A955",
+      "category": [
+        "misc"
+      ],
+      "title": "セガ度判定テスト",
+      "page": 50
+    },
+    {
+      "identifier": "A956",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2",
+      "title": "人気ファミコンゲーム・マップ大図鑑",
+      "page": 53
+    },
+    {
+      "identifier": "A957",
+      "category": [
+        "review"
+      ],
+      "title": "最新ファミコンゲームお買い得情報",
+      "page": 54
+    },
+    {
+      "identifier": "A958",
+      "category": [
+        "strategy"
+      ],
+      "title": "悪魔城ドラキュラ",
+      "page": 55
+    },
+    {
+      "identifier": "A959",
+      "category": [
+        "strategy"
+      ],
+      "title": "うる星やつら ラムのウェディングベル",
+      "page": 60
+    },
+    {
+      "identifier": "A960",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパースターフォース",
+      "page": 62
+    },
+    {
+      "identifier": "A961",
+      "category": [
+        "strategy"
+      ],
+      "title": "戦場の狼",
+      "page": 65
+    },
+    {
+      "identifier": "A962",
+      "category": [
+        "strategy"
+      ],
+      "title": "テラクレスタ",
+      "page": 68
+    },
+    {
+      "identifier": "A963",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲームハイテク情報",
+      "page": 70
+    },
+    {
+      "identifier": "A964",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ〈3〉 効果音のおはなし",
+      "creator": [
+        "富田文士"
+      ],
+      "page": 72
+    },
+    {
+      "identifier": "A965",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 74
+    },
+    {
+      "identifier": "A966",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "230の鍵／アテナ／ダブルXミッションほか、ビデオゲーム人気10、新作情報",
+      "page": 77
+    },
+    {
+      "identifier": "A967",
+      "category": [
+        "column"
+      ],
+      "title": "私が悪うございました。殺人倶楽部",
+      "creator": [
+        "山村モヘップ（12）"
+      ],
+      "page": 90
+    },
+    {
+      "identifier": "A968",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん〈1〉最近の細菌〈2〉星",
+      "page": 94
+    },
+    {
+      "identifier": "A969",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 100
+    },
+    {
+      "identifier": "A970",
+      "category": [
+        "advance"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "日本ファルコム新作3本一挙公開！ 太陽の神殿（アステカII）／ロマンシア（ドラゴンスレイヤーJ.R.）／ザナドゥ・シナリオII",
+      "page": 105
+    },
+    {
+      "identifier": "A971",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 118
+    },
+    {
+      "identifier": "A972",
+      "category": [
+        "column"
+      ],
+      "title": "手のビタミンD〈4〉 輪ゴム銃撃戦",
+      "creator": [
+        "氷水幸吉"
+      ],
+      "page": 124
+    },
+    {
+      "identifier": "A973",
+      "category": [
+        "submission"
+      ],
+      "title": "夢吉飛脚便／第6便 ボーステック↔BEEPER",
+      "page": 126
+    },
+    {
+      "identifier": "A974",
+      "category": [
+        "column"
+      ],
+      "title": "新・ここがキライだしシリーズ〈11〉 ある元営業部長の告白",
+      "creator": [
+        "松岡正"
+      ],
+      "page": 128
+    },
+    {
+      "identifier": "A975",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート〈11〉 RPGって何者だ？③",
+      "creator": [
+        "米平申"
+      ],
+      "page": 130
+    },
+    {
+      "identifier": "A976",
+      "category": [
+        "column"
+      ],
+      "title": "RPG幻想辞典〈16〉 ボード版RPGの世界",
+      "creator": [
+        "早川浩"
+      ],
+      "page": 133
+    },
+    {
+      "identifier": "A977",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈20〉 おなじみゲーム大集合",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 138
+    },
+    {
+      "identifier": "A978",
+      "category": [
+        "misc",
+        "column"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 140
+    },
+    {
+      "identifier": "A979",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 141
+    },
+    {
+      "identifier": "A980",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21―いま、おいしいのはこれだ!!",
+      "page": 142
+    },
+    {
+      "identifier": "A981",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "カサブランカに愛を／アルバトロス・拡張コース／トップルジップ／アスピック／未来／D-SIDE／メイドウム／照魔鏡の伝説／リバース",
+      "page": 144
+    },
+    {
+      "identifier": "A982",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜ん",
+      "page": 156
+    },
+    {
+      "identifier": "A983",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 159
+    },
+    {
+      "identifier": "A984",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーTOPチャート／テレホビーニュース",
+      "page": 163
+    },
+    {
+      "identifier": "A985",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 167
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000053",
+    "title": "Beep",
+    "volume": 53,
+    "issued": "1989",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "ゲーム界でサクセスするためには!? 偉大な先達の足跡をたどってみよう！",
+      "title": "「ゲーム界」サクセスストーリー",
+      "page": 33
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "いまどんなゲームが売れているか！",
+      "title": "ヒットゲームのトレンド大研究",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコン 徹底マスター",
+      "page": 97
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン 新作スクランブル",
+      "page": 7
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "PCエンジン 徹底マスター",
+      "page": 73
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン 新作スクランブル",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メガドライブ・マークIII 徹底マスター",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "マークIIIバックアップシステム（2）",
+      "page": 82
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メガドライブ・マークIII 新作スクランブル",
+      "page": 11
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "高西 圭"
+      ],
+      "title": "サウンドマーケット／コンビニエンス・ミュージック講座",
+      "page": 28
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "creator": [
+        "島津泰彦"
+      ],
+      "title": "今月のサウンドレビュー",
+      "page": 28
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "樋口 昇"
+      ],
+      "title": "グルマン樋口の ゲーセングルメくいしんぼ パンザイ天国",
+      "page": 61
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "パソコン 徹底マスター",
+      "page": 121
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン 新作スクランブル",
+      "page": 126
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ビデオゲーム 徹底マスター",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "今月のおすすめガイド",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "「ドラゴンクエストIV」最新情報",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "浜口 勇"
+      ],
+      "title": "マニアル浜口のTVゲーム進化論",
+      "page": 62
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "TAKE ON./"
+      ],
+      "title": "TAKE ON./の自分のトビョーツ!",
+      "page": 26
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP UP NEWS",
+      "page": 31
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチユーゲット",
+      "page": 60
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "シムルグ王妃記外伝",
+      "page": 84
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "堀 蔵人"
+      ],
+      "title": "MOON DANCER",
+      "page": 84
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "読者が選んだ待望の新作ベスト10",
+      "page": 113
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "全機種の発売日スケジュールがすぐわかる",
+      "title": "新作ソフト発売日スケジュール",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム 人気BEST9",
+      "page": 118
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "TINYAN"
+      ],
+      "title": "バグ猫たいにゃん 第25回／ABCの恐怖",
+      "page": 94
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ほかほか豆版",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 59
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 120
+    }
+  ]
+}

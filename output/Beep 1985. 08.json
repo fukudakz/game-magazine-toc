@@ -1,0 +1,347 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "Beep",
+    "volume": 8,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特集",
+      "title": "テレホビーゲーム大作戦 PART II",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンvsセガ①",
+      "title": "スパルタンX／ドラゴン・ワン",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンvsセガ②",
+      "title": "スターフォース",
+      "page": 16
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "対談",
+      "title": "ボクらのスターフォースを語ろう",
+      "interviewee": [
+        "ハドソン／中本伸一",
+        "テーカン／K・U"
+      ],
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "Zoom909",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ドアドア戦線異状アリ",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンvsセガvsスーパーカセットビジョン③ 試乗比較",
+      "title": "ロードファイター／ウィリーレーサー／モナコGP",
+      "page": 32
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "テレホビーNew Game",
+      "title": "ジッピーレース／レッキングクルー／ミルキープリンセス",
+      "page": 37
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "使い比べ市販ファミコン・ジョイスティック",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ゲームミュージックはこうして作られる",
+      "page": 42
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームミュージック・クイズ",
+      "page": 43
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "チャンピオンシップ・ロードランナー",
+      "page": 45
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "新連載",
+      "title": "YATATA WARS",
+      "lead": "銀河を切り裂いて憎悪と復讐の闘いが始まる！ 帝国の運命はいま……",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "page": 48
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "全国の義勇軍兵士に告ぐ！",
+      "page": 54
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "宣戦布告――義勇軍募集！",
+      "page": 65
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コンピュータバラエティーショー〈GAMEジョッキー〉",
+      "page": 66
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Beep Load",
+      "page": 68
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "TINYANのアイデア・ファイル",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ファミリーベーシック講座",
+      "title": "リスト打ちこみ術［1］",
+      "creator": [
+        "KAZ"
+      ],
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション・ロードランナー［6］",
+      "page": 75
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "Beep試写室",
+      "creator": [
+        "ジョン秋月"
+      ],
+      "page": 78
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "VHDゲームがやってきた！",
+      "description": "サンダーストーム／ゼビウスマップほか",
+      "page": 81
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "OMEGA ORBIS版図⑧",
+      "page": 88
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム・ラボ",
+      "title": "戦場の狼／ワイバーンF-0／メトロクロス／宇宙戦艦ヤマト／グラディウス",
+      "page": 90
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム人気10／ビデオゲームレビュー",
+      "page": 102
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS TITANIA II",
+      "page": 103
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "投稿スペース",
+      "page": 119
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "プリンス・コルマ探偵局⑧",
+      "creator": [
+        "地線士"
+      ],
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 124
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 I",
+      "title": "ハイドライド",
+      "page": 125
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "BPS最新作緊急レポート",
+      "title": "エプシロン3",
+      "page": 130
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "クイズパニック Quiz Panic",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ぴーぴんぐルーム",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "RPG幻想辞典",
+      "page": 141
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信⑥",
+      "title": "音楽ツールでゴキゲン気分",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ベストヒット21",
+      "title": "いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "description": "ウィル／ハッピーフレット／上海／NEW GODZILLA／ギガンテス／ホーリーグレイ／テグザー",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "description": "フロントライン／フィールドコンバット／エレベーターアクション",
+      "page": 163
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーTOPチャート",
+      "page": 166
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉一のレビューBOX 7",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

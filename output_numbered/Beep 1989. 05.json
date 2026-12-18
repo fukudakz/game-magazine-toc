@@ -1,0 +1,315 @@
+{
+  "bib": {
+    "identifier": "I56",
+    "title": "BEEP",
+    "volume": 55,
+    "issued": "1989",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1980",
+      "category": [
+        "advance"
+      ],
+      "description": "特集1",
+      "title": "関西パワーの逆襲！",
+      "lead": "ニューリード、新作ソフトなど最新情報満載！今年は関西のメーカーがおもしろそう。",
+      "page": 33
+    },
+    {
+      "identifier": "A1981",
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "究極の麻雀ゲームはこれだ！",
+      "lead": "最近の麻雀ゲームの中で、ベストゲームはどれ？",
+      "page": 55
+    },
+    {
+      "identifier": "A1982",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン",
+      "title": "徹底マスター",
+      "page": 105
+    },
+    {
+      "identifier": "A1983",
+      "category": [
+        "advance"
+      ],
+      "description": "ファミコン",
+      "title": "新作スクランブル",
+      "page": 7
+    },
+    {
+      "identifier": "A1984",
+      "category": [
+        "strategy"
+      ],
+      "description": "PCエンジン",
+      "title": "徹底マスター",
+      "page": 69
+    },
+    {
+      "identifier": "A1985",
+      "category": [
+        "advance"
+      ],
+      "description": "PCエンジン",
+      "title": "新作スクランブル",
+      "page": 10
+    },
+    {
+      "identifier": "A1986",
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "徹底マスター",
+      "page": 77
+    },
+    {
+      "identifier": "A1987",
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "マークIIIバックアップシステム（3）",
+      "page": 85
+    },
+    {
+      "identifier": "A1988",
+      "category": [
+        "advance"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "新作スクランブル",
+      "page": 12
+    },
+    {
+      "identifier": "A1989",
+      "category": [
+        "misc"
+      ],
+      "title": "サウンドマーケット",
+      "page": 28
+    },
+    {
+      "identifier": "A1990",
+      "category": [
+        "column"
+      ],
+      "title": "コンビニエンスミュージック講座",
+      "creator": [
+        "高西 圭"
+      ],
+      "page": 28
+    },
+    {
+      "identifier": "A1991",
+      "category": [
+        "review"
+      ],
+      "title": "今月のAVレビュー",
+      "creator": [
+        "島津泰彦"
+      ],
+      "page": 28
+    },
+    {
+      "identifier": "A1992",
+      "category": [
+        "column"
+      ],
+      "title": "大原まり子のマリオに片想い",
+      "creator": [
+        "大原まり子"
+      ],
+      "page": 32
+    },
+    {
+      "identifier": "A1993",
+      "category": [
+        "advance"
+      ],
+      "title": "FM TOWNS登場！／ゲームボーイ最新情報！",
+      "page": 101
+    },
+    {
+      "identifier": "A1994",
+      "category": [
+        "strategy"
+      ],
+      "description": "パソコン",
+      "title": "徹底マスター",
+      "page": 129
+    },
+    {
+      "identifier": "A1995",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコン",
+      "title": "新作スクランブル",
+      "page": 13
+    },
+    {
+      "identifier": "A1996",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム",
+      "title": "徹底マスター",
+      "page": 128
+    },
+    {
+      "identifier": "A1997",
+      "category": [
+        "review"
+      ],
+      "title": "今月のおすすめガイド",
+      "page": 15
+    },
+    {
+      "identifier": "A1998",
+      "category": [
+        "column"
+      ],
+      "title": "すぎやまこういちのゲーム漂流記",
+      "page": 90
+    },
+    {
+      "identifier": "A1999",
+      "category": [
+        "column"
+      ],
+      "title": "アニマル浜口のTVゲーム進化論",
+      "creator": [
+        "浜口 男"
+      ],
+      "page": 66
+    },
+    {
+      "identifier": "A2000",
+      "category": [
+        "column"
+      ],
+      "title": "カリフォルニア通信",
+      "creator": [
+        "長谷川 匡"
+      ],
+      "page": 27
+    },
+    {
+      "identifier": "A2001",
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP UP NEWS",
+      "page": 26
+    },
+    {
+      "identifier": "A2002",
+      "category": [
+        "column"
+      ],
+      "title": "レトロ帝国の逆襲",
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "page": 89
+    },
+    {
+      "identifier": "A2003",
+      "category": [
+        "column"
+      ],
+      "title": "最新テクノロジーA to Z",
+      "creator": [
+        "阿木二百"
+      ],
+      "page": 62
+    },
+    {
+      "identifier": "A2004",
+      "category": [
+        "submission"
+      ],
+      "title": "読者が選んだ待望の新作ベスト10",
+      "page": 123
+    },
+    {
+      "identifier": "A2005",
+      "category": [
+        "misc"
+      ],
+      "title": "新作ソフト発売日スケジュール表",
+      "lead": "全機種の発売日スケジュールがすぐわかる",
+      "page": 124
+    },
+    {
+      "identifier": "A2006",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中！",
+      "lead": "パソコン・ファミコン・セガ・PCエンジン・ビデオゲーム人気チャート",
+      "page": 126
+    },
+    {
+      "identifier": "A2007",
+      "category": [
+        "advance"
+      ],
+      "title": "『ドラゴンクエストIV』最新情報・3",
+      "page": 146
+    },
+    {
+      "identifier": "A2008",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 113
+    },
+    {
+      "identifier": "A2009",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 94
+    },
+    {
+      "identifier": "A2010",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 98
+    },
+    {
+      "identifier": "A2011",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 122
+    },
+    {
+      "identifier": "A2012",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 128
+    }
+  ]
+}

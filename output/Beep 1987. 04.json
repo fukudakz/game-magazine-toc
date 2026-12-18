@@ -1,0 +1,311 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "月刊Beep",
+    "volume": 4,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "ビデオゲーム調査団走る!!",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "巨大SF絵巻ダライアスの構造を探る!!",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "必勝ゲーム予備校",
+      "lead": "スーパーバブルボブル／源平討魔伝／バルトリック",
+      "page": 20
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "SHOTANのビデオゲーム・ラボ取材日記",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター人間模様",
+      "page": 41
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲームクイズ",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "時代はデジタル・ポップをめぐって動き出した!",
+      "page": 46
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マイク・佐藤のU.S.Aゲームセンレポート",
+      "page": 48
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ALL about VIDEOGAME RECORD CATALOGUE",
+      "page": 50
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "短期集中連載",
+      "creator": [
+        "水氷芋吉"
+      ],
+      "title": "格子カイラスト研究所",
+      "page": 51
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "阿木二百"
+      ],
+      "title": "ビー・プレス エクスターナルズ(2)",
+      "page": 54
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "アルゴスの戦士",
+      "page": 57
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "続報★ジーザス",
+      "page": 60
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "極秘情報★ガンダーラ",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2",
+      "title": "やりこむほどにオモシロイ",
+      "lead": "徹底研究特集　アート・オブ・ウォー／信長の野望 全国版／バビロン",
+      "page": 63
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 78
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "アレックスキッド／ダライアス／サイキック5／ダンクショット",
+      "page": 81
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "セガレポート",
+      "lead": "スーパーワンダーボーイ／ダブルターゲット／グレートバレーボール／ロレッタの肖像",
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば＋ハイテクMSX",
+      "page": 98
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "芋のビタミンD／第9回 寒さに耐える法",
+      "creator": [
+        "水氷芋吉"
+      ],
+      "page": 100
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ(8)ラストミッション編",
+      "creator": [
+        "富田 文"
+      ],
+      "page": 102
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 104
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゲームを変えるニューマシン登場",
+      "lead": "①X68000　②APPLE IIGS",
+      "page": 109
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "それはそれはユカイな",
+      "title": "ファミん子塾",
+      "lead": "〈今月の課題〉リンクの冒険／グーニーズ2／とびだせ大作戦",
+      "page": 115
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド読者が作るページだよ〜ん",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザインアイデアノート〈15〉",
+      "creator": [
+        "米平 申"
+      ],
+      "title": "シミュレーションゲームをシミュレートする②",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "続・RPG幻想事典〈4〉",
+      "creator": [
+        "カーン羅武坂"
+      ],
+      "title": "RPGと邪教",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "ますます広がるAMIGAの世界",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新ソフト情報満載",
+      "page": 145
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロざかりっ!",
+      "page": 146
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "ティーダブ／迷宮への扉／スペースハリアー／コムサイト／ゲインズガーグ／イミテーションシティ／ロー・オブ・ザ・ウエスト／女子大生交際図巻",
+      "page": 148
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "ぎゅわんぶらあ自己中心派／雀豪",
+      "page": 157
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "がんばれゴエモンからくり道中／ファンタジーゾーン／ボルフェスと5人の悪魔／ジャガー",
+      "page": 160
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 164
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "最新ファミコンゲームお買い得情報",
+      "lead": "テレビボーイニュース／テレビボーイTOPチャート",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 173
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "bib": {
+    "identifier": "I37",
+    "title": "Beep",
+    "volume": 11,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1360",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "システムソフトの最新作に注目!!",
+      "lead": "大戦略IIエディタセット、ファンタジーナイト、ティル・ナ・ノーグ",
+      "page": 15
+    },
+    {
+      "identifier": "A1361",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "PCエンジンを追え!!",
+      "page": 19
+    },
+    {
+      "identifier": "A1362",
+      "category": [
+        "advance"
+      ],
+      "title": "これがウワサの超豪華級キャラだ!!",
+      "lead": "THE 功夫／カトちゃんケンちゃん／邪聖剣ネクロマンサー／ビクトリーラン／上海／ビックリマンワールド",
+      "page": 20
+    },
+    {
+      "identifier": "A1363",
+      "category": [
+        "interview"
+      ],
+      "title": "PCエンジンの機能を分析する",
+      "lead": "ハドソン技術本部長・中本伸一氏に聞く",
+      "interviewee": [
+        "中本伸一"
+      ],
+      "page": 30
+    },
+    {
+      "identifier": "A1364",
+      "category": [
+        "column"
+      ],
+      "title": "「PCエンジンのこれからの展開」",
+      "lead": "芋吉VS阿木二百のTVゲーム井戸端話",
+      "page": 35
+    },
+    {
+      "identifier": "A1365",
+      "category": [
+        "column"
+      ],
+      "title": "PCエンジンはTVゲーム界に旋風を巻き起こすか!?",
+      "page": 38
+    },
+    {
+      "identifier": "A1366",
+      "category": [
+        "submission"
+      ],
+      "title": "グラディウス2・ゲームアイデアコンテスト入賞者決定!!",
+      "lead": "大賞は15歳の高校1年生！",
+      "page": 42
+    },
+    {
+      "identifier": "A1367",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "嵐の予感だ!! セガレポート",
+      "lead": "衝撃デビュー！ マスターシステム／SDI／エイリアンシンドローム／年末発売決定／アフターバーナー／鋼彈の封印同時進行レポート／グレートバスケットボール／Dr. KILLのマルチタスク",
+      "page": 45
+    },
+    {
+      "identifier": "A1368",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!/の自分のドヒョーツ！",
+      "lead": "第4回 エンディングを見よう！",
+      "creator": [
+        "TAKE ON/"
+      ],
+      "page": 60
+    },
+    {
+      "identifier": "A1369",
+      "category": [
+        "column"
+      ],
+      "title": "新版・明解ナム語辞典",
+      "lead": "第5回／懐かしのリクエストの巻",
+      "page": 62
+    },
+    {
+      "identifier": "A1370",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "AMショー出展作品。魔獣の王国（コナミ）／スーパーリーグ（セガ）／ヘビーウェイトチャンプ（セガ）／フルスロットル（タイトー）／レインボーアイランド（タイトー）／オペレーションウルフ（タイトー）／テラフォース（日本物産）／パックマニア（ナムコ）／バトルフィールド（SNK）／虎への道（カプコン）／サイコニクス・オスカー（データイースト）／ビデオゲーム人気ベスト10",
+      "page": 65
+    },
+    {
+      "identifier": "A1371",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 I",
+      "title": "グラディウス2",
+      "page": 81
+    },
+    {
+      "identifier": "A1372",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究 II",
+      "title": "サイキックウォー",
+      "page": 86
+    },
+    {
+      "identifier": "A1373",
+      "category": [
+        "strategy"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "第11回／間接攻撃用武器",
+      "creator": [
+        "我流子"
+      ],
+      "page": 91
+    },
+    {
+      "identifier": "A1374",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 94
+    },
+    {
+      "identifier": "A1375",
+      "category": [
+        "review"
+      ],
+      "title": "ファミコンあ・ら・かると",
+      "lead": "新完ゲーム／女神転生／エスパ冒険隊／最新ファミコンゲームお買い得情報／テレビゲームTOPチャート",
+      "page": 101
+    },
+    {
+      "identifier": "A1376",
+      "category": [
+        "interview"
+      ],
+      "title": "我超伝道インタビュー",
+      "lead": "第4回／木屋善夫の巻",
+      "creator": [
+        "我流子"
+      ],
+      "interviewee": [
+        "木屋善夫"
+      ],
+      "page": 114
+    },
+    {
+      "identifier": "A1377",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ[14]",
+      "lead": "いわせてもらいます／編",
+      "creator": [
+        "富田 文"
+      ],
+      "page": 116
+    },
+    {
+      "identifier": "A1378",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第10回／リバース ザ カード",
+      "page": 118
+    },
+    {
+      "identifier": "A1379",
+      "category": [
+        "misc"
+      ],
+      "title": "ビー・プレス・エクスターナルズ",
+      "creator": [
+        "阿木二百"
+      ],
+      "page": 120
+    },
+    {
+      "identifier": "A1380",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版●インフォメーション",
+      "page": 122
+    },
+    {
+      "identifier": "A1381",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 124
+    },
+    {
+      "identifier": "A1382",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 125
+    },
+    {
+      "identifier": "A1383",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロさがりっ！",
+      "page": 126
+    },
+    {
+      "identifier": "A1384",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 128
+    },
+    {
+      "identifier": "A1385",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "F1スピリット／バブルボブル／ダイナマイトボール／迷宮への扉 ほか",
+      "page": 136
+    },
+    {
+      "identifier": "A1386",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました。",
+      "lead": "今月の材料：スクランブル・フォーメーション／ザ・リターン・オブ・イシュター",
+      "page": 143
+    },
+    {
+      "identifier": "A1387",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈32〉",
+      "lead": "イギリスからの新しい風",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A1388",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 148
+    }
+  ]
+}

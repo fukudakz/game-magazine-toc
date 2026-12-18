@@ -1,0 +1,446 @@
+{
+  "bib": {
+    "identifier": "I11",
+    "title": "Beep",
+    "volume": 11,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A393",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "モータースポーツでぶっとばせ!!",
+      "page": 12
+    },
+    {
+      "identifier": "A394",
+      "category": [
+        "misc"
+      ],
+      "description": "モータースポーツゲーム特別クイズ",
+      "title": "キミはゲームソフト名を答えられるか!? クラッシュ編／コックピット編",
+      "page": 14
+    },
+    {
+      "identifier": "A395",
+      "category": [
+        "strategy"
+      ],
+      "description": "カーチェイス",
+      "title": "シティコネクション",
+      "page": 16
+    },
+    {
+      "identifier": "A396",
+      "category": [
+        "strategy"
+      ],
+      "description": "カーチェイス",
+      "title": "ルート16ターボ",
+      "page": 20
+    },
+    {
+      "identifier": "A397",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "爆走バギー一発野郎",
+      "page": 23
+    },
+    {
+      "identifier": "A398",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "ハイパーラリー",
+      "page": 24
+    },
+    {
+      "identifier": "A399",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラリー",
+      "title": "ロードファイター",
+      "page": 25
+    },
+    {
+      "identifier": "A400",
+      "category": [
+        "strategy"
+      ],
+      "description": "スプリント",
+      "title": "スーパーデッドヒート",
+      "page": 28
+    },
+    {
+      "identifier": "A401",
+      "category": [
+        "strategy"
+      ],
+      "description": "スプリント",
+      "title": "TX-1 V.8",
+      "page": 30
+    },
+    {
+      "identifier": "A402",
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "ハング・オン",
+      "page": 34
+    },
+    {
+      "identifier": "A403",
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "マッハ7",
+      "page": 37
+    },
+    {
+      "identifier": "A404",
+      "category": [
+        "strategy"
+      ],
+      "description": "バイク",
+      "title": "バリバリ伝説",
+      "page": 38
+    },
+    {
+      "identifier": "A405",
+      "category": [
+        "strategy"
+      ],
+      "description": "コンストラクション",
+      "title": "GPワールド",
+      "page": 39
+    },
+    {
+      "identifier": "A406",
+      "category": [
+        "strategy"
+      ],
+      "description": "コンストラクション",
+      "title": "エキサイトバイク",
+      "page": 42
+    },
+    {
+      "identifier": "A407",
+      "category": [
+        "misc"
+      ],
+      "description": "モータースポーツゲーム特別クイズ",
+      "title": "ミュージック編",
+      "page": 44
+    },
+    {
+      "identifier": "A408",
+      "category": [
+        "submission"
+      ],
+      "title": "読者参加・Beepグランプリ／ハイスコアコンテストのお知らせ",
+      "page": 45
+    },
+    {
+      "identifier": "A409",
+      "category": [
+        "misc"
+      ],
+      "title": "特別クイズ・解答",
+      "page": 45
+    },
+    {
+      "identifier": "A410",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミリーベーシック講座・特別編",
+      "creator": [
+        "KAZ"
+      ],
+      "title": "モトクロス＆ファミベープログラムテクニックVol.2",
+      "page": 46
+    },
+    {
+      "identifier": "A411",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ドルアーガの塔徹底研究編",
+      "page": 49
+    },
+    {
+      "identifier": "A412",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "スーパーマリオブラザーズ",
+      "page": 54
+    },
+    {
+      "identifier": "A413",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "対戦将棋／ファミコンvsMSX",
+      "page": 54
+    },
+    {
+      "identifier": "A414",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ファミコンストラクション ロードランナー[9]",
+      "page": 59
+    },
+    {
+      "identifier": "A415",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコンゲーム",
+      "title": "ファミコン磁気ディスク・ネットワークシステム",
+      "page": 62
+    },
+    {
+      "identifier": "A416",
+      "category": [
+        "strategy"
+      ],
+      "description": "好きだから見せてあげる50面",
+      "title": "チャンピオンシップ・ロードランナー",
+      "page": 64
+    },
+    {
+      "identifier": "A417",
+      "category": [
+        "column"
+      ],
+      "description": "TINYANの悪のシリーズ",
+      "title": "THE 悪人—悪は栄えるか",
+      "page": 71
+    },
+    {
+      "identifier": "A418",
+      "category": [
+        "advance"
+      ],
+      "title": "Beeper試写室",
+      "page": 78
+    },
+    {
+      "identifier": "A419",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 81
+    },
+    {
+      "identifier": "A420",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 94
+    },
+    {
+      "identifier": "A421",
+      "category": [
+        "comic"
+      ],
+      "title": "これまでの経過",
+      "page": 98
+    },
+    {
+      "identifier": "A422",
+      "category": [
+        "comic"
+      ],
+      "title": "ソリリスストーリー 増殖コロニー横領作戦",
+      "page": 99
+    },
+    {
+      "identifier": "A423",
+      "category": [
+        "comic"
+      ],
+      "title": "エンタープライズのいちゃもん",
+      "page": 105
+    },
+    {
+      "identifier": "A424",
+      "category": [
+        "comic"
+      ],
+      "title": "PX新装開店／カフェ・ド・インターステラーズ",
+      "page": 106
+    },
+    {
+      "identifier": "A425",
+      "category": [
+        "comic"
+      ],
+      "title": "判定 今月の勝敗",
+      "page": 112
+    },
+    {
+      "identifier": "A426",
+      "category": [
+        "comic"
+      ],
+      "title": "コンピューターパラエティショー／GAMEジョッキー",
+      "page": 116
+    },
+    {
+      "identifier": "A427",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 118
+    },
+    {
+      "identifier": "A428",
+      "category": [
+        "misc"
+      ],
+      "title": "クイズ・パニック",
+      "page": 120
+    },
+    {
+      "identifier": "A429",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "レリクス",
+      "page": 121
+    },
+    {
+      "identifier": "A430",
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信(9)",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "なつかしのアップルゲーム第2弾",
+      "page": 126
+    },
+    {
+      "identifier": "A431",
+      "category": [
+        "column"
+      ],
+      "title": "Beep Load",
+      "page": 129
+    },
+    {
+      "identifier": "A432",
+      "category": [
+        "column"
+      ],
+      "title": "ぴーぴんぐルーム",
+      "page": 134
+    },
+    {
+      "identifier": "A433",
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ[2]",
+      "creator": [
+        "遠藤行一"
+      ],
+      "title": "サイファイおじさんのSFのススメ",
+      "page": 141
+    },
+    {
+      "identifier": "A434",
+      "category": [
+        "column"
+      ],
+      "description": "R.P.G.幻想辞典[4]",
+      "creator": [
+        "早川浩"
+      ],
+      "title": "トラップおよび迷路の歩き方",
+      "page": 144
+    },
+    {
+      "identifier": "A435",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 149
+    },
+    {
+      "identifier": "A436",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いまおいしいのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A437",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 152
+    },
+    {
+      "identifier": "A438",
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲームレビュー",
+      "page": 163
+    },
+    {
+      "identifier": "A439",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 168
+    },
+    {
+      "identifier": "A440",
+      "category": [
+        "column"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "identifier": "A441",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

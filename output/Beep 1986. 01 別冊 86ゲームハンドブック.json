@@ -1,0 +1,151 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ファミリーコンピュータ ’86ゲームハンドブック",
+    "volume": 13,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "テグザー",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ハイドライド",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ボコスカウォーズ",
+      "page": 19
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "カラテカ",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ルナーボール",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ポートピア連続殺人事件",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "パチコン",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キン肉マン",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガル",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "グラディウス",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "チャレンジャー",
+      "page": 77
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ロードランナー",
+      "page": 81
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーマリオブラザーズ",
+      "page": 87
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スター・フォース",
+      "page": 91
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エグゼドエグゼス",
+      "page": 95
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ツインビー",
+      "page": 100
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "総集編",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "スコア表",
+      "page": 125
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マッピングスペース（マップ表）",
+      "page": 133
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソフトハウスリスト",
+      "page": 142
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "bib": {
+    "identifier": "I24",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A901",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "悪魔城ドラキュラ",
+      "page": 15
+    },
+    {
+      "identifier": "A902",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "ゲームの美学だ！まいったか！",
+      "page": 16
+    },
+    {
+      "identifier": "A903",
+      "category": [
+        "misc"
+      ],
+      "title": "世界一！巨大コントローラーでプレイ",
+      "page": 18
+    },
+    {
+      "identifier": "A904",
+      "category": [
+        "misc"
+      ],
+      "title": "泥まみれの美学",
+      "lead": "エンデューロレーサー",
+      "page": 19
+    },
+    {
+      "identifier": "A905",
+      "category": [
+        "strategy"
+      ],
+      "title": "エンディングの美学",
+      "lead": "終わりよければすべてよし",
+      "page": 23
+    },
+    {
+      "identifier": "A906",
+      "category": [
+        "misc"
+      ],
+      "title": "散り際の美学",
+      "page": 26
+    },
+    {
+      "identifier": "A907",
+      "category": [
+        "misc"
+      ],
+      "title": "ボディソニックで快感体験！",
+      "page": 30
+    },
+    {
+      "identifier": "A908",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろプレイ",
+      "lead": "ファンタジーゾーン／ドラゴンクエスト／ワルキューレの冒険／ローグ",
+      "page": 34
+    },
+    {
+      "identifier": "A909",
+      "category": [
+        "misc"
+      ],
+      "title": "青山球場の美学",
+      "lead": "ベースボール",
+      "page": 39
+    },
+    {
+      "identifier": "A910",
+      "category": [
+        "strategy"
+      ],
+      "title": "華麗なる解法",
+      "lead": "バベルの塔／ソロモンの鍵",
+      "page": 42
+    },
+    {
+      "identifier": "A911",
+      "category": [
+        "misc"
+      ],
+      "title": "アイデアの美学",
+      "page": 46
+    },
+    {
+      "identifier": "A912",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンストラクションの逆襲",
+      "page": 48
+    },
+    {
+      "identifier": "A913",
+      "category": [
+        "misc"
+      ],
+      "title": "サウンドの美学",
+      "lead": "ドラゴンクエスト",
+      "page": 50
+    },
+    {
+      "identifier": "A914",
+      "category": [
+        "misc"
+      ],
+      "title": "ポーズ音の美学",
+      "page": 52
+    },
+    {
+      "identifier": "A915",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "激突!! 3大ファミコン・シューティングゲーム",
+      "page": 53
+    },
+    {
+      "identifier": "A916",
+      "category": [
+        "advance"
+      ],
+      "title": "最新ファミコンゲームお買い得情報",
+      "page": 54
+    },
+    {
+      "identifier": "A917",
+      "category": [
+        "advance"
+      ],
+      "title": "テラクレスタ／機動戦士Zガンダム／スーパゼビウス",
+      "page": 56
+    },
+    {
+      "identifier": "A918",
+      "category": [
+        "strategy"
+      ],
+      "title": "キングスナイト ハイスコアへの道",
+      "page": 67
+    },
+    {
+      "identifier": "A919",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲーム ハイテク情報",
+      "page": 70
+    },
+    {
+      "identifier": "A920",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ〈2〉",
+      "lead": "ゲーム音楽の歴史",
+      "creator": [
+        "富田文"
+      ],
+      "page": 72
+    },
+    {
+      "identifier": "A921",
+      "category": [
+        "column"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "マイティ・ヘッド／アーコン",
+      "creator": [
+        "山村モヘップ"
+      ],
+      "page": 74
+    },
+    {
+      "identifier": "A922",
+      "category": [
+        "column"
+      ],
+      "title": "とりあえずTINYANだよ〈2〉 UP&DOWN",
+      "page": 76
+    },
+    {
+      "identifier": "A923",
+      "category": [
+        "review",
+        "advance"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "ソロモンの鍵／バブル・ボブル／ザ・リターン・オブ・イシター／アテナ／ビデオゲーム人気10／新作情報",
+      "page": 81
+    },
+    {
+      "identifier": "A924",
+      "category": [
+        "advance"
+      ],
+      "description": "新連載！",
+      "title": "セガ・レポート",
+      "lead": "ワンダーボーイ／ガルケーブ／スーパータンク",
+      "page": 94
+    },
+    {
+      "identifier": "A925",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 100
+    },
+    {
+      "identifier": "A926",
+      "category": [
+        "column"
+      ],
+      "title": "ヤタタストリート",
+      "page": 101
+    },
+    {
+      "identifier": "A927",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 108
+    },
+    {
+      "identifier": "A928",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究・必殺／3本固め",
+      "page": 113
+    },
+    {
+      "identifier": "A929",
+      "category": [
+        "strategy"
+      ],
+      "title": "メルヘンヴェールII",
+      "lead": "後編",
+      "page": 113
+    },
+    {
+      "identifier": "A930",
+      "category": [
+        "strategy"
+      ],
+      "title": "覇邪の封印",
+      "page": 118
+    },
+    {
+      "identifier": "A931",
+      "category": [
+        "strategy"
+      ],
+      "title": "魔詞迦羅",
+      "page": 122
+    },
+    {
+      "identifier": "A932",
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 126
+    },
+    {
+      "identifier": "A933",
+      "category": [
+        "column"
+      ],
+      "title": "芋のビタミンD〈3〉",
+      "lead": "ジャンケングリコ",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 132
+    },
+    {
+      "identifier": "A934",
+      "category": [
+        "column"
+      ],
+      "title": "夢吉飛脚便／第5便",
+      "lead": "日本ファルコム↔BEEPER",
+      "page": 134
+    },
+    {
+      "identifier": "A935",
+      "category": [
+        "column"
+      ],
+      "description": "新・ここがキライだシリーズ〈10〉",
+      "title": "番外編・だれでもゲームデザイナーになれるわけじゃない",
+      "creator": [
+        "松岡正"
+      ],
+      "page": 136
+    },
+    {
+      "identifier": "A936",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート〈10〉 RPGって何者だ②",
+      "creator": [
+        "米平中"
+      ],
+      "page": 138
+    },
+    {
+      "identifier": "A937",
+      "category": [
+        "column"
+      ],
+      "title": "RPG幻想辞典〈15〉 モンスター総合編PART III",
+      "creator": [
+        "早川浩"
+      ],
+      "page": 141
+    },
+    {
+      "identifier": "A938",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈19〉",
+      "lead": "サンプリングでごきげんサウンド",
+      "creator": [
+        "桃園陸夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A939",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A940",
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 149
+    },
+    {
+      "identifier": "A941",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、おいしいのはコレだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A942",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "グラディウス／ロボレス2001年／スーパーランボー／クリスタル・プリズン／プリンセス・クエスト／ウィバーン",
+      "page": 152
+    },
+    {
+      "identifier": "A943",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "TZRグランプリライダー／テグザー／カモン！ピコ／ニャンコロポリス",
+      "page": 163
+    },
+    {
+      "identifier": "A944",
+      "category": [
+        "review"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 166
+    },
+    {
+      "identifier": "A945",
+      "category": [
+        "advance",
+        "review"
+      ],
+      "title": "テレホビーニュース／テレホビーTOPチャート",
+      "page": 170
+    },
+    {
+      "identifier": "A946",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

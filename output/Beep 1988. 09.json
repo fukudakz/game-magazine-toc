@@ -1,0 +1,318 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "BEEP",
+    "volume": 9,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "今月のバイルドライバー",
+      "title": "琥珀色の遺言＆マスター オブ モンスターズ",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 19
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "page": 20
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "page": 25
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "File Beep",
+      "page": 33
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "立花理佐の巻",
+      "interviewee": [
+        "立花理佐"
+      ],
+      "page": 33
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "最新地球ソフトウェア報告",
+      "lead": "ますます広がるアミーガの世界",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 36
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マニア孔雀のTVゲーム進化論",
+      "lead": "ファミコンゲームの操作性",
+      "creator": [
+        "浜口勇"
+      ],
+      "page": 38
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ",
+      "lead": "サウンド基礎知識その①「音色について」",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 42
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "これからどうなる!? セガ",
+      "page": 45
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "今セガは何を考えているか!?",
+      "lead": "第1研究開発部石井部長、H・E事業部藤田部長に聞く",
+      "interviewee": [
+        "石井部長",
+        "藤田部長"
+      ],
+      "page": 46
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "セガゲーム",
+      "title": "徹底PLAYレポート4本だて!",
+      "page": 50
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "これからこうなる!新作ゲーム情報",
+      "page": 57
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "キャプテンシルバー、ロード オブ ソードに見る",
+      "title": "今どきのセガ論",
+      "page": 61
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ここがかんどころ! ハマれる人に捧ぐ",
+      "title": "ファンタジースター最後の攻略",
+      "page": 66
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "ライター座談会",
+      "title": "「セガのおもしろさって何なの?」",
+      "page": 68
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "BEEPライターが選んだセガゲーム、この1本",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る!!",
+      "lead": "第8回 今年前半期ベストゲームセレクション",
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "page": 74
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "友達なくす!? マッチプレイゲームズ",
+      "page": 77
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 89
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "らくしょ＝にしぢまの どっからでもかかってきなさい(5)",
+      "creator": [
+        "らくしょ＝にしぢま"
+      ],
+      "page": 90
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第19回 ちょっとオしいてエえすかァ",
+      "creator": [
+        "TINYAN"
+      ],
+      "page": 92
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "シムルグント王族記外伝 MOON DANCER",
+      "lead": "第9回",
+      "creator": [
+        "堀蔵人"
+      ],
+      "page": 94
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "page": 101
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "page": 129
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "page": 136
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 117
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーツ!!",
+      "lead": "第4回 できない人のビックリマン",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 123
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "GAME OVER",
+      "page": 128
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 147
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ただ今、ヒット中!",
+      "title": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 148
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ピンボール・グラフィティ",
+      "lead": "BALL4: HIGH SPEED",
+      "creator": [
+        "西島孝博"
+      ],
+      "page": 150
+    }
+  ]
+}

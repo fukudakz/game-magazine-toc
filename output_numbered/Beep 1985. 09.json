@@ -1,0 +1,397 @@
+{
+  "bib": {
+    "identifier": "I9",
+    "title": "Beep",
+    "volume": 9,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A310",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートⅠ",
+      "title": "セガ新作ハングオン",
+      "page": 8
+    },
+    {
+      "identifier": "A311",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートⅡ ついに登場!! ファミコン版",
+      "title": "ドルアーガの塔",
+      "page": 9
+    },
+    {
+      "identifier": "A312",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集",
+      "title": "おもしろプレイ大集合！",
+      "lead": "人気ゲームの面プレイをマニアが公開",
+      "page": 14
+    },
+    {
+      "identifier": "A313",
+      "category": [
+        "strategy"
+      ],
+      "title": "ブラオニ・タイムトライアル〈ブラックオニキス〉",
+      "page": 16
+    },
+    {
+      "identifier": "A314",
+      "category": [
+        "strategy"
+      ],
+      "title": "アイデアしだいで楽しさ10倍！〈バルーンファイト〉",
+      "page": 22
+    },
+    {
+      "identifier": "A315",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドンコの㊙あそび〈ドンキーコング〉",
+      "page": 26
+    },
+    {
+      "identifier": "A316",
+      "category": [
+        "strategy"
+      ],
+      "title": "これが史上最強の必殺拳！〈空手道〉",
+      "page": 28
+    },
+    {
+      "identifier": "A317",
+      "category": [
+        "strategy"
+      ],
+      "title": "歩け歩けの救出作戦〈チョップリフター〉",
+      "page": 30
+    },
+    {
+      "identifier": "A318",
+      "category": [
+        "strategy"
+      ],
+      "title": "コンクリート・ロードランナー〈ロードランナー〉",
+      "page": 32
+    },
+    {
+      "identifier": "A319",
+      "category": [
+        "strategy"
+      ],
+      "title": "不戦ソルバルウで発進せよ！〈ゼビウス〉",
+      "page": 34
+    },
+    {
+      "identifier": "A320",
+      "category": [
+        "strategy"
+      ],
+      "title": "オセロ必笑法〈オセロ／森田和郎のオセロほか〉",
+      "page": 38
+    },
+    {
+      "identifier": "A321",
+      "category": [
+        "column"
+      ],
+      "title": "ぼくのチューンナップマシン",
+      "lead": "これがマニアのゲームゴコロだ！",
+      "page": 41
+    },
+    {
+      "identifier": "A322",
+      "category": [
+        "misc"
+      ],
+      "description": "人気爆発!!",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 46
+    },
+    {
+      "identifier": "A323",
+      "category": [
+        "misc"
+      ],
+      "title": "ヤタタ・ニュース",
+      "page": 49
+    },
+    {
+      "identifier": "A324",
+      "category": [
+        "strategy"
+      ],
+      "title": "ヤタタ戦時条約／今月の戦場",
+      "page": 51
+    },
+    {
+      "identifier": "A325",
+      "category": [
+        "misc"
+      ],
+      "title": "ソラリス・ストーリー",
+      "page": 58
+    },
+    {
+      "identifier": "A326",
+      "category": [
+        "misc"
+      ],
+      "title": "今月の判定／決算書",
+      "page": 64
+    },
+    {
+      "identifier": "A327",
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだおのGAMEジョッキー",
+      "page": 66
+    },
+    {
+      "identifier": "A328",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコンストラクション・ロードランナー［7］",
+      "page": 71
+    },
+    {
+      "identifier": "A329",
+      "category": [
+        "misc"
+      ],
+      "creator": [
+        "KAZ"
+      ],
+      "title": "ファミリーベーシック講座",
+      "page": 74
+    },
+    {
+      "identifier": "A330",
+      "category": [
+        "review"
+      ],
+      "title": "ファミコンゲーム",
+      "page": 77
+    },
+    {
+      "identifier": "A331",
+      "category": [
+        "strategy"
+      ],
+      "title": "MEGA ORBIS版図⑨",
+      "page": 84
+    },
+    {
+      "identifier": "A332",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 86
+    },
+    {
+      "identifier": "A333",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 95
+    },
+    {
+      "identifier": "A334",
+      "category": [
+        "submission"
+      ],
+      "title": "メガ・オービス投稿総集編",
+      "page": 96
+    },
+    {
+      "identifier": "A335",
+      "category": [
+        "strategy"
+      ],
+      "title": "ボード版シミュレーションゲーム〈コンフリクト〉上級ルール",
+      "page": 97
+    },
+    {
+      "identifier": "A336",
+      "category": [
+        "advance"
+      ],
+      "title": "DEMON ZOO ロスターの遺跡",
+      "lead": "デーモン・ズー、そこは幻の宝が眠る遺跡。キミはその宝を求め、モンスターの待つ遺跡へ。待望のロールプレイングゲーム。",
+      "page": 98
+    },
+    {
+      "identifier": "A337",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "地線士"
+      ],
+      "title": "プリンス・ヨルマ探偵局（9）",
+      "page": 113
+    },
+    {
+      "identifier": "A338",
+      "category": [
+        "column"
+      ],
+      "title": "クイズ・パニック Quiz Panic",
+      "page": 119
+    },
+    {
+      "identifier": "A339",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究Ⅰ",
+      "title": "アステカ／遺跡調査報告書",
+      "page": 121
+    },
+    {
+      "identifier": "A340",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究Ⅱ",
+      "title": "ワールドゴルフ",
+      "page": 125
+    },
+    {
+      "identifier": "A341",
+      "category": [
+        "column"
+      ],
+      "title": "びーびんぐルーム",
+      "page": 129
+    },
+    {
+      "identifier": "A342",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep Load",
+      "page": 134
+    },
+    {
+      "identifier": "A343",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "title": "R.P.G. 幻想辞典 第2回",
+      "page": 137
+    },
+    {
+      "identifier": "A344",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室",
+      "page": 140
+    },
+    {
+      "identifier": "A345",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "棋屋隆夫"
+      ],
+      "title": "パイナップル通信〈7〉",
+      "page": 142
+    },
+    {
+      "identifier": "A346",
+      "category": [
+        "column"
+      ],
+      "title": "しっぽはホビーマシンだったMAC",
+      "page": 144
+    },
+    {
+      "identifier": "A347",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    },
+    {
+      "identifier": "A348",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 145
+    },
+    {
+      "identifier": "A349",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いまおいしいのはこれだ!!",
+      "page": 146
+    },
+    {
+      "identifier": "A350",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 148
+    },
+    {
+      "identifier": "A351",
+      "category": [
+        "review"
+      ],
+      "title": "テレビゲームレビュー",
+      "page": 158
+    },
+    {
+      "identifier": "A352",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビゲームTOPチャート",
+      "page": 160
+    },
+    {
+      "identifier": "A353",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう—新作ソフトが勢ぞろい",
+      "page": 162
+    },
+    {
+      "identifier": "A354",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 167
+    }
+  ]
+}

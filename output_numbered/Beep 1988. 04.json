@@ -1,0 +1,346 @@
+{
+  "bib": {
+    "identifier": "I42",
+    "title": "Beep",
+    "volume": 4,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1524",
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1525",
+      "category": [
+        "misc"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "ドラゴンクエストIII",
+      "lead": "ファミコン",
+      "page": 14
+    },
+    {
+      "identifier": "A1526",
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 19
+    },
+    {
+      "identifier": "A1527",
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "Rタイプ／遊遊人生／戦国麻雀",
+      "page": 20
+    },
+    {
+      "identifier": "A1528",
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "パロディウス／MARS／ファミクル・パロディック／クレイジークライマー／制覇／井手洋介名人の実践麻雀ほか",
+      "page": 23
+    },
+    {
+      "identifier": "A1529",
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "コンチネンタルサーカス／Dr.トッペル探検隊／チェルノブ／シルクワーム／スーパー魂斗羅／バトルマニア／ビジランテ／アサルト",
+      "page": 131
+    },
+    {
+      "identifier": "A1530",
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "アルギースの翼／アンジェラス／アート・オブ・ウォー海賊版／維新の嵐／龍家四人麻雀／マンハッタン・レクイエム「殺意の接吻」",
+      "page": 140
+    },
+    {
+      "identifier": "A1531",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "砂漠の狐／ゴルゴ13／鉄腕アトム／釣りキチ三平／ファミリーボクシング／アスピック",
+      "page": 147
+    },
+    {
+      "identifier": "A1532",
+      "category": [
+        "misc"
+      ],
+      "title": "File Beep",
+      "page": 31
+    },
+    {
+      "identifier": "A1533",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "すぎやまこういち・堀井雄二・中村光一の巻",
+      "page": 32
+    },
+    {
+      "identifier": "A1534",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "浜口勇"
+      ],
+      "title": "マニュアル浜口のTVゲーム進化論［4］",
+      "lead": "家庭ゲームの行方",
+      "page": 34
+    },
+    {
+      "identifier": "A1535",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "YAS"
+      ],
+      "title": "午前零時のネットワーカー［4］",
+      "lead": "夢が送れるネットワーク",
+      "page": 36
+    },
+    {
+      "identifier": "A1536",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "最新・地球ソフトウェア報告［4］",
+      "lead": "MAX HEADROOMとAMIGA",
+      "page": 38
+    },
+    {
+      "identifier": "A1537",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "ミスターM"
+      ],
+      "title": "ミスターMのサウンドクラブ［1］",
+      "lead": "近未来のゲーム音楽考",
+      "page": 40
+    },
+    {
+      "identifier": "A1538",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1 ハマリから脱出するための",
+      "title": "シューティング・アクションゲーム教本",
+      "page": 43
+    },
+    {
+      "identifier": "A1539",
+      "category": [
+        "strategy"
+      ],
+      "description": "どうしてもエンディングを見たい人の",
+      "title": "A JAX完全攻略法",
+      "page": 44
+    },
+    {
+      "identifier": "A1540",
+      "category": [
+        "strategy"
+      ],
+      "title": "ハマリゲーム・ポイント別攻略",
+      "lead": "SDI（セガ・マークIII）／Mr.ヘリ／ロックマン／沙羅曼蛇／妖怪道中記／究極タイガー／ソニックブーム／SRD／パロディウス",
+      "page": 50
+    },
+    {
+      "identifier": "A1541",
+      "category": [
+        "interview"
+      ],
+      "description": "ゲームデザイナー対談",
+      "title": "ゲームデザインに見る「ハマリ」の構図",
+      "interviewee": [
+        "上田和敏",
+        "藤沢勉"
+      ],
+      "page": 66
+    },
+    {
+      "identifier": "A1542",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "description": "ドクトルだみおのデザインで見る",
+      "title": "第3回 沙羅曼蛇（MSX版）の巻",
+      "page": 71
+    },
+    {
+      "identifier": "A1543",
+      "category": [
+        "misc"
+      ],
+      "title": "輝け！ゲームBGM歌詞大賞発表",
+      "page": 74
+    },
+    {
+      "identifier": "A1544",
+      "category": [
+        "misc"
+      ],
+      "title": "第2回ナムコットゲーム大会レポート「無念の惨敗!!」",
+      "page": 75
+    },
+    {
+      "identifier": "A1545",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "きらめくセガ疾走レポート",
+      "lead": "スペースハリアー3D／アレスタ／アレックスキッド・ロストスターズ／ギャラクティック・プロテクター",
+      "page": 79
+    },
+    {
+      "identifier": "A1546",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "堀蔵人"
+      ],
+      "description": "シムルグント王族記外伝",
+      "title": "MOON DANCER／第4回",
+      "page": 89
+    },
+    {
+      "identifier": "A1547",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "TINYAN"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第14回／脳食い虫に気をつけろ",
+      "page": 96
+    },
+    {
+      "identifier": "A1548",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "らくしょーにじ"
+      ],
+      "title": "新版・明解ナム語辞典",
+      "lead": "第9回／一応最終回、おっと流るるなの巻",
+      "page": 98
+    },
+    {
+      "identifier": "A1549",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "TAKE ON!"
+      ],
+      "title": "TAKE ON!の自分のドビョー！",
+      "lead": "第9回／キミは地上絵を見たか？",
+      "page": 100
+    },
+    {
+      "identifier": "A1550",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "Dr.KILL"
+      ],
+      "title": "Dr. KILLのマルチターゲット",
+      "page": 102
+    },
+    {
+      "identifier": "A1551",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "I バースデイル（パソコン）／II ラスタンサーガ（MSX2）／III 独眼竜政宗（ファミコン）",
+      "page": 103
+    },
+    {
+      "identifier": "A1552",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 116
+    },
+    {
+      "identifier": "A1553",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 118
+    },
+    {
+      "identifier": "A1554",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました",
+      "lead": "今月の材料：歌舞伎ローガス",
+      "page": 119
+    },
+    {
+      "identifier": "A1555",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 122
+    },
+    {
+      "identifier": "A1556",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 128
+    },
+    {
+      "identifier": "A1557",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 130
+    }
+  ]
+}

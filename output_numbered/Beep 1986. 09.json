@@ -1,0 +1,409 @@
+{
+  "bib": {
+    "identifier": "I23",
+    "title": "BEEP",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A856",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ASO",
+      "page": 14
+    },
+    {
+      "identifier": "A857",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1",
+      "title": "シミュレーションゲームの誘惑",
+      "page": 16
+    },
+    {
+      "identifier": "A858",
+      "category": [
+        "strategy"
+      ],
+      "title": "だからシミュレーションゲームはオモシロイ！",
+      "page": 18
+    },
+    {
+      "identifier": "A859",
+      "category": [
+        "strategy"
+      ],
+      "title": "知力と知力のぶつかりあい",
+      "page": 20
+    },
+    {
+      "identifier": "A860",
+      "category": [
+        "review"
+      ],
+      "title": "おすすめボードゲーム",
+      "page": 24
+    },
+    {
+      "identifier": "A861",
+      "category": [
+        "strategy"
+      ],
+      "title": "歴史を知れば楽しさ100倍 三国志",
+      "page": 29
+    },
+    {
+      "identifier": "A862",
+      "category": [
+        "strategy"
+      ],
+      "title": "三国志人物データリスト",
+      "page": 32
+    },
+    {
+      "identifier": "A863",
+      "category": [
+        "misc"
+      ],
+      "title": "メイキング・オブ・三国志",
+      "page": 35
+    },
+    {
+      "identifier": "A864",
+      "category": [
+        "strategy"
+      ],
+      "title": "中・上級者向け攻略講座",
+      "page": 37
+    },
+    {
+      "identifier": "A865",
+      "category": [
+        "review"
+      ],
+      "title": "まだまだあるぞ！こんなゲーム",
+      "page": 42
+    },
+    {
+      "identifier": "A866",
+      "category": [
+        "review"
+      ],
+      "title": "SSIシミュレーションゲーム",
+      "lead": "Apple",
+      "page": 46
+    },
+    {
+      "identifier": "A867",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2",
+      "title": "今がシュン！ファミコンゲーム大作戦",
+      "page": 49
+    },
+    {
+      "identifier": "A868",
+      "category": [
+        "strategy"
+      ],
+      "title": "キングスナイト",
+      "page": 49
+    },
+    {
+      "identifier": "A869",
+      "category": [
+        "strategy"
+      ],
+      "title": "がんばれゴエモン！からくり道中",
+      "page": 52
+    },
+    {
+      "identifier": "A870",
+      "category": [
+        "strategy"
+      ],
+      "title": "ワルキューレの冒険",
+      "page": 56
+    },
+    {
+      "identifier": "A871",
+      "category": [
+        "strategy"
+      ],
+      "title": "バレーボール",
+      "page": 59
+    },
+    {
+      "identifier": "A872",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーマリオブラザーズ2",
+      "page": 62
+    },
+    {
+      "identifier": "A873",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソロモンの鍵",
+      "page": 65
+    },
+    {
+      "identifier": "A874",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビホビー族のひろば／ビデオゲーム ハイテク情報",
+      "page": 66
+    },
+    {
+      "identifier": "A875",
+      "category": [
+        "column"
+      ],
+      "title": "とりあえずTINYANだよ〈1〉",
+      "lead": "とりあえず曲がっておこう",
+      "page": 68
+    },
+    {
+      "identifier": "A876",
+      "category": [
+        "column"
+      ],
+      "description": "新連載",
+      "title": "サウンドクラブ〈1〉",
+      "lead": "ゲームサウンドにももの申す",
+      "creator": [
+        "富田 文"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A877",
+      "category": [
+        "strategy"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 73
+    },
+    {
+      "identifier": "A878",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1・特別企画＝シミュレーションボードゲーム",
+      "title": "フォーメーション・バトルズ",
+      "page": 81
+    },
+    {
+      "identifier": "A879",
+      "category": [
+        "review"
+      ],
+      "title": "対決！北斗の拳",
+      "lead": "ファミコンVSセガマークIII",
+      "page": 102
+    },
+    {
+      "identifier": "A880",
+      "category": [
+        "column"
+      ],
+      "title": "ヤタタストリート",
+      "page": 106
+    },
+    {
+      "identifier": "A881",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームジョッキー",
+      "page": 112
+    },
+    {
+      "identifier": "A882",
+      "category": [
+        "submission"
+      ],
+      "title": "私が悪うございました",
+      "lead": "ザナック／冒険浪漫",
+      "creator": [
+        "山村モヘップ"
+      ],
+      "page": 117
+    },
+    {
+      "identifier": "A883",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "メルヘンヴェールII",
+      "page": 120
+    },
+    {
+      "identifier": "A884",
+      "category": [
+        "interview"
+      ],
+      "title": "パイナップル通信〈18〉",
+      "lead": "パソコン界の名優たち",
+      "creator": [
+        "林風隆夫"
+      ],
+      "page": 124
+    },
+    {
+      "identifier": "A885",
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぴくんルーム",
+      "page": 129
+    },
+    {
+      "identifier": "A886",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 135
+    },
+    {
+      "identifier": "A887",
+      "category": [
+        "column"
+      ],
+      "title": "手のビタミンD〈2〉",
+      "lead": "サッカー野球",
+      "page": 136
+    },
+    {
+      "identifier": "A888",
+      "category": [
+        "column"
+      ],
+      "title": "夢吉飛脚便／第4便",
+      "lead": "エニックス→BEEPER",
+      "page": 138
+    },
+    {
+      "identifier": "A889",
+      "category": [
+        "column"
+      ],
+      "title": "新・ここがキライだシリーズ〈9〉",
+      "lead": "続・ファミコンがキライだ",
+      "creator": [
+        "松岡 正"
+      ],
+      "page": 140
+    },
+    {
+      "identifier": "A890",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザインアイデアノート〈9〉",
+      "lead": "RPGを考える①",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A891",
+      "category": [
+        "column"
+      ],
+      "title": "RPG幻想辞典〈14〉",
+      "lead": "モンスター総合編PART2",
+      "creator": [
+        "早川 浩"
+      ],
+      "page": 145
+    },
+    {
+      "identifier": "A892",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 152
+    },
+    {
+      "identifier": "A893",
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE／ソフトジャングル",
+      "page": 153
+    },
+    {
+      "identifier": "A894",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはコレだ!!",
+      "page": 154
+    },
+    {
+      "identifier": "A895",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "α／ジャイロダイン／アスレチックカー／冒険者達・賢者の遺言",
+      "page": 156
+    },
+    {
+      "identifier": "A896",
+      "category": [
+        "advance"
+      ],
+      "title": "へい、お待ち！",
+      "lead": "MSXの新作だい!! グラディウス／アラモ／コースターレース",
+      "page": 162
+    },
+    {
+      "identifier": "A897",
+      "category": [
+        "submission"
+      ],
+      "title": "ギョックんのレピーBOX",
+      "page": 166
+    },
+    {
+      "identifier": "A898",
+      "category": [
+        "comic"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 167
+    },
+    {
+      "identifier": "A899",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーニュース／テレホビーTOPチャート",
+      "page": 170
+    },
+    {
+      "identifier": "A900",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000050",
+    "title": "Beep",
+    "volume": 12,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "Beepress",
+      "page": 2
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "今月のパイルドライバー",
+      "lead": "第27回AMショー",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 15
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "メタルホーク／イメージファイト／大魔界村／サンダークロス／クレイジークライマー2",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "ダンジョンエクスプローラー／ビジランテ／No・Ri・Ko／ドラゴンスピリット／ソンソン2／リアルボクシング／モトローダー",
+      "page": 24
+    },
+    {
+      "category": [
+        "column",
+        "interview"
+      ],
+      "title": "File Beep",
+      "creator": [
+        "遠藤雅伸",
+        "桃園隆夫",
+        "YAS",
+        "浜口勇",
+        "氷水芙草"
+      ],
+      "lead": "遠藤雅伸のランダムトーク「中森明夫の巻」／最新・地球ソフトウェア報告「アニメーガの本格派シューティングゲーム」／午前零時のネットワーカー「FASTEST LAPの巻」／マニアル浜口のTVゲーム進化論「AMショーに見るビデオゲームの新しい流れ」／サウンドクラブ「ゲームミュージック『3D時代来たる!?』」",
+      "interviewee": [
+        "中森明夫"
+      ],
+      "page": 29
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "戦国ソーサリアン／ロードス島戦記／アドヴァンスト ファンタジアン／沙羅曼蛇／道化師殺人事件／サンダーフォースII",
+      "page": 125
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "コナミの野望／魔王ゴルベリアス／ファンタジーII／原宿AFTeR DARK／暗黒神話",
+      "page": 132
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "たけしの戦国風雲児／かぐや姫伝説／ブルートレイン殺人事件／DEJAVU／スーパーチャイニーズ2／銀河英雄伝説／シャイラス／武田信玄2／ゲバラ／里見八犬伝／キング・オブ・キングス／ファミリーマージャンII／プロ野球ファミリースタジアム’88",
+      "page": 135
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集",
+      "title": "パワー全開!メガドライブ",
+      "lead": "スーパーサンダーブレード／スペースハリアーII／獣王記／新作レポート：ファンタシースターII／アレクの天宮城／おそ松くん",
+      "page": 41
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マークIII・マスターシステム通信",
+      "lead": "なんでもQ&A／Bタイプ 孔雀荘エノース",
+      "page": 57
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "特集",
+      "title": "’88野球ゲームをオレが斬る",
+      "lead": "ファミコン／PCエンジン／マークIII・マスターシステム／MSX／パソコン／ビデオゲームの野球ゲームを紹介",
+      "page": 69
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "創刊50号記念",
+      "title": "読者ビッグプレゼント",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "さらにパワーアップ",
+      "title": "徹底研究",
+      "lead": "ファイナルファンタジーII（ファミコン）／定吉七番 秀吉の黄金（PCエンジン）",
+      "page": 97
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "妖精王の帰還",
+      "lead": "MOON DANCER／第2回",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "TAKE ON!/自分のドヒョーッ!!",
+      "lead": "第7回「リンクの影」を攻略せよ!",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る!!",
+      "lead": "第10回／プロテニス ワールドコート",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "らくしょーにしづまの どっからでもかかってきなさい",
+      "lead": "（8）",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン原曲演奏会",
+      "page": 95
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 96
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バク猫たいにゃん",
+      "lead": "第20回／いつものことながら",
+      "page": 120
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 113
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 124
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ただ今、ヒット中!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム 人気BEST9",
+      "page": 140
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ピンボール・グラフィティ",
+      "lead": "BALL 7: Eightball Champ",
+      "page": 142
+    }
+  ]
+}

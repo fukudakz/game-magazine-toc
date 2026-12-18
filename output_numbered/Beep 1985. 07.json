@@ -1,0 +1,413 @@
+{
+  "bib": {
+    "identifier": "I7",
+    "title": "Beep",
+    "volume": 7,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A219",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "スポーツ・エキスポ'85",
+      "lead": "ファミコン・サッカー、ハイパーオリンピックからアップル・サマーゲームズまで――",
+      "page": 10
+    },
+    {
+      "identifier": "A220",
+      "category": [
+        "misc"
+      ],
+      "title": "開会式／会場マップ／競技種目・日程表",
+      "page": 12
+    },
+    {
+      "identifier": "A221",
+      "category": [
+        "strategy"
+      ],
+      "title": "サッカー",
+      "page": 14
+    },
+    {
+      "identifier": "A222",
+      "category": [
+        "strategy"
+      ],
+      "title": "体操",
+      "page": 20
+    },
+    {
+      "identifier": "A223",
+      "category": [
+        "strategy"
+      ],
+      "title": "ピンポン",
+      "page": 22
+    },
+    {
+      "identifier": "A224",
+      "category": [
+        "strategy"
+      ],
+      "title": "陸上",
+      "page": 24
+    },
+    {
+      "identifier": "A225",
+      "category": [
+        "strategy"
+      ],
+      "title": "クレーアーチェリー",
+      "page": 28
+    },
+    {
+      "identifier": "A226",
+      "category": [
+        "strategy"
+      ],
+      "title": "テニス",
+      "page": 30
+    },
+    {
+      "identifier": "A227",
+      "category": [
+        "strategy"
+      ],
+      "title": "モトクロス",
+      "page": 34
+    },
+    {
+      "identifier": "A228",
+      "category": [
+        "strategy"
+      ],
+      "title": "レスリング",
+      "page": 35
+    },
+    {
+      "identifier": "A229",
+      "category": [
+        "strategy"
+      ],
+      "title": "アスレチック",
+      "page": 36
+    },
+    {
+      "identifier": "A230",
+      "category": [
+        "strategy"
+      ],
+      "title": "野球",
+      "page": 38
+    },
+    {
+      "identifier": "A231",
+      "category": [
+        "strategy"
+      ],
+      "title": "バスケット",
+      "page": 40
+    },
+    {
+      "identifier": "A232",
+      "category": [
+        "strategy"
+      ],
+      "title": "カーレース",
+      "page": 42
+    },
+    {
+      "identifier": "A233",
+      "category": [
+        "strategy"
+      ],
+      "title": "水泳",
+      "page": 44
+    },
+    {
+      "identifier": "A234",
+      "category": [
+        "strategy"
+      ],
+      "title": "アメリカン・フットボール",
+      "page": 45
+    },
+    {
+      "identifier": "A235",
+      "category": [
+        "strategy"
+      ],
+      "title": "空手",
+      "page": 49
+    },
+    {
+      "identifier": "A236",
+      "category": [
+        "strategy"
+      ],
+      "title": "カンフー",
+      "page": 50
+    },
+    {
+      "identifier": "A237",
+      "category": [
+        "misc"
+      ],
+      "title": "最終日の街角で",
+      "page": 51
+    },
+    {
+      "identifier": "A238",
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 53
+    },
+    {
+      "identifier": "A239",
+      "category": [
+        "review"
+      ],
+      "description": "ボード版シミュレーションゲーム",
+      "title": "CONFLICT（コンフリクト）",
+      "page": 57
+    },
+    {
+      "identifier": "A240",
+      "category": [
+        "review"
+      ],
+      "description": "コンピュータ・シミュレーションゲーム",
+      "title": "Sublight Type Guard Fleet",
+      "lead": "PC-88シリーズ、FM-7シリーズ",
+      "page": 62
+    },
+    {
+      "identifier": "A241",
+      "category": [
+        "strategy"
+      ],
+      "title": "プリンス・コルマ探偵局（7）",
+      "creator": [
+        "地縁士"
+      ],
+      "page": 76
+    },
+    {
+      "identifier": "A242",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラゴンスレイヤー 魔宮の戦い",
+      "page": 81
+    },
+    {
+      "identifier": "A243",
+      "category": [
+        "misc"
+      ],
+      "title": "MEGA ORBIS版図⑦",
+      "page": 88
+    },
+    {
+      "identifier": "A244",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 90
+    },
+    {
+      "identifier": "A245",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム人気10",
+      "page": 102
+    },
+    {
+      "identifier": "A246",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep Load",
+      "page": 103
+    },
+    {
+      "identifier": "A247",
+      "category": [
+        "misc"
+      ],
+      "title": "TINYANのアイデア・ファイル",
+      "page": 120
+    },
+    {
+      "identifier": "A248",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファミコン・ゲーム",
+      "page": 121
+    },
+    {
+      "identifier": "A249",
+      "category": [
+        "misc"
+      ],
+      "title": "V3!! ユーザーメモリ倍増のメリットとは？",
+      "page": 128
+    },
+    {
+      "identifier": "A250",
+      "category": [
+        "misc"
+      ],
+      "title": "なんとなくベーシック",
+      "creator": [
+        "KAZ"
+      ],
+      "page": 131
+    },
+    {
+      "identifier": "A251",
+      "category": [
+        "column"
+      ],
+      "title": "ぴーぴんぐルーム",
+      "page": 134
+    },
+    {
+      "identifier": "A252",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 140
+    },
+    {
+      "identifier": "A253",
+      "category": [
+        "advance"
+      ],
+      "title": "Beeper試写室",
+      "page": 142
+    },
+    {
+      "identifier": "A254",
+      "category": [
+        "column"
+      ],
+      "title": "ここが嫌いだ（6）",
+      "creator": [
+        "松沢孝治"
+      ],
+      "page": 144
+    },
+    {
+      "identifier": "A255",
+      "category": [
+        "column"
+      ],
+      "title": "わたしはコンピュータ・ゲームが嫌いだ（最終回）",
+      "page": 144
+    },
+    {
+      "identifier": "A256",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信（5）",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A257",
+      "category": [
+        "review"
+      ],
+      "title": "グラフィック・ツールのスグレモノたち",
+      "page": 148
+    },
+    {
+      "identifier": "A258",
+      "category": [
+        "advance"
+      ],
+      "title": "次号予告",
+      "page": 148
+    },
+    {
+      "identifier": "A259",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 149
+    },
+    {
+      "identifier": "A260",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いまオイシイのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A261",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 152
+    },
+    {
+      "identifier": "A262",
+      "category": [
+        "review"
+      ],
+      "title": "テレビホビーレビュー",
+      "page": 163
+    },
+    {
+      "identifier": "A263",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビホビーTOPチャート",
+      "page": 166
+    },
+    {
+      "identifier": "A264",
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉のレビューBOX 7",
+      "page": 168
+    },
+    {
+      "identifier": "A265",
+      "category": [
+        "column"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "identifier": "A266",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 174
+    }
+  ]
+}

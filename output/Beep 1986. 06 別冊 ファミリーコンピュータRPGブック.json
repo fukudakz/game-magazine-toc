@@ -1,0 +1,208 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "BEEP",
+    "volume": 7,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "プレイのポイント",
+      "creator": [
+        "浮田利彦"
+      ],
+      "title": "RPGを攻略しよう",
+      "page": 4
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "たけじゅん"
+      ],
+      "title": "ゼルダの伝説",
+      "page": 11
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "プロローグ",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゼルダの伝説",
+      "title": "その世界",
+      "lead": "これからプレイを始める人のために",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アイテムのすべて",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "敵キャラクターのすべて",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "地下迷宮マップ",
+      "lead": "どうだ、まいったか。この三段逆スライド方式だ！",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "クロスワード・パズル",
+      "lead": "ゲームのヒントを知りたいな！",
+      "page": 62
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キミはなに型？ タイプ別お金の使い方",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特別企画",
+      "title": "袋とじコーナー",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "地下迷宮レベル4〜6",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "たけじゅん"
+      ],
+      "title": "たけじゅんがおくるヒント7カ条",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "村上和也"
+      ],
+      "title": "ハイドライド・スペシャル",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "プロローグ",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "操作法と画面の表示",
+      "page": 75
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "便利なウインドーを活用",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "これがキャラクターだ！",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "はやわかりアドバイス",
+      "lead": "行きづまっているキミにおくる。マジック、ダンジョンからフェアリーまで、これでOK！",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "たけじゅん"
+      ],
+      "title": "ドラゴンクエスト",
+      "page": 89
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キミが勇者ロトの生まれかわりだ！",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "画面表示と操作法をマスター",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アレフガルドのマップ",
+      "page": 96
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アレフガルドの地を冒険し、魔の竜王を倒せ！",
+      "page": 98
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンクエスト制作秘話",
+      "page": 102
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キミはなに型？ タイプ別お金の使い方",
+      "page": 103
+    }
+  ]
+}

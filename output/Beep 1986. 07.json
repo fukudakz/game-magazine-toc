@@ -1,0 +1,346 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "BEEP",
+    "volume": 8,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "スーパーチャイニーズ／魔界村",
+      "page": 15
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特集1",
+      "title": "掟破りのBEEPスポーツ大将",
+      "lead": "破天荒な展開のなかに秘技を見た!?",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エキシビション・ゲーム ハング・オン ミニ",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "幅跳び マイティ・ボンジャック",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サッカー ワールドカップ／コナミのサッカー／グレートサッカー／サッカー／サッカーゲームジャンボ",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "玉ころがし ミスター・バンプ",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "プロレスリング タッグチームプロレスリング／エキサイティングアワー",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バレーボール アタックフォー",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "障害物競走 スーパーマリオブラザーズ",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "野球 パーフェクト野球盤",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バスケットボール スーパープレイヤーズ／DUNK SHOT",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "剣道 チャンピオン剣道",
+      "page": 49
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "青春の轍",
+      "page": 50
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "極楽テレホビー",
+      "page": 51
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "謎の村雨城",
+      "page": 51
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンクエスト",
+      "page": 54
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ゴーストハウス",
+      "page": 58
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "飛龍の拳",
+      "page": 60
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スターソルジャー",
+      "page": 61
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "B-ウィング",
+      "page": 62
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "グラディウス",
+      "page": 64
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ボードゲームで遊ぶバックランド",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特別天然記念付録",
+      "title": "ヤタタ・スゴロク・アドベンチャーゲーム—ルール編",
+      "page": 72
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 79
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特別天然記念付録",
+      "title": "ヤタタ・スゴロク・アドベンチャーゲーム",
+      "page": 87
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "御殿さと美",
+        "MICMACプロ"
+      ],
+      "title": "YATATA WARS",
+      "page": 96
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "FINALZONE—WOLF—",
+      "page": 115
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信(16)",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "title": "アップル珍ソフト特集",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよー 魔法使いウィズ／ツインビーほか",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "これがAIコンピュータだ",
+      "page": 132
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "CAI＆ニューメディア・ショー'86レポート",
+      "page": 132
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "夢吉飛脚便 第2便 ジャレコ→BEEPER",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "新・ここがキライだシリーズ(7)",
+      "creator": [
+        "松岡正"
+      ],
+      "title": "わたしはゲーム雑誌がキライだ！",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザイン アイデアノート(7)",
+      "creator": [
+        "米平甲"
+      ],
+      "title": "ストーリーから見た雰囲気作り",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "RPG幻想辞典(12)",
+      "creator": [
+        "早川浩"
+      ],
+      "title": "武器と防具",
+      "page": 143
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 150
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 151
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、おいしいのはコレだ!!",
+      "page": 152
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 154
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギョックんのレヴューBOX7",
+      "page": 162
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう—新作ソフトが勢ぞろい—",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレビボーイTOPチャート／テレビボーイニュース",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 172
+    }
+  ]
+}

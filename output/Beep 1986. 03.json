@@ -1,0 +1,320 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "BEEP",
+    "volume": 3,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートI",
+      "title": "ウワサのAMIGAついに登場!!",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特集I",
+      "title": "16ビットゲームを撃て!!",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ZONE",
+      "lead": "ビデオ感覚の高速描画で興奮の視覚体験",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェールI",
+      "lead": "ダイナミックなBGMで絵物語を",
+      "page": 18
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "マウスジグソー98",
+      "lead": "16bitCGとマウスの熱〜い関係",
+      "page": 23
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ジェネシス",
+      "lead": "リアルな3D戦闘シーンが出現!!",
+      "page": 24
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "道化師殺人事件",
+      "lead": "素晴らしいスクロールを今また！",
+      "page": 27
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "蒼き狼と白き牝鹿",
+      "lead": "RPGとマネジメントの妙味あり",
+      "page": 32
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "立体版遊撃王",
+      "lead": "アテンションプリーズ！3Dメガネ着用願います",
+      "page": 35
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "16ビットゲームのおもしろさを話そう",
+      "interviewee": [
+        "今林仁司",
+        "佐藤浩一",
+        "木下聡雅"
+      ],
+      "page": 36
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "16ビットゲーム30選",
+      "lead": "買うなら、選ぶなら、この1本",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "16ビットマシン早わかり",
+      "lead": "ちょっと待て!!トラブルつきの知恵",
+      "page": 42
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "16ビットの楽しみ方",
+      "page": 44
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "特集II ファミコン・セガ",
+      "title": "ほっかほかゲーム大行進！",
+      "lead": "グーニーズ／マグマックス／青春スキャンダル／マイティー・ボンジャック／オバケのQ太郎ワンワンパニック／SON SON。ディスクゲーム情報：ゼルダの伝説／謎の村雨城",
+      "page": 45
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "MSX版",
+      "title": "ロードランナーII テクニカルマスター",
+      "page": 63
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "TINYANの狂の時代",
+      "lead": "PC-98シリーズ、88シリーズ、80mkII/SR、60mkIISR、66SR、FM-7シリーズ、X1シリーズ",
+      "page": 66
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BeepLoad PIT MARIO（ファミリーベーシック）",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザイン アイデアノート(3)",
+      "title": "ディベロップメントって何?",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "新・ここがキライだシリーズ(3)",
+      "title": "わたしはアクションゲームがキライだ!!",
+      "creator": [
+        "松岡 正"
+      ],
+      "page": 74
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "ファイナライザー／スカイキッド／ASO／セクションZ／メジャーリーグ／ギャリバン、ビデオゲーム人気10",
+      "page": 77
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "YATATA WARS",
+      "creator": [
+        "御厨さと美",
+        "MIC MACプロ"
+      ],
+      "page": 90
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "サイファイおじさんのSFのススメ(6)",
+      "title": "SFの読書スタイルABC",
+      "creator": [
+        "遠藤行一"
+      ],
+      "page": 114
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ハイドライドII",
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "緊急レポートII",
+      "title": "デゼニワールド",
+      "page": 122
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 125
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 131
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "RPG幻想辞典(8)",
+      "title": "羽のあるモンスター編",
+      "creator": [
+        "早川 浩"
+      ],
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "パイナップル通信 第1回",
+      "title": "ルーカスフィルム・センセーション",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 141
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、おいしいのはコレだ!!",
+      "page": 142
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "リグラス／A列車で行こう／Zガンダム／スカーレット7／ザイロス",
+      "page": 144
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギンギンくんのレビューBOX7",
+      "page": 154
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 156
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "lead": "チャンピオン・アイスポッケー／ハングオンII",
+      "page": 160
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビートップチャート",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 164
+    }
+  ]
+}

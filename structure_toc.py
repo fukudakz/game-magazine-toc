@@ -171,12 +171,14 @@ def parse_issue(text: str) -> dict:
         except json.JSONDecodeError:
             index += 1
             continue
-        if isinstance(value, dict) and "toc" in value:
+        if isinstance(value, dict) and ("article" in value or "toc" in value):
             found = value
             break
         index = end
     if found is None:
         raise json.JSONDecodeError("目次 JSON がありません", body, 0)
+    if "article" not in found and isinstance(found.get("toc"), list):
+        found["article"] = found.pop("toc")
     bib = found.get("bib")
     if isinstance(bib, dict):
         bib["llm-model"] = MODEL
@@ -184,11 +186,14 @@ def parse_issue(text: str) -> dict:
 
 
 def structure_pdf(key: str, pdf_path: Path, schema: str) -> None:
+    dest = OUTPUT_DIR / f"{pdf_path.stem}.json"
+    if dest.is_file():
+        print(f"{pdf_path.name}: skip {dest.name}", flush=True)
+        return
     images = page_jpegs(pdf_path)
     print(f"{pdf_path.name}: {len(images)} pages", flush=True)
     payload = api_json(key, request_body(schema, images))
     text = response_text(payload)
-    dest = OUTPUT_DIR / f"{pdf_path.stem}.json"
     try:
         issue = parse_issue(text)
     except json.JSONDecodeError as exc:
@@ -197,7 +202,7 @@ def structure_pdf(key: str, pdf_path: Path, schema: str) -> None:
         print(f"{pdf_path.name}: JSON にできません。原文は {raw.name}。{exc}", flush=True)
         return
     dest.write_text(json.dumps(issue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"{dest.name} toc {len(issue.get('toc') or [])}", flush=True)
+    print(f"{dest.name} article {len(issue.get('article') or [])}", flush=True)
 
 
 def pdf_paths(argv: list[str]) -> list[Path]:

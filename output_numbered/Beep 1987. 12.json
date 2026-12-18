@@ -1,0 +1,307 @@
+{
+  "bib": {
+    "identifier": "I38",
+    "title": "Beep",
+    "volume": 12,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1389",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートI",
+      "title": "日本上陸 エレクトロニックアーツの最新作揃いぶみ",
+      "page": 14
+    },
+    {
+      "identifier": "A1390",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートII",
+      "title": "これが4Mの迫力！アフターバーナーマークIII版",
+      "page": 17
+    },
+    {
+      "identifier": "A1391",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "RPGがおもしろくなってきた！",
+      "page": 18
+    },
+    {
+      "identifier": "A1392",
+      "category": [
+        "review"
+      ],
+      "title": "わがままレビュー以外できない“ティル・ナ・ノーグ”",
+      "page": 20
+    },
+    {
+      "identifier": "A1393",
+      "category": [
+        "review"
+      ],
+      "title": "魔法重視の“ソーサリアン”には職業選択の自由もあるのさ！",
+      "page": 24
+    },
+    {
+      "identifier": "A1394",
+      "category": [
+        "review"
+      ],
+      "title": "まるでその世界で生活しているような感覚それが“ハイドライド3”",
+      "page": 28
+    },
+    {
+      "identifier": "A1395",
+      "category": [
+        "review"
+      ],
+      "title": "このシステムは見のがせない！“かわいそう物語”",
+      "page": 32
+    },
+    {
+      "identifier": "A1396",
+      "category": [
+        "misc"
+      ],
+      "title": "RPGの新しい流れ＋RPGの超越した流れ",
+      "page": 35
+    },
+    {
+      "identifier": "A1397",
+      "category": [
+        "misc"
+      ],
+      "title": "座談会「コンピュータRPGのおかしな世界」",
+      "page": 40
+    },
+    {
+      "identifier": "A1398",
+      "category": [
+        "misc"
+      ],
+      "title": "RPGのおもしろさって何？",
+      "page": 44
+    },
+    {
+      "identifier": "A1399",
+      "category": [
+        "advance"
+      ],
+      "title": "RPG特集番外編 遅ればせのドラゴンクエストIII情報",
+      "page": 46
+    },
+    {
+      "identifier": "A1400",
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "たわわに実ったセガレポート",
+      "page": 49
+    },
+    {
+      "identifier": "A1401",
+      "category": [
+        "column"
+      ],
+      "title": "新版・明解ナム語辞典",
+      "lead": "第6回／ファミスタ神士録の巻",
+      "page": 62
+    },
+    {
+      "identifier": "A1402",
+      "category": [
+        "misc"
+      ],
+      "title": "’87 AMショーレポート",
+      "page": 65
+    },
+    {
+      "identifier": "A1403",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 69
+    },
+    {
+      "identifier": "A1404",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信（33）",
+      "lead": "アミーが広がるアートの世界",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 78
+    },
+    {
+      "identifier": "A1405",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "リバイバー",
+      "page": 80
+    },
+    {
+      "identifier": "A1406",
+      "category": [
+        "review"
+      ],
+      "title": "ファミコンあ・ら・かると",
+      "page": 85
+    },
+    {
+      "identifier": "A1407",
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "最終回／忍者を探る",
+      "page": 94
+    },
+    {
+      "identifier": "A1408",
+      "category": [
+        "misc"
+      ],
+      "title": "汗と涙のエンジンルーム",
+      "lead": "これがウワサのPCエンジン用CDと液晶テレビだ!!",
+      "page": 97
+    },
+    {
+      "identifier": "A1409",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 105
+    },
+    {
+      "identifier": "A1410",
+      "category": [
+        "strategy"
+      ],
+      "title": "ゲームジョッキー",
+      "lead": "グラディウス2＆ゲームデザイン実践編",
+      "page": 111
+    },
+    {
+      "identifier": "A1411",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第11回／街を破壊せよ",
+      "page": 114
+    },
+    {
+      "identifier": "A1412",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ！",
+      "lead": "第5回／古くて、安くて、おもしろい!!",
+      "creator": [
+        "TAKE ON!"
+      ],
+      "page": 116
+    },
+    {
+      "identifier": "A1413",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ［15］",
+      "lead": "ジーザス編",
+      "creator": [
+        "富田文"
+      ],
+      "page": 118
+    },
+    {
+      "identifier": "A1414",
+      "category": [
+        "misc"
+      ],
+      "title": "ビー・プレス・エクスターナルズ",
+      "page": 120
+    },
+    {
+      "identifier": "A1415",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版・インフォメーション",
+      "page": 122
+    },
+    {
+      "identifier": "A1416",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 124
+    },
+    {
+      "identifier": "A1417",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE・ソフトジャングル",
+      "page": 125
+    },
+    {
+      "identifier": "A1418",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いま、オモシロざかりっ！",
+      "page": 126
+    },
+    {
+      "identifier": "A1419",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 128
+    },
+    {
+      "identifier": "A1420",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "page": 134
+    },
+    {
+      "identifier": "A1421",
+      "category": [
+        "column"
+      ],
+      "title": "辛口連載・私が悪うございました。",
+      "lead": "今月の材料：コムサイト／ルクソール",
+      "page": 142
+    },
+    {
+      "identifier": "A1422",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 145
+    }
+  ]
+}

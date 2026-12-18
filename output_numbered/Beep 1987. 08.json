@@ -1,0 +1,320 @@
+{
+  "bib": {
+    "identifier": "I34",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1261",
+      "category": [
+        "review"
+      ],
+      "description": "緊急レポート",
+      "title": "ファンタジーゾーン／ミッドナイトランディング／ドラゴンバスター",
+      "page": 14
+    },
+    {
+      "identifier": "A1262",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "ホラーゲームで背筋がゾ〜！",
+      "page": 20
+    },
+    {
+      "identifier": "A1263",
+      "category": [
+        "misc"
+      ],
+      "title": "ニュータイプ・ホラーシミュレーション プロデュース",
+      "page": 22
+    },
+    {
+      "identifier": "A1264",
+      "category": [
+        "comic"
+      ],
+      "title": "写真漫画エイリアンシンドローム",
+      "page": 24
+    },
+    {
+      "identifier": "A1265",
+      "category": [
+        "misc"
+      ],
+      "title": "恐怖キャラふにょ〜んベスト42",
+      "page": 26
+    },
+    {
+      "identifier": "A1266",
+      "category": [
+        "misc"
+      ],
+      "title": "クトゥルフ神話のおぞましい世界",
+      "lead": "忍びよる恐怖／クトゥルフ神話について／ラプラスの魔",
+      "page": 30
+    },
+    {
+      "identifier": "A1267",
+      "category": [
+        "interview"
+      ],
+      "title": "ホラーゲームの行方を語ろうか",
+      "lead": "安田均VS福富一元VS堀威人",
+      "interviewee": [
+        "安田均",
+        "福富一元",
+        "堀威人"
+      ],
+      "page": 40
+    },
+    {
+      "identifier": "A1268",
+      "category": [
+        "misc"
+      ],
+      "title": "新版・電脳怪談奇談",
+      "page": 44
+    },
+    {
+      "identifier": "A1269",
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP周辺ホラースポット",
+      "page": 48
+    },
+    {
+      "identifier": "A1270",
+      "category": [
+        "misc"
+      ],
+      "title": "この夏、ビデオがコワイ!!",
+      "page": 50
+    },
+    {
+      "identifier": "A1271",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第8回 3つ数える",
+      "page": 52
+    },
+    {
+      "identifier": "A1272",
+      "category": [
+        "column"
+      ],
+      "title": "新版：明解ナム語辞典〈2〉",
+      "lead": "ローリングサンダーの巻",
+      "page": 54
+    },
+    {
+      "identifier": "A1273",
+      "category": [
+        "column"
+      ],
+      "title": "芋のビタミンD",
+      "lead": "第13回（百一-93）物語",
+      "creator": [
+        "水永幸吉"
+      ],
+      "page": 56
+    },
+    {
+      "identifier": "A1274",
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "のどごしさわやか セガ・レポート",
+      "lead": "アウトラン／ファンタジーゾーンII／ザ・プロ野球ペナントレース／赤い光弾ジリオン／スケバン刑事II／ロレッタの肖像／新作情報／Dr. KILLのマルチターゲット",
+      "page": 59
+    },
+    {
+      "identifier": "A1275",
+      "category": [
+        "interview"
+      ],
+      "description": "新連載",
+      "title": "我超伝道インタビュー",
+      "lead": "第1回：諸星大二郎",
+      "interviewee": [
+        "諸星大二郎"
+      ],
+      "page": 74
+    },
+    {
+      "identifier": "A1276",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "lead": "インフォメーション",
+      "page": 76
+    },
+    {
+      "identifier": "A1277",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "銀河任侠伝／Rタイプ／ライフフォース／ブラックパンサー／ドラゴンスピリット／忍者くん阿修羅ノ章／1943／ストリートファイター／ビデオゲーム人気ベスト10",
+      "page": 79
+    },
+    {
+      "identifier": "A1278",
+      "category": [
+        "strategy"
+      ],
+      "description": "特大版徹底研究",
+      "title": "大戦略II",
+      "lead": "PC-98シリーズ",
+      "page": 95
+    },
+    {
+      "identifier": "A1279",
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 104
+    },
+    {
+      "identifier": "A1280",
+      "category": [
+        "submission"
+      ],
+      "title": "ファミん子塾",
+      "lead": "ナムコ杯雑誌対抗ゲーム大会／エキサイティング・ビリヤード／月風魔伝／クレオパトラの魔宝／燃えろ!!プロ野球／新連載・TAKE ON!の自分のトビューツ! 第1回：ドラクエでトレーニング",
+      "page": 111
+    },
+    {
+      "identifier": "A1281",
+      "category": [
+        "column"
+      ],
+      "title": "ビー・プレス・エクスターナルズ〈6〉",
+      "page": 128
+    },
+    {
+      "identifier": "A1282",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ〈12〉",
+      "lead": "ゲーセン生録大作戦編",
+      "creator": [
+        "富田文"
+      ],
+      "page": 130
+    },
+    {
+      "identifier": "A1283",
+      "category": [
+        "column"
+      ],
+      "title": "格子カイラスト研究所",
+      "lead": "第4回：ドットデザインを動かす",
+      "creator": [
+        "水永幸吉"
+      ],
+      "page": 132
+    },
+    {
+      "identifier": "A1284",
+      "category": [
+        "column"
+      ],
+      "title": "続・RPG幻想事典",
+      "lead": "第8回：ケルト神話の世界",
+      "page": 135
+    },
+    {
+      "identifier": "A1285",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈29〉",
+      "lead": "AMIGA500とAMIGA2000のこと",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 140
+    },
+    {
+      "identifier": "A1286",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 142
+    },
+    {
+      "identifier": "A1287",
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE",
+      "lead": "最新パソコンゲーム情報満載",
+      "page": 143
+    },
+    {
+      "identifier": "A1288",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、オモシロざかりっ！",
+      "page": 144
+    },
+    {
+      "identifier": "A1289",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "ダイレス／うる星やつら／レニングラード／YAKSA／ゼビウス",
+      "page": 146
+    },
+    {
+      "identifier": "A1290",
+      "category": [
+        "advance"
+      ],
+      "title": "MSXの新作だよ〜!!",
+      "lead": "メタルギア／ルパン三世カリオストロの城／スーパーロードランナー／聖剣魔II／レプリカート／トップルジップ／ドレイナー／ジャガー5／MUTOPIA／SCORE EDITOR／SOUND PALETTE",
+      "page": 154
+    },
+    {
+      "identifier": "A1291",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう",
+      "lead": "今月登場ソフト一覧",
+      "page": 160
+    },
+    {
+      "identifier": "A1292",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー・ニュース",
+      "lead": "今月のハマリソフト／最新ファミコンゲームお買い得情報／テレホビーTOPチャート",
+      "page": 164
+    },
+    {
+      "identifier": "A1293",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 169
+    }
+  ]
+}

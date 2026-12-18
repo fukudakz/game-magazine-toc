@@ -1,0 +1,291 @@
+{
+  "bib": {
+    "identifier": "I46",
+    "title": "BEEP",
+    "volume": 7,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1667",
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1668",
+      "category": [
+        "review"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "ギャラクシーフォース",
+      "page": 12
+    },
+    {
+      "identifier": "A1669",
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 17
+    },
+    {
+      "identifier": "A1670",
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "page": 18
+    },
+    {
+      "identifier": "A1671",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "page": 25
+    },
+    {
+      "identifier": "A1672",
+      "category": [
+        "interview"
+      ],
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "さくまあきらの巻",
+      "interviewee": [
+        "さくまあきら"
+      ],
+      "page": 29
+    },
+    {
+      "identifier": "A1673",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ",
+      "lead": "ゲームサウンドのアレンジについて（その1）",
+      "page": 32
+    },
+    {
+      "identifier": "A1674",
+      "category": [
+        "misc"
+      ],
+      "title": "最新・地球ソフトウェア報告",
+      "lead": "本格アクションゲーム総力シリーズ",
+      "page": 36
+    },
+    {
+      "identifier": "A1675",
+      "category": [
+        "column"
+      ],
+      "title": "マニア浜口のTVゲーム進化論",
+      "lead": "ファミコンゲームのライフスタイルを考える",
+      "page": 38
+    },
+    {
+      "identifier": "A1676",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "PCエンジン宅配便",
+      "page": 41
+    },
+    {
+      "identifier": "A1677",
+      "category": [
+        "misc"
+      ],
+      "title": "アンケートで見るPCエンジン",
+      "page": 42
+    },
+    {
+      "identifier": "A1678",
+      "category": [
+        "misc"
+      ],
+      "title": "ハードで見るPCエンジン",
+      "page": 45
+    },
+    {
+      "identifier": "A1679",
+      "category": [
+        "advance"
+      ],
+      "title": "“The すぐ”新作ゲームレポート",
+      "lead": "RタイプII／ギャラガ’88／ファンタジーゾーン／ワールドスタジアムほか",
+      "page": 48
+    },
+    {
+      "identifier": "A1680",
+      "category": [
+        "review"
+      ],
+      "title": "発売済みゲーム○H／買い得情報",
+      "page": 62
+    },
+    {
+      "identifier": "A1681",
+      "category": [
+        "misc"
+      ],
+      "title": "ソフトメーカーはPCエンジンをどう見る!?",
+      "page": 64
+    },
+    {
+      "identifier": "A1682",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドピョーッ!!",
+      "lead": "第12回／第2段階突入！",
+      "page": 66
+    },
+    {
+      "identifier": "A1683",
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "狂喜乱舞！セガ・カーニバル!!",
+      "lead": "ロード オブ ソード／サンダーブレード／ファイナルバブルボブル／め組レスキュー／スーパーレーシングなど話題作一挙公開!!",
+      "page": 69
+    },
+    {
+      "identifier": "A1684",
+      "category": [
+        "review"
+      ],
+      "title": "ただ今、ヒット中！",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 82
+    },
+    {
+      "identifier": "A1685",
+      "category": [
+        "column"
+      ],
+      "title": "Dr. KILLのマルチターゲット",
+      "page": 84
+    },
+    {
+      "identifier": "A1686",
+      "category": [
+        "column"
+      ],
+      "description": "シムルグ王族記外伝",
+      "title": "MOON DANCER／第7回",
+      "page": 85
+    },
+    {
+      "identifier": "A1687",
+      "category": [
+        "column"
+      ],
+      "description": "らくしょうにしちじまの",
+      "title": "どこからでもかかってきなさい（3）",
+      "page": 92
+    },
+    {
+      "identifier": "A1688",
+      "category": [
+        "column"
+      ],
+      "title": "ドクトルだみおのデザインで見る！",
+      "lead": "第6回／Rタイプの巻",
+      "page": 94
+    },
+    {
+      "identifier": "A1689",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "飛龍の拳II（ファミコン）／Ys II（パソコン）／究極ハリキリスタジアム（ファミコン）",
+      "page": 97
+    },
+    {
+      "identifier": "A1690",
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "page": 125
+    },
+    {
+      "identifier": "A1691",
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "page": 133
+    },
+    {
+      "identifier": "A1692",
+      "category": [
+        "misc"
+      ],
+      "title": "ナムコ・イベントレポート",
+      "lead": "ふれ愛キャンペーン・イン・札幌",
+      "page": 112
+    },
+    {
+      "identifier": "A1693",
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 114
+    },
+    {
+      "identifier": "A1694",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第17回／ガッコっておいしい",
+      "page": 120
+    },
+    {
+      "identifier": "A1695",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 122
+    },
+    {
+      "identifier": "A1696",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 124
+    },
+    {
+      "identifier": "A1697",
+      "category": [
+        "submission"
+      ],
+      "title": "読者プレゼント",
+      "page": 141
+    },
+    {
+      "identifier": "A1698",
+      "category": [
+        "column"
+      ],
+      "description": "ピンボール・グラフィティ",
+      "title": "BALL 2：BLACK KNIGHT",
+      "page": 142
+    }
+  ]
+}

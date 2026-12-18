@@ -1,0 +1,360 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000020",
+    "title": "Beep",
+    "volume": 7,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ゲゲゲの鬼太郎・妖怪大魔境／謎の村雨城",
+      "page": 11
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "近ごろ、ゲームミュージック",
+      "page": 16
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームサウンド名場面",
+      "page": 18
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "リブルラブル、マッピーでおなじみの大野木宜幸さんのゲームと音楽の間",
+      "interviewee": [
+        "大野木宜幸"
+      ],
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "GAME SOUND U.S.A.",
+      "page": 28
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "クリエーターに聞くゲームミュージックの話",
+      "page": 30
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ゲームミュージックアルバム レコード紹介",
+      "page": 34
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ミュージックエディタ事情",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP式サウンドクリエーター才能試験",
+      "page": 37
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "打ち込んで聴こう！ ゲームミュージック",
+      "page": 41
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "特集2",
+      "title": "テレホビーすくらんぶる",
+      "page": 49
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンクエスト",
+      "page": 49
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "グラディウス",
+      "page": 52
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作情報",
+      "page": 55
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "影の伝説",
+      "page": 56
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マシンガンジョー",
+      "page": 58
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ゴーストハウス",
+      "page": 59
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンスレイヤー",
+      "page": 60
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ドラえもん",
+      "page": 61
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アーガス",
+      "page": 62
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "キングスナイト",
+      "page": 64
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビー族のひろば／ビデオゲーム・ハイテク情報",
+      "page": 66
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TINYANの狂の時代 PART2 るなてっく・でざあと",
+      "lead": "PC-98シリーズ、88シリーズ、80シリーズ、60/mkII/SR、66/SR、FM-7/7シリーズ、X1（Hu-BASIC）シリーズ",
+      "page": 70
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 77
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "YATATA WARS",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "page": 90
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "速報！",
+      "title": "アルファ",
+      "page": 109
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "必殺!! 徹底研究3本固め",
+      "page": 110
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "三国志",
+      "page": 110
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "オペレーション・グレネード",
+      "page": 115
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レリクス",
+      "page": 118
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "びーびんぐルーム",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "夢吉飛脚便 第1便 スクウェア→BEEPER",
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サイファイおじさんのSFのススメ（最終回）",
+      "creator": [
+        "遠藤行一"
+      ],
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザイン アイデアノート（6）ゲームの雰囲気作りとは？",
+      "creator": [
+        "米平 申"
+      ],
+      "page": 132
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "新・ここがキライだシリーズ（6）わたしはゲームマニアがキライだ!! ―あるゲームマニアの挫折",
+      "creator": [
+        "松岡 正"
+      ],
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "RPG幻想辞典（11）ヒューマノイド・モンスター パート2",
+      "creator": [
+        "早川 浩"
+      ],
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信（15）MIDIで広がる音の世界",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 144
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 145
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21 ―いま、おいしいのはコレだ!!",
+      "page": 146
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 148
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 156
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう ―新作ソフトが勢ぞろい―",
+      "page": 158
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーニュース／テレホビートップチャート",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 165
+    }
+  ]
+}

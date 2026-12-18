@@ -1,0 +1,338 @@
+{
+  "bib": {
+    "identifier": "I50",
+    "title": "Beep",
+    "volume": 11,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1799",
+      "category": [
+        "misc"
+      ],
+      "title": "Beepress Externals",
+      "page": 2
+    },
+    {
+      "identifier": "A1800",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ!!",
+      "title": "セガ“メガドライブ”登場!!",
+      "lead": "ついにベールを脱いだ!! 16ビットゲームマシン",
+      "page": 12
+    },
+    {
+      "identifier": "A1801",
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 17
+    },
+    {
+      "identifier": "A1802",
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "定吉七番／秀吉の黄金／ダンジョンクエスト フローラ／ネクタリス／ドラゴンスレイヤーX／YAKSA 神武伝承／ハニー・イン・ザ・スカイ／ビジランテ",
+      "page": 18
+    },
+    {
+      "identifier": "A1803",
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "ワールドコート／メタルホーク／オーダイン／伊賀忍術伝／スクランブルスピリッツ／銃武者／にゃんにゃんパニック",
+      "page": 23
+    },
+    {
+      "identifier": "A1804",
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "スーパー大戦略’98／かわいそう物語II／アークティックフォックス／シュヴァルツシルト／F-16ファイティングファルコン／今夜も朝までPOWERFULまぁじゃん2／わんぱくまん／熱血高校ドッジボール部",
+      "page": 125
+    },
+    {
+      "identifier": "A1805",
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "MSX2＋ハード仕様／レイドック2／F1スピリット3Dスペシャル／激走ニャンクル／コナミの占いセンセーション／ゼビウス／クルムゾン／中華大仙／フィードバック／ディスクステーション",
+      "page": 131
+    },
+    {
+      "identifier": "A1806",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "貝獣物語／源平討魔伝／忍者龍剣伝／半熟英雄／ファイナルファンタジーII／遊メイズ／天地を喰らう／グラディウスII",
+      "page": 139
+    },
+    {
+      "identifier": "A1807",
+      "category": [
+        "column"
+      ],
+      "title": "File Beep",
+      "page": 33
+    },
+    {
+      "identifier": "A1808",
+      "category": [
+        "column"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "東郷 隆の巻",
+      "page": 33
+    },
+    {
+      "identifier": "A1809",
+      "category": [
+        "column"
+      ],
+      "title": "最新・地球ソフトウェア報告",
+      "lead": "こわーいビールスのお話",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 36
+    },
+    {
+      "identifier": "A1810",
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ",
+      "lead": "ドラグンクラシックコンサート",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 38
+    },
+    {
+      "identifier": "A1811",
+      "category": [
+        "column"
+      ],
+      "title": "マニアック浜口のTVゲーム進化論",
+      "lead": "ゲームマニアのためのパソコン入門",
+      "creator": [
+        "浜口 勇"
+      ],
+      "page": 41
+    },
+    {
+      "identifier": "A1812",
+      "category": [
+        "column"
+      ],
+      "title": "らくしょう＝にしじまの",
+      "lead": "どっからでもかかってきなさい〈7〉",
+      "creator": [
+        "らくしょう＝にしじま"
+      ],
+      "page": 44
+    },
+    {
+      "identifier": "A1813",
+      "category": [
+        "misc"
+      ],
+      "title": "コナミ サウンド作りの秘密に迫る！",
+      "creator": [
+        "氷水芋吉"
+      ],
+      "page": 46
+    },
+    {
+      "identifier": "A1814",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "今が盛りのアドベンチャーゲーム特集！",
+      "page": 49
+    },
+    {
+      "identifier": "A1815",
+      "category": [
+        "review"
+      ],
+      "title": "タイプ別アドベンチャー紹介＆メーカー研究",
+      "lead": "琥珀色の遺言／気まぐれオレンジロード／JACK／ラスベガス殺人事件／サイオブレード／ソフトでハードな物語／原宿AFTER DARK／プロ野球？殺人事件／えりかとさとるの夢冒険／定吉七番",
+      "page": 50
+    },
+    {
+      "identifier": "A1816",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!のセガのAVGを語る！",
+      "page": 63
+    },
+    {
+      "identifier": "A1817",
+      "category": [
+        "review"
+      ],
+      "title": "BEEP版アドベンチャーゲーム紳士録",
+      "page": 64
+    },
+    {
+      "identifier": "A1818",
+      "category": [
+        "misc"
+      ],
+      "title": "超越じいさんのTRAP百物語",
+      "lead": "オリジナル誌上アドベンチャーゲーム",
+      "page": 66
+    },
+    {
+      "identifier": "A1819",
+      "category": [
+        "column"
+      ],
+      "title": "うわさのハッカー・電子が目にしみる",
+      "page": 69
+    },
+    {
+      "identifier": "A1820",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "あっと驚け！セガ㊙レポート",
+      "page": 73
+    },
+    {
+      "identifier": "A1821",
+      "category": [
+        "advance"
+      ],
+      "title": "第I部：スペースハリアーII／スーパーサンダーブレード／獣王記",
+      "page": 74
+    },
+    {
+      "identifier": "A1822",
+      "category": [
+        "advance"
+      ],
+      "title": "第II部：超音戦士ボーグマン／ファイナルバブルボブル／ランペル／ボンバーレイド／アウトラン3D／スポーツパッドサッカー",
+      "page": 79
+    },
+    {
+      "identifier": "A1823",
+      "category": [
+        "advance"
+      ],
+      "title": "第III部：アメリカ発セガ情報③ ブラックベルト②",
+      "page": 84
+    },
+    {
+      "identifier": "A1824",
+      "category": [
+        "column"
+      ],
+      "description": "シムルント王族珍説外伝",
+      "title": "MOON DANCER／第11回",
+      "creator": [
+        "堀 蔵人"
+      ],
+      "page": 85
+    },
+    {
+      "identifier": "A1825",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "I パワードリフト（ビデオゲーム）／II ディガンの魔石（パソコン）／III えりかとさとるの夢冒険（ファミコン）／IV スーパーマリオブラザーズ3（ファミコン）",
+      "page": 93
+    },
+    {
+      "identifier": "A1826",
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ!!",
+      "page": 109
+    },
+    {
+      "identifier": "A1827",
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 112
+    },
+    {
+      "identifier": "A1828",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぷるランド",
+      "page": 113
+    },
+    {
+      "identifier": "A1829",
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫だいにゃん",
+      "lead": "第21回／バグコリコリ",
+      "page": 120
+    },
+    {
+      "identifier": "A1830",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 122
+    },
+    {
+      "identifier": "A1831",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 124
+    },
+    {
+      "identifier": "A1832",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 145
+    },
+    {
+      "identifier": "A1833",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中！",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 146
+    },
+    {
+      "identifier": "A1834",
+      "category": [
+        "column"
+      ],
+      "title": "ピンボール・グラフィティ",
+      "lead": "BALL: CYCLONE",
+      "page": 148
+    }
+  ]
+}

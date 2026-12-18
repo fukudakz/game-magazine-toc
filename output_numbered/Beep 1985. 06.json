@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "I6",
+    "title": "Beep",
+    "volume": 6,
+    "issued": "1985",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A180",
+      "category": [
+        "strategy"
+      ],
+      "description": "ねじりはち巻き 腕まくり",
+      "title": "パソコンゲームでワッショイ!!",
+      "page": 9
+    },
+    {
+      "identifier": "A181",
+      "category": [
+        "strategy"
+      ],
+      "title": "パソコンゲームは、えんたぁていめんとだぜ!!",
+      "page": 10
+    },
+    {
+      "identifier": "A182",
+      "category": [
+        "strategy"
+      ],
+      "title": "ちったぁ、オツムも使わなきゃあね!",
+      "page": 12
+    },
+    {
+      "identifier": "A183",
+      "category": [
+        "strategy"
+      ],
+      "title": "アクションゲームをバカにしちゃあいけない!",
+      "page": 14
+    },
+    {
+      "identifier": "A184",
+      "category": [
+        "strategy"
+      ],
+      "title": "やっぱり、アドベンチャーゲーム……",
+      "lead": "スターアーサー伝説III 傾向と対策編",
+      "page": 17
+    },
+    {
+      "identifier": "A185",
+      "category": [
+        "strategy"
+      ],
+      "title": "うーん、ロールプレイングゲーム……",
+      "lead": "ファンタジアン徹底研究講座",
+      "page": 23
+    },
+    {
+      "identifier": "A186",
+      "category": [
+        "strategy"
+      ],
+      "title": "奥が深いぞ、シミュレーションゲーム",
+      "lead": "ブラウンズ・ラン 戦略論",
+      "page": 27
+    },
+    {
+      "identifier": "A187",
+      "category": [
+        "review"
+      ],
+      "title": "くやしいけれど、アップルはいいね",
+      "lead": "トーク・レビュー",
+      "page": 30
+    },
+    {
+      "identifier": "A188",
+      "category": [
+        "review"
+      ],
+      "title": "国産RPGソフト評判記",
+      "page": 34
+    },
+    {
+      "identifier": "A189",
+      "category": [
+        "misc"
+      ],
+      "title": "アドベンチャーゲーム・クイズ49",
+      "page": 39
+    },
+    {
+      "identifier": "A190",
+      "category": [
+        "misc"
+      ],
+      "description": "特別付録",
+      "title": "BEEP番（FMシリーズ、コンストラクション付）",
+      "lead": "BEEPライターの血と汗と涙の結晶(!?)",
+      "page": 43
+    },
+    {
+      "identifier": "A191",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン・ゲーム",
+      "title": "けっきょく南極大冒険／スペースインベーダー／ギャラガ／連載・ファミコンストラクション",
+      "page": 49
+    },
+    {
+      "identifier": "A192",
+      "category": [
+        "strategy"
+      ],
+      "description": "特別企画",
+      "title": "MEGA ORBIS",
+      "page": 59
+    },
+    {
+      "identifier": "A193",
+      "category": [
+        "strategy"
+      ],
+      "title": "二大勢力の抗争",
+      "lead": "グロリア・ルベース",
+      "page": 60
+    },
+    {
+      "identifier": "A194",
+      "category": [
+        "column"
+      ],
+      "title": "プリンス・コルマ探偵局(6)",
+      "creator": [
+        "地縁士"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A195",
+      "category": [
+        "submission"
+      ],
+      "title": "投稿スペース",
+      "lead": "〈無敵の剣〉ほか",
+      "page": 72
+    },
+    {
+      "identifier": "A196",
+      "category": [
+        "misc"
+      ],
+      "title": "Beepリーダーズサービス情報",
+      "page": 76
+    },
+    {
+      "identifier": "A197",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 77
+    },
+    {
+      "identifier": "A198",
+      "category": [
+        "misc"
+      ],
+      "title": "Quiz Panic",
+      "page": 78
+    },
+    {
+      "identifier": "A199",
+      "category": [
+        "misc"
+      ],
+      "lead": "キミのパソコンで最新アメリカ情報をキャッチ!!",
+      "title": "ACCESS TO AMERICA",
+      "page": 81
+    },
+    {
+      "identifier": "A200",
+      "category": [
+        "strategy"
+      ],
+      "title": "MEGA ORBIS版図⑥",
+      "page": 88
+    },
+    {
+      "identifier": "A201",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "マーブルマッドネス／忍者プリンセス／レイダース5／ディグダグ2／マグマックス",
+      "page": 90
+    },
+    {
+      "identifier": "A202",
+      "category": [
+        "misc"
+      ],
+      "title": "ビデオゲーム人気10",
+      "page": 100
+    },
+    {
+      "identifier": "A203",
+      "category": [
+        "misc"
+      ],
+      "title": "Beep Load",
+      "lead": "オリジナルプログラム満載。ヒットンモックン（PC-8801/mkII/SR）／WALL BREAKER（FM7/NEW7/77）／マリオの走りはばとび（ファミリーベーシック）",
+      "page": 101
+    },
+    {
+      "identifier": "A204",
+      "category": [
+        "strategy"
+      ],
+      "description": "パワー全開！セガのゲームワールド",
+      "title": "GPワールド／スターフォース",
+      "lead": "特別プログラム GU／セガ・プログラム・コンテスト／一般の部第1位作品",
+      "page": 121
+    },
+    {
+      "identifier": "A205",
+      "category": [
+        "misc"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 136
+    },
+    {
+      "identifier": "A206",
+      "category": [
+        "misc"
+      ],
+      "title": "Beeper試写室",
+      "page": 142
+    },
+    {
+      "identifier": "A207",
+      "category": [
+        "column"
+      ],
+      "title": "ここが嫌いだ！〈5〉",
+      "creator": [
+        "岡本勇"
+      ],
+      "page": 144
+    },
+    {
+      "identifier": "A208",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信〈4〉",
+      "creator": [
+        "桜風陸夫"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A209",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A210",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "description": "ソフトジャングル",
+      "page": 149
+    },
+    {
+      "identifier": "A211",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストヒット21",
+      "lead": "いまオイシイのはこれだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A212",
+      "category": [
+        "misc"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "道化師殺人事件／エルドラド伝奇／ファンハウス・ミステリー／リメインズ・ロボット／ザ・サス",
+      "page": 152
+    },
+    {
+      "identifier": "A213",
+      "category": [
+        "review"
+      ],
+      "title": "芳珍玉ーのレビューBOX7",
+      "page": 160
+    },
+    {
+      "identifier": "A214",
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "lead": "スーパーカー／コミックサーカス／イーアルカンフー／コナミの新入社員とおる君",
+      "page": 162
+    },
+    {
+      "identifier": "A215",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーゲームTOPチャート",
+      "page": 168
+    },
+    {
+      "identifier": "A216",
+      "category": [
+        "column"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "identifier": "A217",
+      "category": [
+        "column"
+      ],
+      "title": "パソコンおじんの二言五言〈最終回〉",
+      "creator": [
+        "岩本久則"
+      ],
+      "page": 174
+    },
+    {
+      "identifier": "A218",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 175
+    }
+  ]
+}

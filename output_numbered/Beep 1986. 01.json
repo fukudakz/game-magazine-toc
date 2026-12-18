@@ -1,0 +1,398 @@
+{
+  "bib": {
+    "identifier": "I14",
+    "title": "Beep",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A492",
+      "category": [
+        "advance"
+      ],
+      "description": "特集1",
+      "title": "ま、ファミコンなワケだ!!",
+      "lead": "年末年始ソフト発売スケジュール",
+      "page": 14
+    },
+    {
+      "identifier": "A493",
+      "category": [
+        "advance"
+      ],
+      "title": "ツインビー",
+      "page": 16
+    },
+    {
+      "identifier": "A494",
+      "category": [
+        "advance"
+      ],
+      "title": "スターラスター",
+      "page": 22
+    },
+    {
+      "identifier": "A495",
+      "category": [
+        "advance"
+      ],
+      "title": "マッハライダー",
+      "page": 25
+    },
+    {
+      "identifier": "A496",
+      "category": [
+        "advance"
+      ],
+      "title": "エグゼド・エグゼス",
+      "page": 28
+    },
+    {
+      "identifier": "A497",
+      "category": [
+        "advance"
+      ],
+      "title": "ぺんぎんくんWARS",
+      "page": 31
+    },
+    {
+      "identifier": "A498",
+      "category": [
+        "advance"
+      ],
+      "title": "スカイデストロイヤー",
+      "page": 32
+    },
+    {
+      "identifier": "A499",
+      "category": [
+        "advance"
+      ],
+      "title": "ダウボーイ",
+      "page": 34
+    },
+    {
+      "identifier": "A500",
+      "category": [
+        "advance"
+      ],
+      "title": "パックランド",
+      "page": 37
+    },
+    {
+      "identifier": "A501",
+      "category": [
+        "advance"
+      ],
+      "title": "マクロス",
+      "page": 38
+    },
+    {
+      "identifier": "A502",
+      "category": [
+        "advance"
+      ],
+      "title": "ボンバーマン／バイナリーランド",
+      "page": 40
+    },
+    {
+      "identifier": "A503",
+      "category": [
+        "advance"
+      ],
+      "title": "ロットロット",
+      "page": 41
+    },
+    {
+      "identifier": "A504",
+      "category": [
+        "advance"
+      ],
+      "title": "忍者じゃじゃ丸くん",
+      "page": 42
+    },
+    {
+      "identifier": "A505",
+      "category": [
+        "advance"
+      ],
+      "title": "スペランカー",
+      "page": 44
+    },
+    {
+      "identifier": "A506",
+      "category": [
+        "advance"
+      ],
+      "title": "いっき",
+      "page": 46
+    },
+    {
+      "identifier": "A507",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコンストラクション・ロードランナー（最終回）",
+      "creator": [
+        "家族電算機"
+      ],
+      "page": 48
+    },
+    {
+      "identifier": "A508",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーゲームの歴史",
+      "page": 50
+    },
+    {
+      "identifier": "A509",
+      "category": [
+        "strategy"
+      ],
+      "description": "特集2",
+      "title": "名作ロールプレイングゲーム研究編",
+      "page": 53
+    },
+    {
+      "identifier": "A510",
+      "category": [
+        "interview"
+      ],
+      "title": "ゼビウスの映像化に燃える常光君は、中3のファミコンファンだ",
+      "interviewee": [
+        "常光君"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A511",
+      "category": [
+        "strategy"
+      ],
+      "description": "TINYANの悪のシリーズ",
+      "title": "帝王バグーの秘密",
+      "page": 73
+    },
+    {
+      "identifier": "A512",
+      "category": [
+        "column"
+      ],
+      "description": "新・ここが嫌いだシリーズ第1回",
+      "title": "わたしはゲームデザイナーが嫌いだ！",
+      "creator": [
+        "松岡 正"
+      ],
+      "page": 82
+    },
+    {
+      "identifier": "A513",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "page": 85
+    },
+    {
+      "identifier": "A514",
+      "category": [
+        "comic"
+      ],
+      "title": "YATATA WARS",
+      "creator": [
+        "御厨さと美",
+        "MICMACプロ"
+      ],
+      "page": 98
+    },
+    {
+      "identifier": "A515",
+      "category": [
+        "submission"
+      ],
+      "title": "BeepLand 15パズル（ファミリーベーシック）",
+      "page": 118
+    },
+    {
+      "identifier": "A516",
+      "category": [
+        "review"
+      ],
+      "title": "Beeper試写室",
+      "page": 120
+    },
+    {
+      "identifier": "A517",
+      "category": [
+        "review"
+      ],
+      "description": "GAME",
+      "title": "トリビアル・パースト",
+      "page": 122
+    },
+    {
+      "identifier": "A518",
+      "category": [
+        "misc"
+      ],
+      "title": "クイズ・パニック",
+      "page": 123
+    },
+    {
+      "identifier": "A519",
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底研究",
+      "title": "ザ・スクリーマー",
+      "page": 125
+    },
+    {
+      "identifier": "A520",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート",
+      "title": "ブラステイー",
+      "page": 130
+    },
+    {
+      "identifier": "A521",
+      "category": [
+        "column"
+      ],
+      "title": "びーぴんぐルーム",
+      "page": 134
+    },
+    {
+      "identifier": "A522",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 140
+    },
+    {
+      "identifier": "A523",
+      "category": [
+        "column"
+      ],
+      "description": "ゲームデザイン アイデアノート",
+      "title": "第1回 プロとアマのちがい",
+      "creator": [
+        "平平 申"
+      ],
+      "page": 142
+    },
+    {
+      "identifier": "A524",
+      "category": [
+        "column"
+      ],
+      "title": "サイファイおじさんのSFのススメ[4]",
+      "creator": [
+        "遠藤行一"
+      ],
+      "page": 144
+    },
+    {
+      "identifier": "A525",
+      "category": [
+        "column"
+      ],
+      "description": "R.P.G.幻想辞典[6]",
+      "title": "ヒューマノイド・モンスター",
+      "creator": [
+        "早川 浩"
+      ],
+      "page": 146
+    },
+    {
+      "identifier": "A526",
+      "category": [
+        "column"
+      ],
+      "title": "パイナップル通信(11)続・アメリカ・コンピュータ事情",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 150
+    },
+    {
+      "identifier": "A527",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 152
+    },
+    {
+      "identifier": "A528",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE",
+      "page": 153
+    },
+    {
+      "identifier": "A529",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いまおいしいのはこれだ!!",
+      "page": 154
+    },
+    {
+      "identifier": "A530",
+      "category": [
+        "advance"
+      ],
+      "title": "おもしろソフト情報局",
+      "page": 156
+    },
+    {
+      "identifier": "A531",
+      "category": [
+        "review"
+      ],
+      "title": "ギョッくんのレビューBOX7",
+      "page": 168
+    },
+    {
+      "identifier": "A532",
+      "category": [
+        "misc"
+      ],
+      "title": "デビューあべにゅう",
+      "page": 170
+    },
+    {
+      "identifier": "A533",
+      "category": [
+        "review"
+      ],
+      "title": "テレホビーレビュー",
+      "page": 175
+    },
+    {
+      "identifier": "A534",
+      "category": [
+        "misc"
+      ],
+      "title": "テレホビーTopチャート",
+      "page": 178
+    },
+    {
+      "identifier": "A535",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 180
+    }
+  ]
+}

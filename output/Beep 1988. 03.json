@@ -1,0 +1,299 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000176",
+    "title": "Beep",
+    "volume": 3,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "今月のパイルドライバー",
+      "lead": "ソーサリアン（パソコン）",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "page": 17
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "PCエンジン",
+      "lead": "Rタイプ／遊々人生",
+      "page": 18
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MSX",
+      "lead": "プレデター／THE・プロ野球 激突!!ベースボール／パロディウス／リバイバー／F15ストライクイーグルほか",
+      "page": 22
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ビデオゲーム",
+      "lead": "ビデオゲーム超新作速報／スーパー魂斗羅／ラビリンス・ランナー／サンダーブレード／レインボーアイランド",
+      "page": 129
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "パソコン",
+      "lead": "ロード・オブ・ウォーズ／スーパー大戦略／バースデイル／ザ・コックピット",
+      "page": 136
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン",
+      "lead": "独眼竜政宗／信長の野望／ナポレオン戦記／コナミ ワイワイワールド／風雲少林拳／ファイティングゴルフ",
+      "page": 142
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "File Beep",
+      "page": 29
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "遠藤雅伸のランダムトーク",
+      "lead": "奥崎総理の巻",
+      "creator": [
+        "遠藤雅伸"
+      ],
+      "page": 29
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マニュアル浜口のTVゲーム進化論",
+      "lead": "体感ビデオゲームの新しい流れ、アフターバーナーの秘密を探る",
+      "creator": [
+        "浜口勇"
+      ],
+      "page": 32
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ'88",
+      "lead": "ドラゴンクエストIII収録現場から",
+      "creator": [
+        "富田文"
+      ],
+      "page": 34
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "午前零時のネットワーカー",
+      "lead": "おしゃべりするのが最先端!?",
+      "creator": [
+        "YAS"
+      ],
+      "page": 36
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "最新・地球ソフトウェア報告",
+      "lead": "テストドライブ／ジー・ビー・エア・ラリー／インパクト",
+      "creator": [
+        "桃園隆夫"
+      ],
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "めきめきタイトー特集だい",
+      "page": 41
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "3画面ちょう体第2弾!! ニンジャ・ウォーリアーズ肉迫レポート",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "一度でいいから最終画面 フルスロットル究極攻略法",
+      "page": 47
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "これからのタイトーMSXに期待!!",
+      "lead": "京都龍の寺殺人事件／ラスタンサーガ／タイトー第一開発室高橋章二氏「じっくり腰をすえておもしろいゲームを作ります」",
+      "interviewee": [
+        "高橋章二"
+      ],
+      "page": 51
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "小夜ちゃんも喜々快界ー!? タイトーゲーム史の流れを探れ",
+      "page": 55
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファミコン新作ゲーム先取り情報",
+      "lead": "不動明王伝／ワードナの森／アルカノイドII／レプリカート",
+      "page": 63
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "スーパーデッドヒート、バブルボブルのゲームデザイナーMTJ氏に聞く",
+      "title": "「ボクのゲーム作り・タイトーのゲーム作り」",
+      "interviewee": [
+        "MTJ"
+      ],
+      "page": 66
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BEEPお祭り大好きトリオの2大ゲームミュージックイベント実況レポート",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集2",
+      "title": "梅は咲いたか セガ・スペシャル",
+      "lead": "スペースハリアー3D／アレックスキッド・ロストスターズ／アレスタ／スーパーワンダーボーイ・モンスターワールド／アルゴスの十字剣／ソロモンの鍵",
+      "page": 73
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "シムルグント王族記外伝",
+      "title": "MOON DANCER 第3回",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BEEP読者が選んだ1987ゲームBEST20",
+      "lead": "パソコン編／テレホビー編／ビデオゲーム編",
+      "page": 92
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "TAKE ON!の自分のトビラ!! 第8回／TALKへ行きたい(1)",
+      "page": 98
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 100
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究スペシャル",
+      "lead": "I 邪聖剣ネクロマンサー（PCエンジン）／II クリムゾン（パソコン）／III ガーディック外伝（ファミコン）",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームを作ろう！",
+      "lead": "オペレーション ホーリー",
+      "page": 113
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "びーぷるランド",
+      "page": 120
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "発表！ アポロンシャッター チャンス・コンテスト",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "GAME OVER",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 145
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ただいまヒット中!!",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気Best9",
+      "page": 146
+    }
+  ]
+}

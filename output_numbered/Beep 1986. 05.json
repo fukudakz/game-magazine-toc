@@ -1,0 +1,390 @@
+{
+  "bib": {
+    "identifier": "I18",
+    "title": "月刊Beep",
+    "volume": 5,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A651",
+      "category": [
+        "strategy"
+      ],
+      "description": "緊急レポートⅠ",
+      "title": "グラディウス／ハイドライド・スペシャル",
+      "page": 11
+    },
+    {
+      "identifier": "A652",
+      "category": [
+        "misc"
+      ],
+      "description": "特集1",
+      "title": "ちょっと待って！ファミコン",
+      "lead": "拝啓 ファミコン・ゲームメーカー様",
+      "page": 16
+    },
+    {
+      "identifier": "A653",
+      "category": [
+        "submission"
+      ],
+      "title": "拝復 ファミコンユーザー様",
+      "page": 18
+    },
+    {
+      "identifier": "A654",
+      "category": [
+        "review"
+      ],
+      "title": "最新ゲーム斬り捨て御免",
+      "page": 20
+    },
+    {
+      "identifier": "A655",
+      "category": [
+        "review"
+      ],
+      "title": "芋吉・SHOTAN・炎上ぎりぎりリアルタイム交換日記レビュー",
+      "page": 26
+    },
+    {
+      "identifier": "A656",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンがあぶない!?",
+      "page": 28
+    },
+    {
+      "identifier": "A657",
+      "category": [
+        "review"
+      ],
+      "title": "これぞファミコンゲーム!!不朽の名作10選",
+      "page": 32
+    },
+    {
+      "identifier": "A658",
+      "category": [
+        "review"
+      ],
+      "title": "意外におもしろいぞ、このゲーム",
+      "lead": "BEEPライターからのおススメ—ヴォルガードII／スペランカー／ルナーボール／ぺんぎんくんWARS／レッキングクルー／ロードファイター／スターラスター",
+      "page": 36
+    },
+    {
+      "identifier": "A659",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンゲームのカッコイイ買い方・選び方",
+      "page": 36
+    },
+    {
+      "identifier": "A660",
+      "category": [
+        "misc"
+      ],
+      "title": "お買い得ファミコンゲーム一覧",
+      "page": 38
+    },
+    {
+      "identifier": "A661",
+      "category": [
+        "advance"
+      ],
+      "description": "特集2",
+      "title": "待ってられない！ファミコン＆セガ",
+      "page": 45
+    },
+    {
+      "identifier": "A662",
+      "category": [
+        "advance"
+      ],
+      "title": "キャッスル・エクセレント／コスモジェネシス／ソロモンの鍵",
+      "page": 45
+    },
+    {
+      "identifier": "A663",
+      "category": [
+        "advance"
+      ],
+      "title": "マイティ・ボンジャック",
+      "page": 46
+    },
+    {
+      "identifier": "A664",
+      "category": [
+        "advance"
+      ],
+      "title": "セクロス",
+      "page": 48
+    },
+    {
+      "identifier": "A665",
+      "category": [
+        "advance"
+      ],
+      "title": "タッグチーム・プロレスリング",
+      "page": 50
+    },
+    {
+      "identifier": "A666",
+      "category": [
+        "advance"
+      ],
+      "title": "忍者プリンセス／セガ・ニューソフト情報",
+      "page": 52
+    },
+    {
+      "identifier": "A667",
+      "category": [
+        "advance"
+      ],
+      "title": "スパイvsスパイ",
+      "page": 55
+    },
+    {
+      "identifier": "A668",
+      "category": [
+        "advance"
+      ],
+      "title": "アトランチスの謎",
+      "page": 56
+    },
+    {
+      "identifier": "A669",
+      "category": [
+        "advance"
+      ],
+      "title": "アーガス／影の伝説",
+      "page": 57
+    },
+    {
+      "identifier": "A670",
+      "category": [
+        "advance"
+      ],
+      "title": "ゼルダの伝説",
+      "page": 58
+    },
+    {
+      "identifier": "A671",
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼルダの伝説・ジグソーマップ／マイティ・ボンジャック・書きこみマップ",
+      "page": 60
+    },
+    {
+      "identifier": "A672",
+      "category": [
+        "column"
+      ],
+      "title": "TINYANの狂の時代",
+      "lead": "PC-98シリーズ、88シリーズ、80mkIIシリーズ、60／mkII／SR、66／SR、FM-7／77シリーズ、X1シリーズ",
+      "page": 62
+    },
+    {
+      "identifier": "A673",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームデザイン アイデアノート（5）アイデア実践編",
+      "page": 69
+    },
+    {
+      "identifier": "A674",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "遠藤弥一"
+      ],
+      "title": "サイファイおじさんのSFのススメ（7）",
+      "page": 72
+    },
+    {
+      "identifier": "A675",
+      "category": [
+        "advance"
+      ],
+      "title": "AOUショーレポート",
+      "lead": "最新ビデオゲーム情報",
+      "page": 74
+    },
+    {
+      "identifier": "A676",
+      "category": [
+        "review"
+      ],
+      "title": "ビデオゲーム・ラボ",
+      "lead": "カルテット／怒／マンハッタン24分署／大列車強盗／ASO、ビデオゲーム・ハイテク情報、ビデオゲーム人気10",
+      "page": 77
+    },
+    {
+      "identifier": "A677",
+      "category": [
+        "column",
+        "submission"
+      ],
+      "creator": [
+        "御厨さと美",
+        "MIC MACプロ"
+      ],
+      "title": "YATATA WARS",
+      "lead": "エンタープライズストーリー—よくわかるヤタタ宇宙の構造／カフェ・ド・インターステラーズ／Readers Fleet's Command（読者艦隊戦）／読者投稿ストーリーヤタタ神のおもちゃ箱",
+      "page": 94
+    },
+    {
+      "identifier": "A678",
+      "category": [
+        "column"
+      ],
+      "title": "新・ここがキライだシリーズ（5）わたしは最近のファミコンがキライだ!!",
+      "page": 114
+    },
+    {
+      "identifier": "A679",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション＆ミニミニBeeper試写室",
+      "page": 116
+    },
+    {
+      "identifier": "A680",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポートII",
+      "title": "北斗の拳",
+      "page": 117
+    },
+    {
+      "identifier": "A681",
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究リグラス",
+      "page": 120
+    },
+    {
+      "identifier": "A682",
+      "category": [
+        "advance"
+      ],
+      "title": "ユーザー必見MSXの新作でぃ！",
+      "page": 124
+    },
+    {
+      "identifier": "A683",
+      "category": [
+        "advance"
+      ],
+      "description": "特集3",
+      "title": "人気アメリカン・ゲーム情報",
+      "lead": "APPLE・ATARI・COMMODORE—アルタネイト・リアリティー／メビウス／バース・テイル／グレート・アメリカン・C.C.ロード・レース／ゲームス／ステルス／レーシング・デストラクション・セット／ビーチヘッドII",
+      "page": 125
+    },
+    {
+      "identifier": "A684",
+      "category": [
+        "column"
+      ],
+      "title": "ぴーびんぐルーム",
+      "page": 134
+    },
+    {
+      "identifier": "A685",
+      "category": [
+        "strategy"
+      ],
+      "creator": [
+        "早川浩"
+      ],
+      "title": "RPG幻想辞典（10）魔法応用編",
+      "page": 141
+    },
+    {
+      "identifier": "A686",
+      "category": [
+        "advance"
+      ],
+      "creator": [
+        "桃園陸夫"
+      ],
+      "title": "パイナップル通信（14）アミーガ、アタリ520ST最新情報",
+      "page": 146
+    },
+    {
+      "identifier": "A687",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告／GAME OVER",
+      "page": 148
+    },
+    {
+      "identifier": "A688",
+      "category": [
+        "misc"
+      ],
+      "title": "SOFT JUNGLE ソフトジャングル",
+      "page": 149
+    },
+    {
+      "identifier": "A689",
+      "category": [
+        "review"
+      ],
+      "title": "ベストヒット21—いま、おいしいのはコレだ!!",
+      "page": 150
+    },
+    {
+      "identifier": "A690",
+      "category": [
+        "review"
+      ],
+      "title": "おもしろソフト情報局",
+      "lead": "SeeNa／グロブダー／コナン／チャンピオンシップ・ロードランナー／MOLE MOLE II／オートデュエル",
+      "page": 152
+    },
+    {
+      "identifier": "A691",
+      "category": [
+        "review"
+      ],
+      "title": "ギョックくんのレビューBOX7",
+      "page": 160
+    },
+    {
+      "identifier": "A692",
+      "category": [
+        "advance"
+      ],
+      "title": "デビューあべにゅう—新作ソフトが勢ぞろい—",
+      "page": 162
+    },
+    {
+      "identifier": "A693",
+      "category": [
+        "misc"
+      ],
+      "title": "テレビニュース／テレビトップチャート",
+      "page": 166
+    },
+    {
+      "identifier": "A694",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 169
+    }
+  ]
+}

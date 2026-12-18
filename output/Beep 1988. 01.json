@@ -1,0 +1,241 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "Beep",
+    "volume": 1,
+    "issued": "1988",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "BeePress Externals",
+      "page": 2
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "今月のパイルドライバー",
+      "title": "マークIII版 アフターバーナー",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作SCRAMBLE",
+      "lead": "PCエンジン カトちゃんケンちゃんほか／ファミコン ファイナルファンタジー、スターウォーズほか／セガ ファンタジースター、赤い光弾ジリオンII、ザクソン3D、ファミリーゲームズ／ビデオゲーム 忍、サンダーブレード、ぶたさん、Mr.HELLの大冒険、ギャラガ'88／MSX 天国よいとこ、プロ野球FAN、シャロムほか／パソコン ブラシータ、セイレーン、マイト アンド マジック、テスタメント、水龍士、電脳水滸伝、天地を喰らう",
+      "page": 8
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "File Beep",
+      "page": 29
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "遠藤雅伸のランダムトーク〈1〉",
+      "lead": "永野護の巻",
+      "page": 29
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マニュアル浜口のTVゲーム進化論〈1〉",
+      "lead": "見えないものが見えてくる、ポール・ポジションとハング・オンの関係",
+      "page": 32
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "サウンドクラブ'88〈1〉",
+      "lead": "クリエイターの考えるゲームサウンドの世界",
+      "page": 34
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "午前零時のネットワーカー〈1〉",
+      "lead": "パソコン通信って一体なんだ?",
+      "page": 36
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "最新・地球ソフトウェア報告〈1〉",
+      "lead": "サンプリングフリークたちとAUDIO MASTER",
+      "page": 38
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "F1ゲームかっ飛び特集",
+      "lead": "ファイナルラップ（ビデオゲーム）／F-1スピリット（MSX）／F1レース、ファミリーサーキット（ファミコン）",
+      "page": 41
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "新連載／シムルグント王族記外伝",
+      "creator": [
+        "堀蔵人"
+      ],
+      "title": "MOON DANCER 第1回",
+      "page": 53
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "TAKE ON."
+      ],
+      "title": "TAKE ON／の自分のドヒーッ!! ドラクエファミリー（ドラクエIIIが待てない人のために）の巻",
+      "page": 60
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "バグ猫たいにゃん 第12回 見切ったぁ",
+      "page": 62
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "らくしょ＝にしちま"
+      ],
+      "title": "新版・明解ナム語辞典 第7回 ナム語の転身の巻",
+      "page": 64
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "ドクトルだみお"
+      ],
+      "title": "ドクトルだみおのデザインで見る!〈1〉ミミルバトンサーカスの巻",
+      "page": 66
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "ボクにもできるゲームサウンド",
+      "page": 69
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ラジカセだけでもこんなにできる!",
+      "lead": "雅の場合",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "手軽なツールで楽しんじゃえ!",
+      "lead": "モヘップの場合",
+      "page": 74
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パソコンでいい音鳴らそう!",
+      "lead": "YASの場合",
+      "page": 77
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "腕がなくてもMIDIさえあれば!",
+      "lead": "弓の場合",
+      "page": 81
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "アレンジしだいでライブもできる",
+      "lead": "剣山龍一とその仲間たち",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プロは仕事場でもファンキー!!",
+      "lead": "ファンキー・K・H&EミスターBoの場合",
+      "page": 89
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パソも気づかなかったゲームサウンド活用法",
+      "page": 93
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ミスターMの機種別音源研究",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "暮れは賑やかゲームイベント",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "辛口連載",
+      "creator": [
+        "山村モヘップ"
+      ],
+      "title": "私が悪うございました。",
+      "lead": "今月の材料：ワールドゴルフII（エニックス）、ハードボール（ソニー）",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "Dr. KILLのマルチターゲット",
+      "page": 100
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "徹底研究",
+      "lead": "I 沙羅曼蛇（MSX）／II レインボーアイランド（ビデオゲーム）／III アドレナリン・コネクション（パソコン）／IV ファミリースタジアム'87（ファミコン）",
+      "page": 101
+    }
+  ]
+}

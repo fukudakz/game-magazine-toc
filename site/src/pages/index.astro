@@ -1,23 +1,45 @@
 ---
 import Base from "../layouts/Base.astro";
-import { allArticles, allIssues } from "../lib/catalog";
+import { allArticles, allIssues, allSeries, issuesBySeries } from "../lib/catalog";
 
+const seriesList = allSeries();
 const issues = allIssues();
 const articleCount = allArticles().length;
 const base = import.meta.env.BASE_URL;
 ---
-<Base title="雑誌目次" description={`${issues.length}号、${articleCount}記事`}>
-  <p class="kicker" data-pagefind-ignore>{issues.length}号 / {articleCount}記事</p>
-  <h1>号一覧</h1>
+<Base title="雑誌目次" description={`${seriesList.length}シリーズ、${issues.length}号、${articleCount}記事`}>
+  <p class="kicker" data-pagefind-ignore>{seriesList.length}シリーズ / {issues.length}号 / {articleCount}記事</p>
+  <h1 id="series">シリーズ</h1>
   <ul class="issue-list">
-    {issues.map((issue) => (
+    {seriesList.map((series) => (
       <li>
-        <a href={`${base}id/${issue.identifier}/`}>
-          <span class="id">{issue.identifier}</span>
-          <span class="title">{issue.title} {issue.issued}</span>
-          <span class="page-no">第{issue.volume}巻 · {issue.articles.length}記事</span>
+        <a href={`${base}id/${series.identifier}/`}>
+          <span class="id">{series.identifier}</span>
+          <span class="title">{series.name}{series.alternateName && ` / ${series.alternateName}`}</span>
+          <span class="page-no">{issuesBySeries(series.identifier).length}号</span>
         </a>
       </li>
     ))}
   </ul>
+  <h1>号一覧</h1>
+  {seriesList.map((series) => {
+    const items = issuesBySeries(series.identifier);
+    if (items.length === 0) return null;
+    return (
+      <section>
+        <h2>{series.name}</h2>
+        <ul class="issue-list">
+          {items.map((issue) => (
+            <li>
+              <a href={`${base}id/${issue.identifier}/`}>
+                <span class="id">{issue.identifier}</span>
+                <span class="title">{issue.title} {issue.issued}</span>
+                <span class="page-no">第{issue.volume}巻 · {issue.articles.length}記事</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
 </Base>

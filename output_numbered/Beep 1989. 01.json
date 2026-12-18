@@ -1,0 +1,268 @@
+{
+  "bib": {
+    "identifier": "I52",
+    "title": "BEEP",
+    "volume": 51,
+    "issued": "1989",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A1861",
+      "category": [
+        "advance"
+      ],
+      "description": "スーパーファミコン、メガドライブ、PCエンジン・CD・ROM最新情報満載",
+      "title": "激突！新ゲームマシンウォーズ",
+      "page": 37
+    },
+    {
+      "identifier": "A1862",
+      "category": [
+        "misc"
+      ],
+      "description": "ドラクエ前人気沸騰記念特別企画",
+      "title": "こうなる!! BEEP版とらくえ4",
+      "page": 61
+    },
+    {
+      "identifier": "A1863",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン",
+      "title": "徹底マスター",
+      "page": 109
+    },
+    {
+      "identifier": "A1864",
+      "category": [
+        "advance"
+      ],
+      "description": "ファミコン",
+      "title": "新作スクランブル",
+      "page": 10
+    },
+    {
+      "identifier": "A1865",
+      "category": [
+        "strategy"
+      ],
+      "description": "PCエンジン",
+      "title": "徹底マスター",
+      "page": 73
+    },
+    {
+      "identifier": "A1866",
+      "category": [
+        "advance"
+      ],
+      "description": "PCエンジン",
+      "title": "新作スクランブル",
+      "page": 15
+    },
+    {
+      "identifier": "A1867",
+      "category": [
+        "strategy"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "徹底マスター",
+      "page": 81
+    },
+    {
+      "identifier": "A1868",
+      "category": [
+        "advance"
+      ],
+      "description": "メガドライブ・マークIII",
+      "title": "新作スクランブル",
+      "page": 14
+    },
+    {
+      "identifier": "A1869",
+      "category": [
+        "column"
+      ],
+      "description": "サウンドマーケット",
+      "creator": [
+        "高西 主"
+      ],
+      "title": "コンビニエンスミュージック講座",
+      "page": 58
+    },
+    {
+      "identifier": "A1870",
+      "category": [
+        "review"
+      ],
+      "description": "サウンドマーケット",
+      "creator": [
+        "島津泰彦"
+      ],
+      "title": "今月のサウンドレビュー",
+      "page": 58
+    },
+    {
+      "identifier": "A1871",
+      "category": [
+        "column"
+      ],
+      "description": "グルマン樋口の",
+      "creator": [
+        "樋口 卓"
+      ],
+      "title": "ゲーセン グルメくいしんぼバンザイ天国",
+      "page": 92
+    },
+    {
+      "identifier": "A1872",
+      "category": [
+        "strategy"
+      ],
+      "description": "パソコン",
+      "title": "徹底マスター",
+      "page": 137
+    },
+    {
+      "identifier": "A1873",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコン",
+      "title": "新作スクランブル",
+      "page": 18
+    },
+    {
+      "identifier": "A1874",
+      "category": [
+        "strategy"
+      ],
+      "description": "ビデオゲーム",
+      "title": "徹底マスター",
+      "page": 133
+    },
+    {
+      "identifier": "A1875",
+      "category": [
+        "strategy"
+      ],
+      "title": "今月のおすすめガイド",
+      "lead": "PCエンジン：ネクタリス／メガドライブ：アレクの天空魔城、ファンタシースターII／ファミコン：キングオブキングス、プロ野球ファミリースタジアム'88",
+      "page": 22
+    },
+    {
+      "identifier": "A1876",
+      "category": [
+        "misc"
+      ],
+      "description": "新春特別ルポ企画",
+      "title": "富士山麓に地獄を見た",
+      "page": 30
+    },
+    {
+      "identifier": "A1877",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "マニアック浜口"
+      ],
+      "title": "マニアック浜口のTVゲーム進化論",
+      "page": 34
+    },
+    {
+      "identifier": "A1878",
+      "category": [
+        "column"
+      ],
+      "creator": [
+        "TAKE ON!"
+      ],
+      "title": "TAKE ON!の自分のドヒョーッ!!",
+      "page": 100
+    },
+    {
+      "identifier": "A1879",
+      "category": [
+        "column"
+      ],
+      "title": "Dr.KILLのマルチターゲット",
+      "page": 108
+    },
+    {
+      "identifier": "A1880",
+      "category": [
+        "review"
+      ],
+      "description": "ジムルグ王族誌記念",
+      "creator": [
+        "堀 成人"
+      ],
+      "title": "MOON DANCER",
+      "page": 93
+    },
+    {
+      "identifier": "A1881",
+      "category": [
+        "misc"
+      ],
+      "description": "全機種の発売日スケジュールがすぐわかる",
+      "title": "新作ソフト発売日スケジュール",
+      "page": 126
+    },
+    {
+      "identifier": "A1882",
+      "category": [
+        "misc"
+      ],
+      "title": "ただ今、ヒット中！",
+      "lead": "パソコン・ファミコン・セガ・ビデオゲーム人気BEST9",
+      "page": 130
+    },
+    {
+      "identifier": "A1883",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "TINYAN"
+      ],
+      "title": "バグ猫たいにゃん",
+      "lead": "第23回／ミスターまぜっ子",
+      "page": 98
+    },
+    {
+      "identifier": "A1884",
+      "category": [
+        "submission"
+      ],
+      "title": "ぴーぷるランド",
+      "page": 102
+    },
+    {
+      "identifier": "A1885",
+      "category": [
+        "misc"
+      ],
+      "title": "ほかほか瓦版",
+      "page": 106
+    },
+    {
+      "identifier": "A1886",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 146
+    },
+    {
+      "identifier": "A1887",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 132
+    }
+  ]
+}

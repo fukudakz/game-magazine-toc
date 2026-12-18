@@ -1,0 +1,335 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 94,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ヒーローたちの素顔",
+      "title": "ワールドヒーローズ2",
+      "page": 3
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スコアを稼ぎまくろう!!",
+      "title": "マクロス2",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "人気の5キャラで必勝パターン紹介!!",
+      "title": "戦国エース!",
+      "page": 11
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "世界の英雄再び",
+      "title": "ワールドヒーローズ2",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ君の知らないこともある",
+      "title": "ファイターズヒストリー",
+      "page": 25
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "密猟者たちの好きにはさせないぜ!!",
+      "title": "キャディラックス",
+      "page": 29
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "深海の野望をみんなぶっつぶしちゃえ！",
+      "title": "海底大戦争",
+      "page": 31
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "闇の刃が牙をむいた",
+      "title": "ダークエッジ",
+      "page": 35
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スペシャルボーナスを取ろう",
+      "title": "V-V",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これだけは知っておけ",
+      "title": "龍虎伝説2",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "狙うぞドリルハットトリック！",
+      "title": "ハットトリックヒーロー'93",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "必殺技のオンパレードだ!!",
+      "title": "タオ体道",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "面白さをすべて見せます",
+      "title": "スーパーワールドコート",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "黄金の分身を倒せ!!",
+      "title": "ナックルヘッズ",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マジックワールドへようこそ",
+      "title": "魔法大作戦",
+      "page": 67
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "1コインをベースにして攻略開始！",
+      "title": "ガイアポリス",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 77
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム企画",
+      "page": 93
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 103
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 109
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 120
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 134
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "恩人に情けは無用！",
+      "title": "パニッシャー",
+      "page": 135
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "自然と感動の世界一周レース",
+      "title": "アウトランナーズ",
+      "page": 138
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "世界統一チャンピオンをめざせ！",
+      "title": "トップランキングスターズ",
+      "page": 140
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "武器が拾える対戦ゲーム!?",
+      "title": "マーシャルチャンピオン",
+      "page": 141
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "誘導レーザーがしびれるぜ！",
+      "title": "大王",
+      "page": 142
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ぷよぷよ",
+      "page": 144
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "発表！",
+      "title": "ゲーム愛護論文 第3席",
+      "page": 100
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト&バンプレスト ゲーム企画！",
+      "page": 106
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "待ってるぜ!!",
+      "title": "ゲーメスト杯争奪ゲーム大会",
+      "page": 143
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス",
+      "page": 82
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "龍虎の拳コミック",
+      "page": 97
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストベストヒットナンバー賞",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "増刊&龍虎伝説2ビデオ",
+      "page": 146
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 1,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "てづまりになったらこれを見ろ！ 必勝のヒント集",
+      "title": "AVGハンドブック",
+      "page": 11
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "AVGはウラを読め！",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キミは武術鍛錬の旅に出る",
+      "title": "飛龍の拳 奥義の書",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ミシシッピー殺人事件",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "名作「ドラゴンクエスト」がさらにパワーアップ",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "lead": "ついに開発現場に潜入。どこよりもくわしく内容を紹介するぞ!!",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "デッドゾーン",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "シャーロック・ホームズ",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "水晶の龍",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "時空の旅人",
+      "page": 22
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "マイキャラも敵もビッグ。そう快さピカいち",
+      "title": "キングコング2 怒りのメガトンパンチ",
+      "page": 24
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "アクションゲームの決定版",
+      "title": "ミッキーマウス",
+      "page": 32
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "映画で大評判",
+      "title": "火の鳥",
+      "lead": "太古・大和・来世に火の鳥のひみつがかくされている。",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームがグーンと楽しくなる、全編、相関図",
+      "title": "ドラえもん",
+      "page": 45
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "早くも編集部に問い合わせ電話殺到",
+      "title": "光神話 パルテナの鏡",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これが宇宙面だ",
+      "title": "ドラゴンボール",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マニアがいれこむ超難解ゲーム",
+      "title": "魔鐘",
+      "page": 77
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "わくわくする緊迫感",
+      "title": "闘いの挽歌",
+      "page": 80
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "編集部が総力をあげてデータを分析",
+      "title": "87年ファミコン10大予言",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "カセットシールのアイデア利用法",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "またまたパワーアップの新装開店",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 95
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "テクと楽しいバグ情報",
+      "page": 95
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム別ランキング・チャート",
+      "page": 108
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キミの腕まえが全国レベルでわかってしまう",
+      "page": 110
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "ハガキをのせて有名になろう",
+      "title": "おたよりのもらっぺ",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q",
+      "page": 118
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ウルトラマン",
+      "page": 118
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "魔獣の森",
+      "page": 119
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アルカノイド",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "エレクトリシャン",
+      "page": 121
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ヘラクレスの栄光",
+      "page": 122
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ア・ラ・カルト",
+      "page": 123
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "発車時刻表",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "裏(勝)電話局",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "裏(勝)箱",
+      "page": 106
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "情報部員募集",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 128
+    }
+  ]
+}

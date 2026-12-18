@@ -1,0 +1,255 @@
+{
+  "bib": {
+    "identifier": "I85",
+    "title": "マル勝ファミコン",
+    "volume": 10,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3058",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてステキな賞品を手に入れよう!!",
+      "title": "マル勝ファミコン創刊1周年記念 大プレゼント",
+      "lead": "マルカツ特製「シュウォッチ」が1000名など、豪華プレゼントが合計3005名に当たるぞ",
+      "page": 6
+    },
+    {
+      "identifier": "A3059",
+      "category": [
+        "misc"
+      ],
+      "description": "連休を10倍楽しもう",
+      "title": "GW（勝）ゲーム大会情報",
+      "lead": "マルカツブラザーズと直接会えるし、発売前のゲームも見られるぞ。",
+      "page": 8
+    },
+    {
+      "identifier": "A3060",
+      "category": [
+        "advance"
+      ],
+      "description": "最新ゲーム画面大公開",
+      "title": "Bugってハニー",
+      "lead": "高橋原人やハニーちゃんが大暴れ。ハドソンファンでよかった～と実感できるゲームだぞ。",
+      "page": 15
+    },
+    {
+      "identifier": "A3061",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ!! 待望の大型RPGをスッパ抜き",
+      "title": "勇士の紋章（ディープダンジョン）",
+      "lead": "前作でパワーアップしたマイキャラが使えるぞ。",
+      "page": 20
+    },
+    {
+      "identifier": "A3062",
+      "category": [
+        "strategy"
+      ],
+      "description": "AVG特集パートI",
+      "title": "さんまの名探偵",
+      "lead": "行きづまっているキミに、このヒントはきくぞ～っ。",
+      "page": 24
+    },
+    {
+      "identifier": "A3063",
+      "category": [
+        "strategy"
+      ],
+      "description": "AVG特集パートII",
+      "title": "新宿中央公園殺人事件",
+      "lead": "キミの捜査はどこまで進んでいるかな？",
+      "page": 32
+    },
+    {
+      "identifier": "A3064",
+      "category": [
+        "strategy"
+      ],
+      "title": "超むずかしゲーム徹底解析",
+      "page": 39
+    },
+    {
+      "identifier": "A3065",
+      "category": [
+        "strategy"
+      ],
+      "title": "HIGEMARU魔界島7つの島大冒険",
+      "page": 40
+    },
+    {
+      "identifier": "A3066",
+      "category": [
+        "strategy"
+      ],
+      "title": "はちゃめちゃ大進撃アルゴスの戦士",
+      "page": 44
+    },
+    {
+      "identifier": "A3067",
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツブラザーズ1年間の総集編 堂々36ページ",
+      "title": "創刊1周年記念企画 スーパー・マルカツブラザーズ・スペシャル 地獄ワザ大事典 バグ＆（勝）テク・ベスト100!!",
+      "page": 47
+    },
+    {
+      "identifier": "A3068",
+      "category": [
+        "misc"
+      ],
+      "description": "ゴルフトーナメントニュースもあるぞ",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 91
+    },
+    {
+      "identifier": "A3069",
+      "category": [
+        "submission"
+      ],
+      "description": "全国レベルできみの実力がわかる",
+      "title": "ゲーム別ランキングチャート",
+      "page": 92
+    },
+    {
+      "identifier": "A3070",
+      "category": [
+        "submission"
+      ],
+      "description": "ゲームの人気度・期待度がわかる",
+      "title": "ソフト・ベスト10",
+      "page": 94
+    },
+    {
+      "identifier": "A3071",
+      "category": [
+        "review"
+      ],
+      "description": "黄金週間の決戦!!",
+      "title": "連休はどのゲームをやろうかな",
+      "page": 99
+    },
+    {
+      "identifier": "A3072",
+      "category": [
+        "review"
+      ],
+      "title": "ハオ君の不思議な旅",
+      "page": 100
+    },
+    {
+      "identifier": "A3073",
+      "category": [
+        "review"
+      ],
+      "title": "愛戦士ニコル",
+      "page": 104
+    },
+    {
+      "identifier": "A3074",
+      "category": [
+        "review"
+      ],
+      "title": "熱血硬派くにおくん",
+      "page": 108
+    },
+    {
+      "identifier": "A3075",
+      "category": [
+        "review"
+      ],
+      "title": "うってい ぽこ",
+      "page": 112
+    },
+    {
+      "identifier": "A3076",
+      "category": [
+        "review"
+      ],
+      "title": "ファミリージョッキー",
+      "page": 116
+    },
+    {
+      "identifier": "A3077",
+      "category": [
+        "advance"
+      ],
+      "description": "今号も新作情報ギッシリ",
+      "title": "ドラゴンプレス",
+      "page": 121
+    },
+    {
+      "identifier": "A3078",
+      "category": [
+        "advance"
+      ],
+      "title": "聖剣サイコカリバー 魔獣の森伝説",
+      "page": 122
+    },
+    {
+      "identifier": "A3079",
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 126
+    },
+    {
+      "identifier": "A3080",
+      "category": [
+        "advance"
+      ],
+      "title": "エアー・フォートレス／タイタニック・ミステリー",
+      "page": 127
+    },
+    {
+      "identifier": "A3081",
+      "category": [
+        "advance"
+      ],
+      "title": "プロゴルファー猿／メカ生体ゾイド",
+      "page": 128
+    },
+    {
+      "identifier": "A3082",
+      "category": [
+        "advance"
+      ],
+      "title": "ヘラクレスの栄光 闘人魔境伝／水戸黄門／ナゾラーランドNo.2",
+      "page": 129
+    },
+    {
+      "identifier": "A3083",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコンゲーム",
+      "title": "夢幻戦士ヴァリス",
+      "page": 130
+    },
+    {
+      "identifier": "A3084",
+      "category": [
+        "advance"
+      ],
+      "description": "アーケードゲーム",
+      "title": "スーパークイックス／ラスタンサーガ",
+      "page": 131
+    },
+    {
+      "identifier": "A3085",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンプレス発車時刻表",
+      "page": 132
+    }
+  ]
+}

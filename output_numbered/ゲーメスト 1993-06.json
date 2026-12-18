@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "I62",
+    "title": "ゲーメスト",
+    "volume": 92,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2199",
+      "category": [
+        "strategy"
+      ],
+      "description": "スクープ!! ビックリ仰天!!",
+      "title": "マクロスⅡ",
+      "page": 4
+    },
+    {
+      "identifier": "A2200",
+      "category": [
+        "strategy"
+      ],
+      "description": "もうチョイで君も伝説だ!",
+      "title": "餓狼伝説2",
+      "page": 6
+    },
+    {
+      "identifier": "A2201",
+      "category": [
+        "strategy"
+      ],
+      "description": "対CPU戦が超アツいぜ!",
+      "title": "ワールドヒーローズ2",
+      "page": 11
+    },
+    {
+      "identifier": "A2202",
+      "category": [
+        "strategy"
+      ],
+      "description": "世界マップを大公開",
+      "title": "ガイアポリス",
+      "page": 15
+    },
+    {
+      "identifier": "A2203",
+      "category": [
+        "strategy"
+      ],
+      "description": "基本を押さえるだけでクリア可能だ",
+      "title": "ファイターストリート",
+      "page": 20
+    },
+    {
+      "identifier": "A2204",
+      "category": [
+        "strategy"
+      ],
+      "description": "まずは慣れることから始めよう",
+      "title": "ダークエッジ",
+      "page": 24
+    },
+    {
+      "identifier": "A2205",
+      "category": [
+        "strategy"
+      ],
+      "description": "求む! 奇想天外なる若人",
+      "title": "戦国エース",
+      "page": 68
+    },
+    {
+      "identifier": "A2206",
+      "category": [
+        "strategy"
+      ],
+      "description": "ウィングを手足のように使え!",
+      "title": "V・V",
+      "page": 28
+    },
+    {
+      "identifier": "A2207",
+      "category": [
+        "strategy"
+      ],
+      "description": "マップを覚えて海底にGO!",
+      "title": "海底大戦争",
+      "page": 32
+    },
+    {
+      "identifier": "A2208",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦ダイヤグラムを起き上がり",
+      "title": "ストリートファイターⅡ'ターボ",
+      "page": 36
+    },
+    {
+      "identifier": "A2209",
+      "category": [
+        "strategy"
+      ],
+      "description": "コマンド入力ゲームに進化!",
+      "title": "タオ体道",
+      "page": 38
+    },
+    {
+      "identifier": "A2210",
+      "category": [
+        "strategy"
+      ],
+      "description": "スペシャル問題の解法",
+      "title": "サイバトラー",
+      "page": 40
+    },
+    {
+      "identifier": "A2211",
+      "category": [
+        "strategy"
+      ],
+      "description": "詰めコズモ解答",
+      "title": "コズモギャング・ザ・パズル",
+      "page": 46
+    },
+    {
+      "identifier": "A2212",
+      "category": [
+        "strategy"
+      ],
+      "title": "君のノーミソぷよぷよだぁ!",
+      "page": 73
+    },
+    {
+      "identifier": "A2213",
+      "category": [
+        "review"
+      ],
+      "description": "お前らの好きにはさせないぜ!",
+      "title": "キャディラックス",
+      "page": 135
+    },
+    {
+      "identifier": "A2214",
+      "category": [
+        "review"
+      ],
+      "description": "走ってるだけで気持ちいい!",
+      "title": "アウトランナーズ",
+      "page": 138
+    },
+    {
+      "identifier": "A2215",
+      "category": [
+        "review"
+      ],
+      "description": "必殺技全公開",
+      "title": "ナックルヘッズ",
+      "page": 139
+    },
+    {
+      "identifier": "A2216",
+      "category": [
+        "review"
+      ],
+      "description": "敵を乗っ取れ!",
+      "title": "シャドーフォース",
+      "page": 140
+    },
+    {
+      "identifier": "A2217",
+      "category": [
+        "review"
+      ],
+      "description": "華麗なフットワークでゴールを目指せ!",
+      "title": "バトルトライクヒーロー'93",
+      "page": 141
+    },
+    {
+      "identifier": "A2218",
+      "category": [
+        "review"
+      ],
+      "title": "スーパーワールドコート／魔法大作戦",
+      "page": 142
+    },
+    {
+      "identifier": "A2219",
+      "category": [
+        "misc"
+      ],
+      "description": "徹底検証パート2",
+      "title": "コピー基板問題",
+      "page": 48
+    },
+    {
+      "identifier": "A2220",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲーメスト&バンプレスト",
+      "title": "企画の審査は進んでいるぞ!",
+      "page": 52
+    },
+    {
+      "identifier": "A2221",
+      "category": [
+        "advance"
+      ],
+      "description": "スーファミ化決定!",
+      "title": "ソニックウィングスはこうなる",
+      "page": 42
+    },
+    {
+      "identifier": "A2222",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲーメスト&カプコン",
+      "title": "ゲーム企画授賞式",
+      "page": 76
+    },
+    {
+      "identifier": "A2223",
+      "category": [
+        "submission"
+      ],
+      "description": "発表!!",
+      "title": "ゲーム環境論文第2席",
+      "page": 88
+    },
+    {
+      "identifier": "A2224",
+      "category": [
+        "misc"
+      ],
+      "title": "㊙屋宅配便 東京ガリバー編",
+      "page": 143
+    },
+    {
+      "identifier": "A2225",
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 111
+    },
+    {
+      "identifier": "A2226",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2227",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2228",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 80
+    },
+    {
+      "identifier": "A2229",
+      "category": [
+        "column"
+      ],
+      "title": "かわら版",
+      "page": 87
+    },
+    {
+      "identifier": "A2230",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 90
+    },
+    {
+      "identifier": "A2231",
+      "category": [
+        "column"
+      ],
+      "title": "DOH.JINコーナー",
+      "page": 112
+    },
+    {
+      "identifier": "A2232",
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載最終回",
+      "title": "餓狼伝説—新たなる闘い—",
+      "page": 95
+    },
+    {
+      "identifier": "A2233",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 50
+    },
+    {
+      "identifier": "A2234",
+      "category": [
+        "submission"
+      ],
+      "title": "大盛り読者サービスBOX",
+      "page": 83
+    },
+    {
+      "identifier": "A2235",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 120
+    },
+    {
+      "identifier": "A2236",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 118
+    },
+    {
+      "identifier": "A2237",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "identifier": "A2238",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぞコーナー",
+      "page": 134
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "bib": {
+    "identifier": "I66",
+    "title": "ゲーメスト",
+    "volume": 100,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2366",
+      "category": [
+        "advance"
+      ],
+      "description": "ついにベールを脱いだ最新作",
+      "title": "スーパーストリートファイターII",
+      "lead": "気合いも100倍！攻略パワー大爆発!!",
+      "page": 3
+    },
+    {
+      "identifier": "A2367",
+      "category": [
+        "strategy"
+      ],
+      "description": "対CPU戦、対戦完全攻略－第1部－",
+      "title": "サムライスピリッツ",
+      "page": 20
+    },
+    {
+      "identifier": "A2368",
+      "category": [
+        "strategy"
+      ],
+      "description": "チームバトルロイヤル、実況特集",
+      "title": "マッスルボマー",
+      "page": 32
+    },
+    {
+      "identifier": "A2369",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別必殺技全紹介",
+      "title": "バーニングライバル",
+      "page": 35
+    },
+    {
+      "identifier": "A2370",
+      "category": [
+        "strategy"
+      ],
+      "description": "前半面はこれで制した！",
+      "title": "ハイパーデュエル",
+      "page": 38
+    },
+    {
+      "identifier": "A2371",
+      "category": [
+        "strategy"
+      ],
+      "description": "点稼ぎの美を追求",
+      "title": "マクロスII",
+      "page": 46
+    },
+    {
+      "identifier": "A2372",
+      "category": [
+        "strategy"
+      ],
+      "description": "増刊発売記念特集！",
+      "title": "ワールドヒーローズ2",
+      "page": 50
+    },
+    {
+      "identifier": "A2373",
+      "category": [
+        "strategy"
+      ],
+      "description": "グフ・ノーマル 1コインクリア",
+      "title": "機動戦士ガンダム",
+      "page": 52
+    },
+    {
+      "identifier": "A2374",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略－第2部－",
+      "title": "サムライスピリッツ",
+      "page": 75
+    },
+    {
+      "identifier": "A2375",
+      "category": [
+        "misc"
+      ],
+      "title": "入手可能バックナンバー全紹介",
+      "page": 80
+    },
+    {
+      "identifier": "A2376",
+      "category": [
+        "misc"
+      ],
+      "title": "100号記念大大プレゼント",
+      "page": 82
+    },
+    {
+      "identifier": "A2377",
+      "category": [
+        "submission"
+      ],
+      "title": "100号記念大大アンケート",
+      "page": 97
+    },
+    {
+      "identifier": "A2378",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム業界論文 第3席",
+      "page": 100
+    },
+    {
+      "identifier": "A2379",
+      "category": [
+        "misc"
+      ],
+      "description": "大盛況！",
+      "title": "サイン会リポート",
+      "page": 102
+    },
+    {
+      "identifier": "A2380",
+      "category": [
+        "comic"
+      ],
+      "description": "大好評連載第3回！",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳",
+      "page": 111
+    },
+    {
+      "identifier": "A2381",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか？",
+      "page": 65
+    },
+    {
+      "identifier": "A2382",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 58
+    },
+    {
+      "identifier": "A2383",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳",
+      "page": 59
+    },
+    {
+      "identifier": "A2384",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 66
+    },
+    {
+      "identifier": "A2385",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 67
+    },
+    {
+      "identifier": "A2386",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 88
+    },
+    {
+      "identifier": "A2387",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 104
+    },
+    {
+      "identifier": "A2388",
+      "category": [
+        "column"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 128
+    },
+    {
+      "identifier": "A2389",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 130
+    },
+    {
+      "identifier": "A2390",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 132
+    },
+    {
+      "identifier": "A2391",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 134
+    },
+    {
+      "identifier": "A2392",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 141
+    },
+    {
+      "identifier": "A2393",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 150
+    },
+    {
+      "identifier": "A2394",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト増刊ビデオ",
+      "page": 16
+    },
+    {
+      "identifier": "A2395",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中！",
+      "title": "コミックゲーメスト",
+      "page": 56
+    },
+    {
+      "identifier": "A2396",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス",
+      "page": 91
+    },
+    {
+      "identifier": "A2397",
+      "category": [
+        "misc"
+      ],
+      "title": "新声社・単行本のご案内（ストII学習）",
+      "page": 103
+    },
+    {
+      "identifier": "A2398",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストバックナンバー常備店",
+      "page": 135
+    },
+    {
+      "identifier": "A2399",
+      "category": [
+        "submission"
+      ],
+      "title": "増刊サムライスピリッツ・イラスト募集！",
+      "page": 161
+    },
+    {
+      "identifier": "A2400",
+      "category": [
+        "advance"
+      ],
+      "description": "超期待の最新格闘ゲーム！",
+      "title": "餓狼伝説スペシャル",
+      "page": 151
+    },
+    {
+      "identifier": "A2401",
+      "category": [
+        "advance"
+      ],
+      "description": "変幻自在のキャラを操れ！",
+      "title": "メタモルフィックフォース",
+      "page": 157
+    },
+    {
+      "identifier": "A2402",
+      "category": [
+        "advance"
+      ],
+      "description": "新時代のオプションシューティング",
+      "title": "ノストラダムス",
+      "page": 158
+    },
+    {
+      "identifier": "A2403",
+      "category": [
+        "advance"
+      ],
+      "description": "生かすも殺すも君の腕しだい",
+      "title": "ぐっすんおよよ",
+      "page": 159
+    },
+    {
+      "identifier": "A2404",
+      "category": [
+        "advance"
+      ],
+      "description": "ダイナミックなレース展開！",
+      "title": "グランドエフェクト",
+      "page": 160
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "bib": {
+    "identifier": "I78",
+    "title": "マル勝ファミコン",
+    "volume": 3,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2827",
+      "category": [
+        "strategy"
+      ],
+      "description": "豪華とじこみ ファミコン（勝）本〈1〉",
+      "title": "魔界村",
+      "page": 53
+    },
+    {
+      "identifier": "A2828",
+      "category": [
+        "strategy"
+      ],
+      "description": "スーパーフォトスコープ 2大隠しコマンド発見",
+      "title": "グラディウス",
+      "page": 12
+    },
+    {
+      "identifier": "A2829",
+      "category": [
+        "strategy"
+      ],
+      "description": "スーパーフォトスコープ 2大隠しコマンド発見",
+      "title": "B-ウイング",
+      "page": 14
+    },
+    {
+      "identifier": "A2830",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーチャイニーズ",
+      "page": 89
+    },
+    {
+      "identifier": "A2831",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラゴンクエストの正しい遊びかた",
+      "page": 92
+    },
+    {
+      "identifier": "A2832",
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー別徹底研究第2弾",
+      "title": "（勝）ハドソン Part1 スターソルジャー",
+      "page": 17
+    },
+    {
+      "identifier": "A2833",
+      "category": [
+        "comic"
+      ],
+      "title": "スターソルジャー物語",
+      "creator": [
+        "白れんげ"
+      ],
+      "page": 18
+    },
+    {
+      "identifier": "A2834",
+      "category": [
+        "strategy"
+      ],
+      "title": "完全テクニック",
+      "page": 22
+    },
+    {
+      "identifier": "A2835",
+      "category": [
+        "misc"
+      ],
+      "title": "Part2 ハドソン・ア・ラ・カルト",
+      "page": 30
+    },
+    {
+      "identifier": "A2836",
+      "category": [
+        "misc"
+      ],
+      "title": "Part3 ハドソンゲーム・グラフィティ",
+      "page": 31
+    },
+    {
+      "identifier": "A2837",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のページ",
+      "title": "おもわず集合（勝）族",
+      "creator": [
+        "宮のふなお",
+        "渡辺てるこ"
+      ],
+      "page": 73
+    },
+    {
+      "identifier": "A2838",
+      "category": [
+        "misc"
+      ],
+      "description": "超精密特大ポスター",
+      "title": "スターソルジャー超美フォトマップ",
+      "page": 6
+    },
+    {
+      "identifier": "A2839",
+      "category": [
+        "submission"
+      ],
+      "description": "ラストチャンス!! 創刊記念3号連続",
+      "title": "3005人にドッサリ大けん賞",
+      "page": 114
+    },
+    {
+      "identifier": "A2840",
+      "category": [
+        "misc"
+      ],
+      "title": "応募のきまり",
+      "page": 116
+    },
+    {
+      "identifier": "A2841",
+      "category": [
+        "comic",
+        "strategy"
+      ],
+      "description": "まんが",
+      "title": "B-ウイング 隠しウイングを手に入れろ!!",
+      "creator": [
+        "村田ヒロシ",
+        "辻猛",
+        "山崎拓"
+      ],
+      "page": 45
+    },
+    {
+      "identifier": "A2842",
+      "category": [
+        "strategy"
+      ],
+      "description": "セクロスにコンティニューコード発見！ あっとおどろくバグとウラ情報がいっぱい",
+      "title": "ファミコン戦士 ツカダのウラ㊙テクニック",
+      "page": 34
+    },
+    {
+      "identifier": "A2843",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき・中野家",
+      "page": 42
+    },
+    {
+      "identifier": "A2844",
+      "category": [
+        "strategy"
+      ],
+      "description": "緊急（勝）レポート",
+      "title": "ついにやったぜ グラディウス6周突破!!",
+      "page": 84
+    },
+    {
+      "identifier": "A2845",
+      "category": [
+        "strategy"
+      ],
+      "description": "緊急（勝）レポート",
+      "title": "マイティ・ボンジャック スフィンクス全公開",
+      "page": 86
+    },
+    {
+      "identifier": "A2846",
+      "category": [
+        "submission"
+      ],
+      "description": "（勝）ファミコンからのお知らせ",
+      "title": "ファミコン・ネットワーク キミのアイデア募集",
+      "page": 82
+    },
+    {
+      "identifier": "A2847",
+      "category": [
+        "submission"
+      ],
+      "description": "（勝）ファミコンからのお知らせ",
+      "title": "ファミコン情報部員募集",
+      "page": 40
+    },
+    {
+      "identifier": "A2848",
+      "category": [
+        "misc"
+      ],
+      "description": "（勝）ファミコンからのお知らせ",
+      "title": "ファミ箱／ウラ電話局",
+      "page": 41
+    },
+    {
+      "identifier": "A2849",
+      "category": [
+        "submission"
+      ],
+      "description": "（勝）ファミコンからのお知らせ",
+      "title": "読者アンケート",
+      "page": 80
+    },
+    {
+      "identifier": "A2850",
+      "category": [
+        "misc"
+      ],
+      "description": "（勝）ファミコンからのお知らせ",
+      "title": "次号のお知らせ",
+      "page": 52
+    },
+    {
+      "identifier": "A2851",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "スーパーマリオブラザーズ2",
+      "page": 98
+    },
+    {
+      "identifier": "A2852",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "テラクレスタ",
+      "page": 99
+    },
+    {
+      "identifier": "A2853",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "ソロモンの鍵",
+      "page": 100
+    },
+    {
+      "identifier": "A2854",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "スクーン",
+      "page": 102
+    },
+    {
+      "identifier": "A2855",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "東海道五十三次",
+      "page": 104
+    },
+    {
+      "identifier": "A2856",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "チョップリフター",
+      "page": 106
+    },
+    {
+      "identifier": "A2857",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "飛龍の拳／ゴーストバスターズ",
+      "page": 108
+    },
+    {
+      "identifier": "A2858",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 109
+    },
+    {
+      "identifier": "A2859",
+      "category": [
+        "misc"
+      ],
+      "title": "キディランドゲーム大会優勝者発表",
+      "page": 109
+    },
+    {
+      "identifier": "A2860",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "新作ミサイル",
+      "page": 112
+    },
+    {
+      "identifier": "A2861",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報 新作情報Q",
+      "title": "新作特Q・発売時刻表",
+      "page": 113
+    }
+  ]
+}

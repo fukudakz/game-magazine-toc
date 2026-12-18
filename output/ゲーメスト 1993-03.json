@@ -1,0 +1,271 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 86,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "特選スクープ!!",
+      "title": "ワールドヒーローズ2",
+      "page": 3
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "派手に攻めてセコく奪え!!",
+      "title": "餓狼伝説2",
+      "page": 6
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今度のやつらは並じゃないぞ!",
+      "title": "ストIIダッシュターボ",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "敵将・曹操うちとったり〜!!",
+      "title": "天地を喰らうII",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "一気にカウンター",
+      "title": "コスモギャング・ザ・パズル",
+      "page": 25
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最終決戦! ロボ発進!!",
+      "title": "トキューン!!",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "残すは最終面! いくぜっ!",
+      "title": "R-TYPE LEO",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ウィリアムスでチャンピオンを狙え!",
+      "title": "F-1グランプリ2",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ガンダム発進!!",
+      "title": "SDガンダム2ネオバトリング",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストIIダッシュにコピー品が横行!!",
+      "page": 44
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 46
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "グリッドの正しい使い方を教えます",
+      "title": "グリッドシーカー",
+      "page": 67
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "コミックゲーメスト",
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 76
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "君もドライブゲームを始めてみないか!?",
+      "title": "V.R.講座",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム感覚論文",
+      "page": 88
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第2弾",
+      "title": "餓狼伝説—新たなる闘い—",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "We Love VGM",
+      "page": 108
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 110
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOUJINコーナー",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントコーナー",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 121
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったゼコーナー",
+      "page": 130
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "子供たちを救いだせ!",
+      "title": "フック",
+      "page": 131
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "戦略型シミュレーション・サッカー登場!!",
+      "title": "得点王",
+      "page": 134
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ブッ倒した連中はオレのモノ!",
+      "title": "ビッグファイト",
+      "page": 135
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マッスルボマー／ウルトラ闘魂伝説",
+      "page": 136
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ガンネイル／ダークエッジ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "増刊 餓狼伝説2",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "増刊 ギャルズアイランド2",
+      "page": 140
+    }
+  ]
+}

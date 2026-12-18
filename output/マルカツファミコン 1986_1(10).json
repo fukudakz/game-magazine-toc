@@ -1,0 +1,311 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 10,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "超大作!!「スーパー」2大対決",
+      "page": 7
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "これがスーパーゼビウス・ストーリーだ",
+      "page": 11
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キャラクター・ガイド",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "1〜6エリア・マップ",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "14エリアまでのハイライトシーン",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパースターフォース",
+      "page": 26
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "まんが・スーパースターフォース／時空暦の秘密",
+      "creator": [
+        "うおりゃー大橋"
+      ],
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパースターフォース・ゲーム・ガイド",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ラウンド・マップ",
+      "page": 34
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "全マップ公開 これだけですべてOK",
+      "title": "高橋名人の冒険島",
+      "page": 9
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "まんが・高橋名人の冒険島番外編",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 47
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "もうひとつのガンダム",
+      "lead": "ガンダムのプレゼントバージョンを完全紹介",
+      "page": 39
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キングスナイト",
+      "lead": "エリア5のマップと魔法を徹底研究したぞ！",
+      "page": 42
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "勝任天堂",
+      "page": 55
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メトロイド",
+      "page": 56
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "夢ひろがるゲームワールド",
+      "page": 67
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン誕生物語",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "すてきな賞品が当たる",
+      "title": "愛読者プレゼント（愛読者アンケート）",
+      "page": 31
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "ハイスコアにチャレンジ",
+      "title": "億万点長者番付",
+      "page": 52
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "おもわず集合(勝)族！",
+      "creator": [
+        "宮のふなあ",
+        "渡辺てるこ"
+      ],
+      "page": 75
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新装開店 ウラ(勝)テクをパワーアップ",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 83
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 92
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スペースハンター",
+      "page": 112
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "うる星やつら・ラムのウェディング・ベル",
+      "page": 114
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "悪魔城ドラキュラ",
+      "page": 115
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "バギー・ポッパー",
+      "page": 115
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "子猫物語",
+      "page": 116
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "シャーロック・ホームズ",
+      "page": 116
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "元祖 西遊記",
+      "page": 117
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ディーヴァ",
+      "page": 118
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マドゥーラの翼",
+      "page": 118
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 119
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q番外編・戦場の狼",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "人気ソフト・ベスト10",
+      "page": 122
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "どこより早い新作スクープ",
+      "page": 124
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発売時刻表",
+      "page": 125
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝箱・ウラ勝電話局",
+      "page": 54
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 5,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "待ちに待った人気アニメのソフト 開発始動",
+      "title": "バグってハニー",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キミはもうゲームしてみたか 『ドラクエ』情報はマルカツがピカイチ",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "lead": "今号も大ページで、キミをぜったい勝たせる企画",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "必要な作戦をキミにインプット",
+      "title": "プロ野球ファミリースタジアム",
+      "lead": "チームの力を知って戦えば全戦全勝",
+      "page": 36
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ファンタジーの世界を冒険するPRG",
+      "title": "エスパードリーム",
+      "lead": "コナミ最新作の第一報",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "先に進めないときにぜったい役立つ",
+      "title": "リンクの冒険Q&A",
+      "lead": "リンクを成長させるポイントはこれ",
+      "page": 47
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "どこより詳しく大公開 オールプレゼントつき",
+      "title": "春の4大ゲーム",
+      "lead": "マント大推せん",
+      "page": 55
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "とびだせ大作戦",
+      "page": 56
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "グーニーズ2 フラッテリー最後の挑戦",
+      "page": 60
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "HIGEMARU 魔界島 7つの島大冒険",
+      "page": 64
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "新人類",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲーム必勝テクと楽しいバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "〈ミニ特集〉リンクの冒険／ドラゴンバスター",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 75
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム別ランキングチャート",
+      "page": 78
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 80
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてすてきな賞品をもらおう",
+      "title": "愛読者プレゼント",
+      "page": 83
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "またまたスクープ記事ビシバシ",
+      "title": "ドラゴンXプレス",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 112
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "レリクス 暗黒要塞",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ミッキーマウス／きね子II",
+      "page": 115
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーロードランナー",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アップルタウン物語",
+      "page": 117
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "花のスター街道",
+      "page": 118
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ロウ・オブ・ザ・ウエスト",
+      "page": 119
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "うっでいぽこ／風雲少林拳",
+      "page": 120
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝箱",
+      "page": 97
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 98
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 99
+    }
+  ]
+}

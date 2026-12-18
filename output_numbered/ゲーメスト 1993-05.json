@@ -1,0 +1,308 @@
+{
+  "bib": {
+    "identifier": "I61",
+    "title": "ゲーメスト",
+    "volume": 90,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2164",
+      "category": [
+        "advance"
+      ],
+      "description": "AOU人気No.1",
+      "title": "マッスルボマー",
+      "page": 4
+    },
+    {
+      "identifier": "A2165",
+      "category": [
+        "advance"
+      ],
+      "description": "熱い！速い！硬い！多い！",
+      "title": "V-V",
+      "page": 6
+    },
+    {
+      "identifier": "A2166",
+      "category": [
+        "advance"
+      ],
+      "description": "未来を取り戻せ",
+      "title": "ダークエッジ",
+      "page": 10
+    },
+    {
+      "identifier": "A2167",
+      "category": [
+        "advance"
+      ],
+      "description": "アクションRPG登場",
+      "title": "ガイアポリス",
+      "page": 14
+    },
+    {
+      "identifier": "A2168",
+      "category": [
+        "review"
+      ],
+      "title": "クロスレビュー・アンケート集計結果",
+      "page": 44
+    },
+    {
+      "identifier": "A2169",
+      "category": [
+        "interview"
+      ],
+      "title": "編集部座談会",
+      "page": 46
+    },
+    {
+      "identifier": "A2170",
+      "category": [
+        "strategy"
+      ],
+      "description": "これを見なきゃはじまらない",
+      "title": "餓狼伝説2",
+      "page": 20
+    },
+    {
+      "identifier": "A2171",
+      "category": [
+        "strategy"
+      ],
+      "description": "空中投げと連続技だ！",
+      "title": "ストリートファイターIIダッシュターボ",
+      "page": 26
+    },
+    {
+      "identifier": "A2172",
+      "category": [
+        "strategy"
+      ],
+      "description": "スペシャルボーナスの謎を追え",
+      "title": "サイバトラー",
+      "page": 30
+    },
+    {
+      "identifier": "A2173",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに謎が明かされる！",
+      "title": "コスモギャング・ザ・パズル",
+      "page": 32
+    },
+    {
+      "identifier": "A2174",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボスもこれでOK!",
+      "title": "グリッドシーカー",
+      "page": 34
+    },
+    {
+      "identifier": "A2175",
+      "category": [
+        "strategy"
+      ],
+      "description": "8ケタ得点へ！",
+      "title": "ガンネイル",
+      "page": 37
+    },
+    {
+      "identifier": "A2176",
+      "category": [
+        "advance"
+      ],
+      "description": "縦シュー絵巻じゃ!!",
+      "title": "戦国エース",
+      "page": 67
+    },
+    {
+      "identifier": "A2177",
+      "category": [
+        "strategy"
+      ],
+      "description": "大技24種を出そう!",
+      "title": "タオ体道",
+      "page": 136
+    },
+    {
+      "identifier": "A2178",
+      "category": [
+        "advance"
+      ],
+      "description": "光の国がやって来た!!",
+      "title": "ウルトラ闘魂伝説",
+      "page": 137
+    },
+    {
+      "identifier": "A2179",
+      "category": [
+        "advance"
+      ],
+      "description": "これでバッチリ",
+      "title": "AOU出展ゲーム",
+      "page": 138
+    },
+    {
+      "identifier": "A2180",
+      "category": [
+        "advance"
+      ],
+      "title": "ワールドヒーローズ2",
+      "page": 142
+    },
+    {
+      "identifier": "A2181",
+      "category": [
+        "advance"
+      ],
+      "title": "ぷよぷよ",
+      "page": 143
+    },
+    {
+      "identifier": "A2182",
+      "category": [
+        "advance"
+      ],
+      "title": "海底大戦争",
+      "page": 68
+    },
+    {
+      "identifier": "A2183",
+      "category": [
+        "advance"
+      ],
+      "title": "キャディラックス",
+      "page": 70
+    },
+    {
+      "identifier": "A2184",
+      "category": [
+        "advance"
+      ],
+      "description": "格闘一番",
+      "title": "ファイターズヒストリー",
+      "page": 72
+    },
+    {
+      "identifier": "A2185",
+      "category": [
+        "misc"
+      ],
+      "description": "餓狼伝説2番外編",
+      "title": "名場面ポーズ集",
+      "page": 74
+    },
+    {
+      "identifier": "A2186",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2187",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2188",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 80
+    },
+    {
+      "identifier": "A2189",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 87
+    },
+    {
+      "identifier": "A2190",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム懸賞論文",
+      "page": 88
+    },
+    {
+      "identifier": "A2191",
+      "category": [
+        "column"
+      ],
+      "description": "大評判連載第11弾",
+      "title": "餓狼伝説―新たなる闘い―",
+      "page": 95
+    },
+    {
+      "identifier": "A2192",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 112
+    },
+    {
+      "identifier": "A2193",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 114
+    },
+    {
+      "identifier": "A2194",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "identifier": "A2195",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントコーナー",
+      "page": 120
+    },
+    {
+      "identifier": "A2196",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "identifier": "A2197",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぞコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A2198",
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説2増刊、ビデオのお知らせ",
+      "page": 146
+    }
+  ]
+}

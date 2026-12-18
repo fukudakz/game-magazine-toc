@@ -1,0 +1,305 @@
+{
+  "bib": {
+    "identifier": "I76",
+    "title": "マル勝ファミコン",
+    "volume": 16,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2762",
+      "category": [
+        "strategy"
+      ],
+      "description": "スーパー3ドラ大特集 今まで見せられなかった第2弾!! シーンも大公開 前評判ベスト1のどうどうNo.1",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "page": 10
+    },
+    {
+      "identifier": "A2763",
+      "category": [
+        "strategy"
+      ],
+      "description": "3つのパートで3種の味が楽しめる",
+      "title": "ドラえもん",
+      "page": 14
+    },
+    {
+      "identifier": "A2764",
+      "category": [
+        "strategy"
+      ],
+      "description": "今回でついに全面公開",
+      "title": "ドラゴンボール 神龍の謎",
+      "page": 20
+    },
+    {
+      "identifier": "A2765",
+      "category": [
+        "strategy"
+      ],
+      "description": "新春特別企画",
+      "title": "プロ野球ファミリースタジアム 選手160人全データ集",
+      "page": 55
+    },
+    {
+      "identifier": "A2766",
+      "category": [
+        "advance"
+      ],
+      "description": "ビートたけし作のハチャメチャゲーム",
+      "title": "たけしの挑戦状",
+      "page": 24
+    },
+    {
+      "identifier": "A2767",
+      "category": [
+        "advance"
+      ],
+      "description": "マイキャラはすげ〜美少女",
+      "title": "レイラ",
+      "page": 29
+    },
+    {
+      "identifier": "A2768",
+      "category": [
+        "advance"
+      ],
+      "description": "敵は不気味なミュータント",
+      "title": "闘いの挽歌",
+      "page": 32
+    },
+    {
+      "identifier": "A2769",
+      "category": [
+        "advance"
+      ],
+      "description": "横スクロールもあるぞ",
+      "title": "もえるツインビー シナモン博士を救え",
+      "page": 36
+    },
+    {
+      "identifier": "A2770",
+      "category": [
+        "advance"
+      ],
+      "description": "画面もゆれる巨大キャラ",
+      "title": "キングコング2 怒りのメガトンパンチ",
+      "page": 52
+    },
+    {
+      "identifier": "A2771",
+      "category": [
+        "advance"
+      ],
+      "description": "キミの選択で歴史が変わる",
+      "title": "時空の旅人",
+      "page": 50
+    },
+    {
+      "identifier": "A2772",
+      "category": [
+        "advance"
+      ],
+      "description": "奈良時代が舞台のアクションゲーム",
+      "title": "火の鳥 鳳凰編—我王の冒険",
+      "page": 49
+    },
+    {
+      "identifier": "A2773",
+      "category": [
+        "advance"
+      ],
+      "description": "障害物をとびこえてこっぱしれ",
+      "title": "メトロクロス",
+      "page": 76
+    },
+    {
+      "identifier": "A2774",
+      "category": [
+        "advance"
+      ],
+      "title": "新人類",
+      "page": 104
+    },
+    {
+      "identifier": "A2775",
+      "category": [
+        "advance"
+      ],
+      "title": "魔鐘",
+      "page": 106
+    },
+    {
+      "identifier": "A2776",
+      "category": [
+        "advance"
+      ],
+      "title": "謎の壁ブロックくずし",
+      "page": 108
+    },
+    {
+      "identifier": "A2777",
+      "category": [
+        "advance"
+      ],
+      "title": "飛龍の拳",
+      "page": 110
+    },
+    {
+      "identifier": "A2778",
+      "category": [
+        "advance"
+      ],
+      "title": "地底大陸オルドーラ／スーパーロードランナー",
+      "page": 111
+    },
+    {
+      "identifier": "A2779",
+      "category": [
+        "advance"
+      ],
+      "title": "エレクトリシャン",
+      "page": 111
+    },
+    {
+      "identifier": "A2780",
+      "category": [
+        "review"
+      ],
+      "title": "ソフトベスト10",
+      "page": 112
+    },
+    {
+      "identifier": "A2781",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 125
+    },
+    {
+      "identifier": "A2782",
+      "category": [
+        "review"
+      ],
+      "description": "買い物大作戦!!〈発車時刻表スペシャル〉",
+      "title": "クリスマス・お正月ゲーム徹底ガイド",
+      "page": 115
+    },
+    {
+      "identifier": "A2783",
+      "category": [
+        "strategy"
+      ],
+      "description": "マル勝テク・楽しいバグ情報",
+      "title": "スーパー マルカツブラザーズ",
+      "page": 92
+    },
+    {
+      "identifier": "A2784",
+      "category": [
+        "misc"
+      ],
+      "title": "リターンおぶボソだー",
+      "page": 101
+    },
+    {
+      "identifier": "A2785",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 102
+    },
+    {
+      "identifier": "A2786",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "ハイスコア・オフィシャル・ランキング",
+      "page": 44
+    },
+    {
+      "identifier": "A2787",
+      "category": [
+        "column"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "おもわず集合（勝族）",
+      "page": 83
+    },
+    {
+      "identifier": "A2788",
+      "category": [
+        "submission"
+      ],
+      "title": "愛読者プレゼント",
+      "page": 91
+    },
+    {
+      "identifier": "A2789",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 90
+    },
+    {
+      "identifier": "A2790",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 101
+    },
+    {
+      "identifier": "A2791",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 100
+    },
+    {
+      "identifier": "A2792",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝箱",
+      "page": 99
+    },
+    {
+      "identifier": "A2793",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A2794",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    },
+    {
+      "identifier": "A2795",
+      "category": [
+        "comic"
+      ],
+      "title": "聖剣魔II 悪魔の逆襲",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 39
+    }
+  ]
+}

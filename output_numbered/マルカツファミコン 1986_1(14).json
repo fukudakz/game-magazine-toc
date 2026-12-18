@@ -1,0 +1,385 @@
+{
+  "bib": {
+    "identifier": "I74",
+    "title": "マル勝ファミコン",
+    "volume": 14,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2675",
+      "category": [
+        "strategy"
+      ],
+      "description": "第1部の謎を徹底解析",
+      "title": "ドラゴンボール 神龍の謎",
+      "page": 10
+    },
+    {
+      "identifier": "A2676",
+      "category": [
+        "strategy"
+      ],
+      "description": "2階までの完全マップつき",
+      "title": "迷宮組曲",
+      "page": 20
+    },
+    {
+      "identifier": "A2677",
+      "category": [
+        "comic"
+      ],
+      "title": "まんが版・悪魔城ドラキュラ",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 31
+    },
+    {
+      "identifier": "A2678",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 38
+    },
+    {
+      "identifier": "A2679",
+      "category": [
+        "strategy"
+      ],
+      "title": "AVGハンドブックスペシャル",
+      "page": 39
+    },
+    {
+      "identifier": "A2680",
+      "category": [
+        "strategy"
+      ],
+      "title": "時空の旅人",
+      "page": 40
+    },
+    {
+      "identifier": "A2681",
+      "category": [
+        "strategy"
+      ],
+      "title": "デッドゾーン",
+      "page": 42
+    },
+    {
+      "identifier": "A2682",
+      "category": [
+        "strategy"
+      ],
+      "title": "シャーロック・ホームズ 伯爵令嬢誘拐事件",
+      "page": 44
+    },
+    {
+      "identifier": "A2683",
+      "category": [
+        "strategy"
+      ],
+      "title": "ミシシッピー殺人事件",
+      "page": 46
+    },
+    {
+      "identifier": "A2684",
+      "category": [
+        "misc"
+      ],
+      "description": "ニュータイプ・ゲーム",
+      "title": "ファミリートレーナーのすべて",
+      "page": 48
+    },
+    {
+      "identifier": "A2685",
+      "category": [
+        "advance"
+      ],
+      "title": "もえるツインビー",
+      "lead": "シナモン博士を救え！",
+      "page": 52
+    },
+    {
+      "identifier": "A2686",
+      "category": [
+        "advance"
+      ],
+      "title": "キングコング2",
+      "page": 55
+    },
+    {
+      "identifier": "A2687",
+      "category": [
+        "advance"
+      ],
+      "title": "火の鳥",
+      "page": 56
+    },
+    {
+      "identifier": "A2688",
+      "category": [
+        "advance"
+      ],
+      "description": "アイドル・マッピーが帰ってきた",
+      "title": "マッピーランド",
+      "page": 57
+    },
+    {
+      "identifier": "A2689",
+      "category": [
+        "misc"
+      ],
+      "description": "プレゼントがドドンパ！",
+      "title": "ファミコン・テレホンカード カタログ＆大プレゼント",
+      "page": 62
+    },
+    {
+      "identifier": "A2690",
+      "category": [
+        "strategy"
+      ],
+      "description": "スポーツゲームの決定版",
+      "title": "プロレス",
+      "page": 64
+    },
+    {
+      "identifier": "A2691",
+      "category": [
+        "strategy"
+      ],
+      "description": "これでダメ押し！",
+      "title": "スーパースターフォース",
+      "lead": "ROUND7地上マップ＆ROUND1〜3地下マップ",
+      "page": 68
+    },
+    {
+      "identifier": "A2692",
+      "category": [
+        "strategy"
+      ],
+      "description": "ぞくぞくとスゴ技をスクープ",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 72
+    },
+    {
+      "identifier": "A2693",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 80
+    },
+    {
+      "identifier": "A2694",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝箱",
+      "page": 81
+    },
+    {
+      "identifier": "A2695",
+      "category": [
+        "submission"
+      ],
+      "title": "リターン・おぶ・ボツはがき",
+      "page": 82
+    },
+    {
+      "identifier": "A2696",
+      "category": [
+        "misc"
+      ],
+      "title": "勝ファミコンからのお知らせ",
+      "page": 82
+    },
+    {
+      "identifier": "A2697",
+      "category": [
+        "misc"
+      ],
+      "title": "勝ファミコン情報部員募集",
+      "page": 82
+    },
+    {
+      "identifier": "A2698",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 83
+    },
+    {
+      "identifier": "A2699",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "おもわず集合(勝)族！",
+      "creator": [
+        "宮のぶなお",
+        "渡辺るこ"
+      ],
+      "page": 87
+    },
+    {
+      "identifier": "A2700",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "ハイスコア・オフィシャル・ランキング",
+      "page": 92
+    },
+    {
+      "identifier": "A2701",
+      "category": [
+        "misc"
+      ],
+      "title": "アンケート",
+      "page": 94
+    },
+    {
+      "identifier": "A2702",
+      "category": [
+        "advance"
+      ],
+      "title": "超新作特Q",
+      "page": 95
+    },
+    {
+      "identifier": "A2703",
+      "category": [
+        "advance"
+      ],
+      "title": "ドラゴンクエストII",
+      "page": 96
+    },
+    {
+      "identifier": "A2704",
+      "category": [
+        "strategy"
+      ],
+      "title": "たけしの挑戦状",
+      "page": 100
+    },
+    {
+      "identifier": "A2705",
+      "category": [
+        "strategy"
+      ],
+      "title": "ホッターマンの地底探険",
+      "page": 102
+    },
+    {
+      "identifier": "A2706",
+      "category": [
+        "strategy"
+      ],
+      "title": "メトロクロス／プロ野球ファミリースタジアム",
+      "page": 103
+    },
+    {
+      "identifier": "A2707",
+      "category": [
+        "strategy"
+      ],
+      "title": "消えたプリンセス",
+      "page": 104
+    },
+    {
+      "identifier": "A2708",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラえもん",
+      "page": 105
+    },
+    {
+      "identifier": "A2709",
+      "category": [
+        "strategy"
+      ],
+      "title": "怒 IKARI",
+      "page": 106
+    },
+    {
+      "identifier": "A2710",
+      "category": [
+        "strategy"
+      ],
+      "title": "アテナ",
+      "page": 107
+    },
+    {
+      "identifier": "A2711",
+      "category": [
+        "advance"
+      ],
+      "title": "マドゥーラの翼",
+      "page": 108
+    },
+    {
+      "identifier": "A2712",
+      "category": [
+        "advance"
+      ],
+      "title": "アルカノイド／謎の壁 ブロックくずし",
+      "page": 109
+    },
+    {
+      "identifier": "A2713",
+      "category": [
+        "advance"
+      ],
+      "title": "銀河伝承 GALAXY ODYSSEY",
+      "page": 110
+    },
+    {
+      "identifier": "A2714",
+      "category": [
+        "advance"
+      ],
+      "title": "パルテナの鏡",
+      "page": 111
+    },
+    {
+      "identifier": "A2715",
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 112
+    },
+    {
+      "identifier": "A2716",
+      "category": [
+        "review"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 114
+    },
+    {
+      "identifier": "A2717",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発車時刻表",
+      "page": 116
+    },
+    {
+      "identifier": "A2718",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 118
+    }
+  ]
+}

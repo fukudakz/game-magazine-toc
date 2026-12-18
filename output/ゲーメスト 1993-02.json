@@ -1,0 +1,332 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 84,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞",
+      "lead": "読者が選んだ1992最高のゲームはこれだ",
+      "page": 7
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストシューティング",
+      "lead": "誰もが遊んだこのゲーム!!",
+      "page": 12
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアクション",
+      "lead": "やはり格闘ゲームか?",
+      "page": 13
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストグラフィック",
+      "lead": "私みずから出る!?",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストVGM",
+      "lead": "矩形波パワー爆発!!",
+      "page": 15
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベスト演出",
+      "lead": "100メガパワー大爆発!!",
+      "page": 16
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "胸がすく投票式",
+      "page": 17
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストキャラクター賞",
+      "lead": "あなたのお尻見せてください!!",
+      "page": 20
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "特別賞",
+      "lead": "セガ、バンプレスト",
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集部特別賞",
+      "lead": "超激戦区!!",
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアルバム賞",
+      "lead": "やはりストII・パワー爆発!!",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "好きなメーカー賞",
+      "lead": "2連覇達成!!",
+      "page": 25
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア最多☆獲得賞",
+      "lead": "みんなのために作った賞だ!!",
+      "page": 26
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "年間HIT100",
+      "page": 27
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集部座談会",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "6ラウンドまでGO!",
+      "title": "天地を喰らうII",
+      "page": 31
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これがパーフェクトパターンだ!",
+      "title": "龍虎の拳",
+      "page": 35
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "やっと煮つまってきたぞ!",
+      "title": "ドギューン!!",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ハマったら一気に抜けろ!?",
+      "title": "R-TYPE LEO",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "AコースはこれでOK!",
+      "title": "F-1グランプリII",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "トラディショナル パターン!?",
+      "title": "ストIIダッシュ",
+      "page": 48
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 52
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "新春大特集",
+      "title": "お年賀状スペシャル!",
+      "page": 67
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "かわら版",
+      "page": 87
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "遅れてすみません",
+      "title": "大流行ゲーム感謝論!!",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 90
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第8弾",
+      "title": "餓狼伝説―餓えたる闘い―",
+      "page": 95
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 118
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "金の斧で敵をなぎ倒せ!",
+      "title": "ゴールデンアックス デスアダーの復讐",
+      "page": 136
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ため打ちで敵を倒せ!",
+      "title": "SDガンダム",
+      "page": 138
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "コスモを散らせるな!",
+      "title": "コズモギャング・ザ・ビデオ",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 134
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "タイトーから待望のシューティングだ!",
+      "title": "グリッドシーカー",
+      "page": 142
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "正真正銘、これがターボだ!",
+      "title": "ストIIダッシュターボ",
+      "page": 143
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "これでキミもバッチリになれ!",
+      "title": "スーパーリアル麻雀 PIV",
+      "page": 144
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "チャタンヤラクーシャンク／ザ・グレートラグタイムショー",
+      "page": 145
+    }
+  ]
+}

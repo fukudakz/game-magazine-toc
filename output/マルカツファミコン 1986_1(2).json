@@ -1,0 +1,250 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 2,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "豪華とじこみ",
+      "title": "ドラゴンクエスト冒険ノート",
+      "page": 53
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これがうわさの超むずかしゲームだ!!／完全紹介2本立て",
+      "title": "魔界村",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "モンスターマニュアル",
+      "page": 17
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "テクニックマニュアル",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ベスト・ポジション・オブ・グラディウス",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy",
+        "misc"
+      ],
+      "title": "ナムコ特集",
+      "lead": "Part1 スーパーチャイニーズ／Part2 ナムコット グラフィティー＆決めワザBest5／Part3 ナムコ様たん願書",
+      "page": 89
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "3005人にドッサリおけん賞",
+      "page": 10
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "大けん賞応募のきまり",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン戦士ツカタの",
+      "title": "ウラ勝テクニック",
+      "lead": "あっとおどろくウラとウラ勝情報いっぱい",
+      "page": 73
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたポツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 82
+    },
+    {
+      "category": [
+        "comic",
+        "strategy"
+      ],
+      "title": "マイティ・ボンジャック10分間の決戦",
+      "creator": [
+        "村田ヒロシ",
+        "辻猛"
+      ],
+      "page": 44
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スタールージャー",
+      "page": 104
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゲゲゲの鬼太郎",
+      "page": 100
+    },
+    {
+      "category": [
+        "advance",
+        "interview"
+      ],
+      "description": "ニチブツ本社に潜入!!",
+      "title": "テラクレスタを激写!!",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "キングスナイト",
+      "page": 108
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スクーン／チョップリフター",
+      "page": 109
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ソロモンの鍵／スーパーピットフォール",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "東海道五十三次／コスモジェネシス／ウォーロイド",
+      "page": 111
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "私はピーチ姫",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 113
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作ミサイル",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q・発売時刻表",
+      "page": 115
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "秘伝マルカツ地図公開",
+      "title": "謎の村雨城",
+      "page": 37
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "読者のページ／おもわず集合",
+      "title": "勝族",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特大ポスター／これで必勝のルートがわかる",
+      "title": "謎の村雨城（道中マップ）",
+      "creator": [
+        "田中まり"
+      ],
+      "page": 3
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ファミコン・ネットワーク キミのアイデア募集",
+      "page": 35
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝箱／ウラ勝電話局",
+      "page": 81
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "読者アンケート",
+      "page": 97
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 52
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 116
+    }
+  ]
+}

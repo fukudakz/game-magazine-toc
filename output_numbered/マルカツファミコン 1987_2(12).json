@@ -1,0 +1,411 @@
+{
+  "bib": {
+    "identifier": "I87",
+    "title": "マル勝ファミコン",
+    "volume": 12,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3131",
+      "category": [
+        "advance"
+      ],
+      "description": "コナミ新作ソフトをダブル・スクープ!!",
+      "title": "月風魔伝",
+      "lead": "「コナミの技術を、この一本に凝縮しました。」がうたい文句だ。",
+      "page": 10
+    },
+    {
+      "identifier": "A3132",
+      "category": [
+        "advance"
+      ],
+      "description": "インドの寺院を舞台のアクションゲーム",
+      "title": "迷宮寺院ダババ",
+      "lead": "邪神に村の娘たちが次々に連れ去られる。主人公シヴァは娘たちを救うために立ち上がった。",
+      "page": 14
+    },
+    {
+      "identifier": "A3133",
+      "category": [
+        "advance"
+      ],
+      "description": "待ちに待ったハドソンの新ソフト",
+      "title": "Bugってハニー",
+      "lead": "キャラはかわいいが、ゲーム内容はハードなゲームだ。",
+      "page": 20
+    },
+    {
+      "identifier": "A3134",
+      "category": [
+        "advance"
+      ],
+      "description": "3DのRPG「ディープダンジョン」が帰ってきた",
+      "title": "勇士の紋章",
+      "lead": "魔王ルウが復活した。モンスターどもも強くなった。迷宮をかけぬけるスピード感もパワーアップ。",
+      "page": 30
+    },
+    {
+      "identifier": "A3135",
+      "category": [
+        "advance"
+      ],
+      "description": "ロムカセットRPG",
+      "title": "ヘラクレスの栄光 闘人魔境伝",
+      "lead": "「ドラクエII」でまきおこったロープレブームがまた始まるか!?",
+      "page": 40
+    },
+    {
+      "identifier": "A3136",
+      "category": [
+        "comic"
+      ],
+      "description": "たくさんのファンレター感謝!!",
+      "creator": [
+        "テラ KEN",
+        "中野 豪"
+      ],
+      "title": "旅姿! 夕陽のマント犬",
+      "lead": "マント犬の時代劇。モンク猫の岡っ引きと花のお江戸までのギャグ道中",
+      "page": 47
+    },
+    {
+      "identifier": "A3137",
+      "category": [
+        "misc"
+      ],
+      "description": "USコース情報もあるぞ",
+      "title": "ゴルフトーナメントニュース",
+      "page": 52
+    },
+    {
+      "identifier": "A3138",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 54
+    },
+    {
+      "identifier": "A3139",
+      "category": [
+        "advance"
+      ],
+      "description": "かわいいけれど力持ち　話題の女の子主人公ゲーム",
+      "title": "アテナ",
+      "page": 55
+    },
+    {
+      "identifier": "A3140",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに攻略法登場",
+      "title": "所さんのまもるもせめるも",
+      "page": 62
+    },
+    {
+      "identifier": "A3141",
+      "category": [
+        "strategy"
+      ],
+      "description": "コントローラーテクがきめてのシューティング",
+      "title": "セクションZ",
+      "page": 68
+    },
+    {
+      "identifier": "A3142",
+      "category": [
+        "advance"
+      ],
+      "description": "超難解パズル　プロ級のうでが必要だ",
+      "title": "磁界少年メット・マグ",
+      "page": 74
+    },
+    {
+      "identifier": "A3143",
+      "category": [
+        "advance"
+      ],
+      "description": "新作ソフトがざっくざっく",
+      "title": "天下御免のサン電子",
+      "page": 78
+    },
+    {
+      "identifier": "A3144",
+      "category": [
+        "advance"
+      ],
+      "title": "ファンタジーゾーン",
+      "page": 80
+    },
+    {
+      "identifier": "A3145",
+      "category": [
+        "advance"
+      ],
+      "title": "水戸黄門",
+      "page": 82
+    },
+    {
+      "identifier": "A3146",
+      "category": [
+        "advance"
+      ],
+      "title": "ナゾラーランド第2号",
+      "page": 84
+    },
+    {
+      "identifier": "A3147",
+      "category": [
+        "advance"
+      ],
+      "title": "上海",
+      "page": 86
+    },
+    {
+      "identifier": "A3148",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコン・ア・ラ・カルト",
+      "title": "ゲーム大会優勝者発表",
+      "page": 87
+    },
+    {
+      "identifier": "A3149",
+      "category": [
+        "misc"
+      ],
+      "description": "新ゲーム資料もさっそく掲載",
+      "title": "ゲーム別ランキング・チャート",
+      "page": 90
+    },
+    {
+      "identifier": "A3150",
+      "category": [
+        "misc"
+      ],
+      "description": "いま話題のソフトはこれだ",
+      "title": "ソフト・ベスト10",
+      "page": 92
+    },
+    {
+      "identifier": "A3151",
+      "category": [
+        "misc"
+      ],
+      "title": "アンケート",
+      "page": 94
+    },
+    {
+      "identifier": "A3152",
+      "category": [
+        "misc"
+      ],
+      "description": "今回もほしい賞品がずらり",
+      "title": "愛読者プレゼント",
+      "page": 95
+    },
+    {
+      "identifier": "A3153",
+      "category": [
+        "advance"
+      ],
+      "description": "5人一度にプレイできる",
+      "title": "ダイナマイトボウル",
+      "page": 96
+    },
+    {
+      "identifier": "A3154",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームが10倍楽しくなる",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 100
+    },
+    {
+      "identifier": "A3155",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 108
+    },
+    {
+      "identifier": "A3156",
+      "category": [
+        "strategy"
+      ],
+      "description": "〈アルゴスの戦士特集〉",
+      "title": "大ワザ小わざ事典",
+      "page": 109
+    },
+    {
+      "identifier": "A3157",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 110
+    },
+    {
+      "identifier": "A3158",
+      "category": [
+        "strategy"
+      ],
+      "title": "サインはV「魔界島」攻略",
+      "page": 111
+    },
+    {
+      "identifier": "A3159",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラクエIIは奥が深いぞ!!",
+      "page": 112
+    },
+    {
+      "identifier": "A3160",
+      "category": [
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 114
+    },
+    {
+      "identifier": "A3161",
+      "category": [
+        "advance"
+      ],
+      "description": "早い情報くわしい内容",
+      "title": "ドラゴンブレス",
+      "page": 117
+    },
+    {
+      "identifier": "A3162",
+      "category": [
+        "advance"
+      ],
+      "title": "ドラゴンスレイヤーIV",
+      "page": 118
+    },
+    {
+      "identifier": "A3163",
+      "category": [
+        "advance"
+      ],
+      "title": "ミラクルロピット—200年の大冒険—",
+      "page": 122
+    },
+    {
+      "identifier": "A3164",
+      "category": [
+        "advance"
+      ],
+      "title": "エキサイティング・バスケット／リフレクトワールド",
+      "page": 123
+    },
+    {
+      "identifier": "A3165",
+      "category": [
+        "advance"
+      ],
+      "title": "オホーツクに消ゆ",
+      "page": 124
+    },
+    {
+      "identifier": "A3166",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミリーボクシング",
+      "page": 125
+    },
+    {
+      "identifier": "A3167",
+      "category": [
+        "advance"
+      ],
+      "title": "SWAT",
+      "page": 126
+    },
+    {
+      "identifier": "A3168",
+      "category": [
+        "advance"
+      ],
+      "title": "つっぱり大相撲",
+      "page": 128
+    },
+    {
+      "identifier": "A3169",
+      "category": [
+        "advance"
+      ],
+      "title": "未来神話ジャーヴァス／スノーボール・マジック",
+      "page": 130
+    },
+    {
+      "identifier": "A3170",
+      "category": [
+        "advance"
+      ],
+      "title": "冒険浪漫／スマッシュピンポン",
+      "page": 131
+    },
+    {
+      "identifier": "A3171",
+      "category": [
+        "advance"
+      ],
+      "title": "夢工場",
+      "page": 132
+    },
+    {
+      "identifier": "A3172",
+      "category": [
+        "advance"
+      ],
+      "description": "〈パソコンゲーム〉",
+      "title": "シーザス",
+      "page": 133
+    },
+    {
+      "identifier": "A3173",
+      "category": [
+        "advance"
+      ],
+      "description": "〈アーケードゲーム〉",
+      "title": "ダライアス",
+      "page": 134
+    },
+    {
+      "identifier": "A3174",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンブレス発車時刻表",
+      "page": 136
+    },
+    {
+      "identifier": "A3175",
+      "category": [
+        "misc"
+      ],
+      "title": "お問い合わせの電話",
+      "page": 138
+    },
+    {
+      "identifier": "A3176",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 138
+    }
+  ]
+}

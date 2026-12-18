@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "I90",
+    "title": "マル勝ファミコン",
+    "volume": 15,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3266",
+      "category": [
+        "misc"
+      ],
+      "description": "ゴット・マルカツこと後藤記者アメリカ特別取材",
+      "title": "U.S.A.ゲームニュース",
+      "lead": "日本国内で発売されたゲームはどう変わっているか？ また、日本未発売のゲームもあるぞ。",
+      "page": 16
+    },
+    {
+      "identifier": "A3267",
+      "category": [
+        "strategy"
+      ],
+      "description": "家族一人ひとりの特技を生かして面クリだ",
+      "title": "ドラゴンスレイヤーIV",
+      "lead": "全国のRPGファン期待の難度一級ゲームだ。",
+      "page": 20
+    },
+    {
+      "identifier": "A3268",
+      "category": [
+        "review"
+      ],
+      "description": "スーパー・アクションゲーム",
+      "title": "夢工場ドキドキパニック",
+      "lead": "フジテレビと任天堂が作った「スーマリ」を越えるソフト。",
+      "page": 34
+    },
+    {
+      "identifier": "A3269",
+      "category": [
+        "comic"
+      ],
+      "description": "テレビ化期待の連載まんが",
+      "creator": [
+        "テラ・KEN",
+        "中野 豪"
+      ],
+      "title": "旅姿!夕陽のマント",
+      "page": 39
+    },
+    {
+      "identifier": "A3270",
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツAVG班が教える",
+      "title": "タイタニックミステリー",
+      "page": 44
+    },
+    {
+      "identifier": "A3271",
+      "category": [
+        "strategy"
+      ],
+      "description": "巨匠・堀井雄二の大型AVG",
+      "title": "北海道連鎖殺人 オホーツクに消ゆ",
+      "lead": "犯人をもとめて、捜査は北海道へとんだ。",
+      "page": 47
+    },
+    {
+      "identifier": "A3272",
+      "category": [
+        "advance",
+        "interview"
+      ],
+      "description": "新タイプのシミュレーションゲーム",
+      "title": "SWAT（スワット）",
+      "interviewee": [
+        "武田義彦"
+      ],
+      "page": 52
+    },
+    {
+      "identifier": "A3273",
+      "category": [
+        "strategy"
+      ],
+      "description": "全国トーナメント第2ラウンド",
+      "title": "ゴルフUSコース",
+      "lead": "キミを1000位以内に入賞させる推薦攻略法がバッチリ。",
+      "page": 55
+    },
+    {
+      "identifier": "A3274",
+      "category": [
+        "strategy"
+      ],
+      "description": "勝利をつかむポイントはこれだ",
+      "title": "燃えろ!! プロ野球",
+      "lead": "キミを優勝監督にする作戦から細かいテクまでバッチリ。",
+      "page": 68
+    },
+    {
+      "identifier": "A3275",
+      "category": [
+        "strategy"
+      ],
+      "description": "キミもこれで竜骨鬼を倒せる",
+      "title": "月風魔伝",
+      "page": 75
+    },
+    {
+      "identifier": "A3276",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ!!",
+      "title": "魔城伝説II 大魔司教ガリウス",
+      "lead": "MSXで大評判のゲームがファミコンになる。大迷宮を切りぬけ2人の子どもを救出せよ。",
+      "page": 80
+    },
+    {
+      "identifier": "A3277",
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 83
+    },
+    {
+      "identifier": "A3278",
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 86
+    },
+    {
+      "identifier": "A3279",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム別ランキングチャート",
+      "page": 88
+    },
+    {
+      "identifier": "A3280",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてプレゼントをもらおう",
+      "title": "愛読者プレゼント（90 アンケート）",
+      "page": 91
+    },
+    {
+      "identifier": "A3281",
+      "category": [
+        "strategy"
+      ],
+      "description": "ハドソン自信のシューティングゲーム",
+      "title": "ヘクター'87",
+      "lead": "ゲーム大会でキミを勝たせるテク満載。",
+      "page": 92
+    },
+    {
+      "identifier": "A3282",
+      "category": [
+        "strategy"
+      ],
+      "description": "ウラ情報大好きボーイズに大評判",
+      "title": "スーパー・マルカツブラザーズ〈ヘラクレスの栄光〉特集",
+      "page": 96
+    },
+    {
+      "identifier": "A3283",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 101
+    },
+    {
+      "identifier": "A3284",
+      "category": [
+        "column"
+      ],
+      "title": "おたよりのもうぺ",
+      "page": 102
+    },
+    {
+      "identifier": "A3285",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ（勝）電話話",
+      "page": 102
+    },
+    {
+      "identifier": "A3286",
+      "category": [
+        "misc"
+      ],
+      "description": "【新企画】ドラ・マルカツ版",
+      "title": "できたらいいなっ！",
+      "page": 103
+    },
+    {
+      "identifier": "A3287",
+      "category": [
+        "misc"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 104
+    },
+    {
+      "identifier": "A3288",
+      "category": [
+        "column"
+      ],
+      "description": "知りたい情報ビッシバッシ",
+      "title": "ドラゴンプレス",
+      "page": 107
+    },
+    {
+      "identifier": "A3289",
+      "category": [
+        "misc"
+      ],
+      "title": "ボンバーキング",
+      "page": 108
+    },
+    {
+      "identifier": "A3290",
+      "category": [
+        "misc"
+      ],
+      "title": "ウルティマ",
+      "page": 110
+    },
+    {
+      "identifier": "A3291",
+      "category": [
+        "misc"
+      ],
+      "title": "クレオパトラの魔宝",
+      "page": 113
+    },
+    {
+      "identifier": "A3292",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイウェイスター",
+      "page": 116
+    },
+    {
+      "identifier": "A3293",
+      "category": [
+        "misc"
+      ],
+      "title": "パック＆テリー—魔境の鉄人レース",
+      "page": 117
+    },
+    {
+      "identifier": "A3294",
+      "category": [
+        "misc"
+      ],
+      "title": "アウトランダーズ",
+      "page": 118
+    },
+    {
+      "identifier": "A3295",
+      "category": [
+        "misc"
+      ],
+      "title": "モンティのドキドキ大脱走",
+      "page": 119
+    },
+    {
+      "identifier": "A3296",
+      "category": [
+        "misc"
+      ],
+      "title": "エルナークの財宝",
+      "page": 120
+    },
+    {
+      "identifier": "A3297",
+      "category": [
+        "misc"
+      ],
+      "title": "沙羅曼蛇",
+      "page": 120
+    },
+    {
+      "identifier": "A3298",
+      "category": [
+        "misc"
+      ],
+      "title": "ロマンシア",
+      "page": 121
+    },
+    {
+      "identifier": "A3299",
+      "category": [
+        "misc"
+      ],
+      "title": "〈パソコンゲーム〉エルスリード",
+      "page": 122
+    },
+    {
+      "identifier": "A3300",
+      "category": [
+        "misc"
+      ],
+      "title": "〈アーケードゲーム〉1943",
+      "page": 123
+    },
+    {
+      "identifier": "A3301",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンプレス発車時刻表",
+      "page": 124
+    },
+    {
+      "identifier": "A3302",
+      "category": [
+        "misc"
+      ],
+      "title": "お問い合わせの電話",
+      "page": 126
+    },
+    {
+      "identifier": "A3303",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A3304",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    }
+  ]
+}

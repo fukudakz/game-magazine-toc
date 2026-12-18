@@ -1,0 +1,472 @@
+{
+  "bib": {
+    "identifier": "I73",
+    "title": "マル勝ファミコン",
+    "volume": 13,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2621",
+      "category": [
+        "strategy"
+      ],
+      "description": "とことん解析を続けるぞ!! スーパー2大対決 第4弾",
+      "title": "スーパースターフォース",
+      "lead": "6大スクープ＋1",
+      "page": 7
+    },
+    {
+      "identifier": "A2622",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 26
+    },
+    {
+      "identifier": "A2623",
+      "category": [
+        "advance"
+      ],
+      "description": "〈爆弾レポート〉",
+      "title": "超新作ビッグ4スクープ",
+      "page": 27
+    },
+    {
+      "identifier": "A2624",
+      "category": [
+        "advance"
+      ],
+      "title": "ドラゴンボール・神龍の謎",
+      "page": 28
+    },
+    {
+      "identifier": "A2625",
+      "category": [
+        "advance"
+      ],
+      "title": "キングコング2",
+      "page": 34
+    },
+    {
+      "identifier": "A2626",
+      "category": [
+        "advance"
+      ],
+      "title": "時空の旅人",
+      "page": 36
+    },
+    {
+      "identifier": "A2627",
+      "category": [
+        "advance"
+      ],
+      "title": "火の鳥",
+      "page": 38
+    },
+    {
+      "identifier": "A2628",
+      "category": [
+        "comic"
+      ],
+      "title": "まんが版・戦場の狼 激闘編",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 39
+    },
+    {
+      "identifier": "A2629",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A2630",
+      "category": [
+        "advance"
+      ],
+      "description": "現場からのホットレポート",
+      "title": "迷宮組曲",
+      "page": 47
+    },
+    {
+      "identifier": "A2631",
+      "category": [
+        "strategy"
+      ],
+      "description": "大人ムードのゲーム",
+      "title": "悪魔城ドラキュラ",
+      "lead": "このシーンを見たか？「幻の2周目」隠れキャラ続々発見!!",
+      "page": 55
+    },
+    {
+      "identifier": "A2632",
+      "category": [
+        "advance"
+      ],
+      "description": "すげ〜ゲームがやってくる!! ファミコン化決定ゲーム全公開",
+      "title": "新作ハンドブック・スペシャル",
+      "page": 63
+    },
+    {
+      "identifier": "A2633",
+      "category": [
+        "advance"
+      ],
+      "title": "サブマリン",
+      "page": 64
+    },
+    {
+      "identifier": "A2634",
+      "category": [
+        "advance"
+      ],
+      "title": "ブラックオニキス",
+      "page": 66
+    },
+    {
+      "identifier": "A2635",
+      "category": [
+        "advance"
+      ],
+      "title": "アーコン",
+      "page": 67
+    },
+    {
+      "identifier": "A2636",
+      "category": [
+        "advance"
+      ],
+      "title": "レリクス",
+      "page": 68
+    },
+    {
+      "identifier": "A2637",
+      "category": [
+        "advance"
+      ],
+      "title": "ディーヴァ",
+      "page": 69
+    },
+    {
+      "identifier": "A2638",
+      "category": [
+        "advance"
+      ],
+      "title": "ミシシッピー殺人事件",
+      "page": 70
+    },
+    {
+      "identifier": "A2639",
+      "category": [
+        "advance"
+      ],
+      "title": "キャッスルエクセレント",
+      "page": 71
+    },
+    {
+      "identifier": "A2640",
+      "category": [
+        "advance"
+      ],
+      "title": "ザ・ブラックバス",
+      "page": 71
+    },
+    {
+      "identifier": "A2641",
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェールI",
+      "page": 72
+    },
+    {
+      "identifier": "A2642",
+      "category": [
+        "advance"
+      ],
+      "title": "オホーツクに消ゆ",
+      "page": 74
+    },
+    {
+      "identifier": "A2643",
+      "category": [
+        "advance"
+      ],
+      "title": "ナイト・ローアー",
+      "page": 76
+    },
+    {
+      "identifier": "A2644",
+      "category": [
+        "advance"
+      ],
+      "title": "トップルジップ",
+      "page": 77
+    },
+    {
+      "identifier": "A2645",
+      "category": [
+        "advance"
+      ],
+      "title": "リトルコンピュータピープル",
+      "page": 78
+    },
+    {
+      "identifier": "A2646",
+      "category": [
+        "advance"
+      ],
+      "title": "サナック",
+      "page": 79
+    },
+    {
+      "identifier": "A2647",
+      "category": [
+        "advance"
+      ],
+      "title": "ウルティマIV",
+      "page": 80
+    },
+    {
+      "identifier": "A2648",
+      "category": [
+        "advance"
+      ],
+      "title": "信長の野望",
+      "page": 81
+    },
+    {
+      "identifier": "A2649",
+      "category": [
+        "misc"
+      ],
+      "title": "これ絶対ファミコンにほしい",
+      "page": 82
+    },
+    {
+      "identifier": "A2650",
+      "category": [
+        "submission"
+      ],
+      "description": "全国のFC登場",
+      "title": "おもわず集合(勝)族",
+      "creator": [
+        "宮のふなお",
+        "渡辺てるこ"
+      ],
+      "page": 87
+    },
+    {
+      "identifier": "A2651",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "ハイスコア／オフィシャル・ランキング",
+      "lead": "腕じまん・テクじまん",
+      "page": 92
+    },
+    {
+      "identifier": "A2652",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 94
+    },
+    {
+      "identifier": "A2653",
+      "category": [
+        "misc"
+      ],
+      "description": "ほしい賞品がドンドン当たる!!",
+      "title": "愛読者プレゼント",
+      "page": 95
+    },
+    {
+      "identifier": "A2654",
+      "category": [
+        "strategy"
+      ],
+      "description": "勝テク／隠れキャラ／バグ情報もりだくさん",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 96
+    },
+    {
+      "identifier": "A2655",
+      "category": [
+        "misc"
+      ],
+      "description": "キディランドからも情報が送れるゾ",
+      "title": "ウラ勝箱",
+      "page": 103
+    },
+    {
+      "identifier": "A2656",
+      "category": [
+        "misc"
+      ],
+      "description": "最新ゲームとテク情報",
+      "title": "ウラ電話相談",
+      "page": 104
+    },
+    {
+      "identifier": "A2657",
+      "category": [
+        "submission"
+      ],
+      "title": "リターン・オブ・ボツはがき",
+      "page": 105
+    },
+    {
+      "identifier": "A2658",
+      "category": [
+        "misc"
+      ],
+      "title": "部員証がもらえる／情報部員募集",
+      "page": 105
+    },
+    {
+      "identifier": "A2659",
+      "category": [
+        "comic"
+      ],
+      "description": "スーパーゼビウス特集",
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 106
+    },
+    {
+      "identifier": "A2660",
+      "category": [
+        "review"
+      ],
+      "title": "マッピーランド",
+      "page": 108
+    },
+    {
+      "identifier": "A2661",
+      "category": [
+        "review"
+      ],
+      "title": "銀河伝説GALAXY ODYSSEY",
+      "page": 110
+    },
+    {
+      "identifier": "A2662",
+      "category": [
+        "review"
+      ],
+      "title": "セクションZ／ビートたけしの挑戦状",
+      "page": 113
+    },
+    {
+      "identifier": "A2663",
+      "category": [
+        "review"
+      ],
+      "title": "ドラゴンクエストII",
+      "page": 114
+    },
+    {
+      "identifier": "A2664",
+      "category": [
+        "review"
+      ],
+      "title": "タイガーヘリ",
+      "page": 116
+    },
+    {
+      "identifier": "A2665",
+      "category": [
+        "review"
+      ],
+      "title": "怒 IKARI",
+      "page": 117
+    },
+    {
+      "identifier": "A2666",
+      "category": [
+        "review"
+      ],
+      "title": "聖飢魔II 悪魔の逆襲",
+      "page": 118
+    },
+    {
+      "identifier": "A2667",
+      "category": [
+        "advance"
+      ],
+      "description": "新作特Q",
+      "title": "アイギーナの予言",
+      "page": 120
+    },
+    {
+      "identifier": "A2668",
+      "category": [
+        "advance"
+      ],
+      "description": "新作特Q",
+      "title": "長ぐつをはいた猫／ガルフォース／ブリーダー",
+      "page": 122
+    },
+    {
+      "identifier": "A2669",
+      "category": [
+        "advance"
+      ],
+      "description": "新作特Q",
+      "title": "闘いの挽歌",
+      "page": 123
+    },
+    {
+      "identifier": "A2670",
+      "category": [
+        "advance"
+      ],
+      "description": "新作特Q",
+      "title": "飛龍の拳／プロゴルファー猿／ナゾラーランド",
+      "page": 124
+    },
+    {
+      "identifier": "A2671",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 125
+    },
+    {
+      "identifier": "A2672",
+      "category": [
+        "review"
+      ],
+      "title": "勝ソフト・ベスト10",
+      "page": 126
+    },
+    {
+      "identifier": "A2673",
+      "category": [
+        "misc"
+      ],
+      "title": "新作特Q発売時刻表",
+      "page": 128
+    },
+    {
+      "identifier": "A2674",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 130
+    }
+  ]
+}

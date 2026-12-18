@@ -1,0 +1,312 @@
+{
+  "bib": {
+    "identifier": "I93",
+    "title": "マル勝ファミコン",
+    "volume": 4,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3360",
+      "category": [
+        "strategy"
+      ],
+      "description": "パーティープレイのおもしろさも加わって最高の人気ゲーム",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "lead": "あなたの知りたいことがほとんどわかってしまう大特集だ",
+      "page": 9
+    },
+    {
+      "identifier": "A3361",
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツRPG班の総力特集",
+      "title": "リンクの冒険",
+      "lead": "真の「ゼルダの伝説」がいま幕ひらく……",
+      "page": 23
+    },
+    {
+      "identifier": "A3362",
+      "category": [
+        "strategy"
+      ],
+      "description": "AVGに強くなるポイントはここだ",
+      "title": "AVGハンドブック Part3 お役立ちQ&A集",
+      "lead": "好評につぐ好評で、ついに第3弾！今回はAVGのゲーム特性から考えた、攻略ポイントを教えるぞ",
+      "page": 39
+    },
+    {
+      "identifier": "A3363",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミニーマウスをつれて不思議な国を大冒険",
+      "title": "ミッキーマウス",
+      "lead": "ディズニーのキャラクターが多数登場！",
+      "page": 48
+    },
+    {
+      "identifier": "A3364",
+      "category": [
+        "review"
+      ],
+      "description": "編集部員が冬休みに徹底的にやりこんだゲームのレポート",
+      "title": "年末年始ソフト・ベスト4",
+      "page": 57
+    },
+    {
+      "identifier": "A3365",
+      "category": [
+        "review"
+      ],
+      "title": "アルカノイド",
+      "page": 58
+    },
+    {
+      "identifier": "A3366",
+      "category": [
+        "review"
+      ],
+      "title": "プロ野球ファミリースタジアム",
+      "page": 60
+    },
+    {
+      "identifier": "A3367",
+      "category": [
+        "strategy",
+        "interview"
+      ],
+      "title": "ザナック",
+      "interviewee": [
+        "仁井谷正充"
+      ],
+      "page": 64
+    },
+    {
+      "identifier": "A3368",
+      "category": [
+        "review"
+      ],
+      "title": "火の鳥〈鳳凰編〉我王の冒険",
+      "page": 68
+    },
+    {
+      "identifier": "A3369",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム内容が変わったぞ",
+      "title": "新人類",
+      "page": 71
+    },
+    {
+      "identifier": "A3370",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゴルフトーナメントの情報もわかる",
+      "title": "ゴルフJAPANコース",
+      "page": 74
+    },
+    {
+      "identifier": "A3371",
+      "category": [
+        "comic"
+      ],
+      "description": "毎回大人気の4コマまんが",
+      "title": "闘いの挽歌",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 79
+    },
+    {
+      "identifier": "A3372",
+      "category": [
+        "review"
+      ],
+      "description": "昨年のファミコン界をみてみると…",
+      "title": "マルカツソフト大賞",
+      "lead": "キミが大好きなゲームのランキングはどうかな？",
+      "page": 84
+    },
+    {
+      "identifier": "A3373",
+      "category": [
+        "misc"
+      ],
+      "description": "新作ソフトやファミコングッズが当たる",
+      "title": "愛読者プレゼント",
+      "page": 87
+    },
+    {
+      "identifier": "A3374",
+      "category": [
+        "strategy"
+      ],
+      "description": "電テクでゲームが10倍楽しくなる",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "ゲーム必勝テクと最新バグ情報",
+      "page": 88
+    },
+    {
+      "identifier": "A3375",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 86
+    },
+    {
+      "identifier": "A3376",
+      "category": [
+        "strategy"
+      ],
+      "description": "これだけはおさえておきたいテクガイド",
+      "title": "大ワザ小ワザ大事典",
+      "page": 98
+    },
+    {
+      "identifier": "A3377",
+      "category": [
+        "misc"
+      ],
+      "description": "キミの実力が全国レベルでわかる",
+      "title": "ゲーム別ランキングチャート",
+      "page": 100
+    },
+    {
+      "identifier": "A3378",
+      "category": [
+        "submission"
+      ],
+      "description": "全国ファミコンマニアの通信らん",
+      "title": "おたよりのもらっぺ",
+      "page": 102
+    },
+    {
+      "identifier": "A3379",
+      "category": [
+        "submission"
+      ],
+      "description": "ギョーカイの人気者マント犬のページ",
+      "title": "帰ってきたポツはがき",
+      "page": 106
+    },
+    {
+      "identifier": "A3380",
+      "category": [
+        "advance"
+      ],
+      "description": "早くてくわしい新作ソフト情報",
+      "title": "新作特Q",
+      "page": 110
+    },
+    {
+      "identifier": "A3381",
+      "category": [
+        "advance"
+      ],
+      "title": "HIGEMARU 魔界島 7つの島大冒険",
+      "page": 110
+    },
+    {
+      "identifier": "A3382",
+      "category": [
+        "advance"
+      ],
+      "title": "闘人魔境伝 ヘラクレスの栄光",
+      "page": 112
+    },
+    {
+      "identifier": "A3383",
+      "category": [
+        "advance"
+      ],
+      "title": "ヘルヘンヴェール",
+      "page": 113
+    },
+    {
+      "identifier": "A3384",
+      "category": [
+        "advance"
+      ],
+      "title": "アルゴスの戦士／南国指令スパイVSスパイ",
+      "page": 114
+    },
+    {
+      "identifier": "A3385",
+      "category": [
+        "advance"
+      ],
+      "title": "北斗の拳2／ファミコン・ア・ラ・カルト",
+      "page": 115
+    },
+    {
+      "identifier": "A3386",
+      "category": [
+        "misc"
+      ],
+      "title": "パソコンゲームはこんなにすごいんだ!!",
+      "page": 116
+    },
+    {
+      "identifier": "A3387",
+      "category": [
+        "advance"
+      ],
+      "title": "アーケード・エクスプレス",
+      "page": 117
+    },
+    {
+      "identifier": "A3388",
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 118
+    },
+    {
+      "identifier": "A3389",
+      "category": [
+        "misc"
+      ],
+      "title": "発車時刻表",
+      "page": 120
+    },
+    {
+      "identifier": "A3390",
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ原稿箱",
+      "page": 95
+    },
+    {
+      "identifier": "A3391",
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 96
+    },
+    {
+      "identifier": "A3392",
+      "category": [
+        "submission"
+      ],
+      "title": "情報部員募集",
+      "page": 97
+    },
+    {
+      "identifier": "A3393",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 122
+    }
+  ]
+}

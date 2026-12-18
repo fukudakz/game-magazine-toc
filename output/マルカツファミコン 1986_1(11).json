@@ -1,0 +1,243 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 1,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対決ムードますますエスカレート",
+      "title": "スーパー2大対決 Part.2",
+      "page": 7
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スクープ！",
+      "title": "スーゼビ エリアセレクト発見!!",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパースターフォース",
+      "page": 17
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "戦場の狼 ベストルート・マニュアル",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ラクレスタ パーツ＆アイテムのすべて",
+      "page": 39
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラゴンクエスト 呪文の秘密",
+      "page": 31
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "高橋名人の冒険島 隠れタマゴはここだ！",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "パズルゲーム 全スタート画面集",
+      "title": "バナナ",
+      "page": 48
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "パズルゲーム 全スタート画面集",
+      "title": "ソロモンの鍵",
+      "page": 57
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "パズルゲーム 全スタート画面集",
+      "title": "涙の倉庫番スペシャル",
+      "page": 61
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ガンガン撃つだけがゲームじゃない いま流れはRPG AVG",
+      "title": "メトロイド",
+      "page": 88
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ガンガン撃つだけがゲームじゃない いま流れはRPG AVG",
+      "title": "うる星やつら ラムのウエディングベル",
+      "page": 92
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ガンガン撃つだけがゲームじゃない いま流れはRPG AVG",
+      "title": "スペースハンター",
+      "page": 96
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "ガンガン撃つだけがゲームじゃない いま流れはRPG AVG",
+      "title": "まんが版 クインティーの冒険",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 99
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "角川アニメ＆ゲームランド",
+      "title": "火の鳥",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "新装2回め／おトク技特集",
+      "title": "スーパーマルカツブラザーズ ラクチン技",
+      "page": 71
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりでつくるページ",
+      "title": "億万長者番付",
+      "page": 36
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "おもわず集合 勝族！",
+      "creator": [
+        "宮のぶなお",
+        "渡辺てるこ"
+      ],
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "ドラゴンボール神龍の謎",
+      "page": 106
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "シャーロック・ホームズ",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "迷宮組曲",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "悪魔城ドラキュラ",
+      "page": 108
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "人気ソフト・ベスト10",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新作特Q",
+      "title": "新作特Q発車時刻表",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツファミコンからのお知らせ",
+      "title": "スーパーマルカツファミコン フェスティバル報告",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツファミコンからのお知らせ",
+      "title": "愛読者アンケートけん賞",
+      "page": 46
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツファミコンからのお知らせ",
+      "title": "次号のお知らせ",
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツファミコンからのお知らせ",
+      "title": "次号のお知らせ",
+      "page": 114
+    }
+  ]
+}

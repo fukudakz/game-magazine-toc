@@ -1,0 +1,306 @@
+{
+  "bib": {
+    "identifier": "I60",
+    "title": "ゲーメスト",
+    "volume": 86,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2129",
+      "category": [
+        "advance"
+      ],
+      "description": "特選スクープ!!",
+      "title": "ワールドヒーローズ2",
+      "page": 3
+    },
+    {
+      "identifier": "A2130",
+      "category": [
+        "strategy"
+      ],
+      "description": "派手に攻めてセコく奪え!!",
+      "title": "餓狼伝説2",
+      "page": 6
+    },
+    {
+      "identifier": "A2131",
+      "category": [
+        "strategy"
+      ],
+      "description": "今度のやつらは並じゃないぞ!",
+      "title": "ストIIダッシュターボ",
+      "page": 14
+    },
+    {
+      "identifier": "A2132",
+      "category": [
+        "strategy"
+      ],
+      "description": "敵将・曹操うちとったり〜!!",
+      "title": "天地を喰らうII",
+      "page": 20
+    },
+    {
+      "identifier": "A2133",
+      "category": [
+        "strategy"
+      ],
+      "description": "一気にカウンター",
+      "title": "コスモギャング・ザ・パズル",
+      "page": 25
+    },
+    {
+      "identifier": "A2134",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終決戦! ロボ発進!!",
+      "title": "トキューン!!",
+      "page": 28
+    },
+    {
+      "identifier": "A2135",
+      "category": [
+        "strategy"
+      ],
+      "description": "残すは最終面! いくぜっ!",
+      "title": "R-TYPE LEO",
+      "page": 32
+    },
+    {
+      "identifier": "A2136",
+      "category": [
+        "strategy"
+      ],
+      "description": "ウィリアムスでチャンピオンを狙え!",
+      "title": "F-1グランプリ2",
+      "page": 36
+    },
+    {
+      "identifier": "A2137",
+      "category": [
+        "strategy"
+      ],
+      "description": "ガンダム発進!!",
+      "title": "SDガンダム2ネオバトリング",
+      "page": 38
+    },
+    {
+      "identifier": "A2138",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストIIダッシュにコピー品が横行!!",
+      "page": 44
+    },
+    {
+      "identifier": "A2139",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 46
+    },
+    {
+      "identifier": "A2140",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2141",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2142",
+      "category": [
+        "strategy"
+      ],
+      "description": "グリッドの正しい使い方を教えます",
+      "title": "グリッドシーカー",
+      "page": 67
+    },
+    {
+      "identifier": "A2143",
+      "category": [
+        "comic"
+      ],
+      "title": "コミックゲーメスト",
+      "page": 72
+    },
+    {
+      "identifier": "A2144",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 76
+    },
+    {
+      "identifier": "A2145",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 83
+    },
+    {
+      "identifier": "A2146",
+      "category": [
+        "column"
+      ],
+      "description": "君もドライブゲームを始めてみないか!?",
+      "title": "V.R.講座",
+      "page": 84
+    },
+    {
+      "identifier": "A2147",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 86
+    },
+    {
+      "identifier": "A2148",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム感覚論文",
+      "page": 88
+    },
+    {
+      "identifier": "A2149",
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第2弾",
+      "title": "餓狼伝説—新たなる闘い—",
+      "page": 91
+    },
+    {
+      "identifier": "A2150",
+      "category": [
+        "column"
+      ],
+      "title": "We Love VGM",
+      "page": 108
+    },
+    {
+      "identifier": "A2151",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 110
+    },
+    {
+      "identifier": "A2152",
+      "category": [
+        "column"
+      ],
+      "title": "DOUJINコーナー",
+      "page": 112
+    },
+    {
+      "identifier": "A2153",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "identifier": "A2154",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントコーナー",
+      "page": 118
+    },
+    {
+      "identifier": "A2155",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 121
+    },
+    {
+      "identifier": "A2156",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったゼコーナー",
+      "page": 130
+    },
+    {
+      "identifier": "A2157",
+      "category": [
+        "review"
+      ],
+      "description": "子供たちを救いだせ!",
+      "title": "フック",
+      "page": 131
+    },
+    {
+      "identifier": "A2158",
+      "category": [
+        "review"
+      ],
+      "description": "戦略型シミュレーション・サッカー登場!!",
+      "title": "得点王",
+      "page": 134
+    },
+    {
+      "identifier": "A2159",
+      "category": [
+        "review"
+      ],
+      "description": "ブッ倒した連中はオレのモノ!",
+      "title": "ビッグファイト",
+      "page": 135
+    },
+    {
+      "identifier": "A2160",
+      "category": [
+        "review"
+      ],
+      "title": "マッスルボマー／ウルトラ闘魂伝説",
+      "page": 136
+    },
+    {
+      "identifier": "A2161",
+      "category": [
+        "review"
+      ],
+      "title": "ガンネイル／ダークエッジ",
+      "page": 137
+    },
+    {
+      "identifier": "A2162",
+      "category": [
+        "misc"
+      ],
+      "title": "増刊 餓狼伝説2",
+      "page": 138
+    },
+    {
+      "identifier": "A2163",
+      "category": [
+        "misc"
+      ],
+      "title": "増刊 ギャルズアイランド2",
+      "page": 140
+    }
+  ]
+}

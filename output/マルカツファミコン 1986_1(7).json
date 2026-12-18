@@ -1,0 +1,243 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 7,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "名所絵地図 大披露 巻一〜巻四の絵地図一挙公開!!",
+      "title": "がんばれ ゴエモン！からくり道中",
+      "lead": "この夏最高の話題作 おどろきの2Mビットソフト",
+      "page": 7
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "女の子人気早くも爆発!!",
+      "title": "ワルキューレの冒険",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マップ先取り大公開",
+      "title": "スカイキッド",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "暑さにメゲず頭をきたえろ!! スリル出そろった難解パズルの解法はこれだ!!",
+      "title": "パズルゲーム特集",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ちょっとアクションそれから悩め!!",
+      "title": "バベルの塔",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "涙の倉庫番スペシャル",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy",
+        "comic"
+      ],
+      "title": "ソロモンの鍵",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 39
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンウルトラクイズ500",
+      "creator": [
+        "辻猛",
+        "松本剛",
+        "丸山秀樹"
+      ],
+      "page": 47
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おたより広場",
+      "description": "読者のおたよりで作るページ",
+      "page": 57
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ドキドキわくわく!! 採点と診断",
+      "page": 70
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "宿題プレゼント・クイズ10",
+      "page": 72
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ファミコンネットワーク 読者のアイデア発表第1回",
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "読者10,000名ご招待",
+      "title": "スーパーファミコンフェスティバル",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "豪華プレゼントが当たる",
+      "title": "愛読者アンケート・プレゼント",
+      "page": 91
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "読者投稿 祝!! ウラ勝ナンバー100記念",
+      "title": "ウラ勝テクニック",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝箱・ウラ勝電話局",
+      "page": 95
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 96
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メトロイド",
+      "page": 104
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デッドゾーン",
+      "page": 105
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "戦場の狼",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "高橋名人の冒険島",
+      "page": 108
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スーパースターフォース",
+      "page": 109
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "キングスナイト",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "機動戦士Ζガンダム ホットスクランブル",
+      "page": 112
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作ミサイル",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新作特Q 発車時刻表",
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 118
+    }
+  ]
+}

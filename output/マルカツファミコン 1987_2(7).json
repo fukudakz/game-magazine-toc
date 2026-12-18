@@ -1,0 +1,326 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 2,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "鬼に金棒＝ゲーマーにマップ",
+      "title": "マップ大特集",
+      "lead": "キミをぜったい勝たせる",
+      "page": 15
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特殊マップで広い世界を全公開 特別とじこみコンピュータマップ付",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これでアリスを最短コースで救出",
+      "title": "ミッキーマウス",
+      "page": 24
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "複雑な山や谷をどうやって攻略する？",
+      "title": "はちゃめちゃ大進撃 アルゴスの戦士",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "闇の世界も砂漠ももう安心",
+      "title": "メルヘンヴェール",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "海も陸も迷わず財宝へまっしぐら",
+      "title": "HIGEMARU 魔界島 7つの島大冒険",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全5つのワールドをくわしく見せよう",
+      "title": "エスパードリーム",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゴルフ トーナメント ニュース",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボールの落とし所がひと目でわかる 特別とじこみふろく",
+      "title": "ゴルフJAPANコース 全18ホール徹底ガイド",
+      "page": 55
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 76
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム別ランキングチャート",
+      "page": 78
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 80
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ドラクエIIキーホルダーも当たるぞ",
+      "title": "愛読者プレゼント",
+      "page": 83
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "アメリカから来たプログラマーの必勝法",
+      "title": "とびだせ大作戦",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まずは攻略法を考えて!! スタート画面特集",
+      "title": "スーパーロードランナー",
+      "page": 86
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲーム必勝テクとバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "最新ゲームの最新ワザど〜さっさり",
+      "page": 91
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "大ワザ小ワザ大事典",
+      "lead": "キミはこのワザを知っているか",
+      "page": 99
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "情報部員募集",
+      "page": 98
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 100
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "おたよりのもらっぺ",
+      "lead": "やさしいカヨと大はげスケルトンが大人気",
+      "page": 101
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "lead": "マント大が選ぶハガキ笑タイム",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 102
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "どこよりも早い情報",
+      "title": "ドラゴンプレス",
+      "page": 105
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "さんまの名探偵",
+      "page": 107
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ダイナマイトボウル／オットッキー",
+      "page": 108
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ウインターゲームズ",
+      "page": 109
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "南国指令!! SPYvsSPY",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "北斗の拳2／Bugってハニー",
+      "page": 112
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "聖剣サイコカリバー／魔獣の森伝説",
+      "page": 113
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "タッチ ミステリー・オブ・トライアングル",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ロストワード・オブ・ジェニー",
+      "page": 115
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "聖剣伝説",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新宿中央公園殺人事件",
+      "page": 117
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "グリーンベレー",
+      "page": 118
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "うっでい ぽこ",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ブービーキッズ／リフレクトワールド",
+      "page": 121
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "《パソコンゲーム》シルフィード",
+      "page": 122
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "《アーケードゲーム》バミューダ・トライアングル",
+      "page": 123
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンプレス発売時刻表",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "質問の電話",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    }
+  ]
+}

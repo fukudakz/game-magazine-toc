@@ -1,0 +1,352 @@
+{
+  "bib": {
+    "identifier": "I65",
+    "title": "ゲーメスト",
+    "volume": 98,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2326",
+      "category": [
+        "advance"
+      ],
+      "description": "頂点に君臨する傑作は誰だ",
+      "title": "餓狼伝説スペシャル",
+      "page": 4
+    },
+    {
+      "identifier": "A2327",
+      "category": [
+        "advance"
+      ],
+      "description": "大会前にもう一度チェック",
+      "title": "餓狼伝説2",
+      "page": 7
+    },
+    {
+      "identifier": "A2328",
+      "category": [
+        "advance"
+      ],
+      "description": "侍魂ここにあり！",
+      "title": "サムライスピリッツ",
+      "page": 10
+    },
+    {
+      "identifier": "A2329",
+      "category": [
+        "advance"
+      ],
+      "description": "敵機来襲！緊急スクランブル発進せよ",
+      "title": "エアコンバット",
+      "page": 15
+    },
+    {
+      "identifier": "A2330",
+      "category": [
+        "strategy"
+      ],
+      "description": "大人気で絶好調!! 盛りだくさんの3部構成だ!!",
+      "title": "ワールドヒーローズ2",
+      "page": 20
+    },
+    {
+      "identifier": "A2331",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極のハイスコアを叩き出せ!!",
+      "title": "マクロスII",
+      "page": 27
+    },
+    {
+      "identifier": "A2332",
+      "category": [
+        "strategy"
+      ],
+      "description": "5、6面集中攻略",
+      "title": "魔法大作戦",
+      "page": 31
+    },
+    {
+      "identifier": "A2333",
+      "category": [
+        "strategy"
+      ],
+      "description": "立て！諦めるな！",
+      "title": "バーニングライバル",
+      "page": 35
+    },
+    {
+      "identifier": "A2334",
+      "category": [
+        "strategy"
+      ],
+      "description": "新たなるスタートのために",
+      "title": "戦国エース",
+      "page": 43
+    },
+    {
+      "identifier": "A2335",
+      "category": [
+        "strategy"
+      ],
+      "description": "めざせ3分15秒！",
+      "title": "アウトランナーズ",
+      "page": 46
+    },
+    {
+      "identifier": "A2336",
+      "category": [
+        "strategy"
+      ],
+      "description": "あきらめてた人も再チャレンジ",
+      "title": "ガイアポリス",
+      "page": 50
+    },
+    {
+      "identifier": "A2337",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦ダイヤグラムVol.3",
+      "title": "ストリートファイターIIダッシュターボ",
+      "page": 54
+    },
+    {
+      "identifier": "A2338",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ボスのジオンを目指せ！",
+      "title": "ガンダム",
+      "page": 56
+    },
+    {
+      "identifier": "A2339",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲーメスト編集部流楽しみ方",
+      "title": "マッスルボマー",
+      "page": 76
+    },
+    {
+      "identifier": "A2340",
+      "category": [
+        "strategy"
+      ],
+      "description": "ふたりだけの秘密",
+      "title": "戦国エースエンディング集",
+      "page": 80
+    },
+    {
+      "identifier": "A2341",
+      "category": [
+        "strategy"
+      ],
+      "description": "やっぱり突然やってきた",
+      "title": "魔法大作戦名場面集",
+      "page": 81
+    },
+    {
+      "identifier": "A2342",
+      "category": [
+        "advance"
+      ],
+      "description": "宇宙が俺を呼んでいる…",
+      "title": "ハイパーデュエル",
+      "page": 151
+    },
+    {
+      "identifier": "A2343",
+      "category": [
+        "advance"
+      ],
+      "description": "多彩な必殺技を使いこなせ！",
+      "title": "バーニングライバル",
+      "page": 154
+    },
+    {
+      "identifier": "A2344",
+      "category": [
+        "advance"
+      ],
+      "description": "激アツバトルスポーツ",
+      "title": "ヘビースマッシュ",
+      "page": 156
+    },
+    {
+      "identifier": "A2345",
+      "category": [
+        "advance"
+      ],
+      "description": "スケールの大きいシューティング！",
+      "title": "龍神",
+      "page": 158
+    },
+    {
+      "identifier": "A2346",
+      "category": [
+        "review"
+      ],
+      "title": "エメラルディア／おいしいパズルはいりませんか",
+      "page": 159
+    },
+    {
+      "identifier": "A2347",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 66
+    },
+    {
+      "identifier": "A2348",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 67
+    },
+    {
+      "identifier": "A2349",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポット",
+      "page": 86
+    },
+    {
+      "identifier": "A2350",
+      "category": [
+        "column"
+      ],
+      "title": "3Dコーナー",
+      "page": 89
+    },
+    {
+      "identifier": "A2351",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋からわ版",
+      "page": 94
+    },
+    {
+      "identifier": "A2352",
+      "category": [
+        "interview"
+      ],
+      "title": "ビデオ＆CD座談会",
+      "page": 98
+    },
+    {
+      "identifier": "A2353",
+      "category": [
+        "comic"
+      ],
+      "description": "大好評連載第9弾",
+      "title": "龍虎の拳",
+      "page": 95
+    },
+    {
+      "identifier": "A2354",
+      "category": [
+        "comic"
+      ],
+      "title": "天使ばんざい",
+      "page": 103
+    },
+    {
+      "identifier": "A2355",
+      "category": [
+        "submission"
+      ],
+      "title": "DOJINコーナー",
+      "page": 128
+    },
+    {
+      "identifier": "A2356",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 130
+    },
+    {
+      "identifier": "A2357",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 132
+    },
+    {
+      "identifier": "A2358",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A2359",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラー",
+      "page": 141
+    },
+    {
+      "identifier": "A2360",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 150
+    },
+    {
+      "identifier": "A2361",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト100号記念のお知らせ",
+      "page": 82
+    },
+    {
+      "identifier": "A2362",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部",
+      "page": 90
+    },
+    {
+      "identifier": "A2363",
+      "category": [
+        "misc"
+      ],
+      "title": "超特大100号予告",
+      "page": 100
+    },
+    {
+      "identifier": "A2364",
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説2大会のお知らせ",
+      "page": 104
+    },
+    {
+      "identifier": "A2365",
+      "category": [
+        "misc"
+      ],
+      "title": "ワールドヒーローズ2増刊号、ビデオのお知らせ",
+      "page": 160
+    }
+  ]
+}

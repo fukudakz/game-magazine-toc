@@ -1,0 +1,383 @@
+{
+  "bib": {
+    "identifier": "I75",
+    "title": "マル勝ファミコン",
+    "volume": 15,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2719",
+      "category": [
+        "strategy"
+      ],
+      "description": "おまたせ〜のレポート第2弾",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "page": 10
+    },
+    {
+      "identifier": "A2720",
+      "category": [
+        "strategy"
+      ],
+      "description": "発売直後の徹底解析",
+      "title": "ドラゴンボール 神龍の謎",
+      "page": 14
+    },
+    {
+      "identifier": "A2721",
+      "category": [
+        "advance",
+        "interview"
+      ],
+      "description": "話題ふっとう!! 期待のゲーム",
+      "title": "ドラえもん",
+      "lead": "「ドラえもん」は、ハドソンの実力プログラマー3人が能力を100％フル回転させて、完成したゲームなのだ。ここでこその3人に、直撃インタビュー!!",
+      "interviewee": [
+        "野沢勝広",
+        "中本伸一",
+        "菊田政昭"
+      ],
+      "page": 20
+    },
+    {
+      "identifier": "A2722",
+      "category": [
+        "strategy"
+      ],
+      "description": "新作の敵軍団の正体はなんだ!?",
+      "title": "もえろツインビー シナモン博士を救え",
+      "page": 31
+    },
+    {
+      "identifier": "A2723",
+      "category": [
+        "comic"
+      ],
+      "description": "大予想まんが／ビートたけし作",
+      "creator": [
+        "ビートたけし",
+        "村田ヒロシ"
+      ],
+      "title": "たけしの挑戦状",
+      "page": 39
+    },
+    {
+      "identifier": "A2724",
+      "category": [
+        "misc"
+      ],
+      "description": "1冊まるごとプレゼント号 アンケートに答えて、ほしい賞品をもらおう！",
+      "title": "勝ファミコン大アンケート",
+      "page": 44
+    },
+    {
+      "identifier": "A2725",
+      "category": [
+        "advance"
+      ],
+      "description": "年末年始の発売ゲームをドドーンと紹介",
+      "title": "超新作特Q",
+      "page": 49
+    },
+    {
+      "identifier": "A2726",
+      "category": [
+        "advance"
+      ],
+      "title": "キングコング2 怒りのメガトンパンチ",
+      "page": 50
+    },
+    {
+      "identifier": "A2727",
+      "category": [
+        "advance"
+      ],
+      "title": "プロ野球ファミリースタジアム",
+      "page": 52
+    },
+    {
+      "identifier": "A2728",
+      "category": [
+        "advance"
+      ],
+      "title": "メトロクロス",
+      "page": 54
+    },
+    {
+      "identifier": "A2729",
+      "category": [
+        "advance"
+      ],
+      "title": "きね子",
+      "page": 56
+    },
+    {
+      "identifier": "A2730",
+      "category": [
+        "advance"
+      ],
+      "title": "アテナ",
+      "page": 58
+    },
+    {
+      "identifier": "A2731",
+      "category": [
+        "advance"
+      ],
+      "title": "トランスフォーマー コンボイの謎",
+      "page": 59
+    },
+    {
+      "identifier": "A2732",
+      "category": [
+        "advance"
+      ],
+      "title": "飛龍の拳",
+      "page": 60
+    },
+    {
+      "identifier": "A2733",
+      "category": [
+        "advance"
+      ],
+      "title": "プロゴルファー猿",
+      "page": 61
+    },
+    {
+      "identifier": "A2734",
+      "category": [
+        "advance"
+      ],
+      "title": "ディグダグ",
+      "page": 62
+    },
+    {
+      "identifier": "A2735",
+      "category": [
+        "advance"
+      ],
+      "title": "ザナック",
+      "page": 64
+    },
+    {
+      "identifier": "A2736",
+      "category": [
+        "advance"
+      ],
+      "title": "消えたプリンセス／アイギーナの予言",
+      "page": 65
+    },
+    {
+      "identifier": "A2737",
+      "category": [
+        "advance"
+      ],
+      "title": "地底大陸オルドーラ／ホッターマンの地底探険",
+      "page": 66
+    },
+    {
+      "identifier": "A2738",
+      "category": [
+        "advance"
+      ],
+      "title": "クレイジークライマー",
+      "page": 67
+    },
+    {
+      "identifier": "A2739",
+      "category": [
+        "advance"
+      ],
+      "title": "ディープ・ダンジョン魔洞戦紀／水晶の龍",
+      "page": 68
+    },
+    {
+      "identifier": "A2740",
+      "category": [
+        "advance"
+      ],
+      "title": "魔鐘／アップルタウン物語",
+      "page": 69
+    },
+    {
+      "identifier": "A2741",
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェール",
+      "page": 70
+    },
+    {
+      "identifier": "A2742",
+      "category": [
+        "advance"
+      ],
+      "title": "マドゥーラの翼",
+      "page": 71
+    },
+    {
+      "identifier": "A2743",
+      "category": [
+        "advance"
+      ],
+      "title": "レイラ",
+      "page": 72
+    },
+    {
+      "identifier": "A2744",
+      "category": [
+        "advance"
+      ],
+      "title": "新人類",
+      "page": 74
+    },
+    {
+      "identifier": "A2745",
+      "category": [
+        "advance"
+      ],
+      "title": "ガルフォース",
+      "page": 76
+    },
+    {
+      "identifier": "A2746",
+      "category": [
+        "column"
+      ],
+      "description": "ミヤーマンとテルコン大暴れ",
+      "title": "おもわず集合 勝族",
+      "page": 79
+    },
+    {
+      "identifier": "A2747",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ 腕じまん・テクじまん",
+      "title": "ハイスコア／オフィシャル・ランキング",
+      "page": 84
+    },
+    {
+      "identifier": "A2748",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 86
+    },
+    {
+      "identifier": "A2749",
+      "category": [
+        "advance"
+      ],
+      "description": "アクションRPG",
+      "title": "火の鳥 鳳凰編 我王の冒険",
+      "page": 87
+    },
+    {
+      "identifier": "A2750",
+      "category": [
+        "advance"
+      ],
+      "description": "開発ミニ・ニュース",
+      "title": "時空の旅人",
+      "page": 91
+    },
+    {
+      "identifier": "A2751",
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラと必殺ワザ",
+      "title": "闘いの挽歌",
+      "page": 92
+    },
+    {
+      "identifier": "A2752",
+      "category": [
+        "strategy"
+      ],
+      "description": "デーモン小暮がマイキャラだ!",
+      "title": "聖飢魔II 悪魔の逆襲",
+      "page": 96
+    },
+    {
+      "identifier": "A2753",
+      "category": [
+        "strategy"
+      ],
+      "description": "最新勝テクとバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 100
+    },
+    {
+      "identifier": "A2754",
+      "category": [
+        "submission"
+      ],
+      "description": "キディランドからも情報が送れるゾ",
+      "title": "ウラ勝箱",
+      "page": 103
+    },
+    {
+      "identifier": "A2755",
+      "category": [
+        "misc"
+      ],
+      "description": "最新ゲームとテク情報",
+      "title": "ウラ電語局",
+      "page": 104
+    },
+    {
+      "identifier": "A2756",
+      "category": [
+        "misc"
+      ],
+      "description": "部員証がもらえる",
+      "title": "情報部員募集",
+      "page": 109
+    },
+    {
+      "identifier": "A2757",
+      "category": [
+        "submission"
+      ],
+      "title": "リターンおぶボツだー",
+      "page": 110
+    },
+    {
+      "identifier": "A2758",
+      "category": [
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 111
+    },
+    {
+      "identifier": "A2759",
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・アラ・カルト",
+      "page": 114
+    },
+    {
+      "identifier": "A2760",
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 116
+    },
+    {
+      "identifier": "A2761",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発売時刻表",
+      "page": 118
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 4,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン勝本 Vol.2",
+      "title": "スーパーマリオ ブラザーズ2",
+      "page": 47
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "メーカー別徹底研究 第3弾 Part 1／最新ソフト情報",
+      "title": "ソロモンの鍵",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "メーカー別徹底研究 第3弾 Part 2／完全先取り",
+      "title": "アルゴスの戦士",
+      "page": 18
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー別徹底研究 第3弾 Part 3／テクモ様おねがい",
+      "title": "このゲームをファミコンに…",
+      "page": 20
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "メーカー別徹底研究 第3弾 Part 4／まだまだナゾがいっぱい",
+      "title": "マイティボンジャック",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "同時進行ドキュメント『私はこうして竜王に会った』",
+      "title": "ドラゴンクエスト 征服への道",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "フォトスクープ これがW9の全マップだ!!",
+      "title": "スーパーマリオ2",
+      "page": 34
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "究極の2人プレイゲーム／まんが版",
+      "creator": [
+        "村田ヒロシ",
+        "辻猛"
+      ],
+      "title": "スーパーチャイニーズ",
+      "page": 47
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "テクニックマニュアル第3弾!! 完結編ステージ5〜7",
+      "title": "魔界村",
+      "page": 94
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新エキスプレス 新作特Q",
+      "title": "ナムコ新作発表!!",
+      "page": 102
+    },
+    {
+      "category": [
+        "advance",
+        "interview"
+      ],
+      "description": "最新エキスプレス 新作特Q",
+      "interviewee": [
+        "本多さん"
+      ],
+      "title": "バナナ",
+      "page": 104
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新エキスプレス 新作特Q",
+      "title": "北斗の拳",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新エキスプレス 新作特Q",
+      "title": "キングスナイト",
+      "page": 107
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新エキスプレス 新作特Q",
+      "title": "ASO",
+      "page": 108
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "夏休みイベント特集",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 109
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "うわさの大企画",
+      "title": "スーパーファミコン・フェスティバルほか",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルカツ読者プレゼント",
+      "page": 115
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "めちゃくちゃ早い新作ミサイル",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "こいつは便利！",
+      "title": "新作特Q発車時刻表",
+      "page": 117
+    },
+    {
+      "category": [
+        "strategy",
+        "submission"
+      ],
+      "description": "読者投稿 隠れキャラぞくぞく発見!! B-ウィングが",
+      "title": "ファミコン拳士タカのウラ勝テクニック",
+      "page": 83
+    },
+    {
+      "category": [
+        "submission",
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 88
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝組／ウラ勝電話局",
+      "page": 89
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "愛読者アンケート",
+      "page": 46
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 82
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "勝族",
+      "page": 75
+    }
+  ]
+}

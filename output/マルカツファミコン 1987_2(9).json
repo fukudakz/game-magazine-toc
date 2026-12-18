@@ -1,0 +1,287 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 2,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコ初のAVG 話題集中",
+      "title": "さんまの名探偵",
+      "lead": "テレビでおなじみの関西お笑いタレント総出演。犯人はだれだ!?",
+      "page": 15
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "名探偵・神宮寺三郎登場",
+      "title": "新宿中央公園殺人事件",
+      "lead": "大都会の死角で起こった、奇妙な殺人事件を解決するのはキミだ。",
+      "page": 26
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "そう快シューティングゲーム",
+      "title": "ダーティペア",
+      "lead": "マイキャラはユリとケイの美少女2人。マッドサイエンティストの悪だくみをぶっつぶせ。",
+      "page": 36
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ロマンチックなアクションRPG",
+      "title": "愛戦士ニコル",
+      "lead": "なぞの敵にねらわれた恋人ステラを求めて長い旅が始まる。",
+      "page": 40
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新タイプ けんかアクション",
+      "title": "熱血硬派くにおくん",
+      "lead": "ワルがうろうろうろうろしいぜ。親友ヒロシのかたきうち。",
+      "page": 55
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "興奮指数120% アスレチックアクション",
+      "title": "はちゃめちゃ大進撃 アルゴスの戦士",
+      "lead": "山あり、谷あり、ちょっとした気のゆるみが命とり。敵キャラもデカイぞ。",
+      "page": 60
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "家族そろって楽しめる競馬ゲーム",
+      "title": "ファミリージョッキー",
+      "page": 66
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "海賊の財宝を手に入れる。アクションRPG",
+      "title": "HIGEMARU魔界島7つの島大冒険",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底解析",
+      "title": "グーニーズ2",
+      "page": 80
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "速報!!",
+      "title": "ゴルフJAPANコース トーナメント・ニュース",
+      "page": 47
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラゴンクエストII 究極のヒント集",
+      "lead": "9900質問電話番外編",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ウラ技もオモテ技もバッチリ",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "グリーンベレー／南国指令!!特集",
+      "page": 56
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "大ウラザワわざ大事典",
+      "lead": "こんなウラを知っているか",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ブラザーズのサインはV",
+      "lead": "新登場のコーナーだぞ",
+      "page": 108
+    },
+    {
+      "category": [
+        "column",
+        "submission"
+      ],
+      "title": "おたよりのもらっぺ",
+      "lead": "全国のファミコン・ファンの通信らん",
+      "page": 112
+    },
+    {
+      "category": [
+        "comic",
+        "submission"
+      ],
+      "creator": [
+        "中野豪"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "質問電話の番号",
+      "page": 54
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "GW3大勝イベント情報",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラゴンプレス",
+      "page": 120
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "レリクスー暗黒要塞",
+      "page": [
+        120
+      ]
+    },
+    {
+      "title": "うっでい ぽこ",
+      "page": [
+        124
+      ]
+    },
+    {
+      "title": "アテナ",
+      "page": [
+        127
+      ]
+    },
+    {
+      "title": "セクションZ",
+      "page": [
+        128
+      ]
+    },
+    {
+      "title": "聖剣サイコカリバー",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "バツ&テリー",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "スペランカーII 勇者への挑戦",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "エルナークの財宝",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "リフレクトワールド",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "エアーフォートレス",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "シェラザード",
+      "page": [
+        133
+      ]
+    },
+    {
+      "title": "所さんのまもるもせめるも",
+      "page": [
+        133
+      ]
+    },
+    {
+      "title": "ロマンシア",
+      "platform": "パソコンゲーム",
+      "page": [
+        134
+      ]
+    },
+    {
+      "title": "魂斗羅",
+      "platform": "アーケードゲーム",
+      "page": [
+        135
+      ]
+    },
+    {
+      "title": "ダブルドラゴン",
+      "platform": "アーケードゲーム",
+      "page": [
+        135
+      ]
+    }
+  ]
+}

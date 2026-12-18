@@ -1,0 +1,306 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 83,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ついに日本一決定!!",
+      "title": "これが決勝戦だ!!",
+      "page": 3
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "大激戦!!",
+      "title": "炎の準決勝!!",
+      "page": 6
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "最もおもしろい組み合わせ!!",
+      "title": "究極の対戦 準々決勝",
+      "page": 8
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "全記録",
+      "title": "君の地元代表はどこ?",
+      "page": 10
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "持ちキャラ同士で大激戦",
+      "title": "3位決定戦",
+      "page": 40
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "これが全国レベルの技だ!!",
+      "page": 41
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベスト8&キャラクター賞選手名鑑",
+      "page": 42
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "座談会",
+      "title": "俺たちはこれで勝った!!",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ひたすら気力を蓄え!!",
+      "title": "龍虎の拳",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "一撃必殺のサイビット",
+      "title": "R-TYPE LEO",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最難関コースに突撃!!",
+      "title": "バーチャレーシング",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "男はやっぱりふきでぇーい!!",
+      "title": "富士山バスター",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "カルーく、つき抜けろ",
+      "title": "ジンジンジップ",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "飛び道具は大切に!",
+      "title": "バッキーオヘア",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "カイルの仇、あもうとったね!!",
+      "title": "ドキューン!!",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボクは物知り博士君だい!",
+      "title": "カプコンワールド2",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "徹底解剖",
+      "title": "ワールドヒーローズ大百科",
+      "page": 71
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "懐かしいほどかわいいのだ!!",
+      "title": "コスモギャング ザ パズル",
+      "page": 132
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "痛快! 波乗りシューティング",
+      "title": "ライディングファイト",
+      "page": 133
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ついに出たぁ!!",
+      "title": "クイズF-1 ワンツーフィニッシュ",
+      "page": 136
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "8種類のガンダムが登場!!",
+      "title": "SDガンダムネオバトリング",
+      "page": 135
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ガルメテス/ビッグファイト",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "オールカプコン制作秘話",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "AMOAショーにいってきました",
+      "title": "アメリカはこうでした!!",
+      "page": 139
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 46
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 49
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "超ホットスペース早耳コーナー",
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "焼き芋ボーイ ゲームストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 76
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOH.JINコーナー",
+      "page": 86
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第6弾",
+      "title": "餓狼伝説—新たなる闘い—",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 52
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "風まかせ",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "We Love VGM",
+      "page": 103
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 121
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 130
+    }
+  ]
+}

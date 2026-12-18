@@ -1,0 +1,261 @@
+{
+  "bib": {
+    "identifier": "I80",
+    "title": "マル勝ファミコン",
+    "volume": 5,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2888",
+      "category": [
+        "strategy",
+        "submission"
+      ],
+      "description": "スタ・ソルにウラ技ぞくぞく!!",
+      "title": "ウラ勝テクニック",
+      "page": 7
+    },
+    {
+      "identifier": "A2889",
+      "category": [
+        "comic",
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 14
+    },
+    {
+      "identifier": "A2890",
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー別徹底研究第4弾",
+      "title": "コナミ",
+      "page": 19
+    },
+    {
+      "identifier": "A2891",
+      "category": [
+        "advance"
+      ],
+      "description": "Part.1 最新ソフト情報",
+      "title": "がんばれ！ゴエモン からくり道中",
+      "page": 20
+    },
+    {
+      "identifier": "A2892",
+      "category": [
+        "misc"
+      ],
+      "description": "Part.2",
+      "title": "コナミゲームグラフィティ",
+      "page": 28
+    },
+    {
+      "identifier": "A2893",
+      "category": [
+        "submission"
+      ],
+      "description": "Part.3",
+      "title": "コナミさまおねがい このゲームをファミコンにして",
+      "page": 29
+    },
+    {
+      "identifier": "A2894",
+      "category": [
+        "advance"
+      ],
+      "description": "本格RPG",
+      "title": "キングスナイト",
+      "page": 30
+    },
+    {
+      "identifier": "A2895",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ2～4 完全エリアマップ公開!!",
+      "title": "スターソルジャー",
+      "page": 34
+    },
+    {
+      "identifier": "A2896",
+      "category": [
+        "comic"
+      ],
+      "description": "まんが版",
+      "title": "総まとめ 魔界村",
+      "page": 39
+    },
+    {
+      "identifier": "A2897",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン勝本 Vol.3",
+      "title": "スーパーマリオブラザーズ2（後編）",
+      "page": 47
+    },
+    {
+      "identifier": "A2898",
+      "category": [
+        "submission"
+      ],
+      "title": "おもわず集合家族！",
+      "page": 83
+    },
+    {
+      "identifier": "A2899",
+      "category": [
+        "submission"
+      ],
+      "title": "ファミコンネットワーク キミのアイデア募集",
+      "page": 90
+    },
+    {
+      "identifier": "A2900",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコ",
+      "title": "夏の新作大特集",
+      "page": 91
+    },
+    {
+      "identifier": "A2901",
+      "category": [
+        "advance"
+      ],
+      "title": "バベルの塔",
+      "page": 92
+    },
+    {
+      "identifier": "A2902",
+      "category": [
+        "advance"
+      ],
+      "title": "ワルキューレの冒険",
+      "page": 96
+    },
+    {
+      "identifier": "A2903",
+      "category": [
+        "advance"
+      ],
+      "title": "スカイキッド",
+      "page": 100
+    },
+    {
+      "identifier": "A2904",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略のカギ教えます！",
+      "title": "ソロモンの鍵",
+      "page": 102
+    },
+    {
+      "identifier": "A2905",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲーム最新情報",
+      "title": "新作特Q",
+      "page": 109
+    },
+    {
+      "identifier": "A2906",
+      "category": [
+        "misc"
+      ],
+      "description": "夏休みイベント大紹介",
+      "title": "スーパー勝ファミコン・フェスティバル",
+      "page": 110
+    },
+    {
+      "identifier": "A2907",
+      "category": [
+        "review"
+      ],
+      "title": "バレーボール",
+      "page": 110
+    },
+    {
+      "identifier": "A2908",
+      "category": [
+        "review"
+      ],
+      "title": "涙の倉庫番スペシャル",
+      "page": 111
+    },
+    {
+      "identifier": "A2909",
+      "category": [
+        "review"
+      ],
+      "title": "北斗の拳",
+      "page": 112
+    },
+    {
+      "identifier": "A2910",
+      "category": [
+        "review"
+      ],
+      "title": "テラフォース",
+      "page": 114
+    },
+    {
+      "identifier": "A2911",
+      "category": [
+        "review"
+      ],
+      "title": "機動戦士Zガンダム",
+      "page": 115
+    },
+    {
+      "identifier": "A2912",
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 118
+    },
+    {
+      "identifier": "A2913",
+      "category": [
+        "submission"
+      ],
+      "title": "マルカツ読者プレゼント",
+      "page": 122
+    },
+    {
+      "identifier": "A2914",
+      "category": [
+        "misc"
+      ],
+      "title": "新作ミサイル・うわさの大予言",
+      "page": 123
+    },
+    {
+      "identifier": "A2915",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発車時刻表",
+      "page": 124
+    },
+    {
+      "identifier": "A2916",
+      "category": [
+        "column"
+      ],
+      "title": "アッコの私は名人になる!!",
+      "page": 125
+    }
+  ]
+}

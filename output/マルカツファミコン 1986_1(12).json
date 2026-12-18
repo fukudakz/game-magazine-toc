@@ -1,0 +1,354 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 12,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "勝ディスク班 総力特集 本年度最高のディスクと大評判!!",
+      "title": "悪魔城ドラキュラ",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "モンスターの秘密が初めて解明される",
+      "title": "ストーリー＆モンスター・マニュアル",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ハイなワザを身につける",
+      "title": "マップ＆テクニック・マニュアル",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 1（STAGE 1～3）",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 2（STAGE 4～6）",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 3（STAGE 7～9）",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 4（STAGE 10～12）",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 5（STAGE 13～15）",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キミはもうここまで見られたか テク＆ハイライトシーン",
+      "title": "BLOCK 6",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラキュラ完全攻略法",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツ名物 第3弾",
+      "title": "スーパー2大対決",
+      "page": 47
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパー・スターフォース",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 60
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート 話題ふっとう!!",
+      "title": "ドラゴンボール",
+      "page": 68
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "街でうわさのハドソン新作",
+      "title": "迷宮組曲",
+      "page": 72
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "銀河伝承 GALAXY ODYSSEY",
+      "page": 71
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "うる星やつら ラムのウェディングベル",
+      "page": 74
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "戦場の狼",
+      "page": 76
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "バギーホッパー",
+      "page": 79
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "テラクレスタ",
+      "page": 80
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アイギーナの予言",
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "愛読者アンケート",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "愛読者プレゼント",
+      "page": 95
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "キングスナイト",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 96
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "DOGレポート 発売第一弾",
+      "title": "アップルタウン物語",
+      "page": 100
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "ポチ・ナカジ・スケルトンにファンレター殺到!! 『ワルキューレの冒険』特集",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 104
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野 豪"
+      ],
+      "page": 114
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "億万点長者番付",
+      "page": 44
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "おもわず集合（勝）族",
+      "creator": [
+        "宮のふなお",
+        "渡辺てるこ"
+      ],
+      "page": 75
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "『時空の旅人』のアニメ＆ゲーム情報",
+      "title": "角川アニメ・ランド",
+      "page": 84
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "怒 IKARI",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "元祖西遊記スーパーモンキー大冒険",
+      "page": 121
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "聖飢魔II 悪魔の逆襲",
+      "page": 122
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェール",
+      "page": 122
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "トランスフォーマー・コンボイの謎",
+      "page": 123
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "プロレス／アイディアンの村／オセロ",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 125
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "勝トップ・ベスト10",
+      "page": 126
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q・発車時刻表",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツお便利手帳",
+      "title": "テレホンサービス徹底ガイド",
+      "page": 39
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ箱",
+      "page": 109
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ電話",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 111
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 130
+    }
+  ]
+}

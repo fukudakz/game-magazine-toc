@@ -1,0 +1,340 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "マル勝ファミコン",
+    "volume": 15,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "おまたせ〜のレポート第2弾",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "発売直後の徹底解析",
+      "title": "ドラゴンボール 神龍の謎",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance",
+        "interview"
+      ],
+      "description": "話題ふっとう!! 期待のゲーム",
+      "title": "ドラえもん",
+      "lead": "「ドラえもん」は、ハドソンの実力プログラマー3人が能力を100％フル回転させて、完成したゲームなのだ。ここでこその3人に、直撃インタビュー!!",
+      "interviewee": [
+        "野沢勝広",
+        "中本伸一",
+        "菊田政昭"
+      ],
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "新作の敵軍団の正体はなんだ!?",
+      "title": "もえろツインビー シナモン博士を救え",
+      "page": 31
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大予想まんが／ビートたけし作",
+      "creator": [
+        "ビートたけし",
+        "村田ヒロシ"
+      ],
+      "title": "たけしの挑戦状",
+      "page": 39
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "1冊まるごとプレゼント号 アンケートに答えて、ほしい賞品をもらおう！",
+      "title": "勝ファミコン大アンケート",
+      "page": 44
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "年末年始の発売ゲームをドドーンと紹介",
+      "title": "超新作特Q",
+      "page": 49
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "キングコング2 怒りのメガトンパンチ",
+      "page": 50
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "プロ野球ファミリースタジアム",
+      "page": 52
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メトロクロス",
+      "page": 54
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "きね子",
+      "page": 56
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アテナ",
+      "page": 58
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "トランスフォーマー コンボイの謎",
+      "page": 59
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "飛龍の拳",
+      "page": 60
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "プロゴルファー猿",
+      "page": 61
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ディグダグ",
+      "page": 62
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ザナック",
+      "page": 64
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "消えたプリンセス／アイギーナの予言",
+      "page": 65
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "地底大陸オルドーラ／ホッターマンの地底探険",
+      "page": 66
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クレイジークライマー",
+      "page": 67
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ディープ・ダンジョン魔洞戦紀／水晶の龍",
+      "page": 68
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "魔鐘／アップルタウン物語",
+      "page": 69
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェール",
+      "page": 70
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "マドゥーラの翼",
+      "page": 71
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "レイラ",
+      "page": 72
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新人類",
+      "page": 74
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ガルフォース",
+      "page": 76
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "ミヤーマンとテルコン大暴れ",
+      "title": "おもわず集合 勝族",
+      "page": 79
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ 腕じまん・テクじまん",
+      "title": "ハイスコア／オフィシャル・ランキング",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 86
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "アクションRPG",
+      "title": "火の鳥 鳳凰編 我王の冒険",
+      "page": 87
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "開発ミニ・ニュース",
+      "title": "時空の旅人",
+      "page": 91
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラと必殺ワザ",
+      "title": "闘いの挽歌",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "デーモン小暮がマイキャラだ!",
+      "title": "聖飢魔II 悪魔の逆襲",
+      "page": 96
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最新勝テクとバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 100
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "キディランドからも情報が送れるゾ",
+      "title": "ウラ勝箱",
+      "page": 103
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "最新ゲームとテク情報",
+      "title": "ウラ電語局",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "部員証がもらえる",
+      "title": "情報部員募集",
+      "page": 109
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "リターンおぶボツだー",
+      "page": 110
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 111
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・アラ・カルト",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発売時刻表",
+      "page": 118
+    }
+  ]
+}

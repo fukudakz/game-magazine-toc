@@ -1,0 +1,324 @@
+{
+  "bib": {
+    "identifier": "I95",
+    "title": "マル勝ファミコン",
+    "volume": 2,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3422",
+      "category": [
+        "strategy"
+      ],
+      "description": "堂々36ページ まるごと大特集",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "lead": "船を手に入れたらここを読め",
+      "page": 47
+    },
+    {
+      "identifier": "A3423",
+      "category": [
+        "advance"
+      ],
+      "description": "パチンコ以上のアイテムも登場、RPGの要素もプラスされた",
+      "title": "グーニーズ2 フラッテリー最後の挑戦",
+      "lead": "グラフィックもきれいになって大迫力",
+      "page": 8
+    },
+    {
+      "identifier": "A3424",
+      "category": [
+        "review"
+      ],
+      "description": "夢の村の村長さんのムスメがさらわれた 救うのはキミだ",
+      "title": "エスパードリーム",
+      "lead": "このゲームでエスパーの体験ができる",
+      "page": 14
+    },
+    {
+      "identifier": "A3425",
+      "category": [
+        "review"
+      ],
+      "description": "全力疾走 スピード感最高のゲーム",
+      "title": "とびだせ大作戦",
+      "lead": "3Dメガネでとびだす立体画面になる",
+      "page": 20
+    },
+    {
+      "identifier": "A3426",
+      "category": [
+        "review"
+      ],
+      "description": "ディズニーの人気者がファミコンに集合",
+      "title": "ミッキーマウス",
+      "lead": "強い敵をやっつけてアリスを救おう",
+      "page": 28
+    },
+    {
+      "identifier": "A3427",
+      "category": [
+        "advance"
+      ],
+      "description": "カプコン初のアクションRPG",
+      "title": "HIGEMARU 魔界島 7つの島大冒険",
+      "page": 34
+    },
+    {
+      "identifier": "A3428",
+      "category": [
+        "review"
+      ],
+      "description": "巨大恐竜たちをなぎ倒せ",
+      "title": "新人類",
+      "page": 42
+    },
+    {
+      "identifier": "A3429",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲーム必勝テクと楽しいバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "ドラゴンクエストII特集",
+      "page": 92
+    },
+    {
+      "identifier": "A3430",
+      "category": [
+        "strategy"
+      ],
+      "title": "大ワザ小ワザ大事典",
+      "lead": "便利でお役立ちのテク紹介",
+      "page": 102
+    },
+    {
+      "identifier": "A3431",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 104
+    },
+    {
+      "identifier": "A3432",
+      "category": [
+        "submission"
+      ],
+      "title": "おたよりのもらっペ",
+      "lead": "のってもらえるマルカツバッジ",
+      "page": 108
+    },
+    {
+      "identifier": "A3433",
+      "category": [
+        "advance"
+      ],
+      "description": "新作特Qのタイトルが変わった",
+      "title": "ドラゴン・プレス",
+      "page": 113
+    },
+    {
+      "identifier": "A3434",
+      "category": [
+        "advance"
+      ],
+      "title": "はちゃめちゃ大進撃",
+      "page": 114
+    },
+    {
+      "identifier": "A3435",
+      "category": [
+        "advance"
+      ],
+      "title": "アルゴスの戦士",
+      "page": 114
+    },
+    {
+      "identifier": "A3436",
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 116
+    },
+    {
+      "identifier": "A3437",
+      "category": [
+        "advance"
+      ],
+      "title": "タッチ ミステリー・オブ・トライアングル",
+      "page": 117
+    },
+    {
+      "identifier": "A3438",
+      "category": [
+        "advance"
+      ],
+      "title": "アテナ",
+      "page": 118
+    },
+    {
+      "identifier": "A3439",
+      "category": [
+        "advance"
+      ],
+      "title": "ダーティペア プロジェクトエデン",
+      "page": 118
+    },
+    {
+      "identifier": "A3440",
+      "category": [
+        "advance"
+      ],
+      "title": "熱血硬派くにおくん",
+      "page": 119
+    },
+    {
+      "identifier": "A3441",
+      "category": [
+        "advance"
+      ],
+      "title": "南国指令!! SPY vs SPY",
+      "page": 120
+    },
+    {
+      "identifier": "A3442",
+      "category": [
+        "advance"
+      ],
+      "title": "スペランカーII 勇者への挑戦",
+      "page": 121
+    },
+    {
+      "identifier": "A3443",
+      "category": [
+        "advance"
+      ],
+      "title": "九路盤囲碁",
+      "page": 121
+    },
+    {
+      "identifier": "A3444",
+      "category": [
+        "advance"
+      ],
+      "title": "〈パソコン〉ザナドゥシナリオII",
+      "page": 122
+    },
+    {
+      "identifier": "A3445",
+      "category": [
+        "advance"
+      ],
+      "title": "〈アーケード〉サイキックファイブ",
+      "page": 123
+    },
+    {
+      "identifier": "A3446",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてプレゼントを当てよう",
+      "title": "愛読者プレゼント",
+      "page": 91
+    },
+    {
+      "identifier": "A3447",
+      "category": [
+        "misc"
+      ],
+      "title": "アンケート",
+      "page": 90
+    },
+    {
+      "identifier": "A3448",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームにつきづまったらこのページ",
+      "title": "RPG忍法帳",
+      "page": 39
+    },
+    {
+      "identifier": "A3449",
+      "category": [
+        "column"
+      ],
+      "description": "ファミコンの周辺情報まんさい",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 83
+    },
+    {
+      "identifier": "A3450",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲームの実力が全国レベルでわかる",
+      "title": "ゲーム別ランキングチャート",
+      "page": 86
+    },
+    {
+      "identifier": "A3451",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲームの人気度や期待度ビシバシ",
+      "title": "ソフト・ベスト10",
+      "page": 88
+    },
+    {
+      "identifier": "A3452",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝箱",
+      "page": 99
+    },
+    {
+      "identifier": "A3453",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 100
+    },
+    {
+      "identifier": "A3454",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 101
+    },
+    {
+      "identifier": "A3455",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A3456",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    },
+    {
+      "identifier": "A3457",
+      "category": [
+        "misc"
+      ],
+      "title": "ゴルフトーナメントニュース",
+      "page": 112
+    }
+  ]
+}

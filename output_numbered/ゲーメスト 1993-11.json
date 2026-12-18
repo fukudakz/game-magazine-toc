@@ -1,0 +1,336 @@
+{
+  "bib": {
+    "identifier": "I67",
+    "title": "月刊ゲーメスト",
+    "volume": 101,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2405",
+      "category": [
+        "advance"
+      ],
+      "description": "93年人気ゲームアンケート第1位",
+      "title": "スーパーストリートファイターII",
+      "page": 2
+    },
+    {
+      "identifier": "A2406",
+      "category": [
+        "advance"
+      ],
+      "description": "新旧キャラ揃いぶみ格闘絵巻！",
+      "title": "餓狼伝説スペシャル",
+      "page": 8
+    },
+    {
+      "identifier": "A2407",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極攻略大特集 対戦＆対CPU戦",
+      "title": "サムライスピリッツ",
+      "page": 13
+    },
+    {
+      "identifier": "A2408",
+      "category": [
+        "strategy"
+      ],
+      "description": "ピットインなしで走りきれ！",
+      "title": "グランドエフェクト",
+      "page": 27
+    },
+    {
+      "identifier": "A2409",
+      "category": [
+        "strategy"
+      ],
+      "description": "大予言！キミもクリアできる!!",
+      "title": "ノストラダムス",
+      "page": 36
+    },
+    {
+      "identifier": "A2410",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミディアムコースを完全制覇",
+      "title": "マクロスII",
+      "page": 39
+    },
+    {
+      "identifier": "A2411",
+      "category": [
+        "strategy"
+      ],
+      "description": "格闘ハンドボール対戦攻略!!",
+      "title": "ヘビースマッシュ",
+      "page": 42
+    },
+    {
+      "identifier": "A2412",
+      "category": [
+        "misc"
+      ],
+      "title": "石井ぜんじのAMショー大総括",
+      "page": 49
+    },
+    {
+      "identifier": "A2413",
+      "category": [
+        "misc"
+      ],
+      "title": "メーカー別リポート",
+      "page": 50
+    },
+    {
+      "identifier": "A2414",
+      "category": [
+        "interview"
+      ],
+      "title": "座談会",
+      "page": 52
+    },
+    {
+      "identifier": "A2415",
+      "category": [
+        "comic"
+      ],
+      "title": "マンガリポート",
+      "creator": [
+        "古葉美一"
+      ],
+      "page": 56
+    },
+    {
+      "identifier": "A2416",
+      "category": [
+        "misc"
+      ],
+      "title": "祝！新創刊コミックゲーメスト",
+      "page": 58
+    },
+    {
+      "identifier": "A2417",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 68
+    },
+    {
+      "identifier": "A2418",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 69
+    },
+    {
+      "identifier": "A2419",
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説2大会リポート",
+      "page": 78
+    },
+    {
+      "identifier": "A2420",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 85
+    },
+    {
+      "identifier": "A2421",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部",
+      "page": 90
+    },
+    {
+      "identifier": "A2422",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 93
+    },
+    {
+      "identifier": "A2423",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 96
+    },
+    {
+      "identifier": "A2424",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 98
+    },
+    {
+      "identifier": "A2425",
+      "category": [
+        "column"
+      ],
+      "title": "天使ぱんざい",
+      "page": 100
+    },
+    {
+      "identifier": "A2426",
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第4弾",
+      "title": "龍虎の拳",
+      "page": 109
+    },
+    {
+      "identifier": "A2427",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 126
+    },
+    {
+      "identifier": "A2428",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 127
+    },
+    {
+      "identifier": "A2429",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 128
+    },
+    {
+      "identifier": "A2430",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントコーナー",
+      "page": 129
+    },
+    {
+      "identifier": "A2431",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 139
+    },
+    {
+      "identifier": "A2432",
+      "category": [
+        "advance"
+      ],
+      "description": "情無用のデスマッチ",
+      "title": "サイバースレッド",
+      "page": 150
+    },
+    {
+      "identifier": "A2433",
+      "category": [
+        "advance"
+      ],
+      "description": "弱きものよ血の名を語るべからず！",
+      "title": "豪血寺一族",
+      "page": 152
+    },
+    {
+      "identifier": "A2434",
+      "category": [
+        "advance"
+      ],
+      "description": "思わず自分も避けちゃう!?",
+      "title": "バーチャファイター",
+      "page": 153
+    },
+    {
+      "identifier": "A2435",
+      "category": [
+        "advance"
+      ],
+      "description": "家庭用ゲーム覇者ついに登場！",
+      "title": "ソニック ザ ヘッジホッグ",
+      "page": 155
+    },
+    {
+      "identifier": "A2436",
+      "category": [
+        "advance"
+      ],
+      "description": "陽気でフレンドリーなバーチャルロボット!!",
+      "title": "ポリネットウォリアーズ",
+      "page": 156
+    },
+    {
+      "identifier": "A2437",
+      "category": [
+        "advance"
+      ],
+      "description": "反射神経とテクニックで勝負だ！",
+      "title": "ニューマンアスレチックス",
+      "page": 157
+    },
+    {
+      "identifier": "A2438",
+      "category": [
+        "advance"
+      ],
+      "description": "超本格的怪獣アクション!!",
+      "title": "ゴジラ",
+      "page": 158
+    },
+    {
+      "identifier": "A2439",
+      "category": [
+        "advance"
+      ],
+      "description": "オレのサイクロン号は誰にも負けない！",
+      "title": "仮面ライダー倶楽部バトルレーサー",
+      "page": 159
+    },
+    {
+      "identifier": "A2440",
+      "category": [
+        "advance"
+      ],
+      "description": "4人の闘う正義の使徒",
+      "title": "野球格闘リーグマン",
+      "page": 160
+    },
+    {
+      "identifier": "A2441",
+      "category": [
+        "advance"
+      ],
+      "description": "かわいい顔して高難度",
+      "title": "ぐっすんおよよ",
+      "page": 161
+    },
+    {
+      "identifier": "A2442",
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ増刊、ビデオ発売",
+      "page": 162
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "bib": {
+    "identifier": "I72",
+    "title": "マル勝ファミコン",
+    "volume": 12,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2575",
+      "category": [
+        "strategy"
+      ],
+      "description": "勝ディスク班 総力特集 本年度最高のディスクと大評判!!",
+      "title": "悪魔城ドラキュラ",
+      "page": 8
+    },
+    {
+      "identifier": "A2576",
+      "category": [
+        "strategy"
+      ],
+      "description": "モンスターの秘密が初めて解明される",
+      "title": "ストーリー＆モンスター・マニュアル",
+      "page": 8
+    },
+    {
+      "identifier": "A2577",
+      "category": [
+        "strategy"
+      ],
+      "description": "ハイなワザを身につける",
+      "title": "マップ＆テクニック・マニュアル",
+      "page": 14
+    },
+    {
+      "identifier": "A2578",
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 1（STAGE 1～3）",
+      "page": 14
+    },
+    {
+      "identifier": "A2579",
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 2（STAGE 4～6）",
+      "page": 18
+    },
+    {
+      "identifier": "A2580",
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 3（STAGE 7～9）",
+      "page": 22
+    },
+    {
+      "identifier": "A2581",
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 4（STAGE 10～12）",
+      "page": 26
+    },
+    {
+      "identifier": "A2582",
+      "category": [
+        "strategy"
+      ],
+      "title": "BLOCK 5（STAGE 13～15）",
+      "page": 30
+    },
+    {
+      "identifier": "A2583",
+      "category": [
+        "strategy"
+      ],
+      "description": "キミはもうここまで見られたか テク＆ハイライトシーン",
+      "title": "BLOCK 6",
+      "page": 34
+    },
+    {
+      "identifier": "A2584",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラキュラ完全攻略法",
+      "page": 37
+    },
+    {
+      "identifier": "A2585",
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツ名物 第3弾",
+      "title": "スーパー2大対決",
+      "page": 47
+    },
+    {
+      "identifier": "A2586",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパー・スターフォース",
+      "page": 48
+    },
+    {
+      "identifier": "A2587",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーゼビウス",
+      "page": 60
+    },
+    {
+      "identifier": "A2588",
+      "category": [
+        "advance"
+      ],
+      "description": "緊急レポート 話題ふっとう!!",
+      "title": "ドラゴンボール",
+      "page": 68
+    },
+    {
+      "identifier": "A2589",
+      "category": [
+        "advance"
+      ],
+      "description": "街でうわさのハドソン新作",
+      "title": "迷宮組曲",
+      "page": 72
+    },
+    {
+      "identifier": "A2590",
+      "category": [
+        "review"
+      ],
+      "title": "銀河伝承 GALAXY ODYSSEY",
+      "page": 71
+    },
+    {
+      "identifier": "A2591",
+      "category": [
+        "review"
+      ],
+      "title": "うる星やつら ラムのウェディングベル",
+      "page": 74
+    },
+    {
+      "identifier": "A2592",
+      "category": [
+        "review"
+      ],
+      "title": "戦場の狼",
+      "page": 76
+    },
+    {
+      "identifier": "A2593",
+      "category": [
+        "review"
+      ],
+      "title": "バギーホッパー",
+      "page": 79
+    },
+    {
+      "identifier": "A2594",
+      "category": [
+        "review"
+      ],
+      "title": "テラクレスタ",
+      "page": 80
+    },
+    {
+      "identifier": "A2595",
+      "category": [
+        "review"
+      ],
+      "title": "アイギーナの予言",
+      "page": 82
+    },
+    {
+      "identifier": "A2596",
+      "category": [
+        "misc"
+      ],
+      "title": "愛読者アンケート",
+      "page": 94
+    },
+    {
+      "identifier": "A2597",
+      "category": [
+        "misc"
+      ],
+      "title": "愛読者プレゼント",
+      "page": 95
+    },
+    {
+      "identifier": "A2598",
+      "category": [
+        "comic"
+      ],
+      "title": "キングスナイト",
+      "creator": [
+        "村田ヒロシ"
+      ],
+      "page": 96
+    },
+    {
+      "identifier": "A2599",
+      "category": [
+        "misc"
+      ],
+      "description": "DOGレポート 発売第一弾",
+      "title": "アップルタウン物語",
+      "page": 100
+    },
+    {
+      "identifier": "A2600",
+      "category": [
+        "comic"
+      ],
+      "description": "ポチ・ナカジ・スケルトンにファンレター殺到!! 『ワルキューレの冒険』特集",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 104
+    },
+    {
+      "identifier": "A2601",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野 豪"
+      ],
+      "page": 114
+    },
+    {
+      "identifier": "A2602",
+      "category": [
+        "submission"
+      ],
+      "title": "億万点長者番付",
+      "page": 44
+    },
+    {
+      "identifier": "A2603",
+      "category": [
+        "submission"
+      ],
+      "title": "おもわず集合（勝）族",
+      "creator": [
+        "宮のふなお",
+        "渡辺てるこ"
+      ],
+      "page": 75
+    },
+    {
+      "identifier": "A2604",
+      "category": [
+        "misc"
+      ],
+      "description": "『時空の旅人』のアニメ＆ゲーム情報",
+      "title": "角川アニメ・ランド",
+      "page": 84
+    },
+    {
+      "identifier": "A2605",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q",
+      "page": 120
+    },
+    {
+      "identifier": "A2606",
+      "category": [
+        "advance"
+      ],
+      "title": "怒 IKARI",
+      "page": 120
+    },
+    {
+      "identifier": "A2607",
+      "category": [
+        "advance"
+      ],
+      "title": "元祖西遊記スーパーモンキー大冒険",
+      "page": 121
+    },
+    {
+      "identifier": "A2608",
+      "category": [
+        "advance"
+      ],
+      "title": "聖飢魔II 悪魔の逆襲",
+      "page": 122
+    },
+    {
+      "identifier": "A2609",
+      "category": [
+        "advance"
+      ],
+      "title": "メルヘンヴェール",
+      "page": 122
+    },
+    {
+      "identifier": "A2610",
+      "category": [
+        "advance"
+      ],
+      "title": "トランスフォーマー・コンボイの謎",
+      "page": 123
+    },
+    {
+      "identifier": "A2611",
+      "category": [
+        "advance"
+      ],
+      "title": "プロレス／アイディアンの村／オセロ",
+      "page": 124
+    },
+    {
+      "identifier": "A2612",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 125
+    },
+    {
+      "identifier": "A2613",
+      "category": [
+        "misc"
+      ],
+      "title": "勝トップ・ベスト10",
+      "page": 126
+    },
+    {
+      "identifier": "A2614",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q・発車時刻表",
+      "page": 128
+    },
+    {
+      "identifier": "A2615",
+      "category": [
+        "misc"
+      ],
+      "description": "マルカツお便利手帳",
+      "title": "テレホンサービス徹底ガイド",
+      "page": 39
+    },
+    {
+      "identifier": "A2616",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ箱",
+      "page": 109
+    },
+    {
+      "identifier": "A2617",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ電話",
+      "page": 110
+    },
+    {
+      "identifier": "A2618",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 111
+    },
+    {
+      "identifier": "A2619",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A2620",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 130
+    }
+  ]
+}

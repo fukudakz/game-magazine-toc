@@ -1,0 +1,420 @@
+{
+  "bib": {
+    "identifier": "I89",
+    "title": "マル勝ファミコン",
+    "volume": 14,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3219",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み期待のソフトがついにベールをぬいだ",
+      "title": "夢工場ドキドキ",
+      "lead": "全国規模のイベントと組んでパニックゲームはどう展開されるのか",
+      "page": 12
+    },
+    {
+      "identifier": "A3220",
+      "category": [
+        "advance"
+      ],
+      "description": "待ちに待ったゲーム発売まぢか",
+      "title": "ファンタジーゾーン",
+      "lead": "メルヘンチックな画面をオパオパが飛ぶ期待のシューティング",
+      "page": 14
+    },
+    {
+      "identifier": "A3221",
+      "category": [
+        "advance"
+      ],
+      "description": "RPGファンにこたえられない新作",
+      "title": "ドラゴンスレイヤーIV",
+      "lead": "「竜殺しの剣」を手に入れられるのはキミだ",
+      "page": 24
+    },
+    {
+      "identifier": "A3222",
+      "category": [
+        "advance"
+      ],
+      "description": "戦略シューティングゲーム",
+      "title": "ヘクター'87",
+      "lead": "ただただ連射のうで前にたよる時代は終わった。",
+      "page": 32
+    },
+    {
+      "identifier": "A3223",
+      "category": [
+        "advance"
+      ],
+      "description": "興奮度期待度120％の新作ラッシュ",
+      "title": "SWAT（スワット）",
+      "lead": "制作現場同時進行レポート",
+      "page": 36
+    },
+    {
+      "identifier": "A3224",
+      "category": [
+        "comic"
+      ],
+      "description": "まんが連載第4回",
+      "title": "旅姿！夕陽のマント大",
+      "creator": [
+        "テラ・KEN",
+        "中野 豪"
+      ],
+      "page": 39
+    },
+    {
+      "identifier": "A3225",
+      "category": [
+        "strategy"
+      ],
+      "description": "先へ進めなくて悩んでるキミに",
+      "title": "新作RPG Q&A",
+      "lead": "「ヘラクレスの栄光」「勇士の紋章」",
+      "page": 44
+    },
+    {
+      "identifier": "A3226",
+      "category": [
+        "advance"
+      ],
+      "description": "「ドラクエ」の堀井雄二さんの大型AVG",
+      "title": "オホーツクに消ゆ",
+      "lead": "北海道を飛びまわって殺人犯を追いつめる",
+      "page": 47
+    },
+    {
+      "identifier": "A3227",
+      "category": [
+        "advance"
+      ],
+      "description": "キュー1本に男をかけて世界旅",
+      "title": "エキサイティングビリヤード",
+      "page": 52
+    },
+    {
+      "identifier": "A3228",
+      "category": [
+        "strategy"
+      ],
+      "description": "大好評につき第2弾",
+      "title": "スポーツゲーム特集",
+      "page": 56
+    },
+    {
+      "identifier": "A3229",
+      "category": [
+        "advance"
+      ],
+      "description": "メンバーデータカードつき",
+      "title": "燃えろ!! プロ野球",
+      "page": 56
+    },
+    {
+      "identifier": "A3230",
+      "category": [
+        "strategy"
+      ],
+      "description": "3Dのショット面もついたぞ",
+      "title": "ゴルフUSコース 徹底攻略マニュアル",
+      "page": 67
+    },
+    {
+      "identifier": "A3231",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコのファミリーシリーズ第3弾",
+      "title": "ファミリーボクシング",
+      "page": 74
+    },
+    {
+      "identifier": "A3232",
+      "category": [
+        "advance"
+      ],
+      "description": "エジプトを舞台にしたRPG",
+      "title": "クレオパトラの魔宝",
+      "page": 81
+    },
+    {
+      "identifier": "A3233",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコンのまわりは話題がいっぱい",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 84
+    },
+    {
+      "identifier": "A3234",
+      "category": [
+        "misc"
+      ],
+      "description": "気になるゲームの人気ガイド",
+      "title": "ソフト・ベスト10",
+      "page": 86
+    },
+    {
+      "identifier": "A3235",
+      "category": [
+        "misc"
+      ],
+      "description": "キミはゲームをどこまでやりこんだかな",
+      "title": "ゲーム別ランキングチャート",
+      "page": 88
+    },
+    {
+      "identifier": "A3236",
+      "category": [
+        "submission"
+      ],
+      "title": "創刊1周年記念大プレゼント当選者発表",
+      "page": 90
+    },
+    {
+      "identifier": "A3237",
+      "category": [
+        "strategy"
+      ],
+      "description": "マルカツ名物 最新ワザとおもしろバグ",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 91
+    },
+    {
+      "identifier": "A3238",
+      "category": [
+        "strategy"
+      ],
+      "title": "大ワザ小わざ大事典",
+      "page": 98
+    },
+    {
+      "identifier": "A3239",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ(勝)電話局",
+      "page": 99
+    },
+    {
+      "identifier": "A3240",
+      "category": [
+        "submission"
+      ],
+      "title": "おたよりのもらっぺ",
+      "page": 100
+    },
+    {
+      "identifier": "A3241",
+      "category": [
+        "strategy"
+      ],
+      "title": "「ドラクエII」は奥が深いぞ！",
+      "page": 102
+    },
+    {
+      "identifier": "A3242",
+      "category": [
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 104
+    },
+    {
+      "identifier": "A3243",
+      "category": [
+        "advance"
+      ],
+      "description": "夏の新作情報ど〜んとべったり！",
+      "title": "ドラゴンブレス",
+      "page": 107
+    },
+    {
+      "identifier": "A3244",
+      "category": [
+        "advance"
+      ],
+      "title": "ブービーキッズ",
+      "page": 108
+    },
+    {
+      "identifier": "A3245",
+      "category": [
+        "advance"
+      ],
+      "title": "ウルティマ 恐怖のエクソダス",
+      "page": 112
+    },
+    {
+      "identifier": "A3246",
+      "category": [
+        "advance"
+      ],
+      "title": "ミラクルロピット 2100年の大冒険",
+      "page": 114
+    },
+    {
+      "identifier": "A3247",
+      "category": [
+        "advance"
+      ],
+      "title": "カリーンの剣",
+      "page": 116
+    },
+    {
+      "identifier": "A3248",
+      "category": [
+        "advance"
+      ],
+      "title": "タイタニックミステリー 蒼の戦慄",
+      "page": 117
+    },
+    {
+      "identifier": "A3249",
+      "category": [
+        "advance"
+      ],
+      "title": "磁界少年メットマグ",
+      "page": 118
+    },
+    {
+      "identifier": "A3250",
+      "category": [
+        "advance"
+      ],
+      "title": "聖闘士星矢",
+      "page": 118
+    },
+    {
+      "identifier": "A3251",
+      "category": [
+        "advance"
+      ],
+      "title": "迷路大作戦",
+      "page": 118
+    },
+    {
+      "identifier": "A3252",
+      "category": [
+        "advance"
+      ],
+      "title": "マンハッタンポリス",
+      "page": 118
+    },
+    {
+      "identifier": "A3253",
+      "category": [
+        "advance"
+      ],
+      "title": "夢幻戦士ヴァリス",
+      "page": 119
+    },
+    {
+      "identifier": "A3254",
+      "category": [
+        "advance"
+      ],
+      "title": "キョンシーズ2",
+      "page": 119
+    },
+    {
+      "identifier": "A3255",
+      "category": [
+        "advance"
+      ],
+      "title": "大魔司教ガリウス",
+      "page": 120
+    },
+    {
+      "identifier": "A3256",
+      "category": [
+        "advance"
+      ],
+      "title": "覇邪の封印",
+      "page": 120
+    },
+    {
+      "identifier": "A3257",
+      "category": [
+        "advance"
+      ],
+      "title": "ザ・マネージャー",
+      "page": 120
+    },
+    {
+      "identifier": "A3258",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコンゲーム",
+      "title": "ぎゃわんぶらあ自己中心派",
+      "page": 121
+    },
+    {
+      "identifier": "A3259",
+      "category": [
+        "advance"
+      ],
+      "description": "アーケードゲーム",
+      "title": "コンバット・スクール",
+      "page": 122
+    },
+    {
+      "identifier": "A3260",
+      "category": [
+        "advance"
+      ],
+      "title": "ドラゴンブレス発売時刻表",
+      "page": 124
+    },
+    {
+      "identifier": "A3261",
+      "category": [
+        "submission"
+      ],
+      "description": "どれをもらおうか迷っちゃう",
+      "title": "愛読者プレゼント",
+      "page": 82
+    },
+    {
+      "identifier": "A3262",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 83
+    },
+    {
+      "identifier": "A3263",
+      "category": [
+        "submission"
+      ],
+      "title": "情報部員募集",
+      "page": 97
+    },
+    {
+      "identifier": "A3264",
+      "category": [
+        "misc"
+      ],
+      "title": "お問い合わせの電話",
+      "page": 126
+    },
+    {
+      "identifier": "A3265",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 126
+    }
+  ]
+}

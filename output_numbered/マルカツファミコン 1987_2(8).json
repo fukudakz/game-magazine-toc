@@ -1,0 +1,382 @@
+{
+  "bib": {
+    "identifier": "I97",
+    "title": "マル勝ファミコン",
+    "volume": 2,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3500",
+      "category": [
+        "strategy"
+      ],
+      "description": "タレントAVGの決定版 ついに登場！",
+      "title": "さんまの名探偵",
+      "lead": "落語家・桂文珍が殺害された。犯人はだれだ？ 関西お笑いタレント総出演の本格派アドベンチャーゲーム。",
+      "page": 14
+    },
+    {
+      "identifier": "A3501",
+      "category": [
+        "advance"
+      ],
+      "description": "コナミのアクションRPG第2弾",
+      "title": "愛戦士ニコル",
+      "lead": "つぎつぎにおそいかかってくるバイオモンスターをなぎ倒せ。",
+      "page": 23
+    },
+    {
+      "identifier": "A3502",
+      "category": [
+        "advance"
+      ],
+      "title": "ファミリージョッキー",
+      "page": 27
+    },
+    {
+      "identifier": "A3503",
+      "category": [
+        "advance"
+      ],
+      "title": "森田将棋／スーパーボーイアラン／地底大陸オルドーラ",
+      "page": 29
+    },
+    {
+      "identifier": "A3504",
+      "category": [
+        "strategy"
+      ],
+      "description": "はちゃめちゃ大進撃",
+      "title": "アルゴスの戦士",
+      "lead": "チェーン、ヨーヨーをあやつってガケや谷をわたって獣王をやっつけろ。",
+      "page": 30
+    },
+    {
+      "identifier": "A3505",
+      "category": [
+        "advance"
+      ],
+      "title": "チェスターフィールド",
+      "page": 30
+    },
+    {
+      "identifier": "A3506",
+      "category": [
+        "advance"
+      ],
+      "title": "ココナワールド／リフレクトワールド",
+      "page": 31
+    },
+    {
+      "identifier": "A3507",
+      "category": [
+        "advance"
+      ],
+      "title": "熱血硬派くにおくん",
+      "page": 32
+    },
+    {
+      "identifier": "A3508",
+      "category": [
+        "advance"
+      ],
+      "title": "キン肉マン「キン肉星王位争奪戦」",
+      "page": 33
+    },
+    {
+      "identifier": "A3509",
+      "category": [
+        "advance"
+      ],
+      "description": "《パソコン情報》",
+      "title": "夢大陸アドベンチャー",
+      "page": 34
+    },
+    {
+      "identifier": "A3510",
+      "category": [
+        "misc"
+      ],
+      "description": "《アーケード情報》",
+      "title": "AOUショー",
+      "page": 35
+    },
+    {
+      "identifier": "A3511",
+      "category": [
+        "strategy"
+      ],
+      "description": "男の血と汗のにおいムンムンの戦闘ゲーム",
+      "title": "グリーンベレー",
+      "lead": "敵国の前線基地に単身のりこんで秘密兵器を破壊せよ。まず頼れる武器はナイフ1本だ。",
+      "page": 38
+    },
+    {
+      "identifier": "A3512",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゴルフトーナメント上位5000入り確実",
+      "title": "ゴルフJAPANコース",
+      "page": 44
+    },
+    {
+      "identifier": "A3513",
+      "category": [
+        "strategy"
+      ],
+      "description": "エディット画面特集",
+      "title": "スーパーロードランナー",
+      "page": 47
+    },
+    {
+      "identifier": "A3514",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコンで作曲・演奏自由自在",
+      "title": "オトッキー＆いきなりミュージシャン",
+      "page": 50
+    },
+    {
+      "identifier": "A3515",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 54
+    },
+    {
+      "identifier": "A3516",
+      "category": [
+        "strategy"
+      ],
+      "description": "春休み特集",
+      "title": "最新人気ゲーム必勝法",
+      "page": 55
+    },
+    {
+      "identifier": "A3517",
+      "category": [
+        "strategy"
+      ],
+      "title": "グーニーズ2",
+      "page": 56
+    },
+    {
+      "identifier": "A3518",
+      "category": [
+        "strategy"
+      ],
+      "title": "新宿中央公園殺人事件",
+      "page": 60
+    },
+    {
+      "identifier": "A3519",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダーティペア",
+      "page": 64
+    },
+    {
+      "identifier": "A3520",
+      "category": [
+        "strategy"
+      ],
+      "title": "北斗の拳2",
+      "page": 68
+    },
+    {
+      "identifier": "A3521",
+      "category": [
+        "strategy"
+      ],
+      "title": "タッチ ミステリー・オブ・トライアングル",
+      "page": 72
+    },
+    {
+      "identifier": "A3522",
+      "category": [
+        "strategy"
+      ],
+      "title": "エッガーランド",
+      "page": 76
+    },
+    {
+      "identifier": "A3523",
+      "category": [
+        "strategy"
+      ],
+      "title": "妖怪倶楽部",
+      "page": 80
+    },
+    {
+      "identifier": "A3524",
+      "category": [
+        "strategy"
+      ],
+      "title": "南国指令!! SPY vs SPY",
+      "page": 84
+    },
+    {
+      "identifier": "A3525",
+      "category": [
+        "misc"
+      ],
+      "description": "楽しいニュースが大好評",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 87
+    },
+    {
+      "identifier": "A3526",
+      "category": [
+        "misc"
+      ],
+      "description": "キミのゲームの実力を診断できる",
+      "title": "ゲーム別ランキングチャート",
+      "page": 90
+    },
+    {
+      "identifier": "A3527",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲームの人気度・期待度がわかる",
+      "title": "ソフト・ベスト10",
+      "page": 92
+    },
+    {
+      "identifier": "A3528",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 94
+    },
+    {
+      "identifier": "A3529",
+      "category": [
+        "submission"
+      ],
+      "description": "アンケートに答えてプレゼントをもらおう",
+      "title": "愛読者プレゼント",
+      "page": 95
+    },
+    {
+      "identifier": "A3530",
+      "category": [
+        "strategy"
+      ],
+      "description": "ドラクエII情報第7弾",
+      "title": "ドラゴンクエストII",
+      "lead": "レベル・装備全対策全作戦",
+      "page": 97
+    },
+    {
+      "identifier": "A3531",
+      "category": [
+        "strategy"
+      ],
+      "description": "最新ゲーム必勝テク",
+      "title": "スーパーマルカツブラザーズ《ミッキーマウス特集》",
+      "page": 108
+    },
+    {
+      "identifier": "A3532",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 114
+    },
+    {
+      "identifier": "A3533",
+      "category": [
+        "strategy"
+      ],
+      "description": "便利でお役立ちのテク・コーナー",
+      "title": "大ワザ小ワザ事典",
+      "page": 115
+    },
+    {
+      "identifier": "A3534",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 116
+    },
+    {
+      "identifier": "A3535",
+      "category": [
+        "submission"
+      ],
+      "description": "載ったらもらえるマルカツバッジ",
+      "title": "おたよりのもらっぺ",
+      "page": 117
+    },
+    {
+      "identifier": "A3536",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "中野 豪"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 118
+    },
+    {
+      "identifier": "A3537",
+      "category": [
+        "advance"
+      ],
+      "description": "やっぱりダントツの新作情報!!",
+      "title": "ドラゴンプレス",
+      "page": 121
+    },
+    {
+      "identifier": "A3538",
+      "category": [
+        "advance"
+      ],
+      "title": "魔界島 7つの島大冒険",
+      "page": 122
+    },
+    {
+      "identifier": "A3539",
+      "category": [
+        "advance"
+      ],
+      "title": "レリクス—暗黒要塞",
+      "page": 124
+    },
+    {
+      "identifier": "A3540",
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 126
+    },
+    {
+      "identifier": "A3541",
+      "category": [
+        "advance"
+      ],
+      "title": "Bugってハニー",
+      "page": 128
+    },
+    {
+      "identifier": "A3542",
+      "category": [
+        "misc"
+      ],
+      "title": "発車時刻表",
+      "page": 136
+    }
+  ]
+}

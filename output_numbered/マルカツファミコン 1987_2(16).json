@@ -1,0 +1,282 @@
+{
+  "bib": {
+    "identifier": "I91",
+    "title": "マル勝ファミコン",
+    "volume": 16,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3305",
+      "category": [
+        "strategy"
+      ],
+      "description": "全マップ公開 堂々大特集",
+      "title": "夢工場 ドキドキパニック",
+      "lead": "第2のスーパーブームが！ 過激にもりあがった夢工場を徹底攻略。マルカツの総力特集だ。",
+      "page": 47
+    },
+    {
+      "identifier": "A3306",
+      "category": [
+        "strategy"
+      ],
+      "description": "悪魔の迷宮をキミはクリアできるか",
+      "title": "魔城伝説II 大魔司教ガリウス",
+      "lead": "MSXで大評判のゲームがついにファミコンになった。",
+      "page": 12
+    },
+    {
+      "identifier": "A3307",
+      "category": [
+        "strategy"
+      ],
+      "description": "名作ボンバーマンがパワーアップ",
+      "title": "ボンバーキング",
+      "lead": "爆弾を自由自在にあやつって道を作れ。キミの前に道はない。キミのあとに道はできる……のだ。",
+      "page": 22
+    },
+    {
+      "identifier": "A3308",
+      "category": [
+        "strategy"
+      ],
+      "description": "ファミコン始まって以来の超難解RPG",
+      "title": "ドラゴンスレイヤーIV",
+      "lead": "㊙おすすめパターン大公開!! プログラマーとの真剣勝負だ。",
+      "page": 30
+    },
+    {
+      "identifier": "A3309",
+      "category": [
+        "review"
+      ],
+      "description": "ニュータイプのゲーム",
+      "title": "SWAT（スワット）",
+      "lead": "頭脳が勝負だ。ちみつな作戦・戦略だけが生き残るすべてだ。",
+      "page": 36
+    },
+    {
+      "identifier": "A3310",
+      "category": [
+        "comic"
+      ],
+      "description": "ますます大人気",
+      "creator": [
+        "テラKEN",
+        "中野 豪"
+      ],
+      "title": "旅姿！ 夕陽のマント犬",
+      "page": 39
+    },
+    {
+      "identifier": "A3311",
+      "category": [
+        "strategy"
+      ],
+      "title": "USコース攻略のQ&A",
+      "page": 44
+    },
+    {
+      "identifier": "A3312",
+      "category": [
+        "misc"
+      ],
+      "title": "ゴルフトーナメントニュース",
+      "page": 44
+    },
+    {
+      "identifier": "A3313",
+      "category": [
+        "column"
+      ],
+      "description": "新しい情報の宝箱",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 79
+    },
+    {
+      "identifier": "A3314",
+      "category": [
+        "review"
+      ],
+      "description": "気になるソフト・ベスト10",
+      "title": "気になるソフト・ベスト10",
+      "page": 82
+    },
+    {
+      "identifier": "A3315",
+      "category": [
+        "misc"
+      ],
+      "description": "全国レベルでキミの実力を診断",
+      "title": "ゲーム別ランキングチャート",
+      "page": 84
+    },
+    {
+      "identifier": "A3316",
+      "category": [
+        "strategy"
+      ],
+      "description": "〈ドラゴンスレイヤーIV〉にかくしコマンド発見!!",
+      "title": "スーパーマルカツブラザーズ",
+      "page": 85
+    },
+    {
+      "identifier": "A3317",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休みゲーム特集",
+      "title": "ハイウェイスター",
+      "page": 101
+    },
+    {
+      "identifier": "A3318",
+      "category": [
+        "advance"
+      ],
+      "title": "ウルティマ～恐怖のエクソダス～",
+      "page": 102
+    },
+    {
+      "identifier": "A3319",
+      "category": [
+        "advance"
+      ],
+      "title": "奇々怪界",
+      "page": 108
+    },
+    {
+      "identifier": "A3320",
+      "category": [
+        "advance"
+      ],
+      "title": "聖闘士星矢",
+      "page": 111
+    },
+    {
+      "identifier": "A3321",
+      "category": [
+        "advance"
+      ],
+      "title": "水戸黄門",
+      "page": 112
+    },
+    {
+      "identifier": "A3322",
+      "category": [
+        "advance"
+      ],
+      "title": "エキサイティング・バスケット",
+      "page": 114
+    },
+    {
+      "identifier": "A3323",
+      "category": [
+        "advance"
+      ],
+      "title": "妖怪屋敷／快傑ヤンチャ丸",
+      "page": 116
+    },
+    {
+      "identifier": "A3324",
+      "category": [
+        "advance"
+      ],
+      "title": "チェスターフィールド",
+      "page": 117
+    },
+    {
+      "identifier": "A3325",
+      "category": [
+        "advance"
+      ],
+      "title": "ミネルバトン・サーガ／ミラクルロピット",
+      "page": 118
+    },
+    {
+      "identifier": "A3326",
+      "category": [
+        "advance"
+      ],
+      "description": "パソコンゲーム",
+      "title": "ラプラスの魔",
+      "page": 119
+    },
+    {
+      "identifier": "A3327",
+      "category": [
+        "advance"
+      ],
+      "description": "アーケードゲーム",
+      "title": "レジオン",
+      "page": 120
+    },
+    {
+      "identifier": "A3328",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンプレス発車時刻表",
+      "page": 120
+    },
+    {
+      "identifier": "A3329",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 86
+    },
+    {
+      "identifier": "A3330",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてプレゼントをもらおう",
+      "title": "愛読者プレゼント",
+      "page": 87
+    },
+    {
+      "identifier": "A3331",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 93
+    },
+    {
+      "identifier": "A3332",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 95
+    },
+    {
+      "identifier": "A3333",
+      "category": [
+        "misc"
+      ],
+      "title": "お問い合わせの電話",
+      "page": 122
+    },
+    {
+      "identifier": "A3334",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 54
+    },
+    {
+      "identifier": "A3335",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 122
+    }
+  ]
+}

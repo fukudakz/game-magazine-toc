@@ -1,0 +1,378 @@
+{
+  "bib": {
+    "identifier": "I63",
+    "title": "ゲーメスト",
+    "volume": 94,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2239",
+      "category": [
+        "misc"
+      ],
+      "description": "ヒーローたちの素顔",
+      "title": "ワールドヒーローズ2",
+      "page": 3
+    },
+    {
+      "identifier": "A2240",
+      "category": [
+        "strategy"
+      ],
+      "description": "スコアを稼ぎまくろう!!",
+      "title": "マクロス2",
+      "page": 8
+    },
+    {
+      "identifier": "A2241",
+      "category": [
+        "strategy"
+      ],
+      "description": "人気の5キャラで必勝パターン紹介!!",
+      "title": "戦国エース!",
+      "page": 11
+    },
+    {
+      "identifier": "A2242",
+      "category": [
+        "strategy"
+      ],
+      "description": "世界の英雄再び",
+      "title": "ワールドヒーローズ2",
+      "page": 20
+    },
+    {
+      "identifier": "A2243",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ君の知らないこともある",
+      "title": "ファイターズヒストリー",
+      "page": 25
+    },
+    {
+      "identifier": "A2244",
+      "category": [
+        "strategy"
+      ],
+      "description": "密猟者たちの好きにはさせないぜ!!",
+      "title": "キャディラックス",
+      "page": 29
+    },
+    {
+      "identifier": "A2245",
+      "category": [
+        "strategy"
+      ],
+      "description": "深海の野望をみんなぶっつぶしちゃえ！",
+      "title": "海底大戦争",
+      "page": 31
+    },
+    {
+      "identifier": "A2246",
+      "category": [
+        "strategy"
+      ],
+      "description": "闇の刃が牙をむいた",
+      "title": "ダークエッジ",
+      "page": 35
+    },
+    {
+      "identifier": "A2247",
+      "category": [
+        "strategy"
+      ],
+      "description": "スペシャルボーナスを取ろう",
+      "title": "V-V",
+      "page": 38
+    },
+    {
+      "identifier": "A2248",
+      "category": [
+        "strategy"
+      ],
+      "description": "これだけは知っておけ",
+      "title": "龍虎伝説2",
+      "page": 44
+    },
+    {
+      "identifier": "A2249",
+      "category": [
+        "strategy"
+      ],
+      "description": "狙うぞドリルハットトリック！",
+      "title": "ハットトリックヒーロー'93",
+      "page": 46
+    },
+    {
+      "identifier": "A2250",
+      "category": [
+        "strategy"
+      ],
+      "description": "必殺技のオンパレードだ!!",
+      "title": "タオ体道",
+      "page": 48
+    },
+    {
+      "identifier": "A2251",
+      "category": [
+        "strategy"
+      ],
+      "description": "面白さをすべて見せます",
+      "title": "スーパーワールドコート",
+      "page": 50
+    },
+    {
+      "identifier": "A2252",
+      "category": [
+        "strategy"
+      ],
+      "description": "黄金の分身を倒せ!!",
+      "title": "ナックルヘッズ",
+      "page": 52
+    },
+    {
+      "identifier": "A2253",
+      "category": [
+        "strategy"
+      ],
+      "description": "マジックワールドへようこそ",
+      "title": "魔法大作戦",
+      "page": 67
+    },
+    {
+      "identifier": "A2254",
+      "category": [
+        "strategy"
+      ],
+      "description": "1コインをベースにして攻略開始！",
+      "title": "ガイアポリス",
+      "page": 70
+    },
+    {
+      "identifier": "A2255",
+      "category": [
+        "misc"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2256",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2257",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 77
+    },
+    {
+      "identifier": "A2258",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 86
+    },
+    {
+      "identifier": "A2259",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 88
+    },
+    {
+      "identifier": "A2260",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 90
+    },
+    {
+      "identifier": "A2261",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 92
+    },
+    {
+      "identifier": "A2262",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム企画",
+      "page": 93
+    },
+    {
+      "identifier": "A2263",
+      "category": [
+        "misc"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 101
+    },
+    {
+      "identifier": "A2264",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 103
+    },
+    {
+      "identifier": "A2265",
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 109
+    },
+    {
+      "identifier": "A2266",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 120
+    },
+    {
+      "identifier": "A2267",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "identifier": "A2268",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A2269",
+      "category": [
+        "advance"
+      ],
+      "description": "恩人に情けは無用！",
+      "title": "パニッシャー",
+      "page": 135
+    },
+    {
+      "identifier": "A2270",
+      "category": [
+        "advance"
+      ],
+      "description": "自然と感動の世界一周レース",
+      "title": "アウトランナーズ",
+      "page": 138
+    },
+    {
+      "identifier": "A2271",
+      "category": [
+        "advance"
+      ],
+      "description": "世界統一チャンピオンをめざせ！",
+      "title": "トップランキングスターズ",
+      "page": 140
+    },
+    {
+      "identifier": "A2272",
+      "category": [
+        "advance"
+      ],
+      "description": "武器が拾える対戦ゲーム!?",
+      "title": "マーシャルチャンピオン",
+      "page": 141
+    },
+    {
+      "identifier": "A2273",
+      "category": [
+        "advance"
+      ],
+      "description": "誘導レーザーがしびれるぜ！",
+      "title": "大王",
+      "page": 142
+    },
+    {
+      "identifier": "A2274",
+      "category": [
+        "strategy"
+      ],
+      "title": "ぷよぷよ",
+      "page": 144
+    },
+    {
+      "identifier": "A2275",
+      "category": [
+        "submission"
+      ],
+      "description": "発表！",
+      "title": "ゲーム愛護論文 第3席",
+      "page": 100
+    },
+    {
+      "identifier": "A2276",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト&バンプレスト ゲーム企画！",
+      "page": 106
+    },
+    {
+      "identifier": "A2277",
+      "category": [
+        "misc"
+      ],
+      "description": "待ってるぜ!!",
+      "title": "ゲーメスト杯争奪ゲーム大会",
+      "page": 143
+    },
+    {
+      "identifier": "A2278",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス",
+      "page": 82
+    },
+    {
+      "identifier": "A2279",
+      "category": [
+        "comic"
+      ],
+      "title": "龍虎の拳コミック",
+      "page": 97
+    },
+    {
+      "identifier": "A2280",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストベストヒットナンバー賞",
+      "page": 122
+    },
+    {
+      "identifier": "A2281",
+      "category": [
+        "misc"
+      ],
+      "title": "増刊&龍虎伝説2ビデオ",
+      "page": 146
+    }
+  ]
+}

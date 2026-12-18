@@ -1,0 +1,392 @@
+{
+  "bib": {
+    "identifier": "I64",
+    "title": "ゲーメスト",
+    "volume": 96,
+    "issued": "1993",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2282",
+      "category": [
+        "advance"
+      ],
+      "description": "一気にカタを付けようぜ！",
+      "title": "ワールドヒーローズ2",
+      "page": 4
+    },
+    {
+      "identifier": "A2283",
+      "category": [
+        "advance"
+      ],
+      "description": "プロレスゲームの革命！",
+      "title": "マッスルボマー",
+      "page": 9
+    },
+    {
+      "identifier": "A2284",
+      "category": [
+        "advance"
+      ],
+      "description": "今、話題の超最新作!!",
+      "title": "サムライスピリッツ",
+      "page": 14
+    },
+    {
+      "identifier": "A2285",
+      "category": [
+        "advance"
+      ],
+      "description": "ファイターとアーマーのメカウォーズ",
+      "title": "ハイパーデュエル",
+      "page": 16
+    },
+    {
+      "identifier": "A2286",
+      "category": [
+        "strategy"
+      ],
+      "description": "これで必ず抜けられる！",
+      "title": "ワールドヒーローズ2",
+      "page": 20
+    },
+    {
+      "identifier": "A2287",
+      "category": [
+        "strategy"
+      ],
+      "description": "もうパスワードはいらない",
+      "title": "ガイアポリス",
+      "page": 26
+    },
+    {
+      "identifier": "A2288",
+      "category": [
+        "strategy"
+      ],
+      "description": "奴らの怒りは爆発した！",
+      "title": "パニッシャー",
+      "page": 31
+    },
+    {
+      "identifier": "A2289",
+      "category": [
+        "strategy"
+      ],
+      "description": "気合を入れろ！2周目突入!!",
+      "title": "戦国エース",
+      "page": 35
+    },
+    {
+      "identifier": "A2290",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに迎える海底の大団円",
+      "title": "海底大戦争",
+      "page": 44
+    },
+    {
+      "identifier": "A2291",
+      "category": [
+        "strategy"
+      ],
+      "description": "車によって視点が変わるぞ！",
+      "title": "アウトランナーズ",
+      "page": 47
+    },
+    {
+      "identifier": "A2292",
+      "category": [
+        "strategy"
+      ],
+      "description": "どうせ勝つなら必殺技！",
+      "title": "マーシャルチャンピオン",
+      "page": 50
+    },
+    {
+      "identifier": "A2293",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦ダイヤグラム2",
+      "title": "ストリートファイターIIダッシュターボ",
+      "page": 52
+    },
+    {
+      "identifier": "A2294",
+      "category": [
+        "strategy"
+      ],
+      "description": "極めろ！これが対戦技だ！",
+      "title": "餓狼伝説2",
+      "page": 54
+    },
+    {
+      "identifier": "A2295",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに発売！熱戦スタート!!",
+      "title": "マクロスII",
+      "page": 76
+    },
+    {
+      "identifier": "A2296",
+      "category": [
+        "strategy"
+      ],
+      "description": "1～4面まで攻略だ！",
+      "title": "魔法大作戦",
+      "page": 79
+    },
+    {
+      "identifier": "A2297",
+      "category": [
+        "advance"
+      ],
+      "description": "モビルスーツが操作できる！",
+      "title": "機動戦士ガンダム",
+      "page": 151
+    },
+    {
+      "identifier": "A2298",
+      "category": [
+        "advance"
+      ],
+      "description": "スーパーカーで大爆走！",
+      "title": "爆烈クラッシュレース",
+      "page": 154
+    },
+    {
+      "identifier": "A2299",
+      "category": [
+        "advance"
+      ],
+      "description": "奴らは俺たちが裁く",
+      "title": "ゼロチーム",
+      "page": 156
+    },
+    {
+      "identifier": "A2300",
+      "category": [
+        "advance"
+      ],
+      "description": "脱走犯を追い詰めろ！",
+      "title": "タントアール",
+      "page": 157
+    },
+    {
+      "identifier": "A2301",
+      "category": [
+        "advance"
+      ],
+      "description": "不思議的中国武芸",
+      "title": "四川省II／TRY FOR THE BEST エアコンバット",
+      "page": 158
+    },
+    {
+      "identifier": "A2302",
+      "category": [
+        "misc"
+      ],
+      "title": "就職・学校情報",
+      "page": 96
+    },
+    {
+      "identifier": "A2303",
+      "category": [
+        "submission",
+        "comic"
+      ],
+      "title": "ゲームパロディ4コマ漫画集",
+      "page": 56
+    },
+    {
+      "identifier": "A2304",
+      "category": [
+        "misc"
+      ],
+      "title": "100号記念大プレゼント",
+      "page": 83
+    },
+    {
+      "identifier": "A2305",
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説2 テレビアニメ放映決定",
+      "page": 101
+    },
+    {
+      "identifier": "A2306",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "餓狼の拳",
+      "page": 111
+    },
+    {
+      "identifier": "A2307",
+      "category": [
+        "comic"
+      ],
+      "title": "天獅子悦也先生VS石井ぜんじ",
+      "page": 127
+    },
+    {
+      "identifier": "A2308",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 66
+    },
+    {
+      "identifier": "A2309",
+      "category": [
+        "column",
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 67
+    },
+    {
+      "identifier": "A2310",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 86
+    },
+    {
+      "identifier": "A2311",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 95
+    },
+    {
+      "identifier": "A2312",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 100
+    },
+    {
+      "identifier": "A2313",
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 103
+    },
+    {
+      "identifier": "A2314",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 104
+    },
+    {
+      "identifier": "A2315",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 131
+    },
+    {
+      "identifier": "A2316",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 134
+    },
+    {
+      "identifier": "A2317",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 141
+    },
+    {
+      "identifier": "A2318",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぜコーナー",
+      "page": 150
+    },
+    {
+      "identifier": "A2319",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中！",
+      "title": "コミックゲーメスト",
+      "page": 57
+    },
+    {
+      "identifier": "A2320",
+      "category": [
+        "misc"
+      ],
+      "description": "大絶賛！",
+      "title": "ゲーメスト増刊ビデオ",
+      "page": 58
+    },
+    {
+      "identifier": "A2321",
+      "category": [
+        "misc"
+      ],
+      "title": "祝！ワールドヒーローズ2ビデオ発売",
+      "page": 89
+    },
+    {
+      "identifier": "A2322",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部",
+      "page": 91
+    },
+    {
+      "identifier": "A2323",
+      "category": [
+        "misc"
+      ],
+      "description": "やったぜ！",
+      "title": "大阪店OPEN!!",
+      "page": 94
+    },
+    {
+      "identifier": "A2324",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストバックナンバー常備店",
+      "page": 136
+    },
+    {
+      "identifier": "A2325",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト杯・餓狼伝説2大会",
+      "page": 160
+    }
+  ]
+}

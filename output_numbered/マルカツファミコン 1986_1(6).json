@@ -1,0 +1,318 @@
+{
+  "bib": {
+    "identifier": "I81",
+    "title": "マル勝ファミコン",
+    "volume": 1,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2917",
+      "category": [
+        "strategy"
+      ],
+      "title": "なみだの特訓 バレーボール",
+      "page": 53
+    },
+    {
+      "identifier": "A2918",
+      "category": [
+        "misc"
+      ],
+      "title": "ディスクQ&A",
+      "page": 64
+    },
+    {
+      "identifier": "A2919",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンネットワーク最新情報",
+      "page": 66
+    },
+    {
+      "identifier": "A2920",
+      "category": [
+        "misc"
+      ],
+      "title": "ディスクゲーム全カタログ",
+      "page": 68
+    },
+    {
+      "identifier": "A2921",
+      "category": [
+        "misc"
+      ],
+      "title": "ディスクゲーム続々発売か？",
+      "page": 70
+    },
+    {
+      "identifier": "A2922",
+      "category": [
+        "advance"
+      ],
+      "description": "メーカー別徹底研究 第5弾／Part1・完全先取り",
+      "title": "機動戦士Zガンダム HOT SCRAMBLE",
+      "page": 37
+    },
+    {
+      "identifier": "A2923",
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー別徹底研究 第5弾／Part2・ずらり人気ソフト",
+      "title": "バンダイ・ゲームグラフィティ",
+      "page": 43
+    },
+    {
+      "identifier": "A2924",
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー別徹底研究 第5弾／Part3・バンダイ様おねがい",
+      "title": "このキャラクターをファミコンゲームにして",
+      "page": 43
+    },
+    {
+      "identifier": "A2925",
+      "category": [
+        "strategy"
+      ],
+      "description": "のちのちウレシイ（得）マップ",
+      "title": "ワルキューレの冒険",
+      "page": 26
+    },
+    {
+      "identifier": "A2926",
+      "category": [
+        "strategy"
+      ],
+      "description": "めちゃ楽しいパズルゲーム",
+      "title": "バベルの塔",
+      "page": 24
+    },
+    {
+      "identifier": "A2927",
+      "category": [
+        "interview"
+      ],
+      "title": "ゲームデザイナー超人 Mr.ENDO",
+      "page": 31
+    },
+    {
+      "identifier": "A2928",
+      "category": [
+        "interview"
+      ],
+      "title": "エンドー ミスターゲームデザイナーの全仕事",
+      "page": 34
+    },
+    {
+      "identifier": "A2929",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み発売予定がチョー期待!! 新作情報",
+      "title": "六三四の剣",
+      "page": 100
+    },
+    {
+      "identifier": "A2930",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み発売予定がチョー期待!! 新作情報",
+      "title": "ASO",
+      "page": 104
+    },
+    {
+      "identifier": "A2931",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み発売予定がチョー期待!! 新作情報",
+      "title": "スーパーピットフォール",
+      "page": 106
+    },
+    {
+      "identifier": "A2932",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み発売予定がチョー期待!! 新作情報",
+      "title": "アイギーナの予言",
+      "page": 108
+    },
+    {
+      "identifier": "A2933",
+      "category": [
+        "advance"
+      ],
+      "description": "夏休み発売予定がチョー期待!! 新作情報",
+      "title": "じゃじゃ丸の大冒険",
+      "page": 109
+    },
+    {
+      "identifier": "A2934",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーマル勝ファミコン・フェスティバル",
+      "page": 110
+    },
+    {
+      "identifier": "A2935",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 112
+    },
+    {
+      "identifier": "A2936",
+      "category": [
+        "submission"
+      ],
+      "title": "マル勝ファミコン読者プレゼント",
+      "page": 113
+    },
+    {
+      "identifier": "A2937",
+      "category": [
+        "advance"
+      ],
+      "title": "新作ミサイル",
+      "page": 114
+    },
+    {
+      "identifier": "A2938",
+      "category": [
+        "advance"
+      ],
+      "title": "新作特Q発車時刻表",
+      "page": 115
+    },
+    {
+      "identifier": "A2939",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソロモンの鍵",
+      "page": 92
+    },
+    {
+      "identifier": "A2940",
+      "category": [
+        "strategy"
+      ],
+      "description": "特別付録",
+      "title": "魔界村キャラクター別攻略法",
+      "page": 7
+    },
+    {
+      "identifier": "A2941",
+      "category": [
+        "strategy"
+      ],
+      "description": "諸国おおあばれ、世直し街道まっしぐら",
+      "title": "がんばれゴエモン！からくり道中",
+      "page": 83
+    },
+    {
+      "identifier": "A2942",
+      "category": [
+        "misc"
+      ],
+      "description": "ファミコン戦士タカタの",
+      "title": "ウラ技テクニック",
+      "lead": "これが最新バグ＆隠れキャラだ",
+      "page": 7
+    },
+    {
+      "identifier": "A2943",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーマリオブラザーズ2特集",
+      "page": 21
+    },
+    {
+      "identifier": "A2944",
+      "category": [
+        "comic"
+      ],
+      "title": "帰ってきたボツはがき",
+      "creator": [
+        "中野豪"
+      ],
+      "page": 21
+    },
+    {
+      "identifier": "A2945",
+      "category": [
+        "submission"
+      ],
+      "title": "スターソルジャー おんがく版 ゲームキング決定戦",
+      "creator": [
+        "村田ヒロシ",
+        "辻猛",
+        "丸山秀樹"
+      ],
+      "page": 45
+    },
+    {
+      "identifier": "A2946",
+      "category": [
+        "submission"
+      ],
+      "description": "読者のおたよりで作るページ",
+      "title": "おもわず集合 マル勝族",
+      "creator": [
+        "宮のふみお",
+        "友辺てるこ"
+      ],
+      "page": 73
+    },
+    {
+      "identifier": "A2947",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン情報部員募集",
+      "page": 17
+    },
+    {
+      "identifier": "A2948",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝箱／ウラ勝電話局",
+      "page": 18
+    },
+    {
+      "identifier": "A2949",
+      "category": [
+        "submission"
+      ],
+      "title": "愛読者アンケート",
+      "page": 80
+    },
+    {
+      "identifier": "A2950",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 52
+    },
+    {
+      "identifier": "A2951",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 116
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "bib": {
+    "identifier": "I92",
+    "title": "マル勝ファミコン",
+    "volume": 18,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3336",
+      "category": [
+        "advance"
+      ],
+      "description": "第1報!! 独占緊急スクープ!!",
+      "title": "ドラゴンクエストIII",
+      "lead": "やっぱり!! 全ファミコンファンの熱き期待、ドラゴンクエストIIIの発売が12月と決定！ その第1報をお知らせするぞ。興奮と熱狂の日々よふたたび!!",
+      "page": 11
+    },
+    {
+      "identifier": "A3337",
+      "category": [
+        "review"
+      ],
+      "description": "まだまだ夏は終わらない",
+      "title": "夏の選抜ソフト ベスト・8",
+      "lead": "暑い夏にはアツいゲームを！ マルカツがえりすぐったハマリゲームは計8本。すべてのゲームに体感温度計とゲームカルテをそえて大公開だ!!",
+      "page": 15
+    },
+    {
+      "identifier": "A3338",
+      "category": [
+        "strategy"
+      ],
+      "description": "全ステージ紹介",
+      "title": "沙羅曼蛇",
+      "page": 16
+    },
+    {
+      "identifier": "A3339",
+      "category": [
+        "strategy"
+      ],
+      "description": "待ちに待った!!",
+      "title": "聖闘士星矢",
+      "page": 24
+    },
+    {
+      "identifier": "A3340",
+      "category": [
+        "strategy"
+      ],
+      "description": "伊藤美紀ちゃんがご案内",
+      "title": "奇々怪界 怒涛編",
+      "page": 28
+    },
+    {
+      "identifier": "A3341",
+      "category": [
+        "strategy"
+      ],
+      "description": "イッキに最後まで全公開",
+      "title": "ボンバーキング",
+      "page": 32
+    },
+    {
+      "identifier": "A3342",
+      "category": [
+        "strategy"
+      ],
+      "description": "ワールド2、3＆キャッスル",
+      "title": "大魔司教ガリウス",
+      "page": 36
+    },
+    {
+      "identifier": "A3343",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略テク全ポイント!!",
+      "title": "アルマナの奇跡",
+      "page": 42
+    },
+    {
+      "identifier": "A3344",
+      "category": [
+        "strategy"
+      ],
+      "description": "7つの町を総まくり",
+      "title": "水戸黄門",
+      "page": 46
+    },
+    {
+      "identifier": "A3345",
+      "category": [
+        "strategy"
+      ],
+      "description": "コース＆テクニック紹介",
+      "title": "ハイウェイスター",
+      "page": 50
+    },
+    {
+      "identifier": "A3346",
+      "category": [
+        "misc"
+      ],
+      "description": "新連載！ 情報満載ページだ",
+      "title": "マルデータバンク",
+      "page": 63
+    },
+    {
+      "identifier": "A3347",
+      "category": [
+        "column"
+      ],
+      "title": "バザール石井のこの1本！",
+      "page": 67
+    },
+    {
+      "identifier": "A3348",
+      "category": [
+        "submission"
+      ],
+      "description": "伊藤智恵理ちゃん登場!!",
+      "title": "金曜勝ランド〈松竹演芸場〉",
+      "page": 70
+    },
+    {
+      "identifier": "A3349",
+      "category": [
+        "misc"
+      ],
+      "description": "夏休みだけの大企画クイズ",
+      "title": "ウルトラクイズ105",
+      "page": 79
+    },
+    {
+      "identifier": "A3350",
+      "category": [
+        "misc"
+      ],
+      "description": "こんどはサカタ記者が訪米",
+      "title": "U.S.Aゲームニュース",
+      "page": 94
+    },
+    {
+      "identifier": "A3351",
+      "category": [
+        "comic"
+      ],
+      "description": "これが最後のステージ",
+      "title": "スーパーマルカツブラザーズ〈さよならブラザーズ特集〉",
+      "page": 100
+    },
+    {
+      "identifier": "A3352",
+      "category": [
+        "strategy"
+      ],
+      "title": "Best of 勝テク",
+      "page": 104
+    },
+    {
+      "identifier": "A3353",
+      "category": [
+        "advance"
+      ],
+      "description": "新作情報満載",
+      "title": "ドラゴンプレス",
+      "page": 106
+    },
+    {
+      "identifier": "A3354",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファザナドゥ",
+      "page": 133
+    },
+    {
+      "identifier": "A3355",
+      "category": [
+        "comic"
+      ],
+      "description": "中野先生が大熱筆",
+      "title": "今日のマント犬",
+      "page": 112
+    },
+    {
+      "identifier": "A3356",
+      "category": [
+        "advance"
+      ],
+      "description": "新タイプのシミュレーションゲーム",
+      "title": "SWAT（スワット）",
+      "page": 116
+    },
+    {
+      "identifier": "A3357",
+      "category": [
+        "strategy"
+      ],
+      "description": "お役立ちマニュアル",
+      "title": "レオパトラの魔窟",
+      "page": 120
+    },
+    {
+      "identifier": "A3358",
+      "category": [
+        "misc"
+      ],
+      "title": "ゴルフUSコースニュース",
+      "page": 124
+    },
+    {
+      "identifier": "A3359",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコンからのお知らせ",
+      "page": 126
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "悪魔城ドラキュラ",
+      "page": [
+        108
+      ]
+    },
+    {
+      "title": "アルマナの奇跡",
+      "page": [
+        42,
+        65
+      ]
+    },
+    {
+      "title": "インドラの光",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "うっでいぽこ",
+      "page": [
+        104
+      ]
+    },
+    {
+      "title": "ウルティマIII",
+      "page": [
+        128
+      ]
+    },
+    {
+      "title": "エアーフォートレス",
+      "page": [
+        68
+      ]
+    },
+    {
+      "title": "エリュシオン",
+      "page": [
+        127
+      ]
+    },
+    {
+      "title": "オールナイトニッポン スーパーマリオブラザーズ",
+      "page": [
+        75
+      ]
+    },
+    {
+      "title": "オホーツクに消ゆ",
+      "page": [
+        102,
+        107
+      ]
+    },
+    {
+      "title": "カラテカスタジオ",
+      "page": [
+        69
+      ]
+    },
+    {
+      "title": "奇々怪界",
+      "page": [
+        28,
+        66
+      ]
+    },
+    {
+      "title": "キングコング2",
+      "page": [
+        108
+      ]
+    },
+    {
+      "title": "グリーンベレー",
+      "page": [
+        107
+      ]
+    },
+    {
+      "title": "グレムリン",
+      "page": [
+        60
+      ]
+    },
+    {
+      "title": "コナミワイワイワールド",
+      "page": [
+        103
+      ]
+    },
+    {
+      "title": "ゴルフUSコース",
+      "page": [
+        62
+      ]
+    },
+    {
+      "title": "ザナック",
+      "page": [
+        109
+      ]
+    },
+    {
+      "title": "沙羅曼蛇",
+      "page": [
+        16,
+        66
+      ]
+    },
+    {
+      "title": "新・鬼ヶ島",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "スーパーゼビウス",
+      "page": [
+        108
+      ]
+    },
+    {
+      "title": "スーパーロードランナーII",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "SWAT（スワット）",
+      "page": [
+        116
+      ]
+    },
+    {
+      "title": "聖闘士星矢",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "戦場の狼",
+      "page": [
+        109
+      ]
+    },
+    {
+      "title": "大魔司教ガリウス",
+      "page": [
+        36,
+        64
+      ]
+    },
+    {
+      "title": "デジタルデビル物語 女神転生",
+      "page": [
+        124
+      ]
+    },
+    {
+      "title": "ドラキュラII 呪いの封印",
+      "page": [
+        109
+      ]
+    },
+    {
+      "title": "ドラゴンクエスト",
+      "page": [
+        122
+      ]
+    },
+    {
+      "title": "ドラゴンクエストII",
+      "page": [
+        107,
+        108
+      ]
+    },
+    {
+      "title": "ドラゴンクエストIII",
+      "page": [
+        11
+      ]
+    },
+    {
+      "title": "ドラゴンバスター",
+      "page": [
+        108
+      ]
+    },
+    {
+      "title": "ドラゴンボール",
+      "page": [
+        109
+      ]
+    },
+    {
+      "title": "トランスフォーマー ザ・ヘッドマスターズ",
+      "page": [
+        68
+      ]
+    },
+    {
+      "title": "ハイウェイスター",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "覇邪の封印",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "ファザナドゥ",
+      "page": [
+        133
+      ]
+    },
+    {
+      "title": "ファミリーマージャン",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "フォーメーションZ",
+      "page": [
+        65
+      ]
+    },
+    {
+      "title": "ヘラクレスの栄光",
+      "page": [
+        104
+      ]
+    },
+    {
+      "title": "ボンバーキング",
+      "page": [
+        32
+      ]
+    },
+    {
+      "title": "魔界島",
+      "page": [
+        105
+      ]
+    },
+    {
+      "title": "水戸黄門",
+      "page": [
+        46,
+        64
+      ]
+    },
+    {
+      "title": "夢幻戦士ヴァリス",
+      "page": [
+        65
+      ]
+    },
+    {
+      "title": "メトロイド",
+      "page": [
+        107
+      ]
+    },
+    {
+      "title": "夢工場ドキドキパニック",
+      "page": [
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "title": "横浜港連続殺人事件",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "レイラ",
+      "page": [
+        106
+      ]
+    },
+    {
+      "title": "ロットロット",
+      "page": [
+        75
+      ]
+    },
+    {
+      "title": "ロマンシア",
+      "page": [
+        126
+      ]
+    },
+    {
+      "title": "ワルキューレの冒険",
+      "page": [
+        106
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "bib": {
+    "identifier": "I88",
+    "title": "マル勝ファミコン",
+    "volume": 13,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3177",
+      "category": [
+        "advance"
+      ],
+      "description": "ついにゲームの全ぼうをキャッチ",
+      "title": "ウルティマ",
+      "lead": "RPGゲームを作り出したソフトだ",
+      "page": 14
+    },
+    {
+      "identifier": "A3178",
+      "category": [
+        "advance"
+      ],
+      "description": "味方キャラ5人の大型RPG",
+      "title": "ドラゴンスレイヤーIV",
+      "lead": "ドラゴンを倒すのはキミしかいない",
+      "page": 18
+    },
+    {
+      "identifier": "A3179",
+      "category": [
+        "advance"
+      ],
+      "description": "FC初のデカキャラが動き出した",
+      "title": "月風魔伝",
+      "lead": "コナミ念心の一撃　波動剣の切れ味を見よ",
+      "page": 22
+    },
+    {
+      "identifier": "A3180",
+      "category": [
+        "advance"
+      ],
+      "description": "待ちに待った　すげ〜シューティング",
+      "title": "ファンタジーゾーン",
+      "lead": "かわいいオパオパでハードなゲーム展開",
+      "page": 26
+    },
+    {
+      "identifier": "A3181",
+      "category": [
+        "advance"
+      ],
+      "description": "知ってるだけで新しい",
+      "title": "未来神話ジャーヴァス",
+      "lead": "ついにゲームの正体がわかったぞ",
+      "page": 74
+    },
+    {
+      "identifier": "A3182",
+      "category": [
+        "strategy"
+      ],
+      "description": "特別ふろく　コンピュータ・マップつき",
+      "title": "ヘラクレスの栄光　闘人魔境伝",
+      "page": 30
+    },
+    {
+      "identifier": "A3183",
+      "category": [
+        "strategy"
+      ],
+      "description": "ふしぎなゲームと大評判",
+      "title": "迷宮寺院ダババ",
+      "page": 34
+    },
+    {
+      "identifier": "A3184",
+      "category": [
+        "strategy"
+      ],
+      "description": "これでもう迷わない",
+      "title": "勇士の紋章",
+      "page": 88
+    },
+    {
+      "identifier": "A3185",
+      "category": [
+        "strategy"
+      ],
+      "description": "メカがマイキャラのRPG",
+      "title": "リフレクトワールド",
+      "page": 96
+    },
+    {
+      "identifier": "A3186",
+      "category": [
+        "misc"
+      ],
+      "description": "ついに最終発表",
+      "title": "ゴルフトーナメントニュース",
+      "page": 44
+    },
+    {
+      "identifier": "A3187",
+      "category": [
+        "column"
+      ],
+      "description": "これを読まなきゃオクレさん",
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 79
+    },
+    {
+      "identifier": "A3188",
+      "category": [
+        "misc"
+      ],
+      "description": "実力派のキミの強い味方",
+      "title": "ゲーム別ランキングチャート",
+      "page": 82
+    },
+    {
+      "identifier": "A3189",
+      "category": [
+        "misc"
+      ],
+      "description": "話題ゲーム人気のソフトが一目でわかる",
+      "title": "ソフト・ベスト10",
+      "page": 84
+    },
+    {
+      "identifier": "A3190",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "必殺のマルカツテク13本",
+      "page": 100
+    },
+    {
+      "identifier": "A3191",
+      "category": [
+        "submission"
+      ],
+      "title": "おたよりのもらっぺ",
+      "page": 106
+    },
+    {
+      "identifier": "A3192",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラクエIIは奥が深いぞ!!",
+      "page": 107
+    },
+    {
+      "identifier": "A3193",
+      "category": [
+        "submission"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 108
+    },
+    {
+      "identifier": "A3194",
+      "category": [
+        "review"
+      ],
+      "description": "キミは精密な戦うスポーツロボットだ",
+      "title": "SPORTS on FAMICOM　スポーツゲーム特集",
+      "page": 48
+    },
+    {
+      "identifier": "A3195",
+      "category": [
+        "review"
+      ],
+      "description": "ファミリースポーツシリーズ第3弾",
+      "title": "ファミリーボクシング",
+      "lead": "10カウントでチャンプになるのはキミだ",
+      "page": 50
+    },
+    {
+      "identifier": "A3196",
+      "category": [
+        "review"
+      ],
+      "description": "このスピードについていけるか",
+      "title": "スマッシュピンポン",
+      "lead": "反射神経とカンをきたえろ",
+      "page": 58
+    },
+    {
+      "identifier": "A3197",
+      "category": [
+        "review"
+      ],
+      "description": "新感覚のゴルフゲーム",
+      "title": "プロゴルファー猿",
+      "lead": "想像を絶したコースがキミを待ち受ける",
+      "page": 64
+    },
+    {
+      "identifier": "A3198",
+      "category": [
+        "misc"
+      ],
+      "title": "スポーツゲーム情報",
+      "page": 70
+    },
+    {
+      "identifier": "A3199",
+      "category": [
+        "review"
+      ],
+      "title": "燃えろ!! プロ野球",
+      "page": 70
+    },
+    {
+      "identifier": "A3200",
+      "category": [
+        "review"
+      ],
+      "title": "つっぱり大相撲",
+      "page": 73
+    },
+    {
+      "identifier": "A3201",
+      "category": [
+        "review"
+      ],
+      "title": "エキサイティング・ビリヤード",
+      "page": 74
+    },
+    {
+      "identifier": "A3202",
+      "category": [
+        "review"
+      ],
+      "title": "エキサイティング・バスケット",
+      "page": 74
+    },
+    {
+      "identifier": "A3203",
+      "category": [
+        "misc"
+      ],
+      "description": "知りたい情報ビシバシ",
+      "title": "ドラゴンプレス",
+      "page": 111
+    },
+    {
+      "identifier": "A3204",
+      "category": [
+        "misc"
+      ],
+      "title": "アラビアンドリーム　シェラザード",
+      "page": 112
+    },
+    {
+      "identifier": "A3205",
+      "category": [
+        "misc"
+      ],
+      "title": "ヘクター'87",
+      "page": 114
+    },
+    {
+      "identifier": "A3206",
+      "category": [
+        "misc"
+      ],
+      "title": "ボンバーマンキング／ファザナドゥ",
+      "page": 115
+    },
+    {
+      "identifier": "A3207",
+      "category": [
+        "misc"
+      ],
+      "title": "ZOIDS 中央大陸の戦い／ゾンビハンター",
+      "page": 116
+    },
+    {
+      "identifier": "A3208",
+      "category": [
+        "misc"
+      ],
+      "title": "星をみるひと／チェスターフィールド",
+      "page": 117
+    },
+    {
+      "identifier": "A3209",
+      "category": [
+        "misc"
+      ],
+      "title": "水戸黄門／カリーンの剣／クレオパトラの魔宝",
+      "page": 118
+    },
+    {
+      "identifier": "A3210",
+      "category": [
+        "misc"
+      ],
+      "title": "パソコン／アーケードゲーム",
+      "page": 119
+    },
+    {
+      "identifier": "A3211",
+      "category": [
+        "misc"
+      ],
+      "title": "ドラゴンプレス発車時刻表",
+      "page": 120
+    },
+    {
+      "identifier": "A3212",
+      "category": [
+        "comic"
+      ],
+      "title": "旅姿!夕陽のマント犬",
+      "creator": [
+        "テラKEN",
+        "中野 豪"
+      ],
+      "page": 39
+    },
+    {
+      "identifier": "A3213",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 86
+    },
+    {
+      "identifier": "A3214",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてプレゼントをもらおう",
+      "title": "愛読者プレゼント",
+      "page": 87
+    },
+    {
+      "identifier": "A3215",
+      "category": [
+        "submission"
+      ],
+      "title": "『ドラクエIII』アイデア大募集",
+      "page": 78
+    },
+    {
+      "identifier": "A3216",
+      "category": [
+        "submission"
+      ],
+      "title": "情報部員募集",
+      "page": 105
+    },
+    {
+      "identifier": "A3217",
+      "category": [
+        "column"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 106
+    },
+    {
+      "identifier": "A3218",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 78
+    }
+  ]
+}

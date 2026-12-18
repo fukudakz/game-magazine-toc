@@ -1,0 +1,250 @@
+{
+  "bib": {
+    "identifier": "I94",
+    "title": "マル勝ファミコン",
+    "volume": 5,
+    "issued": "1987",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3394",
+      "category": [
+        "advance"
+      ],
+      "description": "待ちに待った人気アニメのソフト 開発始動",
+      "title": "バグってハニー",
+      "page": 10
+    },
+    {
+      "identifier": "A3395",
+      "category": [
+        "strategy"
+      ],
+      "description": "キミはもうゲームしてみたか 『ドラクエ』情報はマルカツがピカイチ",
+      "title": "ドラゴンクエストII 悪霊の神々",
+      "lead": "今号も大ページで、キミをぜったい勝たせる企画",
+      "page": 12
+    },
+    {
+      "identifier": "A3396",
+      "category": [
+        "strategy"
+      ],
+      "description": "必要な作戦をキミにインプット",
+      "title": "プロ野球ファミリースタジアム",
+      "lead": "チームの力を知って戦えば全戦全勝",
+      "page": 36
+    },
+    {
+      "identifier": "A3397",
+      "category": [
+        "advance"
+      ],
+      "description": "ファンタジーの世界を冒険するPRG",
+      "title": "エスパードリーム",
+      "lead": "コナミ最新作の第一報",
+      "page": 40
+    },
+    {
+      "identifier": "A3398",
+      "category": [
+        "strategy"
+      ],
+      "description": "先に進めないときにぜったい役立つ",
+      "title": "リンクの冒険Q&A",
+      "lead": "リンクを成長させるポイントはこれ",
+      "page": 47
+    },
+    {
+      "identifier": "A3399",
+      "category": [
+        "review"
+      ],
+      "description": "どこより詳しく大公開 オールプレゼントつき",
+      "title": "春の4大ゲーム",
+      "lead": "マント大推せん",
+      "page": 55
+    },
+    {
+      "identifier": "A3400",
+      "category": [
+        "review"
+      ],
+      "title": "とびだせ大作戦",
+      "page": 56
+    },
+    {
+      "identifier": "A3401",
+      "category": [
+        "review"
+      ],
+      "title": "グーニーズ2 フラッテリー最後の挑戦",
+      "page": 60
+    },
+    {
+      "identifier": "A3402",
+      "category": [
+        "review"
+      ],
+      "title": "HIGEMARU 魔界島 7つの島大冒険",
+      "page": 64
+    },
+    {
+      "identifier": "A3403",
+      "category": [
+        "review"
+      ],
+      "title": "新人類",
+      "page": 68
+    },
+    {
+      "identifier": "A3404",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲーム必勝テクと楽しいバグ情報",
+      "title": "スーパーマルカツブラザーズ",
+      "lead": "〈ミニ特集〉リンクの冒険／ドラゴンバスター",
+      "page": 70
+    },
+    {
+      "identifier": "A3405",
+      "category": [
+        "column"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 75
+    },
+    {
+      "identifier": "A3406",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム別ランキングチャート",
+      "page": 78
+    },
+    {
+      "identifier": "A3407",
+      "category": [
+        "misc"
+      ],
+      "title": "ソフト・ベスト10",
+      "page": 80
+    },
+    {
+      "identifier": "A3408",
+      "category": [
+        "submission"
+      ],
+      "title": "アンケート",
+      "page": 82
+    },
+    {
+      "identifier": "A3409",
+      "category": [
+        "misc"
+      ],
+      "description": "アンケートに答えてすてきな賞品をもらおう",
+      "title": "愛読者プレゼント",
+      "page": 83
+    },
+    {
+      "identifier": "A3410",
+      "category": [
+        "misc"
+      ],
+      "description": "またまたスクープ記事ビシバシ",
+      "title": "ドラゴンXプレス",
+      "page": 110
+    },
+    {
+      "identifier": "A3411",
+      "category": [
+        "advance"
+      ],
+      "title": "所さんのまもるもせめるも",
+      "page": 112
+    },
+    {
+      "identifier": "A3412",
+      "category": [
+        "advance"
+      ],
+      "title": "レリクス 暗黒要塞",
+      "page": 114
+    },
+    {
+      "identifier": "A3413",
+      "category": [
+        "advance"
+      ],
+      "title": "ミッキーマウス／きね子II",
+      "page": 115
+    },
+    {
+      "identifier": "A3414",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーロードランナー",
+      "page": 116
+    },
+    {
+      "identifier": "A3415",
+      "category": [
+        "advance"
+      ],
+      "title": "アップルタウン物語",
+      "page": 117
+    },
+    {
+      "identifier": "A3416",
+      "category": [
+        "advance"
+      ],
+      "title": "花のスター街道",
+      "page": 118
+    },
+    {
+      "identifier": "A3417",
+      "category": [
+        "advance"
+      ],
+      "title": "ロウ・オブ・ザ・ウエスト",
+      "page": 119
+    },
+    {
+      "identifier": "A3418",
+      "category": [
+        "advance"
+      ],
+      "title": "うっでいぽこ／風雲少林拳",
+      "page": 120
+    },
+    {
+      "identifier": "A3419",
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝箱",
+      "page": 97
+    },
+    {
+      "identifier": "A3420",
+      "category": [
+        "submission"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 98
+    },
+    {
+      "identifier": "A3421",
+      "category": [
+        "misc"
+      ],
+      "title": "情報部員募集",
+      "page": 99
+    }
+  ]
+}

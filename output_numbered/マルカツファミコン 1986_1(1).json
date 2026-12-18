@@ -1,0 +1,305 @@
+{
+  "bib": {
+    "identifier": "I69",
+    "title": "マル勝ファミコン",
+    "volume": 1,
+    "issued": "1986",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2484",
+      "category": [
+        "misc"
+      ],
+      "description": "勝ファミコン創刊記念 3号連続",
+      "title": "3005人にドッサリ大けん賞",
+      "page": 3
+    },
+    {
+      "identifier": "A2485",
+      "category": [
+        "strategy"
+      ],
+      "description": "特大ポスター",
+      "creator": [
+        "田中まり"
+      ],
+      "title": "戦国魔神ゲームマップ",
+      "page": 6
+    },
+    {
+      "identifier": "A2486",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゼルダに隠しコマンド発見!! そのほか、あっとおどろくウラとウラ情報がいっぱい",
+      "title": "ファミコン戦士ツカタの ウラ勝テクニック",
+      "page": 10
+    },
+    {
+      "identifier": "A2487",
+      "category": [
+        "column",
+        "comic"
+      ],
+      "creator": [
+        "中野豪"
+      ],
+      "title": "帰ってきたボツはがき",
+      "page": 18
+    },
+    {
+      "identifier": "A2488",
+      "category": [
+        "misc"
+      ],
+      "title": "勝ファミコン情報部員大募集",
+      "page": 20
+    },
+    {
+      "identifier": "A2489",
+      "category": [
+        "strategy"
+      ],
+      "description": "シーン別必勝テクニック大研究",
+      "title": "魔界村",
+      "page": 21
+    },
+    {
+      "identifier": "A2490",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 36
+    },
+    {
+      "identifier": "A2491",
+      "category": [
+        "advance"
+      ],
+      "description": "大ヒットゲーム ファミコン版ついに登場!!",
+      "title": "グラディウス",
+      "page": 37
+    },
+    {
+      "identifier": "A2492",
+      "category": [
+        "misc"
+      ],
+      "title": "ウラ勝電話局",
+      "page": 46
+    },
+    {
+      "identifier": "A2493",
+      "category": [
+        "submission"
+      ],
+      "title": "ファミコンネットワーク・アイデア募集",
+      "page": 50
+    },
+    {
+      "identifier": "A2494",
+      "category": [
+        "strategy"
+      ],
+      "lead": "きみはこのストーリーを知っているか!?",
+      "title": "謎の村雨城ビデオストーリー",
+      "page": 53
+    },
+    {
+      "identifier": "A2495",
+      "category": [
+        "misc"
+      ],
+      "title": "キディランドに集まれ!!",
+      "page": 62
+    },
+    {
+      "identifier": "A2496",
+      "category": [
+        "submission"
+      ],
+      "title": "愛読者アンケート",
+      "page": 64
+    },
+    {
+      "identifier": "A2497",
+      "category": [
+        "strategy",
+        "comic"
+      ],
+      "description": "これが隠れキャラ・ウラ忍術だ!!",
+      "creator": [
+        "村田ヒロシ",
+        "松本剛"
+      ],
+      "title": "まんが版 影の伝説",
+      "page": 65
+    },
+    {
+      "identifier": "A2498",
+      "category": [
+        "misc"
+      ],
+      "title": "大けん賞応募のきまり",
+      "page": 73
+    },
+    {
+      "identifier": "A2499",
+      "category": [
+        "advance"
+      ],
+      "description": "大ヒットゲーム ファミコン版ついに登場!!",
+      "title": "マイティ・ボンジャック",
+      "page": 74
+    },
+    {
+      "identifier": "A2500",
+      "category": [
+        "advance"
+      ],
+      "description": "大ヒットゲーム ファミコン版ついに登場!!",
+      "title": "タッグチームプロレスリング",
+      "page": 78
+    },
+    {
+      "identifier": "A2501",
+      "category": [
+        "column"
+      ],
+      "description": "おもわず集合",
+      "creator": [
+        "宮のぶなお",
+        "渡辺でるこ"
+      ],
+      "title": "勝族",
+      "page": 82
+    },
+    {
+      "identifier": "A2502",
+      "category": [
+        "advance"
+      ],
+      "title": "フォトスクープ これがハリセンチョップだ〜!",
+      "page": 108
+    },
+    {
+      "identifier": "A2503",
+      "category": [
+        "misc"
+      ],
+      "title": "ファミコン・ア・ラ・カルト",
+      "page": 113
+    },
+    {
+      "identifier": "A2504",
+      "category": [
+        "misc"
+      ],
+      "title": "新作情報Q時刻表",
+      "page": 114
+    },
+    {
+      "identifier": "A2505",
+      "category": [
+        "misc"
+      ],
+      "title": "次号のお知らせ",
+      "page": 116
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "B-ウィング",
+      "page": [
+        90
+      ]
+    },
+    {
+      "title": "ゲゲゲの鬼太郎",
+      "page": [
+        94
+      ]
+    },
+    {
+      "title": "ドラゴンクエスト",
+      "page": [
+        98
+      ]
+    },
+    {
+      "title": "アーガス",
+      "page": [
+        100
+      ]
+    },
+    {
+      "title": "アトランチスの謎",
+      "page": [
+        100
+      ]
+    },
+    {
+      "title": "SPY VS SPY",
+      "page": [
+        101
+      ]
+    },
+    {
+      "title": "ディグダグII",
+      "page": [
+        101
+      ]
+    },
+    {
+      "title": "忍者ハットリくん",
+      "page": [
+        102
+      ]
+    },
+    {
+      "title": "セクロス",
+      "page": [
+        106
+      ]
+    },
+    {
+      "title": "バルトロン",
+      "page": [
+        107
+      ]
+    },
+    {
+      "title": "ハード・ウィーク",
+      "page": [
+        107
+      ]
+    },
+    {
+      "title": "ソロモンの鍵",
+      "page": [
+        110
+      ]
+    },
+    {
+      "title": "コスモジェネシス",
+      "page": [
+        112
+      ]
+    },
+    {
+      "title": "ウォーロイド",
+      "page": [
+        112
+      ]
+    },
+    {
+      "title": "ASO",
+      "page": [
+        112
+      ]
+    }
+  ]
+}

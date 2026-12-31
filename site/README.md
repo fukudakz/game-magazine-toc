@@ -1,6 +1,6 @@
 # 雑誌目次サイト
 
-`output_numbered/` の目次 JSON と `input/series.csv` から、静的サイトを作る。シリーズ、号、記事のページと、Pagefind の検索がある。
+`output_numbered/` の目次 JSON と `input/series.csv` から、静的サイトを作る。雑誌、各号、記事のページと、Pagefind の検索がある。
 
 データはビルド時に読む。JSON を直しただけでは、表示中のサイトは変わらない。
 
@@ -51,13 +51,13 @@ npm run build
 
 | URL | 内容 |
 |---|---|
-| `/` | シリーズと号の一覧 |
-| `/id/S1/` | シリーズ |
-| `/id/I1/` | 号の目次 |
+| `/` | 雑誌と各号の一覧 |
+| `/id/S1/` | 雑誌 |
+| `/id/I1/` | 各号の目次 |
 | `/id/A1/` | 記事 |
 | `/search/` | タイトル、リード、ID の検索 |
 
-シリーズ ID は `series.csv` の `identifier`。号と記事の ID は `output_numbered/` の `identifier`。
+雑誌 ID は `series.csv` の `identifier`。各号と記事の ID は `output_numbered/` の `identifier`。
 
 誌の対応は、JSON の `bib.title` とファイル名を `series.csv` の `name` / `alternateName` に当てて決める。当たらないファイルがあるとビルドが止まる。
 

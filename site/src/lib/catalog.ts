@@ -37,6 +37,7 @@ export type Issue = {
   identifier: string;
   title: string;
   volume: number;
+  volumeLabel: string;
   issued: string;
   seriesId: string;
   articles: Article[];
@@ -138,6 +139,42 @@ function normalize(value: string): string {
   return value.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
 }
 
+const gamestVolumeStarts: Array<[number, number]> = [
+  [8, 83],
+  [9, 104],
+  [10, 135],
+  [11, 160],
+  [12, 187],
+  [13, 210],
+  [14, 244],
+];
+
+function gamestVolumeLabel(serial: number): string | undefined {
+  let current: [number, number] | undefined;
+  for (const entry of gamestVolumeStarts) {
+    if (serial >= entry[1]) current = entry;
+  }
+  if (!current) return undefined;
+  return `${current[0]}(${serial - current[1] + 1})`;
+}
+
+function volumeLabel(fileName: string, volume: number): string {
+  const marukatsu = fileName.match(/_(\d+)\((\d+)\)/);
+  if (marukatsu) return `${marukatsu[1]}(${marukatsu[2]})`;
+
+  const beep = fileName.match(/^Beep\s+(\d{4})\.\s*(\d{1,2})/);
+  if (beep) {
+    const label = `${Number(beep[1]) - 1984}(${Number(beep[2])})`;
+    return fileName.includes("別冊") ? `${label} 別冊` : label;
+  }
+
+  if (fileName.startsWith("ゲーメスト")) {
+    return gamestVolumeLabel(volume) ?? String(volume);
+  }
+
+  return String(volume);
+}
+
 function seriesIdFor(title: string, fileName: string, seriesList: Series[]): string {
   const normalizedTitle = normalize(title);
   const normalizedFile = normalize(fileName.replace(/\.json$/i, ""));
@@ -178,6 +215,7 @@ function loadIssues(seriesList: Series[]): Issue[] {
         identifier: issueId,
         title: raw.bib.title,
         volume: raw.bib.volume,
+        volumeLabel: volumeLabel(name, raw.bib.volume),
         issued: raw.bib.issued,
         seriesId: seriesIdFor(raw.bib.title, name, seriesList),
         articles,

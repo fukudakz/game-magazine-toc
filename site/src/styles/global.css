@@ -68,14 +68,9 @@ h2 { font-size: 1.25rem; margin: 1.8rem 0 0; }
 }
 
 .id {
-  display: inline-block;
-  padding: 0.05rem 0.4rem;
-  border: 1px solid #1c1915;
-  font-family: ui-monospace, "SFMono-Regular", monospace;
-  font-size: 0.85rem;
+  font-weight: 700;
   text-decoration: none;
   color: inherit;
-  background: #fffdf8;
 }
 
 .meta, .chips { display: flex; flex-wrap: wrap; gap: 0.4rem 0.7rem; align-items: center; }
@@ -99,9 +94,44 @@ h2 { font-size: 1.25rem; margin: 1.8rem 0 0; }
   color: inherit;
 }
 
-.issue-list a { grid-template-columns: 4rem 1fr auto; align-items: baseline; }
+.issue-list a.issue-row, .heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.heading-row { margin: 0 0 0.6rem; }
+
+.issue-left, .issue-right {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+}
+
+.issue-right {
+  margin-left: auto;
+  color: #6b6258;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.issue-right .id { color: #1c1915; }
+
+.kind {
+  color: #6b6258;
+  font-size: 0.85rem;
+}
+
+.volume { font-variant-numeric: tabular-nums; }
 
 .article-list a { grid-template-columns: 3.2rem 4.5rem 1fr; align-items: baseline; }
+
+@media (max-width: 640px) {
+  .issue-list a.issue-row, .heading-row {
+    flex-wrap: wrap;
+  }
+}
 
 .article-list .kicker { display: block; }
 

@@ -45,11 +45,16 @@ const description = article?.lead ?? article?.title ?? series?.description ?? (i
 ---
 <Base title={`${pageTitle} — 雑誌目次`} description={description}>
   {series ? (
-    <article data-pagefind-body data-pagefind-filter="種別:シリーズ">
-      <p class="meta">
-        <span class="id" data-pagefind-meta={`identifier:${series.identifier}`}>{series.identifier}</span>
-        {series.alternateName && <span>{series.alternateName}</span>}
-        <span>{seriesIssues.length}号</span>
+    <article data-pagefind-body data-pagefind-filter="種別:雑誌">
+      <p class="issue-row heading-row">
+        <span class="issue-left">
+          <span class="kind">雑誌</span>
+          <span class="title">{series.name}</span>
+        </span>
+        <span class="issue-right">
+          <span>{seriesIssues.length}号</span>
+          <span class="id" data-pagefind-meta={`identifier:${series.identifier}`}>{series.identifier}</span>
+        </span>
       </p>
       <h1>{series.name}</h1>
       {series.description && <p class="lead">{series.description}</p>}
@@ -59,10 +64,17 @@ const description = article?.lead ?? article?.title ?? series?.description ?? (i
       <ul class="issue-list" data-pagefind-ignore>
         {seriesIssues.map((item) => (
           <li>
-            <a href={`${base}id/${item.identifier}/`}>
-              <span class="id">{item.identifier}</span>
-              <span class="title">{item.title} {item.issued}</span>
-              <span class="page-no">第{item.volume}巻 · {item.articles.length}記事</span>
+            <a class="issue-row" href={`${base}id/${item.identifier}/`}>
+              <span class="issue-left">
+                <span class="kind">各号</span>
+                <span class="title">{series.name}</span>
+                <span class="volume">{item.volumeLabel}</span>
+              </span>
+              <span class="issue-right">
+                <span>{item.issued}</span>
+                <span>{item.articles.length}記事</span>
+                <span class="id">{item.identifier}</span>
+              </span>
             </a>
           </li>
         ))}
@@ -70,15 +82,21 @@ const description = article?.lead ?? article?.title ?? series?.description ?? (i
     </article>
   ) : article && issue ? (
     <article data-pagefind-body data-pagefind-filter="種別:記事">
-      <p class="kicker">
-        {relatedSeries && (
-          <a class="id" href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.identifier}</a>
-        )}
-        <a class="id" href={`${base}id/${issue.identifier}/`}>{issue.identifier}</a>
-        {issue.title} {issue.issued} · 第{issue.volume}巻 · p.{article.page}
+      <p class="issue-row heading-row">
+        <span class="issue-left">
+          <span class="kind">記事</span>
+          {relatedSeries && (
+            <a href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.name}</a>
+          )}
+          <a href={`${base}id/${issue.identifier}/`}>{issue.volumeLabel}</a>
+        </span>
+        <span class="issue-right">
+          <span>{issue.issued}</span>
+          <span>p.{article.page}</span>
+          <span class="id" data-pagefind-meta={`identifier:${article.identifier}`}>{article.identifier}</span>
+        </span>
       </p>
       <p class="meta">
-        <span class="id" data-pagefind-meta={`identifier:${article.identifier}`}>{article.identifier}</span>
         {article.category.map((item) => <span class="chip">{label(item)}</span>)}
       </p>
       {article.description && <p class="kicker">{article.description}</p>}
@@ -86,21 +104,27 @@ const description = article?.lead ?? article?.title ?? series?.description ?? (i
       {article.lead && <p class="lead">{article.lead}</p>}
       {article.creator && <p>執筆: {article.creator.join("、")}</p>}
       {article.interviewee && <p>インタビュー: {article.interviewee.join("、")}</p>}
-      <p class="back"><a href={`${base}id/${issue.identifier}/`}>{issue.identifier} の目次へ</a></p>
+      <p class="back"><a href={`${base}id/${issue.identifier}/`}><span class="id">{issue.identifier}</span> の目次へ</a></p>
     </article>
   ) : issue && (
-    <article data-pagefind-body data-pagefind-filter="種別:号">
-      <p class="meta">
-        <span class="id" data-pagefind-meta={`identifier:${issue.identifier}`}>{issue.identifier}</span>
-        {relatedSeries && (
-          <a class="id" href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.identifier}</a>
-        )}
-        {relatedSeries && <a href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.name}</a>}
-        <span>{issue.issued}</span>
-        <span>第{issue.volume}巻</span>
-        <span>{issue.articles.length}記事</span>
+    <article data-pagefind-body data-pagefind-filter="種別:各号">
+      <p class="issue-row heading-row">
+        <span class="issue-left">
+          <span class="kind">各号</span>
+          {relatedSeries ? (
+            <a class="title" href={`${base}id/${relatedSeries.identifier}/`}>{relatedSeries.name}</a>
+          ) : (
+            <span class="title">{issue.title}</span>
+          )}
+          <span class="volume">{issue.volumeLabel}</span>
+        </span>
+        <span class="issue-right">
+          <span>{issue.issued}</span>
+          <span>{issue.articles.length}記事</span>
+          <span class="id" data-pagefind-meta={`identifier:${issue.identifier}`}>{issue.identifier}</span>
+        </span>
       </p>
-      <h1>{issue.title}</h1>
+      <h1>{relatedSeries?.name ?? issue.title}</h1>
       <ul class="article-list" data-pagefind-ignore>
         {issue.articles.map((item) => (
           <li>

@@ -1,0 +1,453 @@
+{
+  "bib": {
+    "identifier": "I170",
+    "title": "ゲーメスト",
+    "volume": 259,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7567",
+      "category": [
+        "interview"
+      ],
+      "description": "株式会社カプコン 常務取締役開発本部副本部長",
+      "title": "船水紀孝氏インタビュー",
+      "interviewee": [
+        "船水紀孝"
+      ],
+      "page": 10
+    },
+    {
+      "identifier": "A7568",
+      "category": [
+        "review"
+      ],
+      "title": "武力～ブリキ・ワン～",
+      "page": 4
+    },
+    {
+      "identifier": "A7569",
+      "category": [
+        "review"
+      ],
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 6
+    },
+    {
+      "identifier": "A7570",
+      "category": [
+        "review"
+      ],
+      "title": "クレイジータクシー",
+      "page": 12
+    },
+    {
+      "identifier": "A7571",
+      "category": [
+        "review"
+      ],
+      "title": "メタルスラッグX",
+      "page": 20
+    },
+    {
+      "identifier": "A7572",
+      "category": [
+        "strategy"
+      ],
+      "title": "ギガウイング",
+      "page": 16
+    },
+    {
+      "identifier": "A7573",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルバクレイド",
+      "page": 26
+    },
+    {
+      "identifier": "A7574",
+      "category": [
+        "strategy"
+      ],
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": 22
+    },
+    {
+      "identifier": "A7575",
+      "category": [
+        "strategy"
+      ],
+      "title": "ジョジョの奇妙な冒険",
+      "page": 34
+    },
+    {
+      "identifier": "A7576",
+      "category": [
+        "strategy"
+      ],
+      "title": "グラディウスIV",
+      "page": 157
+    },
+    {
+      "identifier": "A7577",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集（餓狼伝説 WILD AMBITION）",
+      "page": 105
+    },
+    {
+      "identifier": "A7578",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 57
+    },
+    {
+      "identifier": "A7579",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 66
+    },
+    {
+      "identifier": "A7580",
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ログ通信",
+      "page": 70
+    },
+    {
+      "identifier": "A7581",
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんです",
+      "page": 72
+    },
+    {
+      "identifier": "A7582",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A7583",
+      "category": [
+        "submission"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 82
+    },
+    {
+      "identifier": "A7584",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 91
+    },
+    {
+      "identifier": "A7585",
+      "category": [
+        "submission"
+      ],
+      "title": "猛者通信",
+      "page": 98
+    },
+    {
+      "identifier": "A7586",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 100
+    },
+    {
+      "identifier": "A7587",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコアクロスアップ",
+      "page": 132
+    },
+    {
+      "identifier": "A7588",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 134
+    },
+    {
+      "identifier": "A7589",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 142
+    },
+    {
+      "identifier": "A7590",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 144
+    },
+    {
+      "identifier": "A7591",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト愛読者へのお知らせ",
+      "page": 2
+    },
+    {
+      "identifier": "A7592",
+      "category": [
+        "misc"
+      ],
+      "title": "TGSイベントレポート",
+      "page": 9
+    },
+    {
+      "identifier": "A7593",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストスクープ ミックスラインナップリスト",
+      "page": 62
+    },
+    {
+      "identifier": "A7594",
+      "category": [
+        "misc"
+      ],
+      "title": "プライズ・トレカ発売のお知らせ",
+      "page": 30
+    },
+    {
+      "identifier": "A7595",
+      "category": [
+        "misc"
+      ],
+      "title": "クロスマーケットのお知らせ",
+      "page": 56
+    },
+    {
+      "identifier": "A7596",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムックのお知らせ",
+      "page": 88
+    },
+    {
+      "identifier": "A7597",
+      "category": [
+        "misc"
+      ],
+      "title": "CD-ROM編集部からのお知らせ",
+      "page": 63
+    },
+    {
+      "identifier": "A7598",
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発売のお知らせ",
+      "page": 69
+    },
+    {
+      "identifier": "A7599",
+      "category": [
+        "misc"
+      ],
+      "title": "1日ライター体験募集のお知らせ",
+      "page": 90
+    },
+    {
+      "identifier": "A7600",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムックからのお知らせ",
+      "page": 93
+    },
+    {
+      "identifier": "A7601",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲンブクラブ",
+      "page": 94
+    },
+    {
+      "identifier": "A7602",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通信",
+      "page": 97
+    },
+    {
+      "identifier": "A7603",
+      "category": [
+        "misc"
+      ],
+      "title": "G-MODEからのお知らせ",
+      "page": 137
+    },
+    {
+      "identifier": "A7604",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 143
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": [
+        22
+      ]
+    },
+    {
+      "title": "ガントレットレジェンド",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "ギガウイング",
+      "page": [
+        16
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        157
+      ]
+    },
+    {
+      "title": "クレイジータクシー",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        84
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "人狼",
+      "page": [
+        87
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "スパイクアウト ファイナルエディション",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        46
+      ]
+    },
+    {
+      "title": "ソンソンリミックス",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "てんこもりシューティング",
+      "page": [
+        54
+      ]
+    },
+    {
+      "title": "電車でGO! 2 高速編",
+      "page": [
+        41
+      ]
+    },
+    {
+      "title": "トゥルーラブストーリー",
+      "page": [
+        146
+      ]
+    },
+    {
+      "title": "バトルバクレイド",
+      "page": [
+        26
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        150
+      ]
+    },
+    {
+      "title": "武力～ブリキ・ワン～",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "メタルスラッグX",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "恋愛クイズ ハイスクールエンジェル",
+      "page": [
+        154
+      ]
+    }
+  ]
+}

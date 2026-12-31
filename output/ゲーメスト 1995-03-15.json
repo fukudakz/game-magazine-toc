@@ -1,0 +1,371 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 138,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スペシャルを超えた狼たち!",
+      "title": "餓狼伝説3",
+      "page": 3
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新モンスターが2人追加!",
+      "title": "ヴァンパイアハンター",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "対戦シューティングゲーム",
+      "title": "アウトフォクシーズ",
+      "page": 11
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "水滸伝の英雄が格闘ゲーム登場!",
+      "title": "水滸演武",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "システム部分が見えてきた",
+      "title": "ツインビーやっほー",
+      "page": 20
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ジャガー・マグナ・ゲート一攻略",
+      "title": "X-MEN",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最後の固有技一挙公開!",
+      "title": "バーチャファイター2",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2ACT.1のお知らせ",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別固有技最終公開",
+      "title": "バーチャファイター2",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今こそ発表!!驚異技",
+      "title": "真サムライスピリッツ",
+      "page": 56
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "園田健二先生に電話インタビュー",
+      "title": "アイドル雀士スーチーパイ",
+      "interviewee": [
+        "園田健二"
+      ],
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ハマると深いパズルゲーム攻略",
+      "title": "パズルボブル",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ゾーンをMAPで斬る",
+      "title": "ダライアス外伝",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "2コース分のコーナリング講座",
+      "title": "エースドライバー",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムトライアルを極める!",
+      "title": "グレート1000マイルズラリー",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ぷよマスターへの道",
+      "title": "ぷよぷよ通",
+      "page": 76
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "モニターレポート",
+      "page": 82
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "悪質論文",
+      "page": 84
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳あそび",
+      "page": 86
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新声社の単行本発売スケジュール",
+      "page": 87
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 88
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ガードキャンセルの使い方",
+      "title": "ギャラクシーファイト",
+      "page": 98
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 109
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "久屋かわら版",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 116
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 118
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 120
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第12回!",
+      "title": "龍虎の拳2",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ラジオゲーメストのお知らせ",
+      "page": 141
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者の知識欲を満たすインフォメーション",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "めざせこのお店、バックナンバー常備店",
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "狙うハイスコア2",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ぬいぐるみもあるよプレゼントコーナー",
+      "page": 156
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "遂に公開!10段コンボ技だ!!",
+      "title": "鉄拳",
+      "page": 161
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "自機別CPU攻略",
+      "title": "サイバーコマンド",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ぷよマスター大会詳報",
+      "title": "ぷよぷよ通",
+      "page": 183
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "初級コースMAP攻略",
+      "title": "セガ・ラリーチャンピオンシップ",
+      "page": 186
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ジャッキー・チェン クンフー・マスター",
+      "page": 190
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "サッカースーパースターズ",
+      "page": 192
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "麻雀 同級生",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト・ムック発売リスト",
+      "page": 196
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳大会に関するお知らせ",
+      "page": 198
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・コーナー",
+      "page": 200
+    }
+  ]
+}

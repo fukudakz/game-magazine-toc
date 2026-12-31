@@ -9,7 +9,7 @@
   "article": [
     {
       "category": [
-        "misc"
+        "strategy"
       ],
       "description": "ヒーローたちの素顔",
       "title": "ワールドヒーローズ2",
@@ -28,7 +28,7 @@
         "strategy"
       ],
       "description": "人気の5キャラで必勝パターン紹介!!",
-      "title": "戦国エース!",
+      "title": "戦国エース！",
       "page": 11
     },
     {
@@ -59,7 +59,7 @@
       "category": [
         "strategy"
       ],
-      "description": "深海の野望をみんなぶっつぶしちゃえ！",
+      "description": "深海の野望をみんなにつぶしちゃえ！",
       "title": "海底大戦争",
       "page": 31
     },
@@ -84,14 +84,14 @@
         "strategy"
       ],
       "description": "これだけは知っておけ",
-      "title": "龍虎伝説2",
+      "title": "龍虎の拳2",
       "page": 44
     },
     {
       "category": [
         "strategy"
       ],
-      "description": "狙うぞドリルハットトリック！",
+      "description": "狙うぞドリルバットトリック！",
       "title": "ハットトリックヒーロー'93",
       "page": 46
     },
@@ -137,107 +137,17 @@
     },
     {
       "category": [
-        "misc"
+        "strategy"
       ],
-      "title": "東京ガリバー通信",
-      "page": 58
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "title": "ゲーメストアイランド",
-      "page": 59
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "コンスポ",
-      "page": 77
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "ゲ屋かわら版",
-      "page": 86
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "レゲーの魂",
-      "page": 88
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "なんですか?",
-      "page": 90
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "パズル",
-      "page": 92
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "ゲーム企画",
-      "page": 93
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "DOH JINコーナー",
-      "page": 101
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "DISC BOX",
-      "page": 103
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "怪獣王子の天使万歳",
-      "page": 109
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "インフォメーション",
-      "page": 120
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "title": "ハイスコア",
-      "page": 125
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "title": "がんばったぜコーナー",
-      "page": 134
+      "description": "のーみそよろこん",
+      "title": "ぷよぷよ",
+      "page": 144
     },
     {
       "category": [
         "advance"
       ],
-      "description": "恩人に情けは無用！",
+      "description": "悪人に情けは無用！",
       "title": "パニッシャー",
       "page": 135
     },
@@ -245,7 +155,7 @@
       "category": [
         "advance"
       ],
-      "description": "自然と感動の世界一周レース",
+      "description": "自然と戯動の世界一周レース",
       "title": "アウトランナーズ",
       "page": 138
     },
@@ -275,24 +185,18 @@
     },
     {
       "category": [
-        "strategy"
-      ],
-      "title": "ぷよぷよ",
-      "page": 144
-    },
-    {
-      "category": [
         "submission"
       ],
       "description": "発表！",
-      "title": "ゲーム愛護論文 第3席",
+      "title": "ゲーム意識論文 第3席",
       "page": 100
     },
     {
       "category": [
         "misc"
       ],
-      "title": "ゲーメスト&バンプレスト ゲーム企画！",
+      "description": "ゲーメスト&バンプレスト",
+      "title": "ゲーム企画！",
       "page": 106
     },
     {
@@ -302,6 +206,104 @@
       "description": "待ってるぜ!!",
       "title": "ゲーメスト杯争奪ゲーム大会",
       "page": 143
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 77
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか？",
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム企画",
+      "page": 93
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHUINコーナー",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 103
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 109
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったゼコーナー",
+      "page": 134
     },
     {
       "category": [
@@ -319,16 +321,16 @@
     },
     {
       "category": [
-        "submission"
+        "misc"
       ],
-      "title": "ゲーメストベストヒットナンバー賞",
+      "title": "ゲーメストバトコンバー争奪賞",
       "page": 122
     },
     {
       "category": [
         "misc"
       ],
-      "title": "増刊&龍虎伝説2ビデオ",
+      "title": "増刊＆龍虎伝説2ビデオ",
       "page": 146
     }
   ]

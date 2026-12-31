@@ -1,0 +1,345 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 134,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "いよいよ発売だ！",
+      "title": "バーチャファイター2",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "武器破壊技大会!!",
+      "title": "真サムライスピリッツ",
+      "page": 18
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "空中戦が熱い！",
+      "title": "X-MEN",
+      "page": 34
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "近未来レースゲーム",
+      "title": "エースドライバー",
+      "page": 113
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "あの二人が再び雀卓に",
+      "title": "アイドル雀士スーチーパイ2",
+      "page": 124
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "セガの新作レースゲーム",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 126
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ルート別攻略",
+      "title": "ダライアス外伝",
+      "page": 41
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "アテナ負けない！",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "リングが俺を呼んでいる！",
+      "title": "スーパーマッスルボマー",
+      "page": 51
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "後半ステージを攻略",
+      "title": "オペレーション・ラグナロク",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "オレの先を走るのは誰だ！",
+      "title": "ドリフトアウト'94",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今でも熱いのだ！",
+      "title": "バーチャルレーシング",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "必殺技はこう使え！",
+      "title": "ギャラクシーファイト",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ先は長い",
+      "title": "バブルシンフォニー",
+      "page": 103
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ5を突き進め",
+      "title": "パワードギア",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "落とされたら落とし返せ！",
+      "title": "ぷよぷよ通",
+      "page": 204
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "エンディング特集！",
+      "title": "ガンバード",
+      "page": 208
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "おじいちゃんもおばあちゃんも",
+      "title": "裏血寺一族2",
+      "page": 215
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "やっと会えるね！",
+      "title": "スーパーリアル麻雀PV",
+      "page": 223
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "Jリーグ以上に熱い!?",
+      "title": "サッカースーパースターズ",
+      "page": 224
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "「音」のクイズゲーム",
+      "title": "クイズドレミファグランプリ",
+      "page": 225
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第8回！",
+      "creator": [
+        "天野零侍",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 147
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか？",
+      "page": 75
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 76
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "モニターズリポート",
+      "page": 78
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "驚異現象",
+      "page": 81
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラー版 ゲームストアイランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム最終診断",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "D.O.H.JINコーナー",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "国際マリコの",
+      "page": 171
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームミュージアム",
+      "page": 170
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「真サムライスピリッツ」の単行本のお知らせ",
+      "page": 141
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「裏血寺一族2」のCD付きソングが出ます！",
+      "page": 193
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "情報たっぷり！インフォメーション",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ここに置いてあるのだ！バックナンバー常備店",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "いっぱいぱい！プレゼント",
+      "page": 188
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "早くも登場！「真サムライスピリッツ」の増刊号",
+      "page": 218
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストが作った増刊、既刊、CD、ビデオリスト",
+      "page": 220
+    }
+  ]
+}

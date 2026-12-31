@@ -1,0 +1,338 @@
+{
+  "bib": {
+    "identifier": "I172",
+    "title": "ゲーメスト",
+    "volume": 263,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7630",
+      "category": [
+        "interview"
+      ],
+      "title": "SNK vs CAPCOM（仮）",
+      "page": 2
+    },
+    {
+      "identifier": "A7631",
+      "category": [
+        "interview"
+      ],
+      "title": "鉄拳タッグトーナメント",
+      "page": 6
+    },
+    {
+      "identifier": "A7632",
+      "category": [
+        "interview"
+      ],
+      "title": "デッドオアアライブ2",
+      "page": 10
+    },
+    {
+      "identifier": "A7633",
+      "category": [
+        "interview"
+      ],
+      "title": "クレイジータクシー",
+      "page": 12
+    },
+    {
+      "identifier": "A7634",
+      "category": [
+        "interview"
+      ],
+      "title": "第3回 船水紀孝氏インタビュー",
+      "interviewee": [
+        "船水紀孝"
+      ],
+      "page": 72
+    },
+    {
+      "identifier": "A7635",
+      "category": [
+        "interview"
+      ],
+      "title": "冬目 景氏インタビュー",
+      "interviewee": [
+        "冬目景"
+      ],
+      "page": 70
+    },
+    {
+      "identifier": "A7636",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 3rd STRIKE 大攻略",
+      "page": 13
+    },
+    {
+      "identifier": "A7637",
+      "category": [
+        "strategy"
+      ],
+      "title": "武力～BURIKI・ONE～",
+      "page": 154
+    },
+    {
+      "identifier": "A7638",
+      "category": [
+        "strategy"
+      ],
+      "title": "クレイジータクシー",
+      "page": 164
+    },
+    {
+      "identifier": "A7639",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルバクレイド",
+      "page": 167
+    },
+    {
+      "identifier": "A7640",
+      "category": [
+        "strategy"
+      ],
+      "title": "ギガウィング",
+      "page": 160
+    },
+    {
+      "identifier": "A7641",
+      "category": [
+        "strategy"
+      ],
+      "title": "グラディウスIV",
+      "page": 157
+    },
+    {
+      "identifier": "A7642",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルギア",
+      "page": 172
+    },
+    {
+      "identifier": "A7643",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集（ストリートファイターIII 3rd STRIKE）",
+      "page": 113
+    },
+    {
+      "identifier": "A7644",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 65
+    },
+    {
+      "identifier": "A7645",
+      "category": [
+        "column"
+      ],
+      "title": "ラムの中庭",
+      "page": 74
+    },
+    {
+      "identifier": "A7646",
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんで？",
+      "page": 80
+    },
+    {
+      "identifier": "A7647",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A7648",
+      "category": [
+        "misc"
+      ],
+      "title": "カラーアイランド",
+      "page": 90
+    },
+    {
+      "identifier": "A7649",
+      "category": [
+        "column"
+      ],
+      "title": "忍者道場",
+      "page": 106
+    },
+    {
+      "identifier": "A7650",
+      "category": [
+        "misc"
+      ],
+      "title": "初心者講座",
+      "page": 108
+    },
+    {
+      "identifier": "A7651",
+      "category": [
+        "column"
+      ],
+      "title": "カードゲーム王国",
+      "page": 110
+    },
+    {
+      "identifier": "A7652",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "identifier": "A7653",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 151
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "エアラインパイロッツ",
+      "page": [
+        180
+      ]
+    },
+    {
+      "title": "SNK vs CAPCOM（仮）",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ガントレットレジェンド",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        46
+      ]
+    },
+    {
+      "title": "ギガウィング",
+      "page": [
+        160
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        177
+      ]
+    },
+    {
+      "title": "クレイジータクシー",
+      "page": [
+        12,
+        164
+      ]
+    },
+    {
+      "title": "500GP",
+      "page": [
+        188
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": [
+        13
+      ]
+    },
+    {
+      "title": "バイパーフェイズ1 ファイナルエディション",
+      "page": [
+        54
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "ゾンビリベンジ",
+      "page": [
+        183
+      ]
+    },
+    {
+      "title": "鉄拳タッグトーナメント",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "デッドオアアライブ2",
+      "page": [
+        10
+      ]
+    },
+    {
+      "title": "電脳戦機バーチャロン",
+      "page": [
+        51
+      ]
+    },
+    {
+      "title": "オラトリオ・タングラムVer5.4",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        172
+      ]
+    },
+    {
+      "title": "バトルバクレイド",
+      "page": [
+        167
+      ]
+    },
+    {
+      "title": "武力～BURIKI・ONE～",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "メタルスラッグX",
+      "page": [
+        186
+      ]
+    }
+  ]
+}

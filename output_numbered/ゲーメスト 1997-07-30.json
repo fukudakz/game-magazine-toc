@@ -1,0 +1,369 @@
+{
+  "bib": {
+    "identifier": "I140",
+    "title": "ゲーメスト",
+    "volume": 198,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6143",
+      "category": [
+        "advance"
+      ],
+      "description": "協力プレイで世界を守れ！",
+      "title": "マーブルスーパーヒーローズ VS ストリートファイター",
+      "page": 2
+    },
+    {
+      "identifier": "A6144",
+      "category": [
+        "advance"
+      ],
+      "description": "新チーム＆謎のキャラクター発表！",
+      "title": "ザ・キング・オブ・ファイターズ'97",
+      "page": 5
+    },
+    {
+      "identifier": "A6145",
+      "category": [
+        "advance"
+      ],
+      "description": "最新情報で勝利はキミのもの！",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 14
+    },
+    {
+      "identifier": "A6146",
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！ゲーメストでGショック！",
+      "title": "Gダライアス",
+      "page": 117
+    },
+    {
+      "identifier": "A6147",
+      "category": [
+        "advance"
+      ],
+      "description": "AM3研ドライブゲーム始動！",
+      "title": "LE MANS 24",
+      "page": 194
+    },
+    {
+      "identifier": "A6148",
+      "category": [
+        "advance"
+      ],
+      "title": "ソルディバイド",
+      "page": 196
+    },
+    {
+      "identifier": "A6149",
+      "category": [
+        "advance"
+      ],
+      "title": "ブラッディロア",
+      "page": 206
+    },
+    {
+      "identifier": "A6150",
+      "category": [
+        "advance"
+      ],
+      "title": "ロストワールド",
+      "page": 210
+    },
+    {
+      "identifier": "A6151",
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー2",
+      "page": 212
+    },
+    {
+      "identifier": "A6152",
+      "category": [
+        "advance"
+      ],
+      "title": "トップスケーター",
+      "page": 214
+    },
+    {
+      "identifier": "A6153",
+      "category": [
+        "strategy"
+      ],
+      "description": "レイ、シャオユウがなんぼのもんじゃい！クラッシュ講座開講!!",
+      "title": "鉄拳3",
+      "page": 38
+    },
+    {
+      "identifier": "A6154",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド",
+      "page": 224
+    },
+    {
+      "identifier": "A6155",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 66
+    },
+    {
+      "identifier": "A6156",
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO！",
+      "page": 228
+    },
+    {
+      "identifier": "A6157",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルサーキット",
+      "page": 89
+    },
+    {
+      "identifier": "A6158",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII",
+      "page": 58
+    },
+    {
+      "identifier": "A6159",
+      "category": [
+        "strategy"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 76
+    },
+    {
+      "identifier": "A6160",
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 96
+    },
+    {
+      "identifier": "A6161",
+      "category": [
+        "strategy"
+      ],
+      "title": "ハングパイロット",
+      "page": 100
+    },
+    {
+      "identifier": "A6162",
+      "category": [
+        "strategy"
+      ],
+      "title": "とべ！ポリスターズ",
+      "page": 233
+    },
+    {
+      "identifier": "A6163",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパーGT",
+      "page": 103
+    },
+    {
+      "identifier": "A6164",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド2",
+      "page": 234
+    },
+    {
+      "identifier": "A6165",
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレース",
+      "page": 148
+    },
+    {
+      "identifier": "A6166",
+      "category": [
+        "strategy"
+      ],
+      "title": "マジカルドロップIII",
+      "page": 236
+    },
+    {
+      "identifier": "A6167",
+      "category": [
+        "strategy"
+      ],
+      "title": "マキシマムフォース",
+      "page": 152
+    },
+    {
+      "identifier": "A6168",
+      "category": [
+        "strategy"
+      ],
+      "title": "サンフランシスコクラッシュ",
+      "page": 238
+    },
+    {
+      "identifier": "A6169",
+      "category": [
+        "strategy"
+      ],
+      "title": "麻雀学園祭",
+      "page": 240
+    },
+    {
+      "identifier": "A6170",
+      "category": [
+        "strategy"
+      ],
+      "title": "ハイパーリアクション2",
+      "page": 242
+    },
+    {
+      "identifier": "A6171",
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターIIIチャンピオンシップリポート",
+      "page": 232
+    },
+    {
+      "identifier": "A6172",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋宅配便リポート",
+      "page": 220
+    },
+    {
+      "identifier": "A6173",
+      "category": [
+        "misc"
+      ],
+      "title": "運転士は君だ祭 電車でGO！GO！GO！リポート",
+      "page": 228
+    },
+    {
+      "identifier": "A6174",
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ログ通信",
+      "page": 108
+    },
+    {
+      "identifier": "A6175",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 109
+    },
+    {
+      "identifier": "A6176",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 126
+    },
+    {
+      "identifier": "A6177",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 129
+    },
+    {
+      "identifier": "A6178",
+      "category": [
+        "misc"
+      ],
+      "title": "DOJINコーナー",
+      "page": 136
+    },
+    {
+      "identifier": "A6179",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A6180",
+      "category": [
+        "column"
+      ],
+      "title": "小林まなみの素敵にLove for You",
+      "page": 140
+    },
+    {
+      "identifier": "A6181",
+      "category": [
+        "misc"
+      ],
+      "title": "アーケード情報",
+      "page": 141
+    },
+    {
+      "identifier": "A6182",
+      "category": [
+        "strategy"
+      ],
+      "title": "ぴろま君のまる秘攻略ゲームへの道",
+      "page": 144
+    },
+    {
+      "identifier": "A6183",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 147
+    },
+    {
+      "identifier": "A6184",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 155
+    },
+    {
+      "identifier": "A6185",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 156
+    },
+    {
+      "identifier": "A6186",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 187
+    }
+  ]
+}

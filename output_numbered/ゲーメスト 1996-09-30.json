@@ -1,0 +1,542 @@
+{
+  "bib": {
+    "identifier": "I123",
+    "title": "ゲーメスト",
+    "volume": 180,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A5184",
+      "category": [
+        "advance"
+      ],
+      "description": "超スクープ！",
+      "title": "ソーラーアサルト",
+      "page": 2
+    },
+    {
+      "identifier": "A5185",
+      "category": [
+        "advance"
+      ],
+      "description": "あの名作がポリゴンで戻ってきた！",
+      "title": "ストリートファイター外伝（仮題）",
+      "page": 4
+    },
+    {
+      "identifier": "A5186",
+      "category": [
+        "advance"
+      ],
+      "description": "カプコンの新作アクションゲーム",
+      "title": "ウォーザード",
+      "page": 6
+    },
+    {
+      "identifier": "A5187",
+      "category": [
+        "advance"
+      ],
+      "description": "「ZERO2」から「Ⅲ」へ",
+      "title": "ストリートファイターⅢ",
+      "page": 9
+    },
+    {
+      "identifier": "A5188",
+      "category": [
+        "advance"
+      ],
+      "description": "カプコンキャラ総登場！",
+      "title": "X-MEN VS ストリートファイター",
+      "page": 10
+    },
+    {
+      "identifier": "A5189",
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技コマンド公開",
+      "title": "バーチャファイター3",
+      "page": 12
+    },
+    {
+      "identifier": "A5190",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだあった、未公開コマンド",
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 28
+    },
+    {
+      "identifier": "A5191",
+      "category": [
+        "strategy"
+      ],
+      "description": "1面の稼ぎをおさらいだ",
+      "title": "レイストーム",
+      "page": 44
+    },
+    {
+      "identifier": "A5192",
+      "category": [
+        "strategy"
+      ],
+      "description": "殺意の波動が使用可能？",
+      "title": "ストリートファイターZERO2 ALPHA",
+      "page": 54
+    },
+    {
+      "identifier": "A5193",
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 114
+    },
+    {
+      "identifier": "A5194",
+      "category": [
+        "review"
+      ],
+      "title": "ファイターズインパクト",
+      "page": 118
+    },
+    {
+      "identifier": "A5195",
+      "category": [
+        "strategy"
+      ],
+      "description": "やはりビルシュタインは使用可能だった",
+      "title": "スターグラディエイター",
+      "page": 201
+    },
+    {
+      "identifier": "A5196",
+      "category": [
+        "strategy"
+      ],
+      "description": "目指せ！パーフェクト!!",
+      "title": "ブロックサイクル",
+      "page": 216
+    },
+    {
+      "identifier": "A5197",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターZERO2",
+      "page": 58
+    },
+    {
+      "identifier": "A5198",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイキックフォース",
+      "page": 62
+    },
+    {
+      "identifier": "A5199",
+      "category": [
+        "strategy"
+      ],
+      "title": "D&D シャドーオーバーミスタラ",
+      "page": 66
+    },
+    {
+      "identifier": "A5200",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 70
+    },
+    {
+      "identifier": "A5201",
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼビウス 3D/G",
+      "page": 74
+    },
+    {
+      "identifier": "A5202",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24H",
+      "page": 77
+    },
+    {
+      "identifier": "A5203",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーパズルファイターIIX",
+      "page": 82
+    },
+    {
+      "identifier": "A5204",
+      "category": [
+        "strategy"
+      ],
+      "title": "SIDE BY SIDE",
+      "page": 84
+    },
+    {
+      "identifier": "A5205",
+      "category": [
+        "strategy"
+      ],
+      "title": "戦国ブレード",
+      "page": 86
+    },
+    {
+      "identifier": "A5206",
+      "category": [
+        "strategy"
+      ],
+      "title": "神凰拳",
+      "page": 88
+    },
+    {
+      "identifier": "A5207",
+      "category": [
+        "strategy"
+      ],
+      "title": "ナムコクラシックコレクションVOL.2",
+      "page": 90
+    },
+    {
+      "identifier": "A5208",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストームブレード",
+      "page": 92
+    },
+    {
+      "identifier": "A5209",
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ",
+      "page": 94
+    },
+    {
+      "identifier": "A5210",
+      "category": [
+        "strategy"
+      ],
+      "title": "デッド オア アライブ",
+      "page": 122
+    },
+    {
+      "identifier": "A5211",
+      "category": [
+        "strategy"
+      ],
+      "title": "プリクラ大作戦",
+      "page": 220
+    },
+    {
+      "identifier": "A5212",
+      "category": [
+        "strategy"
+      ],
+      "title": "闘姫伝承",
+      "page": 224
+    },
+    {
+      "identifier": "A5213",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロックマン2 ザ・パワーファイターズ",
+      "page": 228
+    },
+    {
+      "identifier": "A5214",
+      "category": [
+        "strategy"
+      ],
+      "title": "ガンブレードNY",
+      "page": 232
+    },
+    {
+      "identifier": "A5215",
+      "category": [
+        "review"
+      ],
+      "title": "サイキックフォースEX",
+      "page": 236
+    },
+    {
+      "identifier": "A5216",
+      "category": [
+        "review"
+      ],
+      "title": "クイズ七色ドリームス 虹色町の奇跡",
+      "page": 238
+    },
+    {
+      "identifier": "A5217",
+      "category": [
+        "review"
+      ],
+      "title": "アクアジェット",
+      "page": 239
+    },
+    {
+      "identifier": "A5218",
+      "category": [
+        "review"
+      ],
+      "title": "ジェットウェーブ",
+      "page": 240
+    },
+    {
+      "identifier": "A5219",
+      "category": [
+        "review"
+      ],
+      "title": "ステークスウィナー",
+      "page": 241
+    },
+    {
+      "identifier": "A5220",
+      "category": [
+        "review"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 250
+    },
+    {
+      "identifier": "A5221",
+      "category": [
+        "review"
+      ],
+      "title": "子育てクイズマイエンジェル",
+      "page": 244
+    },
+    {
+      "identifier": "A5222",
+      "category": [
+        "review"
+      ],
+      "title": "ロジック プロ",
+      "page": 246
+    },
+    {
+      "identifier": "A5223",
+      "category": [
+        "column"
+      ],
+      "title": "伝言板",
+      "page": 104
+    },
+    {
+      "identifier": "A5224",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A5225",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 140
+    },
+    {
+      "identifier": "A5226",
+      "category": [
+        "column"
+      ],
+      "title": "筐体板",
+      "page": 145
+    },
+    {
+      "identifier": "A5227",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストエキスポリポート",
+      "page": 132
+    },
+    {
+      "identifier": "A5228",
+      "category": [
+        "interview"
+      ],
+      "title": "カプコン南青山記念イベントインタビュー",
+      "page": 136
+    },
+    {
+      "identifier": "A5229",
+      "category": [
+        "interview"
+      ],
+      "title": "中平正彦「ストリートファイターZEROコミック」対談",
+      "page": 138
+    },
+    {
+      "identifier": "A5230",
+      "category": [
+        "submission"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 148
+    },
+    {
+      "identifier": "A5231",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 150
+    },
+    {
+      "identifier": "A5232",
+      "category": [
+        "submission"
+      ],
+      "title": "モニターズリポート",
+      "page": 151
+    },
+    {
+      "identifier": "A5233",
+      "category": [
+        "column"
+      ],
+      "title": "対戦対局ランド",
+      "page": 168
+    },
+    {
+      "identifier": "A5234",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "identifier": "A5235",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム裏事情",
+      "page": 174
+    },
+    {
+      "identifier": "A5236",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー購読",
+      "page": 176
+    },
+    {
+      "identifier": "A5237",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 178
+    },
+    {
+      "identifier": "A5238",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 180
+    },
+    {
+      "identifier": "A5239",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 196
+    },
+    {
+      "identifier": "A5240",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 169
+    },
+    {
+      "identifier": "A5241",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 171
+    },
+    {
+      "identifier": "A5242",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 175
+    },
+    {
+      "identifier": "A5243",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 179
+    },
+    {
+      "identifier": "A5244",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ムック発売のお知らせ",
+      "page": 234
+    },
+    {
+      "identifier": "A5245",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3 ACT.0.5発売のお知らせ",
+      "page": 235
+    },
+    {
+      "identifier": "A5246",
+      "category": [
+        "misc"
+      ],
+      "title": "SNKイラストレーション集、餓狼画集コレクション発売のお知らせ",
+      "page": 247
+    },
+    {
+      "identifier": "A5247",
+      "category": [
+        "misc"
+      ],
+      "title": "野郎組、キャンバスアイランド発売のお知らせ",
+      "page": 248
+    },
+    {
+      "identifier": "A5248",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 249
+    }
+  ]
+}

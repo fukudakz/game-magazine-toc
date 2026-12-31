@@ -1,0 +1,468 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 201,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "極秘で何かが起こる??",
+      "title": "ストリートファイターIII 2ndインパクト",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "コブラ基板がついに鎌首を擡げた!",
+      "title": "ファイティング武術",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "シューティングでゲームバトル!?",
+      "title": "バトライダー",
+      "page": 6
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "付録も見よ!",
+      "title": "ザ・キング・オブ・ファイターズ'97",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "チーム別攻略と隠しキャラ紹介!",
+      "title": "MSH vs ストリートファイター",
+      "page": 10
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "チャンバラ対談熱、冷めやらず!",
+      "title": "月華の剣士 vs サムライスピリッツ対談 vol.2",
+      "page": 58
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ラウンドトリップRV",
+      "page": 65
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ロストワールド",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ソーラーアサルト",
+      "page": 112
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ダイヤグラムも好調!",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦が煮詰まってきたそんなあなたに!",
+      "title": "鉄拳3",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "4面完全攻略＆お薦めルートはこれだ!",
+      "title": "Gダライアス",
+      "page": 169
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "コットン2",
+      "page": 210
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 154
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイトベースボール",
+      "page": 156
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "トップスケーター",
+      "page": 158
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレース",
+      "page": 160
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド",
+      "page": 214
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2コーナー＆ハガキ募集のお知らせ",
+      "page": 218
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァー全国大会 予選通過者発表のお知らせ",
+      "page": 219
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "応募者全員サービステレカ",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "中平正彦コミック連載のお知らせ",
+      "page": 221
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "電車でGO! EX",
+      "page": 218
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ウイニングスパイク",
+      "page": 219
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ギャロップレーサー2",
+      "page": 220
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "トータルハイス",
+      "page": 221
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ウルトラ警備隊",
+      "page": 222
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "オーバーレブ",
+      "page": 223
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "雀々パラダイス2",
+      "page": 224
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ウエディングラプソディ",
+      "page": 226
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "対戦ホットギミック",
+      "page": 227
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "サイドバイサイド2",
+      "page": 228
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー2",
+      "page": 230
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファイナルハロン",
+      "page": 232
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ログ通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ?",
+      "page": 139
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 142
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小林まさみの素敵なLove for You",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる福コーナー",
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH.JINコーナー",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケードゲーム",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 150
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天狗万歳ふたたび",
+      "page": 152
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 206
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "カプコンストリートファイター2発刊のお知らせ",
+      "page": 25
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァームック発刊のお知らせ",
+      "page": 31
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'97グッズのお知らせ",
+      "page": 63
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'97ムック発刊のお知らせ",
+      "page": 65
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ビデオ発売のお知らせ",
+      "page": 71
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ムック発刊のお知らせ",
+      "page": 81
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部からのお知らせ",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通販",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」からのお知らせ",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "すばらしい募集のお知らせ",
+      "page": 153
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 199
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト＆ゲーメストワールドからのお知らせ",
+      "page": 201
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「さくらがんばる」コミック発売のお知らせ",
+      "page": 216
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 235
+    }
+  ]
+}

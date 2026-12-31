@@ -8,7 +8,7 @@
   },
   "article": [
     {
-      "identifier": "A2443",
+      "identifier": "A2447",
       "category": [
         "strategy"
       ],
@@ -17,7 +17,7 @@
       "page": 3
     },
     {
-      "identifier": "A2444",
+      "identifier": "A2448",
       "category": [
         "strategy"
       ],
@@ -26,7 +26,7 @@
       "page": 15
     },
     {
-      "identifier": "A2445",
+      "identifier": "A2449",
       "category": [
         "strategy"
       ],
@@ -35,7 +35,7 @@
       "page": 24
     },
     {
-      "identifier": "A2446",
+      "identifier": "A2450",
       "category": [
         "strategy"
       ],
@@ -44,7 +44,7 @@
       "page": 30
     },
     {
-      "identifier": "A2447",
+      "identifier": "A2451",
       "category": [
         "strategy"
       ],
@@ -53,7 +53,7 @@
       "page": 33
     },
     {
-      "identifier": "A2448",
+      "identifier": "A2452",
       "category": [
         "strategy"
       ],
@@ -62,7 +62,7 @@
       "page": 36
     },
     {
-      "identifier": "A2449",
+      "identifier": "A2453",
       "category": [
         "strategy"
       ],
@@ -71,7 +71,7 @@
       "page": 76
     },
     {
-      "identifier": "A2450",
+      "identifier": "A2454",
       "category": [
         "advance"
       ],
@@ -80,25 +80,25 @@
       "page": 154
     },
     {
-      "identifier": "A2451",
+      "identifier": "A2455",
       "category": [
         "advance"
       ],
-      "description": "クイズでも風を呼ぶ人気者",
+      "description": "クイズでも鼻を鳴らす人気者",
       "title": "クレヨンしんちゃん",
       "page": 155
     },
     {
-      "identifier": "A2452",
+      "identifier": "A2456",
       "category": [
         "advance"
       ],
       "description": "ああっこの声は！ 今よみがえる",
-      "title": "究極戦隊 ダダンダーン",
+      "title": "究極戦隊ダダンダーン",
       "page": 156
     },
     {
-      "identifier": "A2453",
+      "identifier": "A2457",
       "category": [
         "advance"
       ],
@@ -106,7 +106,7 @@
       "page": 157
     },
     {
-      "identifier": "A2454",
+      "identifier": "A2458",
       "category": [
         "advance"
       ],
@@ -115,7 +115,7 @@
       "page": 158
     },
     {
-      "identifier": "A2455",
+      "identifier": "A2459",
       "category": [
         "strategy"
       ],
@@ -124,15 +124,7 @@
       "page": 151
     },
     {
-      "identifier": "A2456",
-      "category": [
-        "submission"
-      ],
-      "title": "2大対戦ゲーム全国大会参加選手大募集",
-      "page": 162
-    },
-    {
-      "identifier": "A2457",
+      "identifier": "A2460",
       "category": [
         "strategy"
       ],
@@ -140,7 +132,7 @@
       "page": 160
     },
     {
-      "identifier": "A2458",
+      "identifier": "A2461",
       "category": [
         "comic"
       ],
@@ -153,7 +145,7 @@
       "page": 111
     },
     {
-      "identifier": "A2459",
+      "identifier": "A2462",
       "category": [
         "misc"
       ],
@@ -162,7 +154,7 @@
       "page": 47
     },
     {
-      "identifier": "A2460",
+      "identifier": "A2463",
       "category": [
         "misc"
       ],
@@ -171,24 +163,24 @@
       "page": 80
     },
     {
-      "identifier": "A2461",
+      "identifier": "A2464",
       "category": [
         "misc"
       ],
       "description": "年末恒例!! 第7回 ゲーメスト大賞",
-      "title": "ノミネート作大発表",
+      "title": "ノミネート作品大発表",
       "page": 96
     },
     {
-      "identifier": "A2462",
+      "identifier": "A2465",
       "category": [
         "column"
       ],
-      "title": "餓狼異聞録ダッシュ501",
+      "title": "餓狼異見録ダッシュ501",
       "page": 53
     },
     {
-      "identifier": "A2463",
+      "identifier": "A2466",
       "category": [
         "column"
       ],
@@ -196,7 +188,7 @@
       "page": 54
     },
     {
-      "identifier": "A2464",
+      "identifier": "A2467",
       "category": [
         "column"
       ],
@@ -204,7 +196,7 @@
       "page": 66
     },
     {
-      "identifier": "A2465",
+      "identifier": "A2468",
       "category": [
         "submission"
       ],
@@ -212,7 +204,7 @@
       "page": 67
     },
     {
-      "identifier": "A2466",
+      "identifier": "A2469",
       "category": [
         "column"
       ],
@@ -220,7 +212,7 @@
       "page": 88
     },
     {
-      "identifier": "A2467",
+      "identifier": "A2470",
       "category": [
         "column"
       ],
@@ -228,7 +220,7 @@
       "page": 99
     },
     {
-      "identifier": "A2468",
+      "identifier": "A2471",
       "category": [
         "column"
       ],
@@ -236,7 +228,7 @@
       "page": 100
     },
     {
-      "identifier": "A2469",
+      "identifier": "A2472",
       "category": [
         "misc"
       ],
@@ -244,7 +236,7 @@
       "page": 103
     },
     {
-      "identifier": "A2470",
+      "identifier": "A2473",
       "category": [
         "column"
       ],
@@ -252,15 +244,15 @@
       "page": 104
     },
     {
-      "identifier": "A2471",
+      "identifier": "A2474",
       "category": [
         "submission"
       ],
-      "title": "DOHINコーナー",
+      "title": "DOHJINコーナー",
       "page": 128
     },
     {
-      "identifier": "A2472",
+      "identifier": "A2475",
       "category": [
         "misc"
       ],
@@ -268,7 +260,7 @@
       "page": 130
     },
     {
-      "identifier": "A2473",
+      "identifier": "A2476",
       "category": [
         "misc"
       ],
@@ -276,7 +268,7 @@
       "page": 132
     },
     {
-      "identifier": "A2474",
+      "identifier": "A2477",
       "category": [
         "submission"
       ],
@@ -284,76 +276,12 @@
       "page": 141
     },
     {
-      "identifier": "A2475",
+      "identifier": "A2478",
       "category": [
         "submission"
       ],
       "title": "がんばったぜコーナー",
       "page": 150
-    },
-    {
-      "identifier": "A2476",
-      "category": [
-        "misc"
-      ],
-      "title": "新声社・発行物のご案内",
-      "page": 46
-    },
-    {
-      "identifier": "A2477",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲーメスト情報ビデオ",
-      "page": 83
-    },
-    {
-      "identifier": "A2478",
-      "category": [
-        "misc"
-      ],
-      "title": "餓狼伝説2・ワールドヒーローズ2 カレンダー発売",
-      "page": 86
-    },
-    {
-      "identifier": "A2479",
-      "category": [
-        "misc"
-      ],
-      "title": "読者サービス部",
-      "page": 91
-    },
-    {
-      "identifier": "A2480",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲメ屋配便",
-      "page": 94
-    },
-    {
-      "identifier": "A2481",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲメ屋かわら版",
-      "page": 95
-    },
-    {
-      "identifier": "A2482",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲームストライター募集",
-      "page": 102
-    },
-    {
-      "identifier": "A2483",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲーメストバックナンバー常備店",
-      "page": 134
     }
   ]
 }

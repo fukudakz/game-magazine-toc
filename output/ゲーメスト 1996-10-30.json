@@ -1,0 +1,351 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 182,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "君はショー会場でプレイしたか",
+      "title": "ウォーザード",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新技公開も大詰め",
+      "title": "バーチャファイター3",
+      "page": 7
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！インスト技紹介だ",
+      "title": "X-MEN VS ストリートファイター",
+      "page": 22
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "対戦ゲームの潮流",
+      "title": "THE KING OF FIGHTERS'96",
+      "page": 34
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "デンジャーゾーンでの闘いが熱い",
+      "title": "DEAD OR ALIVE",
+      "page": 120
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "3つある流派を使いこなせ",
+      "title": "ファイターズインパクト",
+      "page": 197
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "1号機で1面稼ぎだ",
+      "title": "蒼穹紅蓮隊",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最大4人プレイが可能となった",
+      "title": "風雲SUPER TAG BATTLE",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "決めろ!99ヒット!!",
+      "title": "ストリートファイターZERO2 ALPHA",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "2面の稼ぎを8＆16ロック両方で攻略",
+      "title": "レイストーム",
+      "page": 110
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "女の子にも人気!",
+      "title": "ブロックサイクル",
+      "page": 214
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ラストブロンクス",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スターグラディエイター",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サイキックフォースEX",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "キャサ夫のどんな感じ",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24h",
+      "page": 92
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アルペンレーサー2",
+      "page": 227
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アクアジェット",
+      "page": 228
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "三刻志",
+      "page": 230
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ダンシングアイ",
+      "page": 232
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クレオパトラフォーチュン",
+      "page": 234
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳再び",
+      "page": 100
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲ屋号NEWカラー発表",
+      "page": 131
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 132
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "AMショーリポート",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋瓦版",
+      "page": 141
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 146
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "対戦アイランド",
+      "page": 148
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 170
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 190
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲ屋からのお知らせ",
+      "page": 235
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 20
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ムック発売のお知らせ",
+      "page": 50
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ビデオ発売のお知らせ",
+      "page": 51
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZEROコミック発売のお知らせ",
+      "page": 142
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメスト4コマまんが募集のお知らせ",
+      "page": 147
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 169
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 177
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 237
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 238
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 239
+    }
+  ]
+}

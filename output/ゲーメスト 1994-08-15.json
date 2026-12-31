@@ -1,0 +1,404 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 122,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー特集",
+      "title": "What's ADK?",
+      "page": 86
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ! 新キャラ4人と大レース",
+      "title": "疾風魔法大作戦",
+      "page": 3
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ニュー・モビルスーツ14体のバトル!",
+      "title": "機動戦士ガンダム EX-REVUE",
+      "page": 6
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "早くも10大モンスターの必殺技紹介!",
+      "title": "ヴァンパイア",
+      "page": 9
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "5～6面の住人をキャラ別攻略",
+      "title": "エイリアンVS.プレデター",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ロケットパンチで撃破!",
+      "title": "マジンガーZ",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "究極対戦で磨く対戦技",
+      "title": "スーパーストリートファイターIIX",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "もう止まらない! 最速クリア",
+      "title": "バーチャファイター",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "出現パターン丸わかり",
+      "title": "リーサルエンフォーサーズII",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦テクが超レベルアップ",
+      "title": "ファイターズヒストリー ダイナマイト",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "難関3面突破!",
+      "title": "ライトブリンガー",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "GAME29まで完璧!",
+      "title": "ティンクルピット",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ポリゴン世界の驚異現象",
+      "title": "バーチャファイター",
+      "page": 104
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "遂にお披露目◎ダイヤグラム",
+      "title": "ワールドヒーローズ2JET",
+      "page": 118
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "撃って止まらん縦シューゲーム",
+      "title": "ツインイーグルII",
+      "page": 121
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "塗り替えろ! 高速ラップ",
+      "title": "DAYTONA USA",
+      "page": 124
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "タイム・アタックで余裕クリーンニング",
+      "title": "リッジレーサー",
+      "page": 128
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUをラクラク投了▽",
+      "title": "早指し将棋五月雨戦",
+      "page": 130
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全惑星エリアを抜けろ!",
+      "title": "トップハンター",
+      "page": 161
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "どっからでも復活OK!!",
+      "title": "極上パロディウス",
+      "page": 166
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別に連続パターン解析",
+      "title": "対戦ぱずるだま",
+      "page": 177
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "1～2ワールド100%攻略",
+      "title": "JOE & MAC RETURNS",
+      "page": 180
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "シューティング型フライトゲーム",
+      "title": "WING WAR",
+      "page": 182
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カクカクの敵が迫る",
+      "title": "バーチャコップ",
+      "page": 184
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "連鎖パズルが帰ってきた!",
+      "title": "イチダントアール",
+      "page": 185
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "大江戸パズルの参上",
+      "title": "古今東西千夜一夜物語",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ピンボールPINBALL",
+      "page": 64
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア大会・開催決定大速報!",
+      "page": 68
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "銀狼伝説アニメ・錦織一清インタビュー",
+      "interviewee": [
+        "錦織一清"
+      ],
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストIIアニメ・キャスティング情報",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サムスピ大会前の対戦攻略復習編",
+      "page": 173
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おもちゃショーのぷよぷよ大会制覇!",
+      "page": 187
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム底の穴",
+      "page": 66
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レーザーの魂",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 73
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "夕刊かわら版",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万博再び…",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "CD、ビデオはゲーメスト・ランド",
+      "page": 2
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "発売御礼! コミック増刊",
+      "page": 115
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "夏のイベント競演インフォメーション",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "モニター読者発表だ!",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ドンドン増加中!!バックナンバー常備店",
+      "page": 156
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "超初心者! プレゼント発表",
+      "page": 158
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "天野先生の「龍虎の拳」コミック発売!",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト増刊・既刊本ラインナップ",
+      "page": 188
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 244,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特別企画",
+      "title": "業界の事情 販促物について",
+      "page": 94
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "スリルドライブ",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "幕末浪漫第二幕",
+      "title": "月華の剣士 ～月に咲く華、散りゆく花～",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "証されるゲームシステム",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "自機のCG初公開",
+      "title": "レイクライシス",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "全く新しいタイプの格闘ゲーム",
+      "title": "パワーストーン",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "未公開CG掲載",
+      "title": "ソウルキャリバー",
+      "page": 26
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ビートマニアを買う!?",
+      "title": "beat mania 3rd MIX",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ランダム面完全攻略",
+      "title": "ガンバード2",
+      "page": 177
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "各キャラ技解説",
+      "title": "ファイティングレイヤー",
+      "page": 184
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターZERO3",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 170
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ソウルキャリバー",
+      "page": 177
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダンスダンスレボリューション",
+      "page": 192
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "第25回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 129
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "設定資料集（幕末浪漫第二幕 月華の剣士 ～月に咲く華、散りゆく花～）",
+      "page": 73
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中で",
+      "page": 68
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんでも",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームマスターズランド",
+      "page": 81
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 90
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 113
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "猛者通信",
+      "page": 124
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 176
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "NBAプレイバイプレイ",
+      "page": [
+        106
+      ]
+    },
+    {
+      "title": "オーシャンハンター",
+      "page": [
+        92
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        177
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        40
+      ]
+    },
+    {
+      "title": "SAMURAI SPIRITS 2 アスラ斬魔伝",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ショックトルーパーズ2ndスカッド",
+      "page": [
+        23
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        44
+      ]
+    },
+    {
+      "title": "スパイクアウト",
+      "page": [
+        198
+      ]
+    },
+    {
+      "title": "スリルドライブ",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        26,
+        34
+      ]
+    },
+    {
+      "title": "ダービーオーナーズクラブ",
+      "page": [
+        29
+      ]
+    },
+    {
+      "title": "ダンスダンスレボリューション",
+      "page": [
+        192
+      ]
+    },
+    {
+      "title": "デイトナUSA2 バトル・オン・ザ・エッジ",
+      "page": [
+        110
+      ]
+    },
+    {
+      "title": "デッド オア アライブ",
+      "page": [
+        194
+      ]
+    },
+    {
+      "title": "バイオレットキッズ",
+      "page": [
+        112
+      ]
+    },
+    {
+      "title": "幕末浪漫第二幕 月華の剣士 ～月に咲く華、散りゆく花～",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        10
+      ]
+    },
+    {
+      "title": "ビートマニア 3rd MIX",
+      "page": [
+        28
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        184
+      ]
+    },
+    {
+      "title": "マジカルドロップ3",
+      "page": [
+        111
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        8
+      ]
+    }
+  ]
+}

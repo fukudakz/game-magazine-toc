@@ -1,0 +1,325 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 198,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "協力プレイで世界を守れ！",
+      "title": "マーブルスーパーヒーローズ VS ストリートファイター",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新チーム＆謎のキャラクター発表！",
+      "title": "ザ・キング・オブ・ファイターズ'97",
+      "page": 5
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新情報で勝利はキミのもの！",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！ゲーメストでGショック！",
+      "title": "Gダライアス",
+      "page": 117
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "AM3研ドライブゲーム始動！",
+      "title": "LE MANS 24",
+      "page": 194
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ソルディバイド",
+      "page": 196
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ブラッディロア",
+      "page": 206
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ロストワールド",
+      "page": 210
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー2",
+      "page": 212
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "トップスケーター",
+      "page": 214
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "レイ、シャオユウがなんぼのもんじゃい！クラッシュ講座開講!!",
+      "title": "鉄拳3",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド",
+      "page": 224
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO！",
+      "page": 228
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルサーキット",
+      "page": 89
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 96
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ハングパイロット",
+      "page": 100
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "とべ！ポリスターズ",
+      "page": 233
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパーGT",
+      "page": 103
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド2",
+      "page": 234
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレース",
+      "page": 148
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "マジカルドロップIII",
+      "page": 236
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "マキシマムフォース",
+      "page": 152
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サンフランシスコクラッシュ",
+      "page": 238
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "麻雀学園祭",
+      "page": 240
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ハイパーリアクション2",
+      "page": 242
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターIIIチャンピオンシップリポート",
+      "page": 232
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋宅配便リポート",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "運転士は君だ祭 電車でGO！GO！GO！リポート",
+      "page": 228
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ログ通信",
+      "page": 108
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 109
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 129
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DOJINコーナー",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小林まなみの素敵にLove for You",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "アーケード情報",
+      "page": 141
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ぴろま君のまる秘攻略ゲームへの道",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 147
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 155
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 156
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 187
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 139,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "まったく新しいストII!?",
+      "title": "ストリートファイターZERO",
+      "lead": "夜空に輝く一番星！ 100万光年の彼方から新作メッセージ!!",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全必殺技公開",
+      "title": "ヴァンパイアハンター",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新作キャラが5人もいるぞ",
+      "title": "餓狼伝説3",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売までもうちょっと",
+      "title": "ツインビー ヤッホー！",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゴウキだって攻略!!",
+      "title": "X-MEN",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キミの質問に答える",
+      "title": "バーチャファイター2",
+      "page": 33
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよCPU戦大詰め",
+      "title": "サイバーコマンド",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中級をミッションで",
+      "title": "エースドライバー",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "めざせ全一！",
+      "title": "パズルボブル",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "3～5コースをクリア！",
+      "title": "グレート1000マイルズラリー",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムアタック講座",
+      "title": "鉄拳",
+      "page": 170
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "クイズゲームも攻略します",
+      "title": "殿様の野望2",
+      "page": 174
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "パターンを見つけろ！",
+      "title": "連珠貴族",
+      "page": 176
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦だって負けない！",
+      "title": "ぷよぷよ通",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中級コースでツラリ？",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 180
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ダブルドラゴン",
+      "page": 191
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "サイバーボッツ",
+      "page": 194
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ウルトラ警備隊",
+      "page": 196
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アウトフォクシーズ",
+      "page": 198
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ワールドカップバレー'95",
+      "page": 200
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マッハブレイカーズ",
+      "page": 201
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第13回！",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 129
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使旋風ふたたび",
+      "page": 88
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラー版 ゲーメストアイランド",
+      "page": 109
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム最終形態",
+      "page": 114
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHINコーナー",
+      "page": 118
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 120
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "めざせハイスコア",
+      "page": 154
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト杯争奪！鉄拳大会のお知らせ",
+      "page": 73
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "君たちの投稿を待つ！新雑誌のお知らせ",
+      "page": 74
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ヴァンパイアハンターコンテスト結果のお知らせ",
+      "page": 76
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "発売間近！",
+      "title": "スーパーリアル麻雀P.V.ムック",
+      "page": 100
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "もう買ったかな？",
+      "title": "ダライアス外伝ムック",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストのパズルだよ＆ネタ帳'95発売のお知らせ",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "どれがいいかな？",
+      "title": "プレゼント",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ここにあるのだ！",
+      "title": "バックナンバー常備店",
+      "page": 151
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "見逃すなよ！",
+      "title": "インフォメーション",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳増刊発売のお知らせ",
+      "page": 169
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "もう読んだかな？",
+      "title": "バーチャファイター2ムック",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、誌刊、CD、ビデオのお知らせ",
+      "page": 188
+    }
+  ]
+}

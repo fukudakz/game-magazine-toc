@@ -8,7 +8,7 @@
   },
   "article": [
     {
-      "identifier": "A2282",
+      "identifier": "A2285",
       "category": [
         "advance"
       ],
@@ -17,7 +17,7 @@
       "page": 4
     },
     {
-      "identifier": "A2283",
+      "identifier": "A2286",
       "category": [
         "advance"
       ],
@@ -26,7 +26,7 @@
       "page": 9
     },
     {
-      "identifier": "A2284",
+      "identifier": "A2287",
       "category": [
         "advance"
       ],
@@ -35,7 +35,7 @@
       "page": 14
     },
     {
-      "identifier": "A2285",
+      "identifier": "A2288",
       "category": [
         "advance"
       ],
@@ -44,7 +44,7 @@
       "page": 16
     },
     {
-      "identifier": "A2286",
+      "identifier": "A2289",
       "category": [
         "strategy"
       ],
@@ -53,7 +53,7 @@
       "page": 20
     },
     {
-      "identifier": "A2287",
+      "identifier": "A2290",
       "category": [
         "strategy"
       ],
@@ -62,7 +62,7 @@
       "page": 26
     },
     {
-      "identifier": "A2288",
+      "identifier": "A2291",
       "category": [
         "strategy"
       ],
@@ -71,7 +71,7 @@
       "page": 31
     },
     {
-      "identifier": "A2289",
+      "identifier": "A2292",
       "category": [
         "strategy"
       ],
@@ -80,7 +80,7 @@
       "page": 35
     },
     {
-      "identifier": "A2290",
+      "identifier": "A2293",
       "category": [
         "strategy"
       ],
@@ -89,7 +89,7 @@
       "page": 44
     },
     {
-      "identifier": "A2291",
+      "identifier": "A2294",
       "category": [
         "strategy"
       ],
@@ -98,7 +98,7 @@
       "page": 47
     },
     {
-      "identifier": "A2292",
+      "identifier": "A2295",
       "category": [
         "strategy"
       ],
@@ -107,7 +107,7 @@
       "page": 50
     },
     {
-      "identifier": "A2293",
+      "identifier": "A2296",
       "category": [
         "strategy"
       ],
@@ -116,7 +116,7 @@
       "page": 52
     },
     {
-      "identifier": "A2294",
+      "identifier": "A2297",
       "category": [
         "strategy"
       ],
@@ -125,7 +125,7 @@
       "page": 54
     },
     {
-      "identifier": "A2295",
+      "identifier": "A2298",
       "category": [
         "strategy"
       ],
@@ -134,7 +134,7 @@
       "page": 76
     },
     {
-      "identifier": "A2296",
+      "identifier": "A2299",
       "category": [
         "strategy"
       ],
@@ -143,7 +143,7 @@
       "page": 79
     },
     {
-      "identifier": "A2297",
+      "identifier": "A2300",
       "category": [
         "advance"
       ],
@@ -152,7 +152,7 @@
       "page": 151
     },
     {
-      "identifier": "A2298",
+      "identifier": "A2301",
       "category": [
         "advance"
       ],
@@ -161,16 +161,16 @@
       "page": 154
     },
     {
-      "identifier": "A2299",
+      "identifier": "A2302",
       "category": [
         "advance"
       ],
-      "description": "奴らは俺たちが裁く",
+      "description": "奴らは俺たちが救う",
       "title": "ゼロチーム",
       "page": 156
     },
     {
-      "identifier": "A2300",
+      "identifier": "A2303",
       "category": [
         "advance"
       ],
@@ -179,16 +179,16 @@
       "page": 157
     },
     {
-      "identifier": "A2301",
+      "identifier": "A2304",
       "category": [
         "advance"
       ],
-      "description": "不思議的中国武芸",
+      "description": "不思議的中国武侠謎解",
       "title": "四川省II／TRY FOR THE BEST エアコンバット",
       "page": 158
     },
     {
-      "identifier": "A2302",
+      "identifier": "A2305",
       "category": [
         "misc"
       ],
@@ -196,16 +196,15 @@
       "page": 96
     },
     {
-      "identifier": "A2303",
+      "identifier": "A2306",
       "category": [
-        "submission",
-        "comic"
+        "submission"
       ],
-      "title": "ゲームパロディ4コマ漫画集",
+      "title": "ゲームパロディ4コマ募集",
       "page": 56
     },
     {
-      "identifier": "A2304",
+      "identifier": "A2307",
       "category": [
         "misc"
       ],
@@ -213,7 +212,7 @@
       "page": 83
     },
     {
-      "identifier": "A2305",
+      "identifier": "A2308",
       "category": [
         "misc"
       ],
@@ -221,27 +220,33 @@
       "page": 101
     },
     {
-      "identifier": "A2306",
+      "identifier": "A2309",
       "category": [
         "comic"
       ],
+      "description": "期待の新連載！",
       "creator": [
-        "天獅子悦也",
+        "天瀬子悦也",
         "石井ぜんじ"
       ],
-      "title": "餓狼の拳",
+      "title": "読みの鉄",
       "page": 111
     },
     {
-      "identifier": "A2307",
+      "identifier": "A2310",
       "category": [
-        "comic"
+        "interview"
       ],
-      "title": "天獅子悦也先生VS石井ぜんじ",
+      "description": "期待の新連載！",
+      "title": "天瀬子悦也先生VS石井ぜんじ",
+      "interviewee": [
+        "天瀬子悦也",
+        "石井ぜんじ"
+      ],
       "page": 127
     },
     {
-      "identifier": "A2308",
+      "identifier": "A2311",
       "category": [
         "column"
       ],
@@ -249,16 +254,15 @@
       "page": 66
     },
     {
-      "identifier": "A2309",
+      "identifier": "A2312",
       "category": [
-        "column",
-        "submission"
+        "column"
       ],
-      "title": "ゲーメストアイランド",
+      "title": "ゲームストアイランド",
       "page": 67
     },
     {
-      "identifier": "A2310",
+      "identifier": "A2313",
       "category": [
         "column"
       ],
@@ -266,7 +270,7 @@
       "page": 86
     },
     {
-      "identifier": "A2311",
+      "identifier": "A2314",
       "category": [
         "column"
       ],
@@ -274,15 +278,15 @@
       "page": 95
     },
     {
-      "identifier": "A2312",
+      "identifier": "A2315",
       "category": [
-        "misc"
+        "column"
       ],
       "title": "パズル",
       "page": 100
     },
     {
-      "identifier": "A2313",
+      "identifier": "A2316",
       "category": [
         "column"
       ],
@@ -290,7 +294,7 @@
       "page": 103
     },
     {
-      "identifier": "A2314",
+      "identifier": "A2317",
       "category": [
         "column"
       ],
@@ -298,15 +302,15 @@
       "page": 104
     },
     {
-      "identifier": "A2315",
+      "identifier": "A2318",
       "category": [
-        "misc"
+        "column"
       ],
       "title": "インフォメーション",
       "page": 131
     },
     {
-      "identifier": "A2316",
+      "identifier": "A2319",
       "category": [
         "misc"
       ],
@@ -314,41 +318,39 @@
       "page": 134
     },
     {
-      "identifier": "A2317",
+      "identifier": "A2320",
       "category": [
-        "submission"
+        "column"
       ],
       "title": "めざせハイスコア",
       "page": 141
     },
     {
-      "identifier": "A2318",
+      "identifier": "A2321",
       "category": [
-        "submission"
+        "column"
       ],
       "title": "がんばったぜコーナー",
       "page": 150
     },
     {
-      "identifier": "A2319",
+      "identifier": "A2322",
       "category": [
         "misc"
       ],
-      "description": "好評発売中！",
-      "title": "コミックゲーメスト",
+      "title": "好評発売中！コミックゲーメスト",
       "page": 57
     },
     {
-      "identifier": "A2320",
+      "identifier": "A2323",
       "category": [
         "misc"
       ],
-      "description": "大絶賛！",
-      "title": "ゲーメスト増刊ビデオ",
+      "title": "大特集！ゲーメスト増刊ビデオ",
       "page": 58
     },
     {
-      "identifier": "A2321",
+      "identifier": "A2324",
       "category": [
         "misc"
       ],
@@ -356,7 +358,7 @@
       "page": 89
     },
     {
-      "identifier": "A2322",
+      "identifier": "A2325",
       "category": [
         "misc"
       ],
@@ -364,16 +366,15 @@
       "page": 91
     },
     {
-      "identifier": "A2323",
+      "identifier": "A2326",
       "category": [
         "misc"
       ],
-      "description": "やったぜ！",
-      "title": "大阪店OPEN!!",
+      "title": "やったぜ！㊙大阪店OPEN!!",
       "page": 94
     },
     {
-      "identifier": "A2324",
+      "identifier": "A2327",
       "category": [
         "misc"
       ],
@@ -381,7 +382,7 @@
       "page": 136
     },
     {
-      "identifier": "A2325",
+      "identifier": "A2328",
       "category": [
         "misc"
       ],

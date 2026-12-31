@@ -1,0 +1,372 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 171,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーパン大解析！",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "決めろ！連続技",
+      "title": "ストリートファイターZERO2／サイキックフォース",
+      "page": 22
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新たに三人のキャラクター公開",
+      "title": "DEAD OR ALIVE",
+      "page": 132
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "強敵レッドドラゴンを倒せ！",
+      "title": "D&D シャドーオーバーミスタラ",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボスキャラ使用条件公開！",
+      "title": "アート・オブ・ファイティング 龍虎の拳外伝",
+      "page": 54
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "大会結果報告",
+      "title": "バーチャファイター2.1",
+      "page": 67
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "死ぬまでに一度は決めたい連続技",
+      "title": "リアルバウト餓狼伝説",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "エンディングは目の前だ",
+      "title": "アクウギャレット",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "伝説の剣の正体とは",
+      "title": "ソウルエッジ",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まずは初級者バイクで走ろう",
+      "title": "MANX T.T.",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "バーニングルールが立ちはだかる",
+      "title": "スカイターゲット",
+      "page": 83
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "勝つためにマップを覚える",
+      "title": "バーチャロン",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "こいつらが中ボスだ",
+      "title": "戦国ブレード",
+      "page": 112
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略も山場にさしかかってきた",
+      "title": "セクシーパロディウス",
+      "page": 116
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ、インスト技公開",
+      "title": "ソニック・ザ・ファイターズ",
+      "page": 122
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "5面攻略＋魔法キャラ",
+      "title": "バトルガレッガ",
+      "page": 219
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "天変地異をたたき込め",
+      "title": "神凰拳",
+      "page": 222
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦で盛り上がれ",
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 226
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略開始",
+      "title": "バブルメモリーズ",
+      "page": 228
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ディグダグ、ラリーX攻略",
+      "title": "ナムコクラシックコレクションVol.2",
+      "page": 231
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まずはコースマップだ",
+      "title": "エースドライバー ビクトリーラップ",
+      "page": 234
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ニンジャマスターズ",
+      "page": 240
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "闘姫伝承",
+      "page": 242
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ガンブレードNY",
+      "page": 244
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ラストブロンクス",
+      "page": 246
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "マジカルドロップ2",
+      "page": 248
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャファイターキッズ",
+      "page": 249
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "リアルバウト餓狼伝説イラスト特集",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "10周年記念企画",
+      "title": "1000名プレゼント サービステレカ・ニューマルゲ屋番ほか",
+      "page": 34
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第17回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 169
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳再び",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋瓦版",
+      "page": 153
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 156
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 160
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 202
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアートランド",
+      "page": 148
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーム懸賞論文",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH.HUNコーナー",
+      "page": 158
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZEROロムックのお知らせ",
+      "page": 17
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストZERO2大会情報",
+      "page": 20
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャロンブックのお知らせ",
+      "page": 33
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ギャルズ＆ボーイズアイランドのお知らせ",
+      "page": 130
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストビデオのお知らせ",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 192
+    }
+  ]
+}

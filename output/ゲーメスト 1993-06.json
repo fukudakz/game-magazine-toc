@@ -12,7 +12,7 @@
         "strategy"
       ],
       "description": "スクープ!! ビックリ仰天!!",
-      "title": "マクロスⅡ",
+      "title": "マクロスII",
       "page": 4
     },
     {
@@ -44,7 +44,7 @@
         "strategy"
       ],
       "description": "基本を押さえるだけでクリア可能だ",
-      "title": "ファイターストリート",
+      "title": "ファイターズヒストリー",
       "page": 20
     },
     {
@@ -67,7 +67,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ウィングを手足のように使え!",
+      "description": "ウイングを手足のように使え!",
       "title": "V・V",
       "page": 28
     },
@@ -83,8 +83,7 @@
       "category": [
         "strategy"
       ],
-      "description": "対戦ダイヤグラムを起き上がり",
-      "title": "ストリートファイターⅡ'ターボ",
+      "title": "ストリートファイターII'ターボ",
       "page": 36
     },
     {
@@ -107,7 +106,7 @@
       "category": [
         "strategy"
       ],
-      "description": "詰めコズモ解答",
+      "description": "詰め込むコスモ解答",
       "title": "コズモギャング・ザ・パズル",
       "page": 46
     },
@@ -115,7 +114,7 @@
       "category": [
         "strategy"
       ],
-      "title": "君のノーミソぷよぷよだぁ!",
+      "title": "君のノーミソぷよぷよだあ!",
       "page": 73
     },
     {
@@ -130,7 +129,7 @@
       "category": [
         "review"
       ],
-      "description": "走ってるだけで気持ちいい!",
+      "description": "走ってるだけで気持ちいい",
       "title": "アウトランナーズ",
       "page": 138
     },
@@ -199,17 +198,17 @@
     },
     {
       "category": [
-        "submission"
+        "misc"
       ],
       "description": "発表!!",
-      "title": "ゲーム環境論文第2席",
+      "title": "ゲーム懸賞論文第2席",
       "page": 88
     },
     {
       "category": [
         "misc"
       ],
-      "title": "㊙屋宅配便 東京ガリバー編",
+      "title": "㊙屋宅配 東京ガリバー編",
       "page": 143
     },
     {
@@ -228,7 +227,7 @@
     },
     {
       "category": [
-        "column"
+        "submission"
       ],
       "title": "ゲーメストアイランド",
       "page": 59
@@ -242,7 +241,7 @@
     },
     {
       "category": [
-        "column"
+        "misc"
       ],
       "title": "かわら版",
       "page": 87
@@ -256,9 +255,9 @@
     },
     {
       "category": [
-        "column"
+        "submission"
       ],
-      "title": "DOH.JINコーナー",
+      "title": "DOH JINコーナー",
       "page": 112
     },
     {
@@ -278,9 +277,9 @@
     },
     {
       "category": [
-        "submission"
+        "column"
       ],
-      "title": "大盛り読者サービスBOX",
+      "title": "大山おかずサービス部DX",
       "page": 83
     },
     {
@@ -299,7 +298,7 @@
     },
     {
       "category": [
-        "submission"
+        "misc"
       ],
       "title": "ハイスコア",
       "page": 125
@@ -310,6 +309,27 @@
       ],
       "title": "がんばったぞコーナー",
       "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストVol.3予告",
+      "page": 53
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストバックナンバー常備店",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説2増刊号&ビデオ",
+      "page": 144
     }
   ]
 }

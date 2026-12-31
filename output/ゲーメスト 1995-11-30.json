@@ -1,0 +1,384 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 156,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "見たぞ新作！やったぞ傑作!! 熱いぜ！ボクらのニューゲーム!!",
+      "page": 86
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "もう発売中の最新作!!",
+      "title": "サムライスピリッツ斬紅郎無双剣",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "必殺技コマンド1つだけ公開",
+      "title": "ファイティングバイパーズ",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "システム画面を再チェック",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "キミはどの機体を選ぶ!?",
+      "title": "バーチャロン",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "マーカーに当てて何?",
+      "title": "19XX",
+      "page": 112
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "アイテム情報満載",
+      "title": "バーチャコップ2",
+      "page": 114
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ対戦攻略!",
+      "title": "鉄拳2",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "この連続技を見よっ!",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全国大会、その結果は?",
+      "title": "バーチャファイター2.1",
+      "page": 56
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ速くなる!",
+      "title": "インディ500",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "この洗練された走りを見よ",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ5.4 攻略",
+      "title": "パルスター",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "どこまでタイムは縮まるか!?",
+      "title": "レイフォーサー",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "猛攻で攻略やー!",
+      "title": "ドラグーンマイト",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ2は最初の難所!?",
+      "title": "キャノンダンサー",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムアタック必須なのだ!",
+      "title": "ゲーム天国",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "役者も大事ですっ!",
+      "title": "ナムコクラシックコレクションVOL.1",
+      "page": 210
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス2体公開",
+      "title": "超人学園ゴウカイザー",
+      "page": 214
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "コツを覚えれば簡単っ!!",
+      "title": "パズルボブル2",
+      "page": 218
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ6も100%っ!",
+      "title": "バイパーフェイズワン",
+      "page": 220
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目も山場ですっ!",
+      "title": "STRIKERS 1945",
+      "page": 222
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "麻雀同級生スペシャル",
+      "page": 227
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "でろーんでろでろ",
+      "page": 230
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スカイターゲット",
+      "page": 228
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "対戦麻雀ファイナルロマンスR",
+      "page": 231
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "大型筐体っていくら?ボタン、レバーっていくら?",
+      "title": "ゲームセンターのお値段",
+      "page": 122
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第6回 中平正彦先生執筆!",
+      "title": "STREET FIGHTER ZERO なんですか?",
+      "page": 153
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コスボ",
+      "page": 130
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラー版アイランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "今年もやってきましたゲーメスト大賞",
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳2 Act.2ムック近日発売!",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "K.O.F'95ムックとビデオも発売!",
+      "page": 25
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストスタッフ大募集!",
+      "page": 87
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2 Act.3近日発売!",
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "出るぞザ・ハイパーシステム設定資料集",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX好評発売中!",
+      "page": 119
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ついに発売カプコンイラストレーションズ",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドVol.5のお知らせ",
+      "page": 152
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "みんな聴いてる松本梨香のゲーマーズナイト",
+      "page": 171
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "見逃せないインフォメーション",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "行けば売ってるバックナンバー常備店",
+      "page": 184
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "どーんとプレゼント",
+      "page": 196
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ついにオープン!ゲーメスト名古屋店",
+      "page": 226
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "1996年カレンダーだよ!",
+      "page": 232
+    }
+  ]
+}

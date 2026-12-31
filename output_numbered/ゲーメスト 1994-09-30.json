@@ -1,0 +1,452 @@
+{
+  "bib": {
+    "identifier": "I81",
+    "title": "ゲーメスト",
+    "volume": 126,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3040",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに画面写真初公開！",
+      "title": "真サムライスピリッツ",
+      "page": 2
+    },
+    {
+      "identifier": "A3041",
+      "category": [
+        "advance"
+      ],
+      "description": "対戦格闘ゲームになったぞ！",
+      "title": "スーパー マッスルボマー",
+      "page": 8
+    },
+    {
+      "identifier": "A3042",
+      "category": [
+        "advance"
+      ],
+      "description": "彩京の新作はシューティング",
+      "title": "ガンバード",
+      "page": 14
+    },
+    {
+      "identifier": "A3043",
+      "category": [
+        "advance"
+      ],
+      "description": "キミはもうプレイしたか？",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 17
+    },
+    {
+      "identifier": "A3044",
+      "category": [
+        "advance"
+      ],
+      "description": "スペシャル必殺技完全公開！",
+      "title": "ヴァンパイア",
+      "page": 28
+    },
+    {
+      "identifier": "A3045",
+      "category": [
+        "strategy"
+      ],
+      "description": "豪快で攻略だ！",
+      "title": "スーパーストリートファイターIIX",
+      "page": 50
+    },
+    {
+      "identifier": "A3046",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラストまで一気にクリア！",
+      "title": "トップハンター",
+      "page": 54
+    },
+    {
+      "identifier": "A3047",
+      "category": [
+        "strategy"
+      ],
+      "description": "サラでタイムアタック",
+      "title": "バーチャファイター",
+      "page": 57
+    },
+    {
+      "identifier": "A3048",
+      "category": [
+        "strategy"
+      ],
+      "description": "これで最後！完全クリア!!",
+      "title": "エイリアンvsプレデター",
+      "page": 60
+    },
+    {
+      "identifier": "A3049",
+      "category": [
+        "strategy"
+      ],
+      "description": "全ステージを極めろ！",
+      "title": "ジオ・ストーム",
+      "page": 75
+    },
+    {
+      "identifier": "A3050",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ大詰めか？",
+      "title": "ティンクルピット",
+      "page": 78
+    },
+    {
+      "identifier": "A3051",
+      "category": [
+        "strategy"
+      ],
+      "description": "出現パターンを覚える",
+      "title": "リーサルエンフォーサーズII",
+      "page": 80
+    },
+    {
+      "identifier": "A3052",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ステージまで行け！",
+      "title": "ジョー＆マック リターンズ",
+      "page": 84
+    },
+    {
+      "identifier": "A3053",
+      "category": [
+        "misc"
+      ],
+      "description": "開催間近！",
+      "title": "ヴァンパイア全国大会",
+      "page": 88
+    },
+    {
+      "identifier": "A3054",
+      "category": [
+        "misc"
+      ],
+      "description": "発売されたぞ！",
+      "title": "単行本「銀狼伝説の謎」",
+      "page": 89
+    },
+    {
+      "identifier": "A3055",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳野郎",
+      "page": 96
+    },
+    {
+      "identifier": "A3056",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A3057",
+      "category": [
+        "advance"
+      ],
+      "description": "やっと全貌が見えてきた!?",
+      "title": "豪血寺一族2",
+      "page": 106
+    },
+    {
+      "identifier": "A3058",
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！キャラ紹介だ",
+      "title": "カイザーナックル",
+      "page": 108
+    },
+    {
+      "identifier": "A3059",
+      "category": [
+        "strategy"
+      ],
+      "description": "こうやって突き進め！",
+      "title": "ソニックウィングス2",
+      "page": 110
+    },
+    {
+      "identifier": "A3060",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストが作ったCD＆ビデオ",
+      "page": 113
+    },
+    {
+      "identifier": "A3061",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 118
+    },
+    {
+      "identifier": "A3062",
+      "category": [
+        "column"
+      ],
+      "title": "カラーバー",
+      "page": 121
+    },
+    {
+      "identifier": "A3063",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋短板",
+      "page": 125
+    },
+    {
+      "identifier": "A3064",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーマー最終形態 ARCADIER",
+      "page": 126
+    },
+    {
+      "identifier": "A3065",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの湯",
+      "page": 128
+    },
+    {
+      "identifier": "A3066",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJUINコーナー",
+      "page": 130
+    },
+    {
+      "identifier": "A3067",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 132
+    },
+    {
+      "identifier": "A3068",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第2回！",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 141
+    },
+    {
+      "identifier": "A3069",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 158
+    },
+    {
+      "identifier": "A3070",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームミュージアム",
+      "page": 159
+    },
+    {
+      "identifier": "A3071",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲーム関連情報いろいろ！",
+      "title": "インフォメーション",
+      "page": 160
+    },
+    {
+      "identifier": "A3072",
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコア",
+      "page": 164
+    },
+    {
+      "identifier": "A3073",
+      "category": [
+        "misc"
+      ],
+      "description": "ココに置いてあるのだ！",
+      "title": "バックナンバー常備店",
+      "page": 174
+    },
+    {
+      "identifier": "A3074",
+      "category": [
+        "misc"
+      ],
+      "description": "今月はコレだぞ！",
+      "title": "プレゼント",
+      "page": 176
+    },
+    {
+      "identifier": "A3075",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技もガンガン公開！",
+      "title": "痛快GANGAN行進曲",
+      "page": 181
+    },
+    {
+      "identifier": "A3076",
+      "category": [
+        "strategy"
+      ],
+      "description": "1位を目指して突っ走れ",
+      "title": "龍虎の拳2",
+      "page": 192
+    },
+    {
+      "identifier": "A3077",
+      "category": [
+        "strategy"
+      ],
+      "description": "どのMSを使おうか？",
+      "title": "機動戦士ガンダム EX-REVUE",
+      "page": 195
+    },
+    {
+      "identifier": "A3078",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミサイルを有効に使え",
+      "title": "WING WAR",
+      "page": 198
+    },
+    {
+      "identifier": "A3079",
+      "category": [
+        "strategy"
+      ],
+      "description": "極めろ！練習ステージ",
+      "title": "雷電DX",
+      "page": 202
+    },
+    {
+      "identifier": "A3080",
+      "category": [
+        "strategy"
+      ],
+      "description": "頭を軟らかくしましょー",
+      "title": "イチダントアール",
+      "page": 204
+    },
+    {
+      "identifier": "A3081",
+      "category": [
+        "strategy"
+      ],
+      "description": "連鎖だ連鎖だ連鎖だ！",
+      "title": "対戦ぱずるだま",
+      "page": 206
+    },
+    {
+      "identifier": "A3082",
+      "category": [
+        "strategy"
+      ],
+      "description": "パンチで攻略！",
+      "title": "マジンガーZ",
+      "page": 209
+    },
+    {
+      "identifier": "A3083",
+      "category": [
+        "strategy"
+      ],
+      "description": "神の領域まであと少し",
+      "title": "DAYTONA USA",
+      "page": 212
+    },
+    {
+      "identifier": "A3084",
+      "category": [
+        "misc"
+      ],
+      "description": "こんなにたくさんあるぞ！",
+      "title": "増刊＆既刊本リスト",
+      "page": 216
+    },
+    {
+      "identifier": "A3085",
+      "category": [
+        "advance"
+      ],
+      "description": "セガの新作ガンシューティング",
+      "title": "バーチャコップ",
+      "page": 218
+    },
+    {
+      "identifier": "A3086",
+      "category": [
+        "advance"
+      ],
+      "description": "相手を押し上げろ",
+      "title": "スタックコラムス",
+      "page": 219
+    },
+    {
+      "identifier": "A3087",
+      "category": [
+        "advance"
+      ],
+      "description": "SFファンタジーな縦シューティング",
+      "title": "エイトフォース",
+      "page": 220
+    },
+    {
+      "identifier": "A3088",
+      "category": [
+        "advance"
+      ],
+      "description": "NEO・GEO用の麻雀ゲーム",
+      "title": "雀神伝説",
+      "page": 221
+    },
+    {
+      "identifier": "A3089",
+      "category": [
+        "advance"
+      ],
+      "description": "対戦格闘プロレスだ！",
+      "title": "ブレイジングトルネード",
+      "page": 222
+    }
+  ]
+}

@@ -147,7 +147,7 @@
       "category": [
         "advance"
       ],
-      "description": "奴らは俺たちが裁く",
+      "description": "奴らは俺たちが救う",
       "title": "ゼロチーム",
       "page": 156
     },
@@ -163,7 +163,7 @@
       "category": [
         "advance"
       ],
-      "description": "不思議的中国武芸",
+      "description": "不思議的中国武侠謎解",
       "title": "四川省II／TRY FOR THE BEST エアコンバット",
       "page": 158
     },
@@ -176,10 +176,9 @@
     },
     {
       "category": [
-        "submission",
-        "comic"
+        "submission"
       ],
-      "title": "ゲームパロディ4コマ漫画集",
+      "title": "ゲームパロディ4コマ募集",
       "page": 56
     },
     {
@@ -200,18 +199,24 @@
       "category": [
         "comic"
       ],
+      "description": "期待の新連載！",
       "creator": [
-        "天獅子悦也",
+        "天瀬子悦也",
         "石井ぜんじ"
       ],
-      "title": "餓狼の拳",
+      "title": "読みの鉄",
       "page": 111
     },
     {
       "category": [
-        "comic"
+        "interview"
       ],
-      "title": "天獅子悦也先生VS石井ぜんじ",
+      "description": "期待の新連載！",
+      "title": "天瀬子悦也先生VS石井ぜんじ",
+      "interviewee": [
+        "天瀬子悦也",
+        "石井ぜんじ"
+      ],
       "page": 127
     },
     {
@@ -223,10 +228,9 @@
     },
     {
       "category": [
-        "column",
-        "submission"
+        "column"
       ],
-      "title": "ゲーメストアイランド",
+      "title": "ゲームストアイランド",
       "page": 67
     },
     {
@@ -245,7 +249,7 @@
     },
     {
       "category": [
-        "misc"
+        "column"
       ],
       "title": "パズル",
       "page": 100
@@ -266,7 +270,7 @@
     },
     {
       "category": [
-        "misc"
+        "column"
       ],
       "title": "インフォメーション",
       "page": 131
@@ -280,14 +284,14 @@
     },
     {
       "category": [
-        "submission"
+        "column"
       ],
       "title": "めざせハイスコア",
       "page": 141
     },
     {
       "category": [
-        "submission"
+        "column"
       ],
       "title": "がんばったぜコーナー",
       "page": 150
@@ -296,16 +300,14 @@
       "category": [
         "misc"
       ],
-      "description": "好評発売中！",
-      "title": "コミックゲーメスト",
+      "title": "好評発売中！コミックゲーメスト",
       "page": 57
     },
     {
       "category": [
         "misc"
       ],
-      "description": "大絶賛！",
-      "title": "ゲーメスト増刊ビデオ",
+      "title": "大特集！ゲーメスト増刊ビデオ",
       "page": 58
     },
     {
@@ -326,8 +328,7 @@
       "category": [
         "misc"
       ],
-      "description": "やったぜ！",
-      "title": "大阪店OPEN!!",
+      "title": "やったぜ！㊙大阪店OPEN!!",
       "page": 94
     },
     {

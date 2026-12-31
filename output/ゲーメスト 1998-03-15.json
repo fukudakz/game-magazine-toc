@@ -1,0 +1,414 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 216,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ゲームシステムをひもとく",
+      "title": "ファイティングバイパーズ2",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超派手! 超美麗!",
+      "title": "スターグラディエイター2",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新幹線あきたを君の手で",
+      "title": "電車でGO!2 高速編",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "アクション復古",
+      "title": "メタルスラッグ2",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "友情の尊さをしれ",
+      "title": "MARVEL vs. CAPCOM CLASH OF SUPER HEROES",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "格闘ゲームの新機軸",
+      "title": "エアガイツ",
+      "page": 28
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターEX2",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ジャスティス学園",
+      "page": 88
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイパーオリンピック in NAGANO",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "アームドポリス バトライダー",
+      "page": 106
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "セガラリー2",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "レイディアント シルバーガン",
+      "page": 166
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲットバス",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "レーシングジャム",
+      "page": 172
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "力か技か?",
+      "title": "月華の剣士",
+      "page": 36
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "コンボは無限!",
+      "title": "バーチャファイター3tb",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIIIセカンドインパクト",
+      "page": 67
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 130
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スキーチャンプ",
+      "page": 138
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイジングスター",
+      "page": 174
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "侍魂 SAMURAI SPIRITS",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイター2",
+      "page": 181
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "パズルボブル4",
+      "page": 184
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バロックラン",
+      "page": 186
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ハーレーダビッドソン",
+      "page": 188
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "モトクロスGO!",
+      "page": 190
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゼロガンナー",
+      "page": 192
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "第8話 ストリートファイターIII RYU-FINAL〜闘いの先に〜",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 74
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 75
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "SSソフト 逆光往生会",
+      "page": 112
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンパネ君",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 117
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "バスル",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 125
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小澤まなみの赤城にLove for You",
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコア",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 158
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "頑張ったぜコーナー",
+      "page": 160
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦ゲームの原点と勝負へのこだわり",
+      "creator": [
+        "石井ぜんじ"
+      ],
+      "page": 160
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "月華の剣士ムック発売のお知らせ",
+      "page": 37
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ジャスティス学園ビデオ発売のお知らせ",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ジャスティス学園ムック発売のお知らせ",
+      "page": 93
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "G-Mode取材記念OPENのお知らせ",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋新装のお知らせ",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックス2月のラインナップのお知らせ",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発売のお知らせ",
+      "page": 147
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームヴォイス2発売のお知らせ",
+      "page": 149
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "すばらしい本屋さんのお知らせ",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 159
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "彩京イラストレーションズ発売のお知らせ",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新春社創業記念誌発売のお知らせ",
+      "page": 228
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKET（クロスマーケット）発刊のお知らせ",
+      "page": 196
+    }
+  ]
+}

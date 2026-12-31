@@ -1,0 +1,438 @@
+{
+  "bib": {
+    "identifier": "I173",
+    "title": "ゲーメスト",
+    "volume": 266,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7654",
+      "category": [
+        "interview"
+      ],
+      "title": "第4回 船水紀孝氏インタビュー",
+      "interviewee": [
+        "船水紀孝"
+      ],
+      "page": 64
+    },
+    {
+      "identifier": "A7655",
+      "category": [
+        "advance"
+      ],
+      "title": "F355 challenge",
+      "page": 2
+    },
+    {
+      "identifier": "A7656",
+      "category": [
+        "advance"
+      ],
+      "title": "ストリートファイターEX2 PLUS",
+      "page": 6
+    },
+    {
+      "identifier": "A7657",
+      "category": [
+        "advance"
+      ],
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 14
+    },
+    {
+      "identifier": "A7658",
+      "category": [
+        "advance"
+      ],
+      "title": "鉄拳タッグトーナメント",
+      "page": 10
+    },
+    {
+      "identifier": "A7659",
+      "category": [
+        "advance"
+      ],
+      "title": "バトルグレイド",
+      "page": 146
+    },
+    {
+      "identifier": "A7660",
+      "category": [
+        "advance"
+      ],
+      "title": "武力～BURIKI・ONE～",
+      "page": 150
+    },
+    {
+      "identifier": "A7661",
+      "category": [
+        "strategy"
+      ],
+      "title": "クレイジータクシー",
+      "page": 160
+    },
+    {
+      "identifier": "A7662",
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグX",
+      "page": 34
+    },
+    {
+      "identifier": "A7663",
+      "category": [
+        "strategy"
+      ],
+      "title": "ギガウイング",
+      "page": 38
+    },
+    {
+      "identifier": "A7664",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集〈アイドル雀士スーチーパイIII〉",
+      "page": 105
+    },
+    {
+      "identifier": "A7665",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 57
+    },
+    {
+      "identifier": "A7666",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 66
+    },
+    {
+      "identifier": "A7667",
+      "category": [
+        "column"
+      ],
+      "title": "ナミミ元気ログ通信",
+      "page": 71
+    },
+    {
+      "identifier": "A7668",
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなごです",
+      "page": 72
+    },
+    {
+      "identifier": "A7669",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 77
+    },
+    {
+      "identifier": "A7670",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 82
+    },
+    {
+      "identifier": "A7671",
+      "category": [
+        "column"
+      ],
+      "title": "大潜サロード",
+      "page": 90
+    },
+    {
+      "identifier": "A7672",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 91
+    },
+    {
+      "identifier": "A7673",
+      "category": [
+        "submission"
+      ],
+      "title": "猛者通信",
+      "page": 98
+    },
+    {
+      "identifier": "A7674",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 100
+    },
+    {
+      "identifier": "A7675",
+      "category": [
+        "strategy"
+      ],
+      "title": "TCG入門道場",
+      "page": 102
+    },
+    {
+      "identifier": "A7676",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコアクロースアップ",
+      "page": 132
+    },
+    {
+      "identifier": "A7677",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 134
+    },
+    {
+      "identifier": "A7678",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 144
+    },
+    {
+      "identifier": "A7679",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストMagazine発売のお知らせ",
+      "page": 8
+    },
+    {
+      "identifier": "A7680",
+      "category": [
+        "misc"
+      ],
+      "title": "新社トレカ・ブラインズ発売のお知らせ",
+      "page": 30
+    },
+    {
+      "identifier": "A7681",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームジャーナル・CD発売のお知らせ",
+      "page": 31
+    },
+    {
+      "identifier": "A7682",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋セールのお知らせ",
+      "page": 50
+    },
+    {
+      "identifier": "A7683",
+      "category": [
+        "misc"
+      ],
+      "title": "CD-ROM発売のお知らせ",
+      "page": 56
+    },
+    {
+      "identifier": "A7684",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストコミック発売のお知らせ",
+      "page": 70
+    },
+    {
+      "identifier": "A7685",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 93
+    },
+    {
+      "identifier": "A7686",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 94
+    },
+    {
+      "identifier": "A7687",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通販",
+      "page": 97
+    },
+    {
+      "identifier": "A7688",
+      "category": [
+        "misc"
+      ],
+      "title": "美少女ゲーム発売のお知らせ",
+      "page": 104
+    },
+    {
+      "identifier": "A7689",
+      "category": [
+        "misc"
+      ],
+      "title": "G-MODELからのお知らせ",
+      "page": 137
+    },
+    {
+      "identifier": "A7690",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 143
+    },
+    {
+      "identifier": "A7691",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック・書籍発売のお知らせ",
+      "page": 168
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アイドル雀士スーチーパイIII（仮）",
+      "page": [
+        105
+      ]
+    },
+    {
+      "title": "F355 チャレンジ",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        46
+      ]
+    },
+    {
+      "title": "ギガウイング",
+      "page": [
+        38
+      ]
+    },
+    {
+      "title": "クイズ＆バラエティ すくすく犬福",
+      "page": [
+        90
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        163
+      ]
+    },
+    {
+      "title": "クレイジータクシー",
+      "page": [
+        160
+      ]
+    },
+    {
+      "title": "500GP",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2 プラス",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd ストライク",
+      "page": [
+        14
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ゾンビリベンジ",
+      "page": [
+        43
+      ]
+    },
+    {
+      "title": "鉄拳タッグトーナメント",
+      "page": [
+        10
+      ]
+    },
+    {
+      "page": [
+        109
+      ]
+    },
+    {
+      "page": [
+        103
+      ]
+    },
+    {
+      "title": "オラトリオ・タングラムver5.4",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        157
+      ]
+    },
+    {
+      "title": "バトルグレイド",
+      "page": [
+        146
+      ]
+    },
+    {
+      "title": "武力～BURIKI・ONE～",
+      "page": [
+        150
+      ]
+    },
+    {
+      "title": "メタルスラッグX",
+      "page": [
+        34
+      ]
+    }
+  ]
+}

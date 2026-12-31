@@ -1,0 +1,441 @@
+{
+  "bib": {
+    "identifier": "I109",
+    "title": "ゲーメスト",
+    "volume": 160,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4435",
+      "category": [
+        "strategy"
+      ],
+      "description": "基本技コマンド掲載",
+      "title": "ファイティングバイパーズ",
+      "page": 2
+    },
+    {
+      "identifier": "A4436",
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技８キャラ公開",
+      "title": "ソウルエッジ",
+      "page": 10
+    },
+    {
+      "identifier": "A4437",
+      "category": [
+        "strategy"
+      ],
+      "description": "VR別マトリクス",
+      "title": "VIRTUAL ON",
+      "page": 18
+    },
+    {
+      "identifier": "A4438",
+      "category": [
+        "strategy"
+      ],
+      "description": "返し技をつかめ",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 32
+    },
+    {
+      "identifier": "A4439",
+      "category": [
+        "strategy"
+      ],
+      "description": "開幕直後の攻防に迫る",
+      "title": "サムライスピリッツ斬紅郎無双剣",
+      "page": 42
+    },
+    {
+      "identifier": "A4440",
+      "category": [
+        "strategy"
+      ],
+      "description": "使用キャラは16人だ",
+      "title": "リアルバウト餓狼伝説",
+      "page": 105
+    },
+    {
+      "identifier": "A4441",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ別紹介続報",
+      "title": "沙羅曼蛇2",
+      "page": 169
+    },
+    {
+      "identifier": "A4442",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極の宝技を見よ!!",
+      "title": "闘神伝2",
+      "page": 172
+    },
+    {
+      "identifier": "A4443",
+      "category": [
+        "strategy"
+      ],
+      "description": "カズヤ技表を公開",
+      "title": "鉄拳2",
+      "page": 58
+    },
+    {
+      "identifier": "A4444",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャサ夫のどんな感じ？",
+      "title": "バーチャファイター2.1",
+      "page": 63
+    },
+    {
+      "identifier": "A4445",
+      "category": [
+        "strategy"
+      ],
+      "description": "キンファイ基本を総括",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 66
+    },
+    {
+      "identifier": "A4446",
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎパターンが見えた",
+      "title": "スカイターゲット",
+      "page": 68
+    },
+    {
+      "identifier": "A4447",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面攻略",
+      "title": "パルスター",
+      "page": 70
+    },
+    {
+      "identifier": "A4448",
+      "category": [
+        "strategy"
+      ],
+      "description": "ベースカー中級攻略",
+      "title": "INDY500",
+      "page": 73
+    },
+    {
+      "identifier": "A4449",
+      "category": [
+        "strategy"
+      ],
+      "description": "6ステージ攻略",
+      "title": "スカイターゲット",
+      "page": 179
+    },
+    {
+      "identifier": "A4450",
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムアタック攻略",
+      "title": "ゲーム天国",
+      "page": 182
+    },
+    {
+      "identifier": "A4451",
+      "category": [
+        "strategy"
+      ],
+      "description": "セガサターン攻略",
+      "title": "ナムコクラシックコレクションVol.1",
+      "page": 186
+    },
+    {
+      "identifier": "A4452",
+      "category": [
+        "strategy"
+      ],
+      "description": "続・ステージ別攻略",
+      "title": "餓狼伝説",
+      "page": 190
+    },
+    {
+      "identifier": "A4453",
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コース攻略",
+      "title": "ロックマン・ザ・パワーバトル",
+      "page": 192
+    },
+    {
+      "identifier": "A4454",
+      "category": [
+        "strategy"
+      ],
+      "description": "オペレーション・デザートストーム発動",
+      "title": "湾岸戦争",
+      "page": 195
+    },
+    {
+      "identifier": "A4455",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面ビジュアル攻略",
+      "title": "バーチャコップ2",
+      "page": 198
+    },
+    {
+      "identifier": "A4456",
+      "category": [
+        "advance"
+      ],
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 200
+    },
+    {
+      "identifier": "A4457",
+      "category": [
+        "advance"
+      ],
+      "title": "神凰拳",
+      "page": 204
+    },
+    {
+      "identifier": "A4458",
+      "category": [
+        "advance"
+      ],
+      "title": "億万",
+      "page": 206
+    },
+    {
+      "identifier": "A4459",
+      "category": [
+        "advance"
+      ],
+      "title": "オーバートップ",
+      "page": 207
+    },
+    {
+      "identifier": "A4460",
+      "category": [
+        "advance"
+      ],
+      "title": "ミッドナイトラン",
+      "page": 208
+    },
+    {
+      "identifier": "A4461",
+      "category": [
+        "advance"
+      ],
+      "title": "テトリスプラス",
+      "page": 209
+    },
+    {
+      "identifier": "A4462",
+      "category": [
+        "advance"
+      ],
+      "title": "MANX TT",
+      "page": 210
+    },
+    {
+      "identifier": "A4463",
+      "category": [
+        "interview"
+      ],
+      "description": "電脳戦隊図鑑",
+      "title": "カトキハジメ・インタビュー",
+      "interviewee": [
+        "カトキハジメ"
+      ],
+      "page": 30
+    },
+    {
+      "identifier": "A4464",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "プレイヤー・メーカー・オペレーター意識調査",
+      "page": 82
+    },
+    {
+      "identifier": "A4465",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第9回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 129
+    },
+    {
+      "identifier": "A4466",
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 91
+    },
+    {
+      "identifier": "A4467",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 94
+    },
+    {
+      "identifier": "A4468",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "identifier": "A4469",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A4470",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "identifier": "A4471",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 121
+    },
+    {
+      "identifier": "A4472",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 122
+    },
+    {
+      "identifier": "A4473",
+      "category": [
+        "column"
+      ],
+      "title": "天使方遊び",
+      "page": 124
+    },
+    {
+      "identifier": "A4474",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 145
+    },
+    {
+      "identifier": "A4475",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 146
+    },
+    {
+      "identifier": "A4476",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストア・アニメイト",
+      "page": 147
+    },
+    {
+      "identifier": "A4477",
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア2",
+      "page": 154
+    },
+    {
+      "identifier": "A4478",
+      "category": [
+        "misc"
+      ],
+      "title": "新声社刊行本のお知らせ",
+      "page": 89
+    },
+    {
+      "identifier": "A4479",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャ2ムック3部作出るぞ",
+      "page": 116
+    },
+    {
+      "identifier": "A4480",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・グッズ常備店",
+      "page": 152
+    },
+    {
+      "identifier": "A4481",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 162
+    },
+    {
+      "identifier": "A4482",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼントのお知らせ",
+      "page": 164
+    },
+    {
+      "identifier": "A4483",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック新刊出た",
+      "page": 216
+    },
+    {
+      "identifier": "A4484",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX告知",
+      "page": 218
+    }
+  ]
+}

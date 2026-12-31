@@ -1,0 +1,380 @@
+{
+  "bib": {
+    "identifier": "I104",
+    "title": "ゲーメスト",
+    "volume": 154,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4182",
+      "category": [
+        "advance"
+      ],
+      "description": "AMショー超話題作！",
+      "title": "闘神伝2",
+      "page": 2
+    },
+    {
+      "identifier": "A4183",
+      "category": [
+        "advance"
+      ],
+      "description": "鉄拳2に続くナムコ新作！",
+      "title": "ソウルエッジ",
+      "page": 6
+    },
+    {
+      "identifier": "A4184",
+      "category": [
+        "advance"
+      ],
+      "description": "新システムになってゲンセン登場！",
+      "title": "ロックマン ザ・パワーバトル",
+      "page": 10
+    },
+    {
+      "identifier": "A4185",
+      "category": [
+        "advance"
+      ],
+      "description": "原作の魅力にせまる！",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 12
+    },
+    {
+      "identifier": "A4186",
+      "category": [
+        "advance"
+      ],
+      "description": "残り4キャラCG公開",
+      "title": "ファイティングバイパーズ",
+      "page": 16
+    },
+    {
+      "identifier": "A4187",
+      "category": [
+        "advance"
+      ],
+      "description": "マッピー＋キャラが＋ゼビウス！",
+      "title": "ナムコクラシックコレクションVOL.1",
+      "page": 18
+    },
+    {
+      "identifier": "A4188",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに続編登場!!",
+      "title": "沙羅曼蛇2",
+      "page": 20
+    },
+    {
+      "identifier": "A4189",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUパターンをつかめ！",
+      "title": "鉄拳2",
+      "page": 26
+    },
+    {
+      "identifier": "A4190",
+      "category": [
+        "strategy"
+      ],
+      "description": "ガードキャンセルを使いこなせ",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 44
+    },
+    {
+      "identifier": "A4191",
+      "category": [
+        "strategy"
+      ],
+      "description": "ダイヤグラム徹底紹介!!",
+      "title": "ストリートファイターZERO",
+      "page": 58
+    },
+    {
+      "identifier": "A4192",
+      "category": [
+        "strategy"
+      ],
+      "description": "総集編!連続技集",
+      "title": "バーチャファイター2",
+      "page": 64
+    },
+    {
+      "identifier": "A4193",
+      "category": [
+        "strategy"
+      ],
+      "description": "ともあれこの4人を使おう",
+      "title": "ドラグーンマイト",
+      "page": 69
+    },
+    {
+      "identifier": "A4194",
+      "category": [
+        "strategy"
+      ],
+      "description": "シーズンは終わらない",
+      "title": "アルペンレーサー",
+      "page": 73
+    },
+    {
+      "identifier": "A4195",
+      "category": [
+        "strategy"
+      ],
+      "description": "相手がそんなに強いわけ",
+      "title": "天外魔境真伝",
+      "page": 76
+    },
+    {
+      "identifier": "A4196",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 88
+    },
+    {
+      "identifier": "A4197",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイバーサイクルズ",
+      "page": 92
+    },
+    {
+      "identifier": "A4198",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終回!ブッチギリで完走!",
+      "title": "グレート1000マイルズラリー2",
+      "page": 94
+    },
+    {
+      "identifier": "A4199",
+      "category": [
+        "advance"
+      ],
+      "description": "新情報をお届けします！",
+      "title": "バーチャコップ2",
+      "page": 114
+    },
+    {
+      "identifier": "A4200",
+      "category": [
+        "advance"
+      ],
+      "description": "このキメ細かなグラフィックを見よ！",
+      "title": "メタルスラッグ",
+      "page": 116
+    },
+    {
+      "identifier": "A4201",
+      "category": [
+        "misc"
+      ],
+      "title": "AMショーリポート",
+      "page": 21
+    },
+    {
+      "identifier": "A4202",
+      "category": [
+        "strategy"
+      ],
+      "description": "中ボスを選べる!?",
+      "title": "STRIKERS 1945",
+      "page": 193
+    },
+    {
+      "identifier": "A4203",
+      "category": [
+        "strategy"
+      ],
+      "description": "他ルートで攻略しよー!",
+      "title": "ソニックウィングス3",
+      "page": 196
+    },
+    {
+      "identifier": "A4204",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略スタート!",
+      "title": "バルスター",
+      "page": 200
+    },
+    {
+      "identifier": "A4205",
+      "category": [
+        "strategy"
+      ],
+      "description": "ニューバージョンで4面攻略",
+      "title": "バイパーフェイズワン",
+      "page": 202
+    },
+    {
+      "identifier": "A4206",
+      "category": [
+        "strategy"
+      ],
+      "description": "ぶたさんだ!モモコだ!",
+      "title": "ゲーム天国",
+      "page": 204
+    },
+    {
+      "identifier": "A4207",
+      "category": [
+        "strategy"
+      ],
+      "description": "ボスキャラ使えます!?",
+      "title": "豪血寺外伝 最強伝説",
+      "page": 207
+    },
+    {
+      "identifier": "A4208",
+      "category": [
+        "strategy"
+      ],
+      "description": "やっぱりあるぞ超必殺!",
+      "title": "超人学園ゴウカイザー",
+      "page": 210
+    },
+    {
+      "identifier": "A4209",
+      "category": [
+        "strategy"
+      ],
+      "description": "オートマでGo!",
+      "title": "INDY500",
+      "page": 214
+    },
+    {
+      "identifier": "A4210",
+      "category": [
+        "strategy"
+      ],
+      "description": "めざせ全国一位!",
+      "title": "クールライダース",
+      "page": 218
+    },
+    {
+      "identifier": "A4211",
+      "category": [
+        "strategy"
+      ],
+      "description": "走れ～走れ～",
+      "title": "ステークスウィナー",
+      "page": 222
+    },
+    {
+      "identifier": "A4212",
+      "category": [
+        "misc"
+      ],
+      "description": "ニューゲームジャングル",
+      "title": "ダンクドリーム'95",
+      "page": 226
+    },
+    {
+      "identifier": "A4213",
+      "category": [
+        "misc"
+      ],
+      "description": "ニューゲームジャングル",
+      "title": "将棋の達人",
+      "page": 227
+    },
+    {
+      "identifier": "A4214",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞を迎えるにあたって",
+      "page": 86
+    },
+    {
+      "identifier": "A4215",
+      "category": [
+        "misc"
+      ],
+      "title": "㊙屋宅配便サマーツアー",
+      "page": 232
+    },
+    {
+      "identifier": "A4216",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック 第4回 中平正彦先生熱筆!",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 145
+    },
+    {
+      "identifier": "A4217",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 96
+    },
+    {
+      "identifier": "A4218",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A4219",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "identifier": "A4220",
+      "category": [
+        "column"
+      ],
+      "title": "カラー版アイランド",
+      "page": 125
+    },
+    {
+      "identifier": "A4221",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 132
+    },
+    {
+      "identifier": "A4222",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 162
+    },
+    {
+      "identifier": "A4223",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    }
+  ]
+}

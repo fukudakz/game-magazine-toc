@@ -7,6 +7,8 @@ API キーは luna-key.txt。結果は output/<誌名> <号>.json。
 
 使い方:
   /opt/anaconda3/bin/python structure_toc_images.py
+  /opt/anaconda3/bin/python structure_toc_images.py ゲーメスト
+  /opt/anaconda3/bin/python structure_toc_images.py マルカツファミコン
 """
 
 from __future__ import annotations
@@ -189,25 +191,40 @@ def structure_issue(key: str, schema: str, label: str, note: str, images: list[P
         raw.write_text(response_text(payload) if "payload" in locals() else "", encoding="utf-8")
         print(f"{label}: JSON にできません。原文は {raw.name}。{exc}", flush=True)
         return
-    except (RuntimeError, TimeoutError, urllib.error.URLError) as exc:
+    except (RuntimeError, TimeoutError, urllib.error.URLError, OSError) as exc:
         print(f"{label}: {exc}", flush=True)
         return
     dest.write_text(json.dumps(issue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{dest.name} article {len(issue.get('article') or [])}", flush=True)
 
 
-def main() -> None:
-    if not GAMEST_DIR.is_dir() or not MARUKATSU_DIR.is_dir():
-        raise SystemExit("画像フォルダがありません")
+def selected_groups(argv: list[str]) -> list[tuple[str, str, list[Path]]]:
+    if not argv:
+        if not GAMEST_DIR.is_dir() or not MARUKATSU_DIR.is_dir():
+            raise SystemExit("画像フォルダがありません")
+        return gamest_issues() + marukatsu_issues()
+    name = argv[0]
+    if name in ("ゲーメスト", "gamest"):
+        if not GAMEST_DIR.is_dir():
+            raise SystemExit("画像フォルダがありません")
+        return gamest_issues()
+    if name in ("マルカツファミコン", "marukatsu"):
+        if not MARUKATSU_DIR.is_dir():
+            raise SystemExit("画像フォルダがありません")
+        return marukatsu_issues()
+    raise SystemExit("対象は ゲーメスト か マルカツファミコン です")
+
+
+def main(argv: list[str]) -> None:
     schema = SCHEMA_PATH.read_text(encoding="utf-8")
     key = load_key()
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    groups = gamest_issues() + marukatsu_issues()
+    groups = selected_groups(argv)
     print(f"{len(groups)} issues", flush=True)
     for label, note, images in groups:
         structure_issue(key, schema, label, note, images)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])
     sys.exit(0)

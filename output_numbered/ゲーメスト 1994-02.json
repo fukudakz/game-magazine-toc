@@ -1,0 +1,398 @@
+{
+  "bib": {
+    "identifier": "I70",
+    "title": "ゲーメスト",
+    "volume": 107,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2519",
+      "category": [
+        "misc"
+      ],
+      "description": "決定! 第7回 読者が選ぶ",
+      "title": "1993 ゲーメスト大賞",
+      "page": 20
+    },
+    {
+      "identifier": "A2520",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストシューティング賞／ベスト対戦格闘ゲーム賞",
+      "page": 24
+    },
+    {
+      "identifier": "A2521",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアクション賞／ベストグラフィック賞",
+      "page": 28
+    },
+    {
+      "identifier": "A2522",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストVGM賞／ベスト演出賞",
+      "page": 30
+    },
+    {
+      "identifier": "A2523",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストキャラクター賞／特別賞・編集部特別賞",
+      "page": 32
+    },
+    {
+      "identifier": "A2524",
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアルバム賞／好きなメーカー賞",
+      "page": 36
+    },
+    {
+      "identifier": "A2525",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア最多☆獲得賞／年間HIT GAME BEST 100",
+      "page": 38
+    },
+    {
+      "identifier": "A2526",
+      "category": [
+        "misc"
+      ],
+      "title": "大賞受賞記念企画 サムライスピリッツ／編集部座談会～総評",
+      "page": 40
+    },
+    {
+      "identifier": "A2527",
+      "category": [
+        "advance"
+      ],
+      "description": "新春! 新作! 今年も大爆発! ここに見参13大ニューゲーム!! 発売直前大特集",
+      "title": "龍虎の拳2",
+      "page": 3
+    },
+    {
+      "identifier": "A2528",
+      "category": [
+        "advance"
+      ],
+      "description": "時代を超えた闘いが再び…",
+      "title": "ワールドヒーローズ JET",
+      "page": 6
+    },
+    {
+      "identifier": "A2529",
+      "category": [
+        "advance"
+      ],
+      "description": "水と緑の惑星を守るんだ!",
+      "title": "アルティメット エコロジー",
+      "page": 8
+    },
+    {
+      "identifier": "A2530",
+      "category": [
+        "strategy"
+      ],
+      "description": "今こそ勝利をつかみとれ! 難関突破だ! 爆進大攻略!! 3次元の世界へようこそ",
+      "title": "バーチャファイター",
+      "page": 10
+    },
+    {
+      "identifier": "A2531",
+      "category": [
+        "strategy"
+      ],
+      "description": "前半戦はこれでオッケー!",
+      "title": "究極戦隊ダダンダーン",
+      "page": 14
+    },
+    {
+      "identifier": "A2532",
+      "category": [
+        "strategy"
+      ],
+      "description": "新たにCPUを攻略だ!",
+      "title": "スーパー ストリートファイターII",
+      "page": 52
+    },
+    {
+      "identifier": "A2533",
+      "category": [
+        "strategy"
+      ],
+      "description": "今どきの情報満載",
+      "title": "餓狼伝説スペシャル",
+      "page": 57
+    },
+    {
+      "identifier": "A2534",
+      "category": [
+        "strategy"
+      ],
+      "description": "君だってクリアできる",
+      "title": "野球格闘リーグマン",
+      "page": 62
+    },
+    {
+      "identifier": "A2535",
+      "category": [
+        "strategy"
+      ],
+      "description": "さらばお梅よ永遠に",
+      "title": "豪血寺一族",
+      "page": 159
+    },
+    {
+      "identifier": "A2536",
+      "category": [
+        "strategy"
+      ],
+      "description": "サイバー対戦豆知識集",
+      "title": "サイバースレッド",
+      "page": 182
+    },
+    {
+      "identifier": "A2537",
+      "category": [
+        "advance"
+      ],
+      "description": "NEW GAME PATROL 本当の闘いはこれからだ",
+      "title": "マッスルボマーDUO",
+      "page": 90
+    },
+    {
+      "identifier": "A2538",
+      "category": [
+        "advance"
+      ],
+      "description": "究極のリアルファイト",
+      "title": "バトルクロード",
+      "page": 162
+    },
+    {
+      "identifier": "A2539",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前予習講座",
+      "title": "雷電II",
+      "page": 164
+    },
+    {
+      "identifier": "A2540",
+      "category": [
+        "advance"
+      ],
+      "description": "6人の戦士が世界を救う",
+      "title": "バッツガン",
+      "page": 166
+    },
+    {
+      "identifier": "A2541",
+      "category": [
+        "advance"
+      ],
+      "description": "世紀末ファイトを極める",
+      "title": "パーフェクトソルジャーズ",
+      "page": 168
+    },
+    {
+      "identifier": "A2542",
+      "category": [
+        "advance"
+      ],
+      "description": "なんと素敵にジャパネスク",
+      "title": "大江戸ファイト",
+      "page": 169
+    },
+    {
+      "identifier": "A2543",
+      "category": [
+        "advance"
+      ],
+      "description": "続報! ステージ紹介の巻",
+      "title": "レイフォース",
+      "page": 170
+    },
+    {
+      "identifier": "A2544",
+      "category": [
+        "advance"
+      ],
+      "description": "夜の都市を駆け抜けろ",
+      "title": "電神魔傀",
+      "page": 171
+    },
+    {
+      "identifier": "A2545",
+      "category": [
+        "misc"
+      ],
+      "description": "新春大特集 本誌だけのCDプレゼント",
+      "title": "ダダンダーンが君を待っている!!",
+      "page": 64
+    },
+    {
+      "identifier": "A2546",
+      "category": [
+        "misc"
+      ],
+      "description": "新春大特集",
+      "title": "読者プレゼント企画! お年賀状スペシャル",
+      "page": 84
+    },
+    {
+      "identifier": "A2547",
+      "category": [
+        "interview"
+      ],
+      "description": "新春大特集",
+      "title": "豪血寺一族開発者インタビュー",
+      "page": 104
+    },
+    {
+      "identifier": "A2548",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第7回!",
+      "creator": [
+        "天野子也",
+        "石井ぜんじ"
+      ],
+      "title": "薔薇の拳",
+      "page": 119
+    },
+    {
+      "identifier": "A2549",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 65
+    },
+    {
+      "identifier": "A2550",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 74
+    },
+    {
+      "identifier": "A2551",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 75
+    },
+    {
+      "identifier": "A2552",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 97
+    },
+    {
+      "identifier": "A2553",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 104
+    },
+    {
+      "identifier": "A2554",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 106
+    },
+    {
+      "identifier": "A2555",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 108
+    },
+    {
+      "identifier": "A2556",
+      "category": [
+        "column"
+      ],
+      "title": "天野万里乃が…",
+      "page": 110
+    },
+    {
+      "identifier": "A2557",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストCD第1弾! 戦国エース発売!!",
+      "page": 69
+    },
+    {
+      "identifier": "A2558",
+      "category": [
+        "misc"
+      ],
+      "title": "祝! 発売 スーパーストII 特別付録",
+      "page": 90
+    },
+    {
+      "identifier": "A2559",
+      "category": [
+        "misc"
+      ],
+      "title": "通販の雄! 読者サービス部",
+      "page": 100
+    },
+    {
+      "identifier": "A2560",
+      "category": [
+        "misc"
+      ],
+      "title": "貴重な情報満載! インフォメーション",
+      "page": 136
+    },
+    {
+      "identifier": "A2561",
+      "category": [
+        "misc"
+      ],
+      "title": "みんな持ってけ! プレゼント",
+      "page": 138
+    },
+    {
+      "identifier": "A2562",
+      "category": [
+        "misc"
+      ],
+      "title": "ここで揃えよう! バックナンバー常備店",
+      "page": 140
+    },
+    {
+      "identifier": "A2563",
+      "category": [
+        "misc"
+      ],
+      "title": "SNK大特集 ゲーメスト増刊号とビデオがこれ",
+      "page": 174
+    }
+  ]
+}

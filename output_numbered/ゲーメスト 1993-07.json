@@ -8,16 +8,16 @@
   },
   "article": [
     {
-      "identifier": "A2239",
+      "identifier": "A2242",
       "category": [
-        "misc"
+        "strategy"
       ],
       "description": "ヒーローたちの素顔",
       "title": "ワールドヒーローズ2",
       "page": 3
     },
     {
-      "identifier": "A2240",
+      "identifier": "A2243",
       "category": [
         "strategy"
       ],
@@ -26,16 +26,16 @@
       "page": 8
     },
     {
-      "identifier": "A2241",
+      "identifier": "A2244",
       "category": [
         "strategy"
       ],
       "description": "人気の5キャラで必勝パターン紹介!!",
-      "title": "戦国エース!",
+      "title": "戦国エース！",
       "page": 11
     },
     {
-      "identifier": "A2242",
+      "identifier": "A2245",
       "category": [
         "strategy"
       ],
@@ -44,7 +44,7 @@
       "page": 20
     },
     {
-      "identifier": "A2243",
+      "identifier": "A2246",
       "category": [
         "strategy"
       ],
@@ -53,7 +53,7 @@
       "page": 25
     },
     {
-      "identifier": "A2244",
+      "identifier": "A2247",
       "category": [
         "strategy"
       ],
@@ -62,16 +62,16 @@
       "page": 29
     },
     {
-      "identifier": "A2245",
+      "identifier": "A2248",
       "category": [
         "strategy"
       ],
-      "description": "深海の野望をみんなぶっつぶしちゃえ！",
+      "description": "深海の野望をみんなにつぶしちゃえ！",
       "title": "海底大戦争",
       "page": 31
     },
     {
-      "identifier": "A2246",
+      "identifier": "A2249",
       "category": [
         "strategy"
       ],
@@ -80,7 +80,7 @@
       "page": 35
     },
     {
-      "identifier": "A2247",
+      "identifier": "A2250",
       "category": [
         "strategy"
       ],
@@ -89,25 +89,25 @@
       "page": 38
     },
     {
-      "identifier": "A2248",
+      "identifier": "A2251",
       "category": [
         "strategy"
       ],
       "description": "これだけは知っておけ",
-      "title": "龍虎伝説2",
+      "title": "龍虎の拳2",
       "page": 44
     },
     {
-      "identifier": "A2249",
+      "identifier": "A2252",
       "category": [
         "strategy"
       ],
-      "description": "狙うぞドリルハットトリック！",
+      "description": "狙うぞドリルバットトリック！",
       "title": "ハットトリックヒーロー'93",
       "page": 46
     },
     {
-      "identifier": "A2250",
+      "identifier": "A2253",
       "category": [
         "strategy"
       ],
@@ -116,7 +116,7 @@
       "page": 48
     },
     {
-      "identifier": "A2251",
+      "identifier": "A2254",
       "category": [
         "strategy"
       ],
@@ -125,7 +125,7 @@
       "page": 50
     },
     {
-      "identifier": "A2252",
+      "identifier": "A2255",
       "category": [
         "strategy"
       ],
@@ -134,7 +134,7 @@
       "page": 52
     },
     {
-      "identifier": "A2253",
+      "identifier": "A2256",
       "category": [
         "strategy"
       ],
@@ -143,7 +143,7 @@
       "page": 67
     },
     {
-      "identifier": "A2254",
+      "identifier": "A2257",
       "category": [
         "strategy"
       ],
@@ -152,137 +152,34 @@
       "page": 70
     },
     {
-      "identifier": "A2255",
-      "category": [
-        "misc"
-      ],
-      "title": "東京ガリバー通信",
-      "page": 58
-    },
-    {
-      "identifier": "A2256",
-      "category": [
-        "submission"
-      ],
-      "title": "ゲーメストアイランド",
-      "page": 59
-    },
-    {
-      "identifier": "A2257",
-      "category": [
-        "column"
-      ],
-      "title": "コンスポ",
-      "page": 77
-    },
-    {
       "identifier": "A2258",
       "category": [
-        "column"
+        "strategy"
       ],
-      "title": "ゲ屋かわら版",
-      "page": 86
+      "description": "のーみそよろこん",
+      "title": "ぷよぷよ",
+      "page": 144
     },
     {
       "identifier": "A2259",
       "category": [
-        "column"
-      ],
-      "title": "レゲーの魂",
-      "page": 88
-    },
-    {
-      "identifier": "A2260",
-      "category": [
-        "column"
-      ],
-      "title": "なんですか?",
-      "page": 90
-    },
-    {
-      "identifier": "A2261",
-      "category": [
-        "misc"
-      ],
-      "title": "パズル",
-      "page": 92
-    },
-    {
-      "identifier": "A2262",
-      "category": [
-        "misc"
-      ],
-      "title": "ゲーム企画",
-      "page": 93
-    },
-    {
-      "identifier": "A2263",
-      "category": [
-        "misc"
-      ],
-      "title": "DOH JINコーナー",
-      "page": 101
-    },
-    {
-      "identifier": "A2264",
-      "category": [
-        "misc"
-      ],
-      "title": "DISC BOX",
-      "page": 103
-    },
-    {
-      "identifier": "A2265",
-      "category": [
-        "column"
-      ],
-      "title": "怪獣王子の天使万歳",
-      "page": 109
-    },
-    {
-      "identifier": "A2266",
-      "category": [
-        "misc"
-      ],
-      "title": "インフォメーション",
-      "page": 120
-    },
-    {
-      "identifier": "A2267",
-      "category": [
-        "submission"
-      ],
-      "title": "ハイスコア",
-      "page": 125
-    },
-    {
-      "identifier": "A2268",
-      "category": [
-        "submission"
-      ],
-      "title": "がんばったぜコーナー",
-      "page": 134
-    },
-    {
-      "identifier": "A2269",
-      "category": [
         "advance"
       ],
-      "description": "恩人に情けは無用！",
+      "description": "悪人に情けは無用！",
       "title": "パニッシャー",
       "page": 135
     },
     {
-      "identifier": "A2270",
+      "identifier": "A2260",
       "category": [
         "advance"
       ],
-      "description": "自然と感動の世界一周レース",
+      "description": "自然と戯動の世界一周レース",
       "title": "アウトランナーズ",
       "page": 138
     },
     {
-      "identifier": "A2271",
+      "identifier": "A2261",
       "category": [
         "advance"
       ],
@@ -291,7 +188,7 @@
       "page": 140
     },
     {
-      "identifier": "A2272",
+      "identifier": "A2262",
       "category": [
         "advance"
       ],
@@ -300,7 +197,7 @@
       "page": 141
     },
     {
-      "identifier": "A2273",
+      "identifier": "A2263",
       "category": [
         "advance"
       ],
@@ -309,32 +206,25 @@
       "page": 142
     },
     {
-      "identifier": "A2274",
-      "category": [
-        "strategy"
-      ],
-      "title": "ぷよぷよ",
-      "page": 144
-    },
-    {
-      "identifier": "A2275",
+      "identifier": "A2264",
       "category": [
         "submission"
       ],
       "description": "発表！",
-      "title": "ゲーム愛護論文 第3席",
+      "title": "ゲーム意識論文 第3席",
       "page": 100
     },
     {
-      "identifier": "A2276",
+      "identifier": "A2265",
       "category": [
         "misc"
       ],
-      "title": "ゲーメスト&バンプレスト ゲーム企画！",
+      "description": "ゲーメスト&バンプレスト",
+      "title": "ゲーム企画！",
       "page": 106
     },
     {
-      "identifier": "A2277",
+      "identifier": "A2266",
       "category": [
         "misc"
       ],
@@ -343,7 +233,119 @@
       "page": 143
     },
     {
+      "identifier": "A2267",
+      "category": [
+        "misc"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2268",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2269",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 77
+    },
+    {
+      "identifier": "A2270",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 86
+    },
+    {
+      "identifier": "A2271",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 88
+    },
+    {
+      "identifier": "A2272",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか？",
+      "page": 90
+    },
+    {
+      "identifier": "A2273",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 92
+    },
+    {
+      "identifier": "A2274",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム企画",
+      "page": 93
+    },
+    {
+      "identifier": "A2275",
+      "category": [
+        "column"
+      ],
+      "title": "DOHUINコーナー",
+      "page": 101
+    },
+    {
+      "identifier": "A2276",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 103
+    },
+    {
+      "identifier": "A2277",
+      "category": [
+        "comic"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 109
+    },
+    {
       "identifier": "A2278",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 120
+    },
+    {
+      "identifier": "A2279",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "identifier": "A2280",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったゼコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A2281",
       "category": [
         "misc"
       ],
@@ -351,7 +353,7 @@
       "page": 82
     },
     {
-      "identifier": "A2279",
+      "identifier": "A2282",
       "category": [
         "comic"
       ],
@@ -359,19 +361,19 @@
       "page": 97
     },
     {
-      "identifier": "A2280",
-      "category": [
-        "submission"
-      ],
-      "title": "ゲーメストベストヒットナンバー賞",
-      "page": 122
-    },
-    {
-      "identifier": "A2281",
+      "identifier": "A2283",
       "category": [
         "misc"
       ],
-      "title": "増刊&龍虎伝説2ビデオ",
+      "title": "ゲーメストバトコンバー争奪賞",
+      "page": 122
+    },
+    {
+      "identifier": "A2284",
+      "category": [
+        "misc"
+      ],
+      "title": "増刊＆龍虎伝説2ビデオ",
       "page": 146
     }
   ]

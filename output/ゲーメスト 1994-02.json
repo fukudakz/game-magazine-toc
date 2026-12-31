@@ -1,0 +1,353 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 107,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "決定! 第7回 読者が選ぶ",
+      "title": "1993 ゲーメスト大賞",
+      "page": 20
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストシューティング賞／ベスト対戦格闘ゲーム賞",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアクション賞／ベストグラフィック賞",
+      "page": 28
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストVGM賞／ベスト演出賞",
+      "page": 30
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストキャラクター賞／特別賞・編集部特別賞",
+      "page": 32
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ベストアルバム賞／好きなメーカー賞",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア最多☆獲得賞／年間HIT GAME BEST 100",
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "大賞受賞記念企画 サムライスピリッツ／編集部座談会～総評",
+      "page": 40
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新春! 新作! 今年も大爆発! ここに見参13大ニューゲーム!! 発売直前大特集",
+      "title": "龍虎の拳2",
+      "page": 3
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "時代を超えた闘いが再び…",
+      "title": "ワールドヒーローズ JET",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "水と緑の惑星を守るんだ!",
+      "title": "アルティメット エコロジー",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今こそ勝利をつかみとれ! 難関突破だ! 爆進大攻略!! 3次元の世界へようこそ",
+      "title": "バーチャファイター",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "前半戦はこれでオッケー!",
+      "title": "究極戦隊ダダンダーン",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "新たにCPUを攻略だ!",
+      "title": "スーパー ストリートファイターII",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今どきの情報満載",
+      "title": "餓狼伝説スペシャル",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "君だってクリアできる",
+      "title": "野球格闘リーグマン",
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "さらばお梅よ永遠に",
+      "title": "豪血寺一族",
+      "page": 159
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "サイバー対戦豆知識集",
+      "title": "サイバースレッド",
+      "page": 182
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "NEW GAME PATROL 本当の闘いはこれからだ",
+      "title": "マッスルボマーDUO",
+      "page": 90
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "究極のリアルファイト",
+      "title": "バトルクロード",
+      "page": 162
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前予習講座",
+      "title": "雷電II",
+      "page": 164
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "6人の戦士が世界を救う",
+      "title": "バッツガン",
+      "page": 166
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "世紀末ファイトを極める",
+      "title": "パーフェクトソルジャーズ",
+      "page": 168
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "なんと素敵にジャパネスク",
+      "title": "大江戸ファイト",
+      "page": 169
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "続報! ステージ紹介の巻",
+      "title": "レイフォース",
+      "page": 170
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "夜の都市を駆け抜けろ",
+      "title": "電神魔傀",
+      "page": 171
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新春大特集 本誌だけのCDプレゼント",
+      "title": "ダダンダーンが君を待っている!!",
+      "page": 64
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "新春大特集",
+      "title": "読者プレゼント企画! お年賀状スペシャル",
+      "page": 84
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "新春大特集",
+      "title": "豪血寺一族開発者インタビュー",
+      "page": 104
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第7回!",
+      "creator": [
+        "天野子也",
+        "石井ぜんじ"
+      ],
+      "title": "薔薇の拳",
+      "page": 119
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 74
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 75
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 104
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 108
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天野万里乃が…",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストCD第1弾! 戦国エース発売!!",
+      "page": 69
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "祝! 発売 スーパーストII 特別付録",
+      "page": 90
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "通販の雄! 読者サービス部",
+      "page": 100
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "貴重な情報満載! インフォメーション",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "みんな持ってけ! プレゼント",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ここで揃えよう! バックナンバー常備店",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SNK大特集 ゲーメスト増刊号とビデオがこれ",
+      "page": 174
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "bib": {
+    "identifier": "I90",
+    "title": "ゲーメスト",
+    "volume": 137,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3480",
+      "category": [
+        "advance"
+      ],
+      "description": "コナミ期待の3作目!",
+      "title": "ツインビーヤッホー!",
+      "page": 2
+    },
+    {
+      "identifier": "A3481",
+      "category": [
+        "advance"
+      ],
+      "description": "あのニューマンの続編!",
+      "title": "マッハブレイカーズ",
+      "page": 6
+    },
+    {
+      "identifier": "A3482",
+      "category": [
+        "advance"
+      ],
+      "description": "バリバリの縦シュー!!",
+      "title": "首領蜂",
+      "page": 10
+    },
+    {
+      "identifier": "A3483",
+      "category": [
+        "strategy"
+      ],
+      "description": "3キャラを対戦攻略",
+      "title": "X-MEN",
+      "page": 12
+    },
+    {
+      "identifier": "A3484",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技公開!",
+      "title": "ギャラクシーファイト",
+      "page": 114
+    },
+    {
+      "identifier": "A3485",
+      "category": [
+        "submission"
+      ],
+      "description": "アンケート発表するよ!",
+      "title": "スーパーリアル麻雀PV",
+      "page": 121
+    },
+    {
+      "identifier": "A3486",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ隠し技!",
+      "title": "バーチャファイター2",
+      "page": 28
+    },
+    {
+      "identifier": "A3487",
+      "category": [
+        "strategy"
+      ],
+      "description": "黒子、ミヅキ公開!",
+      "title": "真サムライスピリッツ",
+      "page": 50
+    },
+    {
+      "identifier": "A3488",
+      "category": [
+        "strategy"
+      ],
+      "description": "中級オートマ・タイムアタック",
+      "title": "エースドライバー",
+      "page": 67
+    },
+    {
+      "identifier": "A3489",
+      "category": [
+        "misc"
+      ],
+      "description": "キミはもう体験したか?",
+      "title": "バトルテック",
+      "page": 82
+    },
+    {
+      "identifier": "A3490",
+      "category": [
+        "strategy"
+      ],
+      "description": "ショートカットを覚えよう!",
+      "title": "ドリフトアウト'94",
+      "page": 84
+    },
+    {
+      "identifier": "A3491",
+      "category": [
+        "strategy"
+      ],
+      "description": "コレで対戦もコワくない",
+      "title": "鉄拳",
+      "page": 186
+    },
+    {
+      "identifier": "A3492",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUを徹底攻略",
+      "title": "サイバーコマンド",
+      "page": 198
+    },
+    {
+      "identifier": "A3493",
+      "category": [
+        "strategy"
+      ],
+      "description": "ハイスコアを目指せ!",
+      "title": "ダライアス外伝",
+      "page": 206
+    },
+    {
+      "identifier": "A3494",
+      "category": [
+        "strategy"
+      ],
+      "description": "ヤンニャン、ラス面!",
+      "title": "ガンバード",
+      "page": 212
+    },
+    {
+      "identifier": "A3495",
+      "category": [
+        "strategy"
+      ],
+      "description": "全コースをチェック!",
+      "title": "セガ・ラリーチャンピオンシップ",
+      "page": 214
+    },
+    {
+      "identifier": "A3496",
+      "category": [
+        "review"
+      ],
+      "title": "サッカースーパースターズ",
+      "page": 226
+    },
+    {
+      "identifier": "A3497",
+      "category": [
+        "review"
+      ],
+      "title": "グレート1000マイルズラリー",
+      "page": 228
+    },
+    {
+      "identifier": "A3498",
+      "category": [
+        "review"
+      ],
+      "title": "クイズシアター",
+      "page": 230
+    },
+    {
+      "identifier": "A3499",
+      "category": [
+        "review"
+      ],
+      "title": "麻雀 同級生",
+      "page": 227
+    },
+    {
+      "identifier": "A3500",
+      "category": [
+        "review"
+      ],
+      "title": "クイズ殿様の野望2",
+      "page": 229
+    },
+    {
+      "identifier": "A3501",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第11回!",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 145
+    },
+    {
+      "identifier": "A3502",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 104
+    },
+    {
+      "identifier": "A3503",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A3504",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "identifier": "A3505",
+      "category": [
+        "misc"
+      ],
+      "title": "カラー版",
+      "page": 125
+    },
+    {
+      "identifier": "A3506",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム最終形態 ARCADER",
+      "page": 130
+    },
+    {
+      "identifier": "A3507",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A3508",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 136
+    },
+    {
+      "identifier": "A3509",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 166
+    },
+    {
+      "identifier": "A3510",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 170
+    },
+    {
+      "identifier": "A3511",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーリアル麻雀PVムックが登場!",
+      "page": 120
+    },
+    {
+      "identifier": "A3512",
+      "category": [
+        "misc"
+      ],
+      "title": "こんなものまでプレゼント",
+      "page": 162
+    },
+    {
+      "identifier": "A3513",
+      "category": [
+        "misc"
+      ],
+      "title": "君の一言で始まる! ラジオゲーメスト",
+      "page": 167
+    },
+    {
+      "identifier": "A3514",
+      "category": [
+        "misc"
+      ],
+      "title": "行ってね来てね! バックナンバー常備店",
+      "page": 168
+    },
+    {
+      "identifier": "A3515",
+      "category": [
+        "misc"
+      ],
+      "title": "情報満載! インフォメーション",
+      "page": 180
+    },
+    {
+      "identifier": "A3516",
+      "category": [
+        "misc"
+      ],
+      "title": "来るべきときはやっぱり来た! 鉄拳大会のお知らせ",
+      "page": 196
+    },
+    {
+      "identifier": "A3517",
+      "category": [
+        "misc"
+      ],
+      "title": "ダライアス外伝ムック近日発売!",
+      "page": 211
+    },
+    {
+      "identifier": "A3518",
+      "category": [
+        "misc"
+      ],
+      "title": "全技公開! バーチャファイター2増刊発売",
+      "page": 221
+    },
+    {
+      "identifier": "A3519",
+      "category": [
+        "misc"
+      ],
+      "title": "真侍増刊号の下巻&ビデオカセット発売!",
+      "page": 222
+    },
+    {
+      "identifier": "A3520",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、既刊、CD、ビデオのお知らせ",
+      "page": 224
+    }
+  ]
+}

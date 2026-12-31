@@ -1,0 +1,506 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 190,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超先取りスクープ!",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売を待ちきれない!",
+      "title": "ストリートファイターIII",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "期待の新作最新情報!",
+      "title": "鉄拳3",
+      "page": 7
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "いよいよこれが最新情報だ!",
+      "title": "Gダライアス",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ライン移動をものにしろ!",
+      "title": "リアルバウト餓狼伝説スペシャル",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "豪鬼使用コマンド公開!",
+      "title": "ストリートファイターEX",
+      "page": 40
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "モデル3第3弾はサッカーだ!",
+      "title": "バーチャストライカー2",
+      "page": 106
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "すかっと走れ!",
+      "title": "SCUD RACE",
+      "page": 108
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カプコン久々の格闘アクションだ!",
+      "title": "バトルトライスト",
+      "page": 212
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "君が車掌で優等運転士!",
+      "title": "電車でGO!",
+      "page": 214
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "豪鬼使用コマンド公開!",
+      "title": "怒首領蜂",
+      "page": 216
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "ときどき麻雀!",
+      "title": "プランニュースター",
+      "page": 220
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "X-MEN VS.ストリートファイター",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイカーズ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サムライスピリッツ天草降臨",
+      "page": 86
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "DEAD OR ALIVE",
+      "page": 89
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウェーブランナー",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウォーザード",
+      "page": 122
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 144
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 150
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイターズ",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "わくわく7",
+      "page": 190
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ティンクルスタースプライツ",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "GTI CLUB",
+      "page": 200
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパーGT",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "QUIZなないろDREAMS虹色町の奇跡",
+      "page": 204
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンレーサー2",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "羅媚斗",
+      "page": 208
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マイエンジェル2",
+      "page": 223
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マジカルドロップ3",
+      "page": 224
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "紫炎龍",
+      "page": 226
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "クルードバスター",
+      "page": 228
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マネーアイドルエクスチェンジャー",
+      "page": 230
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "クイズセーラームーン知力体力時の運",
+      "page": 232
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "清水市代女流四冠王監修 女流将棋教室",
+      "page": 234
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ヘブンズゲート",
+      "page": 235
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 85
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンコス",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋板",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦アイランド",
+      "page": 141
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーム写真投稿文",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "モニターズリポート",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "とんだし",
+      "page": 155
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 158
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 162
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせセイヴァー2",
+      "page": 168
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハックンハーバー常連店",
+      "page": 179
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 180
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 182
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲ屋探訪記",
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "中国リポート",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 80
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 95
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウォーザード&ストリートファイターEXムック発売のお知らせ",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターEX大会のお知らせ",
+      "page": 129
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部からのお知らせ",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞ビデオ発売のお知らせ",
+      "page": 181
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "わくわく7&リアルバウト餓狼伝説スペシャルムック発売のお知らせ",
+      "page": 195
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ムック発売のお知らせ",
+      "page": 210
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 211
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 222
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ天草降臨関連商品の お知らせ",
+      "page": 236
+    }
+  ]
+}

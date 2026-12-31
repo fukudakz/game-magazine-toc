@@ -1,0 +1,419 @@
+{
+  "bib": {
+    "identifier": "I91",
+    "title": "ゲーメスト",
+    "volume": 138,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3521",
+      "category": [
+        "advance"
+      ],
+      "description": "スペシャルを超えた狼たち!",
+      "title": "餓狼伝説3",
+      "page": 3
+    },
+    {
+      "identifier": "A3522",
+      "category": [
+        "advance"
+      ],
+      "description": "新モンスターが2人追加!",
+      "title": "ヴァンパイアハンター",
+      "page": 6
+    },
+    {
+      "identifier": "A3523",
+      "category": [
+        "advance"
+      ],
+      "description": "対戦シューティングゲーム",
+      "title": "アウトフォクシーズ",
+      "page": 11
+    },
+    {
+      "identifier": "A3524",
+      "category": [
+        "advance"
+      ],
+      "description": "水滸伝の英雄が格闘ゲーム登場!",
+      "title": "水滸演武",
+      "page": 16
+    },
+    {
+      "identifier": "A3525",
+      "category": [
+        "advance"
+      ],
+      "description": "システム部分が見えてきた",
+      "title": "ツインビーやっほー",
+      "page": 20
+    },
+    {
+      "identifier": "A3526",
+      "category": [
+        "advance"
+      ],
+      "description": "ジャガー・マグナ・ゲート一攻略",
+      "title": "X-MEN",
+      "page": 23
+    },
+    {
+      "identifier": "A3527",
+      "category": [
+        "strategy"
+      ],
+      "description": "最後の固有技一挙公開!",
+      "title": "バーチャファイター2",
+      "page": 36
+    },
+    {
+      "identifier": "A3528",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2ACT.1のお知らせ",
+      "page": 46
+    },
+    {
+      "identifier": "A3529",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別固有技最終公開",
+      "title": "バーチャファイター2",
+      "page": 50
+    },
+    {
+      "identifier": "A3530",
+      "category": [
+        "strategy"
+      ],
+      "description": "今こそ発表!!驚異技",
+      "title": "真サムライスピリッツ",
+      "page": 56
+    },
+    {
+      "identifier": "A3531",
+      "category": [
+        "interview"
+      ],
+      "description": "園田健二先生に電話インタビュー",
+      "title": "アイドル雀士スーチーパイ",
+      "interviewee": [
+        "園田健二"
+      ],
+      "page": 62
+    },
+    {
+      "identifier": "A3532",
+      "category": [
+        "strategy"
+      ],
+      "description": "ハマると深いパズルゲーム攻略",
+      "title": "パズルボブル",
+      "page": 65
+    },
+    {
+      "identifier": "A3533",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ゾーンをMAPで斬る",
+      "title": "ダライアス外伝",
+      "page": 68
+    },
+    {
+      "identifier": "A3534",
+      "category": [
+        "strategy"
+      ],
+      "description": "2コース分のコーナリング講座",
+      "title": "エースドライバー",
+      "page": 70
+    },
+    {
+      "identifier": "A3535",
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムトライアルを極める!",
+      "title": "グレート1000マイルズラリー",
+      "page": 73
+    },
+    {
+      "identifier": "A3536",
+      "category": [
+        "strategy"
+      ],
+      "description": "ぷよマスターへの道",
+      "title": "ぷよぷよ通",
+      "page": 76
+    },
+    {
+      "identifier": "A3537",
+      "category": [
+        "column"
+      ],
+      "title": "モニターレポート",
+      "page": 82
+    },
+    {
+      "identifier": "A3538",
+      "category": [
+        "column"
+      ],
+      "title": "悪質論文",
+      "page": 84
+    },
+    {
+      "identifier": "A3539",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳あそび",
+      "page": 86
+    },
+    {
+      "identifier": "A3540",
+      "category": [
+        "misc"
+      ],
+      "title": "新声社の単行本発売スケジュール",
+      "page": 87
+    },
+    {
+      "identifier": "A3541",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 88
+    },
+    {
+      "identifier": "A3542",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "identifier": "A3543",
+      "category": [
+        "strategy"
+      ],
+      "description": "ガードキャンセルの使い方",
+      "title": "ギャラクシーファイト",
+      "page": 98
+    },
+    {
+      "identifier": "A3544",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "identifier": "A3545",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 109
+    },
+    {
+      "identifier": "A3546",
+      "category": [
+        "column"
+      ],
+      "title": "久屋かわら版",
+      "page": 113
+    },
+    {
+      "identifier": "A3547",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 114
+    },
+    {
+      "identifier": "A3548",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 116
+    },
+    {
+      "identifier": "A3549",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 118
+    },
+    {
+      "identifier": "A3550",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 120
+    },
+    {
+      "identifier": "A3551",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第12回!",
+      "title": "龍虎の拳2",
+      "page": 121
+    },
+    {
+      "identifier": "A3552",
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 138
+    },
+    {
+      "identifier": "A3553",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "identifier": "A3554",
+      "category": [
+        "misc"
+      ],
+      "title": "ラジオゲーメストのお知らせ",
+      "page": 141
+    },
+    {
+      "identifier": "A3555",
+      "category": [
+        "misc"
+      ],
+      "title": "読者の知識欲を満たすインフォメーション",
+      "page": 142
+    },
+    {
+      "identifier": "A3556",
+      "category": [
+        "misc"
+      ],
+      "title": "めざせこのお店、バックナンバー常備店",
+      "page": 145
+    },
+    {
+      "identifier": "A3557",
+      "category": [
+        "column"
+      ],
+      "title": "狙うハイスコア2",
+      "page": 148
+    },
+    {
+      "identifier": "A3558",
+      "category": [
+        "misc"
+      ],
+      "title": "ぬいぐるみもあるよプレゼントコーナー",
+      "page": 156
+    },
+    {
+      "identifier": "A3559",
+      "category": [
+        "strategy"
+      ],
+      "description": "遂に公開!10段コンボ技だ!!",
+      "title": "鉄拳",
+      "page": 161
+    },
+    {
+      "identifier": "A3560",
+      "category": [
+        "strategy"
+      ],
+      "description": "自機別CPU攻略",
+      "title": "サイバーコマンド",
+      "page": 174
+    },
+    {
+      "identifier": "A3561",
+      "category": [
+        "misc"
+      ],
+      "description": "ぷよマスター大会詳報",
+      "title": "ぷよぷよ通",
+      "page": 183
+    },
+    {
+      "identifier": "A3562",
+      "category": [
+        "strategy"
+      ],
+      "description": "初級コースMAP攻略",
+      "title": "セガ・ラリーチャンピオンシップ",
+      "page": 186
+    },
+    {
+      "identifier": "A3563",
+      "category": [
+        "review"
+      ],
+      "title": "ジャッキー・チェン クンフー・マスター",
+      "page": 190
+    },
+    {
+      "identifier": "A3564",
+      "category": [
+        "review"
+      ],
+      "title": "サッカースーパースターズ",
+      "page": 192
+    },
+    {
+      "identifier": "A3565",
+      "category": [
+        "review"
+      ],
+      "title": "麻雀 同級生",
+      "page": 194
+    },
+    {
+      "identifier": "A3566",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト・ムック発売リスト",
+      "page": 196
+    },
+    {
+      "identifier": "A3567",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳大会に関するお知らせ",
+      "page": 198
+    },
+    {
+      "identifier": "A3568",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・コーナー",
+      "page": 200
+    }
+  ]
+}

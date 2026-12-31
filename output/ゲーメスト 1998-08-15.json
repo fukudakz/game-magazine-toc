@@ -1,0 +1,283 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 230,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "日本の夏、キンファイの夏",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに公開インスト技",
+      "title": "ストリートファイターZERO3",
+      "page": 14
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売まで待てない！",
+      "title": "ソウルキャリバー",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ攻略も本格始動",
+      "title": "サイキックフォース2012",
+      "page": 28
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "この夏期待のドライブゲー",
+      "title": "デイトナUSA2",
+      "page": 156
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ブラッディロア2",
+      "page": 162
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "レーシングジャム2",
+      "page": 176
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スペースボンバー",
+      "page": 178
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "セクシーパチンコリアクション",
+      "page": 188
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スタートボタン押してる？",
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターEX",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガーディアンフォース",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!2 高速編",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 79
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティングバイパーズ2",
+      "page": 124
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エスプレイド",
+      "page": 164
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レイディアントシルバーガン",
+      "page": 168
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "タイムクライシスII",
+      "page": 172
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ランドメーカー",
+      "page": 180
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事2",
+      "page": 182
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ビーストバスターズ2",
+      "page": 184
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "第17話 ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 59
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ソウルキャリバー設定資料集",
+      "page": 117
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ダーメスト ジェットバス＆ゲットバス",
+      "page": 132
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 82
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 102
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 108
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 109
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 110
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 112
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "読者情報文募集",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 115
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "素晴らしい本屋さん",
+      "page": 143
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア2",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 152
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 154
+    }
+  ]
+}

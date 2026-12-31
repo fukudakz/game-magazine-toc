@@ -1,0 +1,321 @@
+{
+  "bib": {
+    "identifier": "I157",
+    "title": "ゲーメスト",
+    "volume": 230,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7127",
+      "category": [
+        "strategy"
+      ],
+      "description": "日本の夏、キンファイの夏",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 2
+    },
+    {
+      "identifier": "A7128",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに公開インスト技",
+      "title": "ストリートファイターZERO3",
+      "page": 14
+    },
+    {
+      "identifier": "A7129",
+      "category": [
+        "advance"
+      ],
+      "description": "発売まで待てない！",
+      "title": "ソウルキャリバー",
+      "page": 20
+    },
+    {
+      "identifier": "A7130",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ攻略も本格始動",
+      "title": "サイキックフォース2012",
+      "page": 28
+    },
+    {
+      "identifier": "A7131",
+      "category": [
+        "advance"
+      ],
+      "description": "この夏期待のドライブゲー",
+      "title": "デイトナUSA2",
+      "page": 156
+    },
+    {
+      "identifier": "A7132",
+      "category": [
+        "advance"
+      ],
+      "title": "ブラッディロア2",
+      "page": 162
+    },
+    {
+      "identifier": "A7133",
+      "category": [
+        "advance"
+      ],
+      "title": "レーシングジャム2",
+      "page": 176
+    },
+    {
+      "identifier": "A7134",
+      "category": [
+        "advance"
+      ],
+      "title": "スペースボンバー",
+      "page": 178
+    },
+    {
+      "identifier": "A7135",
+      "category": [
+        "advance"
+      ],
+      "title": "セクシーパチンコリアクション",
+      "page": 188
+    },
+    {
+      "identifier": "A7136",
+      "category": [
+        "strategy"
+      ],
+      "description": "スタートボタン押してる？",
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 92
+    },
+    {
+      "identifier": "A7137",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターEX",
+      "page": 44
+    },
+    {
+      "identifier": "A7138",
+      "category": [
+        "strategy"
+      ],
+      "title": "ガーディアンフォース",
+      "page": 52
+    },
+    {
+      "identifier": "A7139",
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!2 高速編",
+      "page": 54
+    },
+    {
+      "identifier": "A7140",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 76
+    },
+    {
+      "identifier": "A7141",
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 79
+    },
+    {
+      "identifier": "A7142",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティングバイパーズ2",
+      "page": 124
+    },
+    {
+      "identifier": "A7143",
+      "category": [
+        "strategy"
+      ],
+      "title": "エスプレイド",
+      "page": 164
+    },
+    {
+      "identifier": "A7144",
+      "category": [
+        "strategy"
+      ],
+      "title": "レイディアントシルバーガン",
+      "page": 168
+    },
+    {
+      "identifier": "A7145",
+      "category": [
+        "strategy"
+      ],
+      "title": "タイムクライシスII",
+      "page": 172
+    },
+    {
+      "identifier": "A7146",
+      "category": [
+        "strategy"
+      ],
+      "title": "ランドメーカー",
+      "page": 180
+    },
+    {
+      "identifier": "A7147",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事2",
+      "page": 182
+    },
+    {
+      "identifier": "A7148",
+      "category": [
+        "strategy"
+      ],
+      "title": "ビーストバスターズ2",
+      "page": 184
+    },
+    {
+      "identifier": "A7149",
+      "category": [
+        "comic"
+      ],
+      "title": "第17話 ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 59
+    },
+    {
+      "identifier": "A7150",
+      "category": [
+        "misc"
+      ],
+      "title": "ソウルキャリバー設定資料集",
+      "page": 117
+    },
+    {
+      "identifier": "A7151",
+      "category": [
+        "misc"
+      ],
+      "title": "ダーメスト ジェットバス＆ゲットバス",
+      "page": 132
+    },
+    {
+      "identifier": "A7152",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 82
+    },
+    {
+      "identifier": "A7153",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 83
+    },
+    {
+      "identifier": "A7154",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 102
+    },
+    {
+      "identifier": "A7155",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 108
+    },
+    {
+      "identifier": "A7156",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 109
+    },
+    {
+      "identifier": "A7157",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 110
+    },
+    {
+      "identifier": "A7158",
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 112
+    },
+    {
+      "identifier": "A7159",
+      "category": [
+        "submission"
+      ],
+      "title": "読者情報文募集",
+      "page": 114
+    },
+    {
+      "identifier": "A7160",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 115
+    },
+    {
+      "identifier": "A7161",
+      "category": [
+        "column"
+      ],
+      "title": "素晴らしい本屋さん",
+      "page": 143
+    },
+    {
+      "identifier": "A7162",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア2",
+      "page": 144
+    },
+    {
+      "identifier": "A7163",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 152
+    },
+    {
+      "identifier": "A7164",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 154
+    }
+  ]
+}

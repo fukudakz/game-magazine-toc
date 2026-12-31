@@ -1,0 +1,391 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 160,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "基本技コマンド掲載",
+      "title": "ファイティングバイパーズ",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技８キャラ公開",
+      "title": "ソウルエッジ",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "VR別マトリクス",
+      "title": "VIRTUAL ON",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "返し技をつかめ",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "開幕直後の攻防に迫る",
+      "title": "サムライスピリッツ斬紅郎無双剣",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "使用キャラは16人だ",
+      "title": "リアルバウト餓狼伝説",
+      "page": 105
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ別紹介続報",
+      "title": "沙羅曼蛇2",
+      "page": 169
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "究極の宝技を見よ!!",
+      "title": "闘神伝2",
+      "page": 172
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "カズヤ技表を公開",
+      "title": "鉄拳2",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キャサ夫のどんな感じ？",
+      "title": "バーチャファイター2.1",
+      "page": 63
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キンファイ基本を総括",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎパターンが見えた",
+      "title": "スカイターゲット",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面攻略",
+      "title": "パルスター",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ベースカー中級攻略",
+      "title": "INDY500",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "6ステージ攻略",
+      "title": "スカイターゲット",
+      "page": 179
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムアタック攻略",
+      "title": "ゲーム天国",
+      "page": 182
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "セガサターン攻略",
+      "title": "ナムコクラシックコレクションVol.1",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "続・ステージ別攻略",
+      "title": "餓狼伝説",
+      "page": 190
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コース攻略",
+      "title": "ロックマン・ザ・パワーバトル",
+      "page": 192
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "オペレーション・デザートストーム発動",
+      "title": "湾岸戦争",
+      "page": 195
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面ビジュアル攻略",
+      "title": "バーチャコップ2",
+      "page": 198
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 200
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "神凰拳",
+      "page": 204
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "億万",
+      "page": 206
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "オーバートップ",
+      "page": 207
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ミッドナイトラン",
+      "page": 208
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "テトリスプラス",
+      "page": 209
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "MANX TT",
+      "page": 210
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "電脳戦隊図鑑",
+      "title": "カトキハジメ・インタビュー",
+      "interviewee": [
+        "カトキハジメ"
+      ],
+      "page": 30
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "プレイヤー・メーカー・オペレーター意識調査",
+      "page": 82
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第9回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 94
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 121
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使方遊び",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストア・アニメイト",
+      "page": 147
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア2",
+      "page": 154
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新声社刊行本のお知らせ",
+      "page": 89
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャ2ムック3部作出るぞ",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・グッズ常備店",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼントのお知らせ",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック新刊出た",
+      "page": 216
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX告知",
+      "page": 218
+    }
+  ]
+}

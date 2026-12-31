@@ -1,0 +1,443 @@
+{
+  "bib": {
+    "identifier": "I85",
+    "title": "ゲーメスト",
+    "volume": 131,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3243",
+      "category": [
+        "advance"
+      ],
+      "description": "カプコン新作第2報！",
+      "title": "X-MEN",
+      "page": 2
+    },
+    {
+      "identifier": "A3244",
+      "category": [
+        "strategy"
+      ],
+      "description": "新技一挙公開！",
+      "title": "バーチャファイター2",
+      "page": 6
+    },
+    {
+      "identifier": "A3245",
+      "category": [
+        "review"
+      ],
+      "description": "ついに発売！",
+      "title": "真サムライスピリッツ",
+      "page": 20
+    },
+    {
+      "identifier": "A3246",
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤ゾーンを攻める",
+      "title": "ダライアス外伝",
+      "page": 99
+    },
+    {
+      "identifier": "A3247",
+      "category": [
+        "advance"
+      ],
+      "description": "F1新時代！",
+      "title": "エースドライバー",
+      "page": 110
+    },
+    {
+      "identifier": "A3248",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコ新作格闘だ",
+      "title": "鉄拳（仮称）",
+      "page": 188
+    },
+    {
+      "identifier": "A3249",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略もいよいよ大詰め",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 36
+    },
+    {
+      "identifier": "A3250",
+      "category": [
+        "interview"
+      ],
+      "description": "インタビューもあるぞ",
+      "title": "ヴァンパイア",
+      "page": 40
+    },
+    {
+      "identifier": "A3251",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦が熱い！",
+      "title": "カイザーナックル",
+      "page": 51
+    },
+    {
+      "identifier": "A3252",
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目もあとわずか",
+      "title": "ソニックウィングス2",
+      "page": 56
+    },
+    {
+      "identifier": "A3253",
+      "category": [
+        "strategy"
+      ],
+      "description": "1位を目指せ",
+      "title": "疾風魔法大作戦",
+      "page": 59
+    },
+    {
+      "identifier": "A3254",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ遠くなります",
+      "title": "リッジレーサー2",
+      "page": 70
+    },
+    {
+      "identifier": "A3255",
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コースを極めろ",
+      "title": "DAYTONA USA",
+      "page": 72
+    },
+    {
+      "identifier": "A3256",
+      "category": [
+        "strategy"
+      ],
+      "description": "おじいちゃんもおばあちゃんも",
+      "title": "豪血寺一族2",
+      "page": 118
+    },
+    {
+      "identifier": "A3257",
+      "category": [
+        "strategy"
+      ],
+      "description": "3面まで攻略",
+      "title": "パワードギア",
+      "page": 192
+    },
+    {
+      "identifier": "A3258",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU実戦攻略！",
+      "title": "スーパーマッスルボマー",
+      "page": 198
+    },
+    {
+      "identifier": "A3259",
+      "category": [
+        "strategy"
+      ],
+      "description": "撃て撃て撃て！",
+      "title": "バーチャコップ",
+      "page": 202
+    },
+    {
+      "identifier": "A3260",
+      "category": [
+        "strategy"
+      ],
+      "description": "レベル8、9を攻略",
+      "title": "雷電DX",
+      "page": 204
+    },
+    {
+      "identifier": "A3261",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよラス面",
+      "title": "ガンバード",
+      "page": 206
+    },
+    {
+      "identifier": "A3262",
+      "category": [
+        "advance"
+      ],
+      "description": "ネオジオの横シュー",
+      "title": "オペレーション・ラグナロク",
+      "page": 215
+    },
+    {
+      "identifier": "A3263",
+      "category": [
+        "advance"
+      ],
+      "description": "クワタの新機種登場！",
+      "title": "バブルシンフォニー",
+      "page": 216
+    },
+    {
+      "identifier": "A3264",
+      "category": [
+        "advance"
+      ],
+      "description": "落として消して！",
+      "title": "ぷよぷよ通",
+      "page": 218
+    },
+    {
+      "identifier": "A3265",
+      "category": [
+        "advance"
+      ],
+      "description": "ネオジオ用パズルアクション",
+      "title": "カリブの財宝",
+      "page": 220
+    },
+    {
+      "identifier": "A3266",
+      "category": [
+        "advance"
+      ],
+      "description": "SF格闘アクション",
+      "title": "ギャラクシーファイト",
+      "page": 221
+    },
+    {
+      "identifier": "A3267",
+      "category": [
+        "advance"
+      ],
+      "description": "3 on 3 バスケだ",
+      "title": "ダンクドリーム",
+      "page": 222
+    },
+    {
+      "identifier": "A3268",
+      "category": [
+        "interview"
+      ],
+      "description": "第32回",
+      "title": "AMショー座談会",
+      "page": 74
+    },
+    {
+      "identifier": "A3269",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載 第6回！",
+      "creator": [
+        "天野喜孝",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 147
+    },
+    {
+      "identifier": "A3270",
+      "category": [
+        "column"
+      ],
+      "title": "モニターズリポート",
+      "page": 80
+    },
+    {
+      "identifier": "A3271",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか？",
+      "page": 81
+    },
+    {
+      "identifier": "A3272",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳",
+      "page": 90
+    },
+    {
+      "identifier": "A3273",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 91
+    },
+    {
+      "identifier": "A3274",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 124
+    },
+    {
+      "identifier": "A3275",
+      "category": [
+        "submission"
+      ],
+      "description": "カラー版",
+      "title": "ゲーメストアイランド",
+      "page": 127
+    },
+    {
+      "identifier": "A3276",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーマー最終形態 ARCADIER",
+      "page": 132
+    },
+    {
+      "identifier": "A3277",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 134
+    },
+    {
+      "identifier": "A3278",
+      "category": [
+        "column"
+      ],
+      "title": "DOH.JUNコーナー",
+      "page": 136
+    },
+    {
+      "identifier": "A3279",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 138
+    },
+    {
+      "identifier": "A3280",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 164
+    },
+    {
+      "identifier": "A3281",
+      "category": [
+        "column"
+      ],
+      "title": "岡田マリ子のゲームミュージアム",
+      "page": 165
+    },
+    {
+      "identifier": "A3282",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 168
+    },
+    {
+      "identifier": "A3283",
+      "category": [
+        "misc"
+      ],
+      "title": "「真サムライスピリッツの魂」単行本のお知らせ",
+      "page": 77
+    },
+    {
+      "identifier": "A3284",
+      "category": [
+        "misc"
+      ],
+      "title": "第8回 ゲーメスト大賞ノミネート発表＆募集のお知らせ",
+      "page": 78
+    },
+    {
+      "identifier": "A3285",
+      "category": [
+        "misc"
+      ],
+      "title": "「豪血寺一族2」のCD付きムックが出ます！",
+      "page": 113
+    },
+    {
+      "identifier": "A3286",
+      "category": [
+        "misc"
+      ],
+      "title": "いろんな情報！インフォメーション",
+      "page": 166
+    },
+    {
+      "identifier": "A3287",
+      "category": [
+        "misc"
+      ],
+      "title": "ここに置いてあります！バックナンバー常備店",
+      "page": 178
+    },
+    {
+      "identifier": "A3288",
+      "category": [
+        "misc"
+      ],
+      "title": "こんなにたくさん！プレゼント",
+      "page": 182
+    },
+    {
+      "identifier": "A3289",
+      "category": [
+        "misc"
+      ],
+      "title": "豪血寺一族2ゲーム大会のお知らせ",
+      "page": 190
+    },
+    {
+      "identifier": "A3290",
+      "category": [
+        "misc"
+      ],
+      "title": "「真サムライスピリッツ」の増刊号、早くも登場！",
+      "page": 211
+    },
+    {
+      "identifier": "A3291",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストが作った増刊、既刊、CD、ビデオリスト",
+      "page": 212
+    },
+    {
+      "identifier": "A3292",
+      "category": [
+        "misc"
+      ],
+      "title": "「ザ・キング・オブ・ファイターズ'94」は明日もビデオも出る！",
+      "page": 214
+    }
+  ]
+}

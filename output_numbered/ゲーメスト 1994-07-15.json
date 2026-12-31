@@ -1,0 +1,437 @@
+{
+  "bib": {
+    "identifier": "I77",
+    "title": "ゲーメスト",
+    "volume": 119,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2841",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーストIIX大会日本一決定戦",
+      "page": 10
+    },
+    {
+      "identifier": "A2842",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲームメーカー就職情報満載!",
+      "title": "ゲーム業界へ行こう!",
+      "page": 63
+    },
+    {
+      "identifier": "A2843",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別プラス4〜6面攻略",
+      "title": "極上パロディウス",
+      "page": 4
+    },
+    {
+      "identifier": "A2844",
+      "category": [
+        "strategy"
+      ],
+      "description": "大会＆連続技特集",
+      "title": "スーパーストリートファイターIIX",
+      "page": 15
+    },
+    {
+      "identifier": "A2845",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよステージ攻略!",
+      "title": "エイリアンVSプレデター",
+      "page": 90
+    },
+    {
+      "identifier": "A2846",
+      "category": [
+        "strategy"
+      ],
+      "description": "トドメのCPU戦攻略",
+      "title": "ワールドヒーローズ2JET",
+      "page": 34
+    },
+    {
+      "identifier": "A2847",
+      "category": [
+        "strategy"
+      ],
+      "description": "3−1までコレで決まり",
+      "title": "ツインイーグルII",
+      "page": 40
+    },
+    {
+      "identifier": "A2848",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ深い!2面攻略",
+      "title": "ライトブリンガー",
+      "page": 44
+    },
+    {
+      "identifier": "A2849",
+      "category": [
+        "strategy"
+      ],
+      "description": "大詰めステージを超えろ!",
+      "title": "ティンクルピット",
+      "page": 47
+    },
+    {
+      "identifier": "A2850",
+      "category": [
+        "strategy"
+      ],
+      "description": "これが対戦攻略パターンだ!!",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 50
+    },
+    {
+      "identifier": "A2851",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面まで大公開!",
+      "title": "霊神魔傀",
+      "page": 53
+    },
+    {
+      "identifier": "A2852",
+      "category": [
+        "strategy"
+      ],
+      "description": "見えた!最速テク",
+      "title": "バーチャファイター",
+      "page": 161
+    },
+    {
+      "identifier": "A2853",
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コースポイント攻略",
+      "title": "DAYTONA USA",
+      "page": 167
+    },
+    {
+      "identifier": "A2854",
+      "category": [
+        "strategy"
+      ],
+      "description": "だるま王への道",
+      "title": "だるま道場",
+      "page": 171
+    },
+    {
+      "identifier": "A2855",
+      "category": [
+        "review"
+      ],
+      "description": "高速マップ大公開",
+      "title": "スターウォーズ",
+      "page": 174
+    },
+    {
+      "identifier": "A2856",
+      "category": [
+        "review"
+      ],
+      "description": "不思議連鎖の落ち物パズル",
+      "title": "ポトポト",
+      "page": 177
+    },
+    {
+      "identifier": "A2857",
+      "category": [
+        "review"
+      ],
+      "description": "フーリガン続出!サッカーゲーム",
+      "title": "得点王2",
+      "page": 178
+    },
+    {
+      "identifier": "A2858",
+      "category": [
+        "review"
+      ],
+      "description": "銃身の重さがシビレる",
+      "title": "リーサルエンフォーサーズII",
+      "page": 180
+    },
+    {
+      "identifier": "A2859",
+      "category": [
+        "review"
+      ],
+      "description": "ナナメに大連鎖!",
+      "title": "ななめでまじっく!",
+      "page": 182
+    },
+    {
+      "identifier": "A2860",
+      "category": [
+        "review"
+      ],
+      "description": "復活!!超ロボット",
+      "title": "マジンガーZ",
+      "page": 183
+    },
+    {
+      "identifier": "A2861",
+      "category": [
+        "review"
+      ],
+      "description": "VRシリーズ第3弾",
+      "title": "バーチャコップ",
+      "page": 184
+    },
+    {
+      "identifier": "A2862",
+      "category": [
+        "review"
+      ],
+      "description": "面クリ形式の続編物アクションだ",
+      "title": "ジョー＆マックリターンズ",
+      "page": 185
+    },
+    {
+      "identifier": "A2863",
+      "category": [
+        "review"
+      ],
+      "description": "ピンボールの逆襲",
+      "title": "トミー ザ スーパー／ワールドチャレンジサッカー",
+      "page": 186
+    },
+    {
+      "identifier": "A2864",
+      "category": [
+        "review"
+      ],
+      "description": "実戦向きのデータ満載",
+      "title": "フライングパワーディスク",
+      "page": 188
+    },
+    {
+      "identifier": "A2865",
+      "category": [
+        "misc"
+      ],
+      "description": "お待たせ!!",
+      "title": "100号記念アンケート集計結果発表",
+      "page": 58
+    },
+    {
+      "identifier": "A2866",
+      "category": [
+        "misc"
+      ],
+      "title": "第6回ゲーム誌論文第3席発表!",
+      "page": 108
+    },
+    {
+      "identifier": "A2867",
+      "category": [
+        "interview"
+      ],
+      "title": "T.P.O.インタビュー",
+      "page": 116
+    },
+    {
+      "identifier": "A2868",
+      "category": [
+        "misc"
+      ],
+      "description": "ハイスコアラーに朗報",
+      "title": "ゲーム博物館",
+      "page": 145
+    },
+    {
+      "identifier": "A2869",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第14回",
+      "title": "龍虎の拳",
+      "page": 121
+    },
+    {
+      "identifier": "A2870",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 62
+    },
+    {
+      "identifier": "A2871",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 80
+    },
+    {
+      "identifier": "A2872",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A2873",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 98
+    },
+    {
+      "identifier": "A2874",
+      "category": [
+        "column"
+      ],
+      "title": "のぞみちゃん板",
+      "page": 105
+    },
+    {
+      "identifier": "A2875",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 106
+    },
+    {
+      "identifier": "A2876",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 110
+    },
+    {
+      "identifier": "A2877",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "identifier": "A2878",
+      "category": [
+        "column"
+      ],
+      "title": "天地無用!?",
+      "page": 113
+    },
+    {
+      "identifier": "A2879",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 114
+    },
+    {
+      "identifier": "A2880",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A2881",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 138
+    },
+    {
+      "identifier": "A2882",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    },
+    {
+      "identifier": "A2883",
+      "category": [
+        "misc"
+      ],
+      "title": "垂涎モノCD、ビデオのフルコース",
+      "page": 31
+    },
+    {
+      "identifier": "A2884",
+      "category": [
+        "misc"
+      ],
+      "title": "決定!夏のゲーム大会",
+      "page": 56
+    },
+    {
+      "identifier": "A2885",
+      "category": [
+        "misc"
+      ],
+      "title": "いよいよ登場!コミック増刊だ!!",
+      "page": 75
+    },
+    {
+      "identifier": "A2886",
+      "category": [
+        "misc"
+      ],
+      "title": "コミゲ単行本発売記念サイン会",
+      "page": 107
+    },
+    {
+      "identifier": "A2887",
+      "category": [
+        "misc"
+      ],
+      "title": "新鮮さがウリ!インフォメーション",
+      "page": 140
+    },
+    {
+      "identifier": "A2888",
+      "category": [
+        "misc"
+      ],
+      "title": "買える!読める!!バックナンバー常備店",
+      "page": 156
+    },
+    {
+      "identifier": "A2889",
+      "category": [
+        "misc"
+      ],
+      "title": "大穴競争のプレゼント発表",
+      "page": 158
+    },
+    {
+      "identifier": "A2890",
+      "category": [
+        "misc"
+      ],
+      "title": "買いものすな!!増刊＆販促本リスト",
+      "page": 190
+    }
+  ]
+}

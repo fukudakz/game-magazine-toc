@@ -1,0 +1,379 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 232,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'98 vs. ストリートファイターZERO3",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "夏休みSPECIALプレゼント",
+      "page": 120
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "電車でGO!2 3000番台",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "スパイクアウト",
+      "page": 4
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに公開インスト技",
+      "title": "ストリートファイターZERO3",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "日本の夏、キンファイの夏",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 26
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "これこそ正当派パズルゲーム",
+      "title": "テトリス・ザ・グランドマスター",
+      "page": 124
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "今、人気のコミック作家が描くキャラの魅力",
+      "title": "対戦ホットギミック快楽天",
+      "page": 126
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ発売！",
+      "title": "ソウルキャリバー",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "G杯に向かって練習せよ！",
+      "title": "サイキックフォース2012",
+      "page": 202
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "第18話",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 145
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 81
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラム",
+      "page": 84
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集マーヴルVSカプコン",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気印通信",
+      "page": 94
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんでも",
+      "page": 96
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 118
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 118
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 138
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "新・新しい広場さん",
+      "page": 141
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 192
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サイキックフォース2012大会のお知らせ",
+      "page": 6
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'98大会のお知らせ",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発売のお知らせ",
+      "page": 62
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キャラ人気投票＆イラスト募集",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 113
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新基板特別企画",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新作タイトル出現のお知らせ",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "EXムックからのお知らせ",
+      "page": 119
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック『ザ・ベストゲーム2』のお知らせ",
+      "page": 184
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "G-Modeのお知らせ",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "クロスマーケットのお知らせ",
+      "page": 190
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 191
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムックからのお知らせ",
+      "page": 214
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "エスプレイド",
+      "page": [
+        223
+      ]
+    },
+    {
+      "title": "オセロしようよ",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "コットンブーメラン",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "すくすく犬福",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "スペースボンバー",
+      "page": [
+        64
+      ]
+    },
+    {
+      "title": "セガラリー2",
+      "page": [
+        72
+      ]
+    },
+    {
+      "title": "ダイナマイト刑事2",
+      "page": [
+        69
+      ]
+    },
+    {
+      "title": "タイムクライシス2",
+      "page": [
+        66
+      ]
+    },
+    {
+      "title": "デイトナUSA2",
+      "page": [
+        218
+      ]
+    },
+    {
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": [
+        229
+      ]
+    },
+    {
+      "title": "バスアングラー2",
+      "page": [
+        128
+      ]
+    },
+    {
+      "title": "ファイティングバイパーズ2",
+      "page": [
+        58
+      ]
+    },
+    {
+      "title": "ブラッディロア2",
+      "page": [
+        226
+      ]
+    },
+    {
+      "title": "麻雀学園祭2",
+      "page": [
+        131
+      ]
+    },
+    {
+      "title": "レイディアントシルバーガン",
+      "page": [
+        234
+      ]
+    },
+    {
+      "title": "レーシングジャム2",
+      "page": [
+        129
+      ]
+    }
+  ]
+}

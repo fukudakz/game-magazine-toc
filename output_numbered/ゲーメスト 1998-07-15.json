@@ -1,0 +1,427 @@
+{
+  "bib": {
+    "identifier": "I155",
+    "title": "ゲーメスト",
+    "volume": 227,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7018",
+      "category": [
+        "advance"
+      ],
+      "description": "一部ストーリーを先取り公開",
+      "title": "ストリートファイターZERO3",
+      "page": 2
+    },
+    {
+      "identifier": "A7019",
+      "category": [
+        "advance"
+      ],
+      "description": "残された1キャラの全貌が明らかに",
+      "title": "ソウルキャリバー",
+      "page": 6
+    },
+    {
+      "identifier": "A7020",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに発売! もうやった?",
+      "title": "デイトナUSA2",
+      "page": 10
+    },
+    {
+      "identifier": "A7021",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前! 盛り上がれ!",
+      "title": "サイキックフォース2012",
+      "page": 16
+    },
+    {
+      "identifier": "A7022",
+      "category": [
+        "strategy"
+      ],
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 26
+    },
+    {
+      "identifier": "A7023",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティングバイパーズ2",
+      "page": 42
+    },
+    {
+      "identifier": "A7024",
+      "category": [
+        "strategy"
+      ],
+      "title": "MARVEL VS.CAPCOM CLASH OF SUPER HEROES",
+      "page": 50
+    },
+    {
+      "identifier": "A7025",
+      "category": [
+        "strategy"
+      ],
+      "title": "エアガイツ",
+      "page": 53
+    },
+    {
+      "identifier": "A7026",
+      "category": [
+        "comic"
+      ],
+      "description": "第15話",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 57
+    },
+    {
+      "identifier": "A7027",
+      "category": [
+        "strategy"
+      ],
+      "title": "スターグラディエイター2",
+      "page": 74
+    },
+    {
+      "identifier": "A7028",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 80
+    },
+    {
+      "identifier": "A7029",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A7030",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターEX2",
+      "page": 90
+    },
+    {
+      "identifier": "A7031",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 100
+    },
+    {
+      "identifier": "A7032",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムックからのお知らせ",
+      "page": 101
+    },
+    {
+      "identifier": "A7033",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通販版",
+      "page": 105
+    },
+    {
+      "identifier": "A7034",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 106
+    },
+    {
+      "identifier": "A7035",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 107
+    },
+    {
+      "identifier": "A7036",
+      "category": [
+        "column"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 108
+    },
+    {
+      "identifier": "A7037",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 110
+    },
+    {
+      "identifier": "A7038",
+      "category": [
+        "column"
+      ],
+      "title": "小森まなみの素敵にLove for You",
+      "page": 112
+    },
+    {
+      "identifier": "A7039",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる秘コーナー",
+      "page": 113
+    },
+    {
+      "identifier": "A7040",
+      "category": [
+        "strategy"
+      ],
+      "title": "リアルバウト餓狼伝説2 ザ・ニューカマーズ",
+      "page": 114
+    },
+    {
+      "identifier": "A7041",
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 118
+    },
+    {
+      "identifier": "A7042",
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ2",
+      "page": 122
+    },
+    {
+      "identifier": "A7043",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 128
+    },
+    {
+      "identifier": "A7044",
+      "category": [
+        "strategy"
+      ],
+      "title": "ガーディアンフォース",
+      "page": 132
+    },
+    {
+      "identifier": "A7045",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックス発刊のお知らせ",
+      "page": 140
+    },
+    {
+      "identifier": "A7046",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコア2",
+      "page": 142
+    },
+    {
+      "identifier": "A7047",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発刊のお知らせ",
+      "page": 146
+    },
+    {
+      "identifier": "A7048",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "identifier": "A7049",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 151
+    },
+    {
+      "identifier": "A7050",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 152
+    },
+    {
+      "identifier": "A7051",
+      "category": [
+        "strategy"
+      ],
+      "title": "エスプレイド",
+      "page": 154
+    },
+    {
+      "identifier": "A7052",
+      "category": [
+        "strategy"
+      ],
+      "title": "レイディアントシルバーガン",
+      "page": 158
+    },
+    {
+      "identifier": "A7053",
+      "category": [
+        "strategy"
+      ],
+      "title": "タイムクライシスII",
+      "page": 162
+    },
+    {
+      "identifier": "A7054",
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイカーズリベンジ",
+      "page": 166
+    },
+    {
+      "identifier": "A7055",
+      "category": [
+        "strategy"
+      ],
+      "title": "ブラッディロア2",
+      "page": 168
+    },
+    {
+      "identifier": "A7056",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャストライカー2Ver'98",
+      "page": 170
+    },
+    {
+      "identifier": "A7057",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事2",
+      "page": 172
+    },
+    {
+      "identifier": "A7058",
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!2高速編",
+      "page": 174
+    },
+    {
+      "identifier": "A7059",
+      "category": [
+        "strategy"
+      ],
+      "title": "侍魂2アスラ斬魔伝",
+      "page": 176
+    },
+    {
+      "identifier": "A7060",
+      "category": [
+        "misc"
+      ],
+      "title": "スペースボンバー",
+      "page": 181
+    },
+    {
+      "identifier": "A7061",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ ワールドサッカーチャンピオンシップ",
+      "page": 182
+    },
+    {
+      "identifier": "A7062",
+      "category": [
+        "advance"
+      ],
+      "title": "ランドメーカー",
+      "page": 184
+    },
+    {
+      "identifier": "A7063",
+      "category": [
+        "advance"
+      ],
+      "title": "ネオジオカップ'98／ビーストバスターズ2",
+      "page": 185
+    },
+    {
+      "identifier": "A7064",
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 186
+    },
+    {
+      "identifier": "A7065",
+      "category": [
+        "misc"
+      ],
+      "title": "NEO-GEOポケットポスターコレクション発売のお知らせ",
+      "page": 187
+    },
+    {
+      "identifier": "A7066",
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEVOICE2／投稿イラスト発表のお知らせ",
+      "page": 188
+    },
+    {
+      "identifier": "A7067",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3tbムック発刊のお知らせ",
+      "page": 43
+    },
+    {
+      "identifier": "A7068",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKET（クロスマーケット）発刊のお知らせ",
+      "page": 131
+    }
+  ]
+}

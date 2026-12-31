@@ -1,0 +1,478 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 209,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "剣術新旋風巻き起こる!",
+      "title": "幕末浪漫 月華の剣士",
+      "page": 2
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "拳で語る刻がきた!",
+      "title": "私立ジャスティス学園",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "超能力に目覚めしモノ",
+      "title": "サイキックフォース2012",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "チームバトルでシーソーイング!",
+      "title": "バトライダー",
+      "page": 161
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "心眼開化!",
+      "title": "侍魂",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新・武器格闘(仮)",
+      "page": 22
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "電脳戦機バーチャロン ORATORIO TANGRAM",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ポケットファイター",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティング武術",
+      "page": 164
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 204
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ヴァンパイアセイヴァー&ヴァンパイア2&ハンター2",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "K.O.F.'97",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "鉄拳3",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!",
+      "page": 138
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレースプラス",
+      "page": 150
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガ・ウォータースキー",
+      "page": 148
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ル・マン24",
+      "page": 152
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ロストワールド",
+      "page": 154
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウィンターヒート",
+      "page": 207
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プチカラット",
+      "page": 208
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファイナルロマンス4",
+      "page": 210
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "スーパリアル麻雀P7",
+      "page": 212
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "花組対戦コラムス",
+      "page": 213
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゼロガンナー",
+      "page": 214
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ショックトルーパーズ",
+      "page": 217
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファインドラブ",
+      "page": 216
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "恋々しましょ2",
+      "page": 218
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "セガ最新作品突撃リポート",
+      "page": 106
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァー全国大会リポート",
+      "page": 109
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "第4話 ストリートファイターIII RYU-FINAL〜闘いの先に〜",
+      "page": 81
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "EPISODE.6 月華の剣士",
+      "page": 193
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ電脳クロック通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH! INコーナー",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小林まなみの流線Love for You",
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "阿古谷志穂のまる福コーナー",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ?",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使が舞うたび",
+      "page": 147
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "月華の剣士情報発信局",
+      "page": 177
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "プレゼント",
+      "page": 190
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 192
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "月華の剣士ムック発売のお知らせ",
+      "page": 3
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "私立ジャスティス学園ムック発売のお知らせ",
+      "page": 21
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "伊藤誠コミック発売のお知らせ",
+      "page": 51
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ポケットファイター ムック発売のお知らせ",
+      "page": 63
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEST EX MOOK発売のお知らせ",
+      "page": 115
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザからのお知らせ",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」からのお知らせ",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ミルク屋店頭販売のお知らせ",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "Mesty a GO! GO!",
+      "page": 130
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コスプレーヤー募集のお知らせ",
+      "page": 131
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "怒首領蜂ビデオ発売のお知らせ",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "すばらしい本屋さんのお知らせ",
+      "page": 145
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト&ゲーメストワールドからのお知らせ",
+      "page": 185
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "タクミゲームからのお知らせ",
+      "page": 191
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発売のお知らせ",
+      "page": 195
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "彩京イラストレーションズ発売のお知らせ",
+      "page": 215
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "カレンダー発売のお知らせ",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "G-Model模擬店OPENのお知らせ",
+      "page": 221
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "bib": {
+    "identifier": "I166",
+    "title": "ゲーメスト",
+    "volume": 252,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7436",
+      "category": [
+        "misc"
+      ],
+      "title": "新春特大プレゼント",
+      "page": 38
+    },
+    {
+      "identifier": "A7437",
+      "category": [
+        "misc"
+      ],
+      "description": "アーケードゲーム業界関係者99年の抱負",
+      "title": "己の野望",
+      "page": 114
+    },
+    {
+      "identifier": "A7438",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞 ディスカッション",
+      "page": 118
+    },
+    {
+      "identifier": "A7439",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ",
+      "title": "バトルギア",
+      "page": 2
+    },
+    {
+      "identifier": "A7440",
+      "category": [
+        "advance"
+      ],
+      "description": "箇所に変更が見られるPower Up版",
+      "title": "スパイクアウト・ファイナルエディション",
+      "page": 8
+    },
+    {
+      "identifier": "A7441",
+      "category": [
+        "advance"
+      ],
+      "description": "全く新しいビーマニが登場!!",
+      "title": "ビートマニアII DX",
+      "page": 10
+    },
+    {
+      "identifier": "A7442",
+      "category": [
+        "advance"
+      ],
+      "description": "影DIO＆若ジョセフ",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 12
+    },
+    {
+      "identifier": "A7443",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略開始!!",
+      "title": "グラディウスIV",
+      "page": 23
+    },
+    {
+      "identifier": "A7444",
+      "category": [
+        "advance"
+      ],
+      "description": "やっぱりこの世界観がいい",
+      "title": "ガントレット・レジェンド",
+      "page": 28
+    },
+    {
+      "identifier": "A7445",
+      "category": [
+        "advance"
+      ],
+      "description": "CPUもこれでOK",
+      "title": "幕末浪漫第二幕 月華の剣士 ～月に咲く華、散りゆく花～",
+      "page": 32
+    },
+    {
+      "identifier": "A7446",
+      "category": [
+        "strategy"
+      ],
+      "description": "はちゃっけ！痛快ゲーム",
+      "title": "パワーストーン",
+      "page": 154
+    },
+    {
+      "identifier": "A7447",
+      "category": [
+        "strategy"
+      ],
+      "description": "まずはシステム",
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": 158
+    },
+    {
+      "identifier": "A7448",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": 165
+    },
+    {
+      "identifier": "A7449",
+      "category": [
+        "strategy"
+      ],
+      "title": "ガンバード2",
+      "page": 169
+    },
+    {
+      "identifier": "A7450",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティングレイヤー",
+      "page": 178
+    },
+    {
+      "identifier": "A7451",
+      "category": [
+        "strategy"
+      ],
+      "title": "限定資料集（ガンバード2）",
+      "page": 68
+    },
+    {
+      "identifier": "A7452",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 65
+    },
+    {
+      "identifier": "A7453",
+      "category": [
+        "column"
+      ],
+      "title": "コンゴス伝説",
+      "page": 78
+    },
+    {
+      "identifier": "A7454",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中身",
+      "page": 76
+    },
+    {
+      "identifier": "A7455",
+      "category": [
+        "column"
+      ],
+      "title": "カプコン研究",
+      "page": 80
+    },
+    {
+      "identifier": "A7456",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A7457",
+      "category": [
+        "misc"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 90
+    },
+    {
+      "identifier": "A7458",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 99
+    },
+    {
+      "identifier": "A7459",
+      "category": [
+        "submission"
+      ],
+      "title": "読者通信",
+      "page": 106
+    },
+    {
+      "identifier": "A7460",
+      "category": [
+        "column"
+      ],
+      "title": "初心者道場",
+      "page": 108
+    },
+    {
+      "identifier": "A7461",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 140
+    },
+    {
+      "identifier": "A7462",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 152
+    },
+    {
+      "identifier": "A7463",
+      "category": [
+        "misc"
+      ],
+      "title": "新会社トレジャー・プライズグッズ ムック発売のお知らせ",
+      "page": 4
+    },
+    {
+      "identifier": "A7464",
+      "category": [
+        "misc"
+      ],
+      "title": "「幕末浪漫第二幕 月華の剣士 ～月に咲く華、散りゆく花～」ムック発売のお知らせ",
+      "page": 35
+    },
+    {
+      "identifier": "A7465",
+      "category": [
+        "misc"
+      ],
+      "title": "ムック発売のお知らせ",
+      "page": 93
+    },
+    {
+      "identifier": "A7466",
+      "category": [
+        "misc"
+      ],
+      "title": "少女対戦格闘ムック発売のお知らせ",
+      "page": 94
+    },
+    {
+      "identifier": "A7467",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 101
+    },
+    {
+      "identifier": "A7468",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストグッズ発売のお知らせ",
+      "page": 102
+    },
+    {
+      "identifier": "A7469",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋新店",
+      "page": 105
+    },
+    {
+      "identifier": "A7470",
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発売のお知らせ",
+      "page": 112
+    },
+    {
+      "identifier": "A7471",
+      "category": [
+        "misc"
+      ],
+      "title": "G-MODELからのお知らせ",
+      "page": 145
+    },
+    {
+      "identifier": "A7472",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKETのお知らせ",
+      "page": 150
+    },
+    {
+      "identifier": "A7473",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 151
+    },
+    {
+      "identifier": "A7474",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 189
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "L.A.マシンガン",
+      "page": [
+        96
+      ]
+    },
+    {
+      "title": "カオスヒート",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": [
+        158
+      ]
+    },
+    {
+      "title": "ガントレット・レジェンド",
+      "page": [
+        28
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        23
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        165
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "ストライクファイター",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "ステッピングセレクション",
+      "page": [
+        98
+      ]
+    },
+    {
+      "title": "スペースハリアー",
+      "page": [
+        47
+      ]
+    },
+    {
+      "title": "スパイクアウト・ファイナルエディション",
+      "page": [
+        8
+      ]
+    },
+    {
+      "title": "ゾンビゾーン",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "デッド オア アライブ2",
+      "page": [
+        55
+      ]
+    },
+    {
+      "title": "デトリス",
+      "page": [
+        46
+      ]
+    },
+    {
+      "title": "電脳戦機バーチャロン",
+      "page": [
+        183
+      ]
+    },
+    {
+      "title": "幕末浪漫第二幕 月華の剣士",
+      "page": [
+        32
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "パストアムーブ",
+      "page": [
+        98
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ビートマニアII DX",
+      "page": [
+        10
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        178
+      ]
+    },
+    {
+      "title": "VJ",
+      "page": [
+        97
+      ]
+    },
+    {
+      "title": "ブレームガンナー",
+      "page": [
+        98
+      ]
+    },
+    {
+      "title": "ホットギミック快楽天",
+      "page": [
+        186
+      ]
+    },
+    {
+      "title": "ボンバーマン",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "マジカルドロップ",
+      "page": [
+        97
+      ]
+    },
+    {
+      "title": "レイブラスト",
+      "page": [
+        174
+      ]
+    }
+  ]
+}

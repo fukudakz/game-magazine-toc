@@ -1,0 +1,439 @@
+{
+  "bib": {
+    "identifier": "I110",
+    "title": "ゲーメスト",
+    "volume": 162,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4485",
+      "category": [
+        "advance"
+      ],
+      "description": "あの名作アクションが帰ってきた!",
+      "title": "ダンジョンズ&ドラゴンズ® シャドーオーバーミスタラ",
+      "page": 2
+    },
+    {
+      "identifier": "A4486",
+      "category": [
+        "advance"
+      ],
+      "description": "いきなり発表!シリーズ第3弾",
+      "title": "セクシーパロディウス",
+      "page": 5
+    },
+    {
+      "identifier": "A4487",
+      "category": [
+        "advance"
+      ],
+      "description": "みんな待ってた続編!",
+      "title": "究極タイガーⅡ",
+      "page": 8
+    },
+    {
+      "identifier": "A4488",
+      "category": [
+        "advance"
+      ],
+      "description": "対戦もCPUもまずはコレを読め!",
+      "title": "ソウルエッジ",
+      "page": 9
+    },
+    {
+      "identifier": "A4489",
+      "category": [
+        "advance"
+      ],
+      "description": "これで基本操作はバッチリ!",
+      "title": "バーチャロン",
+      "page": 18
+    },
+    {
+      "identifier": "A4490",
+      "category": [
+        "advance"
+      ],
+      "description": "全コマンド公開!",
+      "title": "リアルバウト餓狼伝説",
+      "page": 106
+    },
+    {
+      "identifier": "A4491",
+      "category": [
+        "advance"
+      ],
+      "description": "空中コンボを極めろっ!",
+      "title": "ファイティングバイパーズ",
+      "page": 112
+    },
+    {
+      "identifier": "A4492",
+      "category": [
+        "strategy"
+      ],
+      "description": "スパイダーマンをさらに強く!",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 24
+    },
+    {
+      "identifier": "A4493",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦だって怖くない!",
+      "title": "サムライスピリッツ新章無双剣",
+      "page": 32
+    },
+    {
+      "identifier": "A4494",
+      "category": [
+        "strategy"
+      ],
+      "description": "デビルカズヤ公開!",
+      "title": "鉄拳2",
+      "page": 54
+    },
+    {
+      "identifier": "A4495",
+      "category": [
+        "strategy"
+      ],
+      "description": "各大会リポートだよ!",
+      "title": "バーチャファイター2.1",
+      "page": 73
+    },
+    {
+      "identifier": "A4496",
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤ステージを飛びまくれ!",
+      "title": "スカイターゲット",
+      "page": 78
+    },
+    {
+      "identifier": "A4497",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ5を攻略!",
+      "title": "鋼鉄霊域",
+      "page": 81
+    },
+    {
+      "identifier": "A4498",
+      "category": [
+        "strategy"
+      ],
+      "description": "後半ステージもコレでOK",
+      "title": "ナムコクラシックコレクションVol.1",
+      "page": 84
+    },
+    {
+      "identifier": "A4499",
+      "category": [
+        "strategy"
+      ],
+      "description": "逆走だって速く走ろう!",
+      "title": "インディ500",
+      "page": 86
+    },
+    {
+      "identifier": "A4500",
+      "category": [
+        "strategy"
+      ],
+      "description": "エキスパートの上級コース!",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 89
+    },
+    {
+      "identifier": "A4501",
+      "category": [
+        "strategy"
+      ],
+      "description": "前半面をみていこー!",
+      "title": "19XX",
+      "page": 201
+    },
+    {
+      "identifier": "A4502",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略スタート!まずは1、2面!",
+      "title": "沙羅曼蛇2",
+      "page": 204
+    },
+    {
+      "identifier": "A4503",
+      "category": [
+        "strategy"
+      ],
+      "description": "連続技全集!",
+      "title": "闘神伝2",
+      "page": 206
+    },
+    {
+      "identifier": "A4504",
+      "category": [
+        "strategy"
+      ],
+      "description": "ノーマルモード攻略!",
+      "title": "ゲーム天国",
+      "page": 210
+    },
+    {
+      "identifier": "A4505",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラス面攻略!",
+      "title": "バーチャコップ2",
+      "page": 214
+    },
+    {
+      "identifier": "A4506",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ5は難所だらけ!",
+      "title": "キャノンダンサー",
+      "page": 216
+    },
+    {
+      "identifier": "A4507",
+      "category": [
+        "strategy"
+      ],
+      "description": "レディーッス、郷!",
+      "title": "でろーんでろでろ",
+      "page": 222
+    },
+    {
+      "identifier": "A4508",
+      "category": [
+        "advance"
+      ],
+      "title": "ミッドナイトラン",
+      "page": 226
+    },
+    {
+      "identifier": "A4509",
+      "category": [
+        "advance"
+      ],
+      "title": "MANX T.T.",
+      "page": 228
+    },
+    {
+      "identifier": "A4510",
+      "category": [
+        "advance"
+      ],
+      "title": "パズルボブル2X",
+      "page": 229
+    },
+    {
+      "identifier": "A4511",
+      "category": [
+        "misc"
+      ],
+      "description": "発表!",
+      "title": "第9回ゲーメスト大賞",
+      "page": 36
+    },
+    {
+      "identifier": "A4512",
+      "category": [
+        "submission"
+      ],
+      "title": "お年賀状スペシャル",
+      "page": 122
+    },
+    {
+      "identifier": "A4513",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第8回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "STREET FIGHTER ZERO",
+      "page": 153
+    },
+    {
+      "identifier": "A4514",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 96
+    },
+    {
+      "identifier": "A4515",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド170",
+      "page": 97
+    },
+    {
+      "identifier": "A4516",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "identifier": "A4517",
+      "category": [
+        "column"
+      ],
+      "title": "カラー版アイランド",
+      "page": 133
+    },
+    {
+      "identifier": "A4518",
+      "category": [
+        "column"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 140
+    },
+    {
+      "identifier": "A4519",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "identifier": "A4520",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 184
+    },
+    {
+      "identifier": "A4521",
+      "category": [
+        "misc"
+      ],
+      "title": "マーヴルスーパーヒーローズムックのお知らせ",
+      "page": 118
+    },
+    {
+      "identifier": "A4522",
+      "category": [
+        "misc"
+      ],
+      "title": "闘神伝2ムックのお知らせ",
+      "page": 119
+    },
+    {
+      "identifier": "A4523",
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ新章無双剣グラフィカルマニュアル",
+      "page": 129
+    },
+    {
+      "identifier": "A4524",
+      "category": [
+        "misc"
+      ],
+      "description": "ムックも好評発売中!",
+      "title": "サイバーボッツ",
+      "page": 138
+    },
+    {
+      "identifier": "A4525",
+      "category": [
+        "misc"
+      ],
+      "description": "もう読んだかな?",
+      "title": "アーケーダー",
+      "page": 139
+    },
+    {
+      "identifier": "A4526",
+      "category": [
+        "misc"
+      ],
+      "title": "土曜深夜は松本零士のゲーマーズナイト!",
+      "page": 171
+    },
+    {
+      "identifier": "A4527",
+      "category": [
+        "misc"
+      ],
+      "description": "情報たっぷり!",
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "identifier": "A4528",
+      "category": [
+        "misc"
+      ],
+      "description": "次は1月25日発売!",
+      "title": "ゲーメストワールド",
+      "page": 176
+    },
+    {
+      "identifier": "A4529",
+      "category": [
+        "misc"
+      ],
+      "description": "マルゲ屋名古屋店オープン!",
+      "title": "マルゲ屋名古屋店",
+      "page": 177
+    },
+    {
+      "identifier": "A4530",
+      "category": [
+        "misc"
+      ],
+      "description": "たくさんあるよ!",
+      "title": "プレゼント",
+      "page": 194
+    },
+    {
+      "identifier": "A4531",
+      "category": [
+        "misc"
+      ],
+      "description": "ついに月2回刊",
+      "title": "ゲーメストEX",
+      "page": 231
+    },
+    {
+      "identifier": "A4532",
+      "category": [
+        "misc"
+      ],
+      "description": "ムック1月9日発売!",
+      "title": "必勝拳2 Act.2ムック",
+      "page": 232
+    },
+    {
+      "identifier": "A4533",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストビデオのお知らせ",
+      "page": 233
+    }
+  ]
+}

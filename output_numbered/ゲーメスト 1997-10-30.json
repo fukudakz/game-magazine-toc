@@ -1,0 +1,435 @@
+{
+  "bib": {
+    "identifier": "I145",
+    "title": "ゲーメスト",
+    "volume": 203,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6435",
+      "category": [
+        "advance"
+      ],
+      "description": "見かけで判断してたら痛い目を見る!?",
+      "title": "ポケットファイター",
+      "page": 4
+    },
+    {
+      "identifier": "A6436",
+      "category": [
+        "advance"
+      ],
+      "description": "新VR公開!!",
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 12
+    },
+    {
+      "identifier": "A6437",
+      "category": [
+        "advance"
+      ],
+      "description": "ただのバージョンアップじゃないぞ!",
+      "title": "バーチャファイター3tb",
+      "page": 14
+    },
+    {
+      "identifier": "A6438",
+      "category": [
+        "advance"
+      ],
+      "description": "ドノヴァン、フォボス、バイロン復活!",
+      "title": "ヴァンパイア セイヴァー2&ヴァンパイア ハンター2",
+      "page": 16
+    },
+    {
+      "identifier": "A6439",
+      "category": [
+        "advance"
+      ],
+      "description": "巨人対決!",
+      "title": "ストリートファイターIII 2ndインパクト ジャイアントアタック",
+      "page": 18
+    },
+    {
+      "identifier": "A6440",
+      "category": [
+        "advance"
+      ],
+      "description": "個性的な奴らが勢ぞろい!",
+      "title": "私立ジャスティス学園",
+      "page": 20
+    },
+    {
+      "identifier": "A6441",
+      "category": [
+        "advance"
+      ],
+      "description": "これがハイパーネオジオ64の力だ!",
+      "title": "侍魂",
+      "page": 22
+    },
+    {
+      "identifier": "A6442",
+      "category": [
+        "strategy"
+      ],
+      "description": "ハイスコアキャンペーン開催! キミも挑戦してくれ!",
+      "title": "Gダライアスver.2",
+      "page": 219
+    },
+    {
+      "identifier": "A6443",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティング武術",
+      "page": 76
+    },
+    {
+      "identifier": "A6444",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロストワールド",
+      "page": 120
+    },
+    {
+      "identifier": "A6445",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソーラーアサルト",
+      "page": 124
+    },
+    {
+      "identifier": "A6446",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーリアル麻雀P7",
+      "page": 126
+    },
+    {
+      "identifier": "A6447",
+      "category": [
+        "strategy"
+      ],
+      "title": "コットン2",
+      "page": 224
+    },
+    {
+      "identifier": "A6448",
+      "category": [
+        "strategy"
+      ],
+      "title": "K.O.F.'97",
+      "page": 25
+    },
+    {
+      "identifier": "A6449",
+      "category": [
+        "strategy"
+      ],
+      "title": "ヴァンパイアセイヴァー",
+      "page": 60
+    },
+    {
+      "identifier": "A6450",
+      "category": [
+        "strategy"
+      ],
+      "title": "MSH vs.STREETFIGHTER",
+      "page": 50
+    },
+    {
+      "identifier": "A6451",
+      "category": [
+        "strategy"
+      ],
+      "title": "鉄拳3",
+      "page": 83
+    },
+    {
+      "identifier": "A6452",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソルディバイド",
+      "page": 78
+    },
+    {
+      "identifier": "A6453",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 180
+    },
+    {
+      "identifier": "A6454",
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 150
+    },
+    {
+      "identifier": "A6455",
+      "category": [
+        "strategy"
+      ],
+      "title": "トップスケーター",
+      "page": 156
+    },
+    {
+      "identifier": "A6456",
+      "category": [
+        "advance"
+      ],
+      "title": "きらめきスターロード",
+      "page": 228
+    },
+    {
+      "identifier": "A6457",
+      "category": [
+        "advance"
+      ],
+      "title": "モトクロスゴー!",
+      "page": 232
+    },
+    {
+      "identifier": "A6458",
+      "category": [
+        "advance"
+      ],
+      "title": "ウィングヒート",
+      "page": 229
+    },
+    {
+      "identifier": "A6459",
+      "category": [
+        "advance"
+      ],
+      "title": "リバドラグン（仮称）",
+      "page": 233
+    },
+    {
+      "identifier": "A6460",
+      "category": [
+        "advance"
+      ],
+      "title": "にぎりん",
+      "page": 230
+    },
+    {
+      "identifier": "A6461",
+      "category": [
+        "advance"
+      ],
+      "title": "セガ・ウォータースキー",
+      "page": 234
+    },
+    {
+      "identifier": "A6462",
+      "category": [
+        "misc"
+      ],
+      "title": "スカッドレースプラス",
+      "page": 236
+    },
+    {
+      "identifier": "A6463",
+      "category": [
+        "misc"
+      ],
+      "title": "ル・マン24",
+      "page": 244
+    },
+    {
+      "identifier": "A6464",
+      "category": [
+        "misc"
+      ],
+      "title": "モーターレイド",
+      "page": 239
+    },
+    {
+      "identifier": "A6465",
+      "category": [
+        "misc"
+      ],
+      "title": "サイドバイサイド2",
+      "page": 246
+    },
+    {
+      "identifier": "A6466",
+      "category": [
+        "misc"
+      ],
+      "title": "ラウンドトリップRV",
+      "page": 240
+    },
+    {
+      "identifier": "A6467",
+      "category": [
+        "misc"
+      ],
+      "title": "パルスター・ブラスト",
+      "page": 249
+    },
+    {
+      "identifier": "A6468",
+      "category": [
+        "misc"
+      ],
+      "title": "ファイナルハロン",
+      "page": 242
+    },
+    {
+      "identifier": "A6469",
+      "category": [
+        "advance"
+      ],
+      "title": "AMショー速報!",
+      "page": 40
+    },
+    {
+      "identifier": "A6470",
+      "category": [
+        "comic"
+      ],
+      "title": "コミック月華の剣士",
+      "page": 91
+    },
+    {
+      "identifier": "A6471",
+      "category": [
+        "comic"
+      ],
+      "title": "コミックKOF'97通信",
+      "page": 106
+    },
+    {
+      "identifier": "A6472",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 107
+    },
+    {
+      "identifier": "A6473",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 135
+    },
+    {
+      "identifier": "A6474",
+      "category": [
+        "misc"
+      ],
+      "title": "カラーアイランド",
+      "page": 143
+    },
+    {
+      "identifier": "A6475",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 150
+    },
+    {
+      "identifier": "A6476",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 152
+    },
+    {
+      "identifier": "A6477",
+      "category": [
+        "column"
+      ],
+      "title": "小粋なみの素敵にLove for You",
+      "page": 154
+    },
+    {
+      "identifier": "A6478",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる福コーナー",
+      "page": 155
+    },
+    {
+      "identifier": "A6479",
+      "category": [
+        "submission"
+      ],
+      "title": "猛者通信",
+      "page": 156
+    },
+    {
+      "identifier": "A6480",
+      "category": [
+        "misc"
+      ],
+      "title": "DUST OF HUMAN",
+      "page": 158
+    },
+    {
+      "identifier": "A6481",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 160
+    },
+    {
+      "identifier": "A6482",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 163
+    },
+    {
+      "identifier": "A6483",
+      "category": [
+        "misc"
+      ],
+      "title": "天使族遊んだたび",
+      "page": 164
+    },
+    {
+      "identifier": "A6484",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料",
+      "page": 187
+    },
+    {
+      "identifier": "A6485",
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコア",
+      "page": 204
+    },
+    {
+      "identifier": "A6486",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 216
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "bib": {
+    "identifier": "I113",
+    "title": "ゲーメスト",
+    "volume": 166,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4643",
+      "category": [
+        "advance"
+      ],
+      "description": "超スクープ!",
+      "title": "バーチャファイター3",
+      "page": 2
+    },
+    {
+      "identifier": "A4644",
+      "category": [
+        "advance"
+      ],
+      "description": "全キャラ登場!総勢18人!!",
+      "title": "ストリートファイターZERO2",
+      "page": 4
+    },
+    {
+      "identifier": "A4645",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに発売!本格攻略いくぞ",
+      "title": "ダンジョンズ&ドラゴンズ シャドー・オーバー・ミスタラ",
+      "page": 20
+    },
+    {
+      "identifier": "A4646",
+      "category": [
+        "advance"
+      ],
+      "description": "セガAM3研の格闘だ",
+      "title": "ラストブロンクス",
+      "page": 31
+    },
+    {
+      "identifier": "A4647",
+      "category": [
+        "advance"
+      ],
+      "description": "キャラー新!?今度はどんなやつだ!?",
+      "title": "アート オブ ファイティング 龍虎の拳外伝",
+      "page": 12
+    },
+    {
+      "identifier": "A4648",
+      "category": [
+        "advance"
+      ],
+      "description": "全コマンド公開!!",
+      "title": "ソウルエッジ",
+      "page": 32
+    },
+    {
+      "identifier": "A4649",
+      "category": [
+        "advance"
+      ],
+      "description": "オプション機能を解説",
+      "title": "戦国ブレード",
+      "page": 115
+    },
+    {
+      "identifier": "A4650",
+      "category": [
+        "advance"
+      ],
+      "description": "CPU戦も対戦もOK!",
+      "title": "バーチャロン",
+      "page": 118
+    },
+    {
+      "identifier": "A4651",
+      "category": [
+        "advance"
+      ],
+      "description": "後半ステージ紹介",
+      "title": "セクシーパロディウス",
+      "page": 130
+    },
+    {
+      "identifier": "A4652",
+      "category": [
+        "advance"
+      ],
+      "description": "超ハードシューティング!",
+      "title": "バトルガレッガ",
+      "page": 134
+    },
+    {
+      "identifier": "A4653",
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ対戦フローチャート",
+      "title": "リアルバウト餓狼伝説",
+      "page": 42
+    },
+    {
+      "identifier": "A4654",
+      "category": [
+        "strategy"
+      ],
+      "description": "本格対戦攻略スタート",
+      "title": "ファイティングバイパーズ",
+      "page": 60
+    },
+    {
+      "identifier": "A4655",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極コンボを極めろ!",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 68
+    },
+    {
+      "identifier": "A4656",
+      "category": [
+        "strategy"
+      ],
+      "description": "後半ステージ突入!",
+      "title": "沙羅曼蛇2",
+      "page": 79
+    },
+    {
+      "identifier": "A4657",
+      "category": [
+        "strategy"
+      ],
+      "description": "何度でもアール!?",
+      "title": "サンアル",
+      "page": 82
+    },
+    {
+      "identifier": "A4658",
+      "category": [
+        "strategy"
+      ],
+      "description": "あの名作の続編!じっくりいくぜ!",
+      "title": "究極タイガーII",
+      "page": 85
+    },
+    {
+      "identifier": "A4659",
+      "category": [
+        "strategy"
+      ],
+      "description": "空中コンボ集!",
+      "title": "鉄拳2",
+      "page": 88
+    },
+    {
+      "identifier": "A4660",
+      "category": [
+        "strategy"
+      ],
+      "description": "これからはじいじゃ!",
+      "title": "バーチャファイター2.1",
+      "page": 100
+    },
+    {
+      "identifier": "A4661",
+      "category": [
+        "strategy"
+      ],
+      "description": "狙うはもちろん100%!",
+      "title": "スカイターゲット",
+      "page": 126
+    },
+    {
+      "identifier": "A4662",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ラン!",
+      "title": "インディ500",
+      "page": 98
+    },
+    {
+      "identifier": "A4663",
+      "category": [
+        "strategy"
+      ],
+      "description": "5面攻略!",
+      "title": "19XX",
+      "page": 218
+    },
+    {
+      "identifier": "A4664",
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目のコンは?",
+      "title": "ゲーム天国",
+      "page": 222
+    },
+    {
+      "identifier": "A4665",
+      "category": [
+        "strategy"
+      ],
+      "description": "あのボクサーも登場する!?",
+      "title": "ファンキーヘッドボクサーズ",
+      "page": 226
+    },
+    {
+      "identifier": "A4666",
+      "category": [
+        "strategy"
+      ],
+      "description": "デコのシューティングを攻略!",
+      "title": "スカルファング",
+      "page": 228
+    },
+    {
+      "identifier": "A4667",
+      "category": [
+        "strategy"
+      ],
+      "description": "大人気スルゲー!",
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 232
+    },
+    {
+      "identifier": "A4668",
+      "category": [
+        "strategy"
+      ],
+      "description": "腰の動きに注目!?",
+      "title": "MANX TT",
+      "page": 234
+    },
+    {
+      "identifier": "A4669",
+      "category": [
+        "advance"
+      ],
+      "title": "サイキックフォース",
+      "page": 240
+    },
+    {
+      "identifier": "A4670",
+      "category": [
+        "advance"
+      ],
+      "title": "DEAD OR ALIVE（仮）",
+      "page": 242
+    },
+    {
+      "identifier": "A4671",
+      "category": [
+        "advance"
+      ],
+      "title": "ガンブレードニューヨーク",
+      "page": 244
+    },
+    {
+      "identifier": "A4672",
+      "category": [
+        "advance"
+      ],
+      "title": "だい好きキッズ",
+      "page": 245
+    },
+    {
+      "identifier": "A4673",
+      "category": [
+        "interview"
+      ],
+      "title": "ゲームメーカー開発者特別対談!(後編)",
+      "interviewee": [
+        "岡本吉起",
+        "鈴木裕"
+      ],
+      "page": 17
+    },
+    {
+      "identifier": "A4674",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第13回 中平正彦先生執筆!",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "STREET FIGHTER ZERO",
+      "page": 161
+    },
+    {
+      "identifier": "A4675",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 104
+    },
+    {
+      "identifier": "A4676",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド152",
+      "page": 105
+    },
+    {
+      "identifier": "A4677",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 138
+    },
+    {
+      "identifier": "A4678",
+      "category": [
+        "submission"
+      ],
+      "title": "カラー版アイランド",
+      "page": 141
+    },
+    {
+      "identifier": "A4679",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 178
+    },
+    {
+      "identifier": "A4680",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 198
+    },
+    {
+      "identifier": "A4681",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャロン攻略ムック発売のお知らせ",
+      "page": 38
+    },
+    {
+      "identifier": "A4682",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中!",
+      "title": "ファイティングバイパーズ&マーヴルスーパーヒーローズムック",
+      "page": 39
+    },
+    {
+      "identifier": "A4683",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX&ゲーメストEXムックのお知らせ",
+      "page": 137
+    },
+    {
+      "identifier": "A4684",
+      "category": [
+        "column"
+      ],
+      "title": "土曜深夜は松本梨香のゲームマニアトーク!",
+      "page": 179
+    },
+    {
+      "identifier": "A4685",
+      "category": [
+        "misc"
+      ],
+      "title": "情報たっぷりインフォメーション",
+      "page": 180
+    },
+    {
+      "identifier": "A4686",
+      "category": [
+        "misc"
+      ],
+      "title": "ここへ行け!パックンパー常備店",
+      "page": 184
+    },
+    {
+      "identifier": "A4687",
+      "category": [
+        "misc"
+      ],
+      "description": "新学期!!今回は大きな品揃え!",
+      "title": "プレゼント",
+      "page": 212
+    },
+    {
+      "identifier": "A4688",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストビデオのお知らせ",
+      "page": 238
+    },
+    {
+      "identifier": "A4689",
+      "category": [
+        "misc"
+      ],
+      "title": "ソウルエッジ攻略発売のお知らせ",
+      "page": 246
+    },
+    {
+      "identifier": "A4690",
+      "category": [
+        "column"
+      ],
+      "description": "すべてはファンのために",
+      "title": "ゲーメストワールド",
+      "page": 247
+    }
+  ]
+}

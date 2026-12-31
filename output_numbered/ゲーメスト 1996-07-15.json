@@ -1,0 +1,507 @@
+{
+  "bib": {
+    "identifier": "I119",
+    "title": "ゲーメスト",
+    "volume": 174,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4949",
+      "category": [
+        "advance"
+      ],
+      "description": "ステージ5まで大紹介",
+      "title": "レイストーム",
+      "page": 2
+    },
+    {
+      "identifier": "A4950",
+      "category": [
+        "advance"
+      ],
+      "description": "12人目は力士!",
+      "title": "バーチャファイター3",
+      "page": 5
+    },
+    {
+      "identifier": "A4951",
+      "category": [
+        "advance"
+      ],
+      "description": "クララとキララは双子♡",
+      "title": "クラクラキラキラ大作戦",
+      "page": 6
+    },
+    {
+      "identifier": "A4952",
+      "category": [
+        "interview"
+      ],
+      "description": "開発者インタビュー敢行!",
+      "title": "サイキックフォース",
+      "page": 10
+    },
+    {
+      "identifier": "A4953",
+      "category": [
+        "submission"
+      ],
+      "description": "読者が作ったオリコン発表",
+      "title": "ストリートファイターZERO2",
+      "page": 25
+    },
+    {
+      "identifier": "A4954",
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技一本公開",
+      "title": "ラストブロンクス",
+      "page": 36
+    },
+    {
+      "identifier": "A4955",
+      "category": [
+        "strategy"
+      ],
+      "description": "海賊が使える!",
+      "title": "ソウルエッジ Ver.Ⅱ",
+      "page": 46
+    },
+    {
+      "identifier": "A4956",
+      "category": [
+        "advance"
+      ],
+      "description": "発売を待てー",
+      "title": "DEAD OR ALIVE",
+      "page": 105
+    },
+    {
+      "identifier": "A4957",
+      "category": [
+        "strategy"
+      ],
+      "description": "使えるコンボが一目でわかる",
+      "title": "ニンジャマスターズ",
+      "page": 108
+    },
+    {
+      "identifier": "A4958",
+      "category": [
+        "strategy"
+      ],
+      "description": "全技をここに披露",
+      "title": "ソニック・ザ・ファイターズ",
+      "page": 48
+    },
+    {
+      "identifier": "A4959",
+      "category": [
+        "strategy"
+      ],
+      "description": "逆にラスボス・シン攻略",
+      "title": "D&Dシャドーオーバーミスタラ",
+      "page": 54
+    },
+    {
+      "identifier": "A4960",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ3の赤ルートを攻せ",
+      "title": "ゼビウス3D/G",
+      "page": 169
+    },
+    {
+      "identifier": "A4961",
+      "category": [
+        "strategy"
+      ],
+      "description": "アイム自由自在!",
+      "title": "戦国ブレード",
+      "page": 172
+    },
+    {
+      "identifier": "A4962",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 66
+    },
+    {
+      "identifier": "A4963",
+      "category": [
+        "strategy"
+      ],
+      "title": "バブルメモリーズ",
+      "page": 72
+    },
+    {
+      "identifier": "A4964",
+      "category": [
+        "strategy"
+      ],
+      "title": "アートオブファイティング 龍虎の拳外伝",
+      "page": 76
+    },
+    {
+      "identifier": "A4965",
+      "category": [
+        "strategy"
+      ],
+      "title": "スカイターゲット",
+      "page": 78
+    },
+    {
+      "identifier": "A4966",
+      "category": [
+        "strategy"
+      ],
+      "title": "闘姫伝承",
+      "page": 177
+    },
+    {
+      "identifier": "A4967",
+      "category": [
+        "strategy"
+      ],
+      "title": "ガンブレードNY",
+      "page": 182
+    },
+    {
+      "identifier": "A4968",
+      "category": [
+        "strategy"
+      ],
+      "title": "ナムクラシックコレクションVol.2",
+      "page": 186
+    },
+    {
+      "identifier": "A4969",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャロン",
+      "page": 190
+    },
+    {
+      "identifier": "A4970",
+      "category": [
+        "strategy"
+      ],
+      "title": "デカスリート",
+      "page": 193
+    },
+    {
+      "identifier": "A4971",
+      "category": [
+        "strategy"
+      ],
+      "title": "セクシーパロディウス",
+      "page": 196
+    },
+    {
+      "identifier": "A4972",
+      "category": [
+        "strategy"
+      ],
+      "title": "MANX TT",
+      "page": 200
+    },
+    {
+      "identifier": "A4973",
+      "category": [
+        "strategy"
+      ],
+      "title": "エースドライバー2",
+      "page": 202
+    },
+    {
+      "identifier": "A4974",
+      "category": [
+        "advance"
+      ],
+      "title": "スターグラディエイター",
+      "page": 204
+    },
+    {
+      "identifier": "A4975",
+      "category": [
+        "advance"
+      ],
+      "title": "Super GT24th",
+      "page": 208
+    },
+    {
+      "identifier": "A4976",
+      "category": [
+        "advance"
+      ],
+      "title": "メタルスラッグ",
+      "page": 210
+    },
+    {
+      "identifier": "A4977",
+      "category": [
+        "advance"
+      ],
+      "title": "ストームブレード",
+      "page": 212
+    },
+    {
+      "identifier": "A4978",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーリアル麻雀PⅥ",
+      "page": 213
+    },
+    {
+      "identifier": "A4979",
+      "category": [
+        "advance"
+      ],
+      "title": "ジグソーパラダイス",
+      "page": 214
+    },
+    {
+      "identifier": "A4980",
+      "category": [
+        "advance"
+      ],
+      "title": "彼女が?!に着替えたら",
+      "page": 215
+    },
+    {
+      "identifier": "A4981",
+      "category": [
+        "advance"
+      ],
+      "title": "もうぢゃ",
+      "page": 216
+    },
+    {
+      "identifier": "A4982",
+      "category": [
+        "column"
+      ],
+      "title": "キャサ夫のどんな感じ?",
+      "page": 81
+    },
+    {
+      "identifier": "A4983",
+      "category": [
+        "column"
+      ],
+      "title": "モニターズリポート",
+      "page": 85
+    },
+    {
+      "identifier": "A4984",
+      "category": [
+        "column"
+      ],
+      "title": "アーケード",
+      "page": 91
+    },
+    {
+      "identifier": "A4985",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム悪質論文",
+      "page": 94
+    },
+    {
+      "identifier": "A4986",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "identifier": "A4987",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A4988",
+      "category": [
+        "comic"
+      ],
+      "title": "コミック第10回 ストリートファイターZERO",
+      "creator": [
+        "中平正彦"
+      ],
+      "page": 129
+    },
+    {
+      "identifier": "A4989",
+      "category": [
+        "misc"
+      ],
+      "title": "創刊10周年記念パーティーリポート",
+      "page": 218
+    },
+    {
+      "identifier": "A4990",
+      "category": [
+        "misc"
+      ],
+      "title": "夏のゲームイベントGAMEST EXPOのお知らせ",
+      "page": 219
+    },
+    {
+      "identifier": "A4991",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "identifier": "A4992",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 117
+    },
+    {
+      "identifier": "A4993",
+      "category": [
+        "column"
+      ],
+      "title": "闘かわら版",
+      "page": 121
+    },
+    {
+      "identifier": "A4994",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 145
+    },
+    {
+      "identifier": "A4995",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 146
+    },
+    {
+      "identifier": "A4996",
+      "category": [
+        "column"
+      ],
+      "title": "天狗旋風",
+      "page": 147
+    },
+    {
+      "identifier": "A4997",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 148
+    },
+    {
+      "identifier": "A4998",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 150
+    },
+    {
+      "identifier": "A4999",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー贈呈",
+      "page": 152
+    },
+    {
+      "identifier": "A5000",
+      "category": [
+        "column"
+      ],
+      "title": "狙うぜハイスコア2",
+      "page": 154
+    },
+    {
+      "identifier": "A5001",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 162
+    },
+    {
+      "identifier": "A5002",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 164
+    },
+    {
+      "identifier": "A5003",
+      "category": [
+        "misc"
+      ],
+      "title": "「サイキックフォース」賞金総額50万円キャンペーンのお知らせ",
+      "page": 24
+    },
+    {
+      "identifier": "A5004",
+      "category": [
+        "misc"
+      ],
+      "title": "「鉄拳3」製作始動のお知らせ",
+      "page": 56
+    },
+    {
+      "identifier": "A5005",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 84
+    },
+    {
+      "identifier": "A5006",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 128
+    },
+    {
+      "identifier": "A5007",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストMook発売ラインナップ",
+      "page": 220
+    },
+    {
+      "identifier": "A5008",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 221
+    }
+  ]
+}

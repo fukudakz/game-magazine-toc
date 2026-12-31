@@ -1,0 +1,358 @@
+{
+  "bib": {
+    "identifier": "I69",
+    "title": "ゲーメスト",
+    "volume": 105,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2479",
+      "category": [
+        "strategy"
+      ],
+      "description": "連載",
+      "title": "龍虎の拳2",
+      "page": 4
+    },
+    {
+      "identifier": "A2480",
+      "category": [
+        "strategy"
+      ],
+      "description": "待望のダイヤグラム掲載",
+      "title": "スーパーストリートファイターII",
+      "page": 7
+    },
+    {
+      "identifier": "A2481",
+      "category": [
+        "strategy"
+      ],
+      "description": "キミの牙城を崩すのは誰か!",
+      "title": "餓狼伝説スペシャル",
+      "page": 14
+    },
+    {
+      "identifier": "A2482",
+      "category": [
+        "strategy"
+      ],
+      "description": "連射でチェーン攻撃",
+      "title": "バーチャファイター",
+      "page": 21
+    },
+    {
+      "identifier": "A2483",
+      "category": [
+        "strategy"
+      ],
+      "description": "野性のよけどボンバーでつき進め",
+      "title": "サンダードラゴン2",
+      "page": 38
+    },
+    {
+      "identifier": "A2484",
+      "category": [
+        "strategy"
+      ],
+      "description": "熱き闘いの挑戦者の前に…",
+      "title": "サイバースレッド",
+      "page": 40
+    },
+    {
+      "identifier": "A2485",
+      "category": [
+        "strategy"
+      ],
+      "description": "あきらめるな!年内クリア!!",
+      "title": "ぐっすんおよよ",
+      "page": 43
+    },
+    {
+      "identifier": "A2486",
+      "category": [
+        "strategy"
+      ],
+      "description": "蹴って、殴って、ホームラン!",
+      "title": "野球格闘リーグマン",
+      "page": 52
+    },
+    {
+      "identifier": "A2487",
+      "category": [
+        "strategy"
+      ],
+      "description": "総棚さらえ",
+      "title": "サムライスピリッツ",
+      "page": 54
+    },
+    {
+      "identifier": "A2488",
+      "category": [
+        "strategy"
+      ],
+      "description": "今回は悪役主役でいってみます",
+      "title": "究極戦隊ダダンダーン/CDシングルプレゼント",
+      "page": 62
+    },
+    {
+      "identifier": "A2489",
+      "category": [
+        "strategy"
+      ],
+      "description": "妖怪・お梅を地獄に送れ!",
+      "title": "豪血寺一族",
+      "page": 87
+    },
+    {
+      "identifier": "A2490",
+      "category": [
+        "review"
+      ],
+      "description": "総シューティングの金字塔、再び!!",
+      "title": "雷電II",
+      "page": 156
+    },
+    {
+      "identifier": "A2491",
+      "category": [
+        "review"
+      ],
+      "description": "世界の運命をかけ、いま戦いが始まる",
+      "title": "バツグン",
+      "page": 158
+    },
+    {
+      "identifier": "A2492",
+      "category": [
+        "review"
+      ],
+      "description": "ホーミングレーザーが美しい…",
+      "title": "レイフォース",
+      "page": 160
+    },
+    {
+      "identifier": "A2493",
+      "category": [
+        "review"
+      ],
+      "description": "シューティングの醍醐味とは",
+      "title": "マッドシャーク",
+      "page": 161
+    },
+    {
+      "identifier": "A2494",
+      "category": [
+        "review"
+      ],
+      "description": "伝説の超サイヤ人に君はなれるか",
+      "title": "ドラゴンボールZ",
+      "page": 163
+    },
+    {
+      "identifier": "A2495",
+      "category": [
+        "review"
+      ],
+      "description": "史上最強のリアルファイト",
+      "title": "バトルクロード",
+      "page": 164
+    },
+    {
+      "identifier": "A2496",
+      "category": [
+        "misc"
+      ],
+      "description": "AMOA in Los Angeles",
+      "title": "AMOAショー＆ロサンゼルスゲームセンター事情",
+      "page": 165
+    },
+    {
+      "identifier": "A2497",
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説スペシャル",
+      "page": 19
+    },
+    {
+      "identifier": "A2498",
+      "category": [
+        "misc"
+      ],
+      "title": "サイバースレッド",
+      "page": 168
+    },
+    {
+      "identifier": "A2499",
+      "category": [
+        "comic"
+      ],
+      "description": "大好評連載第6回!",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳",
+      "page": 115
+    },
+    {
+      "identifier": "A2500",
+      "category": [
+        "interview"
+      ],
+      "description": "ラブリーな〜へきるにおまかせ",
+      "title": "椎名へきるインタビュー",
+      "interviewee": [
+        "椎名へきる"
+      ],
+      "page": 100
+    },
+    {
+      "identifier": "A2501",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 60
+    },
+    {
+      "identifier": "A2502",
+      "category": [
+        "column"
+      ],
+      "title": "音声合成",
+      "page": 61
+    },
+    {
+      "identifier": "A2503",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 74
+    },
+    {
+      "identifier": "A2504",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 75
+    },
+    {
+      "identifier": "A2505",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 92
+    },
+    {
+      "identifier": "A2506",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 104
+    },
+    {
+      "identifier": "A2507",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 106
+    },
+    {
+      "identifier": "A2508",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 107
+    },
+    {
+      "identifier": "A2509",
+      "category": [
+        "misc"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 132
+    },
+    {
+      "identifier": "A2510",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 134
+    },
+    {
+      "identifier": "A2511",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 136
+    },
+    {
+      "identifier": "A2512",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 145
+    },
+    {
+      "identifier": "A2513",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったヒーロー",
+      "page": 154
+    },
+    {
+      "identifier": "A2514",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーム企画募集",
+      "page": 59
+    },
+    {
+      "identifier": "A2515",
+      "category": [
+        "submission"
+      ],
+      "title": "4コママンガ募集告知",
+      "page": 63
+    },
+    {
+      "identifier": "A2516",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部",
+      "page": 95
+    },
+    {
+      "identifier": "A2517",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト増刊号&ビデオ告知",
+      "page": 102
+    },
+    {
+      "identifier": "A2518",
+      "category": [
+        "misc"
+      ],
+      "title": "素晴らしい本屋さん",
+      "page": 134
+    }
+  ]
+}

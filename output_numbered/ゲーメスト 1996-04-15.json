@@ -1,0 +1,454 @@
+{
+  "bib": {
+    "identifier": "I114",
+    "title": "ゲーメスト",
+    "volume": 167,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4691",
+      "category": [
+        "advance"
+      ],
+      "description": "ジェフリーCG大公開",
+      "title": "バーチャファイター3",
+      "page": 2
+    },
+    {
+      "identifier": "A4692",
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラの性能を暴く！",
+      "title": "ストリートファイターZERO2",
+      "page": 4
+    },
+    {
+      "identifier": "A4693",
+      "category": [
+        "advance"
+      ],
+      "description": "全コマンド技一挙掲載",
+      "title": "サイキックフォース",
+      "page": 14
+    },
+    {
+      "identifier": "A4694",
+      "category": [
+        "advance"
+      ],
+      "description": "全面ステージ攻略 D&D®",
+      "title": "シャドーオーバーミスタラ",
+      "page": 20
+    },
+    {
+      "identifier": "A4695",
+      "category": [
+        "advance"
+      ],
+      "description": "トンファー使いの性能が見えた",
+      "title": "ラストブロンクス",
+      "page": 30
+    },
+    {
+      "identifier": "A4696",
+      "category": [
+        "advance"
+      ],
+      "description": "使え!!クリティカル",
+      "title": "ソウルエッジ",
+      "page": 32
+    },
+    {
+      "identifier": "A4697",
+      "category": [
+        "advance"
+      ],
+      "description": "当て身システムをつかむ",
+      "title": "リアルバウト餓狼伝説",
+      "page": 40
+    },
+    {
+      "identifier": "A4698",
+      "category": [
+        "advance"
+      ],
+      "description": "ボス・キャラの攻撃パターン伝授",
+      "title": "VIRTUAL ON",
+      "page": 48
+    },
+    {
+      "identifier": "A4699",
+      "category": [
+        "misc"
+      ],
+      "description": "タイムアタック集計結果発表",
+      "title": "ゲーム天国",
+      "page": 114
+    },
+    {
+      "identifier": "A4700",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略Act.2",
+      "title": "ファイティングバイパーズ",
+      "page": 64
+    },
+    {
+      "identifier": "A4701",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ5徹底攻略",
+      "title": "沙羅曼蛇2",
+      "page": 70
+    },
+    {
+      "identifier": "A4702",
+      "category": [
+        "strategy"
+      ],
+      "description": "ボス＆点稼ぎ攻略",
+      "title": "究極タイガーII",
+      "page": 73
+    },
+    {
+      "identifier": "A4703",
+      "category": [
+        "strategy"
+      ],
+      "description": "カスヤ・タイムアタック",
+      "title": "鉄拳2",
+      "page": 76
+    },
+    {
+      "identifier": "A4704",
+      "category": [
+        "strategy"
+      ],
+      "description": "エリア別出現パターンを読む",
+      "title": "スカイターゲット",
+      "page": 78
+    },
+    {
+      "identifier": "A4705",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームにオフ・シーズン無し！",
+      "title": "アルペンレーサー",
+      "page": 81
+    },
+    {
+      "identifier": "A4706",
+      "category": [
+        "strategy"
+      ],
+      "description": "アナキンVSアキラ",
+      "title": "バーチャファイター2.1",
+      "page": 84
+    },
+    {
+      "identifier": "A4707",
+      "category": [
+        "strategy"
+      ],
+      "description": "撃破率100％をめざせ！",
+      "title": "19XX",
+      "page": 186
+    },
+    {
+      "identifier": "A4708",
+      "category": [
+        "interview"
+      ],
+      "description": "開発者直撃インタビュー",
+      "title": "セクシーパロディウス",
+      "page": 190
+    },
+    {
+      "identifier": "A4709",
+      "category": [
+        "strategy"
+      ],
+      "description": "お手軽ステージ攻略",
+      "title": "スカルファング",
+      "page": 194
+    },
+    {
+      "identifier": "A4710",
+      "category": [
+        "strategy"
+      ],
+      "description": "高難易度を制覇せよ",
+      "title": "バトルガレッガ",
+      "page": 197
+    },
+    {
+      "identifier": "A4711",
+      "category": [
+        "strategy"
+      ],
+      "description": "相手のスキにパンチ!!",
+      "title": "ファンキーヘッドボクサーズ",
+      "page": 200
+    },
+    {
+      "identifier": "A4712",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別落下パターン",
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 202
+    },
+    {
+      "identifier": "A4713",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ別タイムアタック",
+      "title": "MANX TT",
+      "page": 204
+    },
+    {
+      "identifier": "A4714",
+      "category": [
+        "review"
+      ],
+      "title": "スーパーリアル麻雀PVI",
+      "page": 207
+    },
+    {
+      "identifier": "A4715",
+      "category": [
+        "review"
+      ],
+      "title": "スターグラディエイター",
+      "page": 210
+    },
+    {
+      "identifier": "A4716",
+      "category": [
+        "review"
+      ],
+      "title": "DEAD OR ALIVE",
+      "page": 212
+    },
+    {
+      "identifier": "A4717",
+      "category": [
+        "review"
+      ],
+      "title": "ダートダッシュ",
+      "page": 214
+    },
+    {
+      "identifier": "A4718",
+      "category": [
+        "review"
+      ],
+      "title": "アクウギャレット",
+      "page": 216
+    },
+    {
+      "identifier": "A4719",
+      "category": [
+        "review"
+      ],
+      "title": "流星雀士キララ☆スター",
+      "page": 218
+    },
+    {
+      "identifier": "A4720",
+      "category": [
+        "review"
+      ],
+      "title": "ガンブレードNY",
+      "page": 221
+    },
+    {
+      "identifier": "A4721",
+      "category": [
+        "review"
+      ],
+      "title": "バブルメモリーズ",
+      "page": 222
+    },
+    {
+      "identifier": "A4722",
+      "category": [
+        "review"
+      ],
+      "title": "エースドライバー ビクトリーラップ",
+      "page": 223
+    },
+    {
+      "identifier": "A4723",
+      "category": [
+        "advance"
+      ],
+      "title": "速報！AOUショーレポート",
+      "page": 54
+    },
+    {
+      "identifier": "A4724",
+      "category": [
+        "misc"
+      ],
+      "title": "駄菓子屋ゲーセン特集",
+      "page": 93
+    },
+    {
+      "identifier": "A4725",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第14回",
+      "title": "ストリートファイターZERO",
+      "creator": [
+        "中平正彦"
+      ],
+      "page": 137
+    },
+    {
+      "identifier": "A4726",
+      "category": [
+        "column"
+      ],
+      "title": "アーケード",
+      "page": 101
+    },
+    {
+      "identifier": "A4727",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 104
+    },
+    {
+      "identifier": "A4728",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A4729",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイントランド",
+      "page": 119
+    },
+    {
+      "identifier": "A4730",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "identifier": "A4731",
+      "category": [
+        "column"
+      ],
+      "title": "◎星かつ版",
+      "page": 129
+    },
+    {
+      "identifier": "A4732",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 130
+    },
+    {
+      "identifier": "A4733",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳育む",
+      "page": 153
+    },
+    {
+      "identifier": "A4734",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム感覚論文",
+      "page": 154
+    },
+    {
+      "identifier": "A4735",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 161
+    },
+    {
+      "identifier": "A4736",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 162
+    },
+    {
+      "identifier": "A4737",
+      "category": [
+        "column"
+      ],
+      "title": "松本梨香のゲーマーズナイト",
+      "page": 163
+    },
+    {
+      "identifier": "A4738",
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア2",
+      "page": 164
+    },
+    {
+      "identifier": "A4739",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・グッズ常備店",
+      "page": 176
+    },
+    {
+      "identifier": "A4740",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 178
+    },
+    {
+      "identifier": "A4741",
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 180
+    },
+    {
+      "identifier": "A4742",
+      "category": [
+        "misc"
+      ],
+      "title": "ムック＆EX告知",
+      "page": 227
+    }
+  ]
+}

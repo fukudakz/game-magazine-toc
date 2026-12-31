@@ -2,7 +2,7 @@
   "bib": {
     "identifier": "I59",
     "title": "ゲーメスト",
-    "volume": 84,
+    "volume": 85,
     "issued": "1993",
     "llm-model": "gpt-6-luna"
   },
@@ -31,7 +31,7 @@
         "misc"
       ],
       "title": "ベストアクション",
-      "lead": "やはり格闘ゲームか?",
+      "lead": "やはり格闘ゲームが?",
       "page": 13
     },
     {
@@ -66,7 +66,7 @@
       "category": [
         "misc"
       ],
-      "title": "胸がすく投票式",
+      "title": "腹がすく授賞式",
       "page": 17
     },
     {
@@ -134,13 +134,127 @@
     {
       "identifier": "A2101",
       "category": [
-        "misc"
+        "column"
       ],
       "title": "編集部座談会",
       "page": 28
     },
     {
       "identifier": "A2102",
+      "category": [
+        "submission"
+      ],
+      "title": "お年賀状スペシャル！",
+      "page": 67
+    },
+    {
+      "identifier": "A2103",
+      "category": [
+        "misc"
+      ],
+      "description": "遅れてすみません",
+      "title": "大発表ゲーム感想論!!",
+      "page": 88
+    },
+    {
+      "identifier": "A2104",
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 52
+    },
+    {
+      "identifier": "A2105",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "identifier": "A2106",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "identifier": "A2107",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 80
+    },
+    {
+      "identifier": "A2108",
+      "category": [
+        "column"
+      ],
+      "title": "かわら版",
+      "page": 87
+    },
+    {
+      "identifier": "A2109",
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 90
+    },
+    {
+      "identifier": "A2110",
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第8弾",
+      "title": "餓狼伝説―餓たる闘い―",
+      "page": 95
+    },
+    {
+      "identifier": "A2111",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 112
+    },
+    {
+      "identifier": "A2112",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "identifier": "A2113",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 118
+    },
+    {
+      "identifier": "A2114",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "identifier": "A2115",
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぞコーナー",
+      "page": 134
+    },
+    {
+      "identifier": "A2116",
       "category": [
         "strategy"
       ],
@@ -149,7 +263,7 @@
       "page": 31
     },
     {
-      "identifier": "A2103",
+      "identifier": "A2117",
       "category": [
         "strategy"
       ],
@@ -158,7 +272,7 @@
       "page": 35
     },
     {
-      "identifier": "A2104",
+      "identifier": "A2118",
       "category": [
         "strategy"
       ],
@@ -167,7 +281,7 @@
       "page": 38
     },
     {
-      "identifier": "A2105",
+      "identifier": "A2119",
       "category": [
         "strategy"
       ],
@@ -176,7 +290,7 @@
       "page": 42
     },
     {
-      "identifier": "A2106",
+      "identifier": "A2120",
       "category": [
         "strategy"
       ],
@@ -185,7 +299,7 @@
       "page": 46
     },
     {
-      "identifier": "A2107",
+      "identifier": "A2121",
       "category": [
         "strategy"
       ],
@@ -194,114 +308,7 @@
       "page": 48
     },
     {
-      "identifier": "A2108",
-      "category": [
-        "column"
-      ],
-      "title": "怪獣王子の天使万歳",
-      "page": 52
-    },
-    {
-      "identifier": "A2109",
-      "category": [
-        "column"
-      ],
-      "title": "東京ガリバー通信",
-      "page": 58
-    },
-    {
-      "identifier": "A2110",
-      "category": [
-        "column"
-      ],
-      "title": "ゲーメストアイランド",
-      "page": 59
-    },
-    {
-      "identifier": "A2111",
-      "category": [
-        "submission"
-      ],
-      "description": "新春大特集",
-      "title": "お年賀状スペシャル!",
-      "page": 67
-    },
-    {
-      "identifier": "A2112",
-      "category": [
-        "column"
-      ],
-      "title": "コンスポ",
-      "page": 80
-    },
-    {
-      "identifier": "A2113",
-      "category": [
-        "column"
-      ],
-      "title": "かわら版",
-      "page": 87
-    },
-    {
-      "identifier": "A2114",
-      "category": [
-        "column"
-      ],
-      "description": "遅れてすみません",
-      "title": "大流行ゲーム感謝論!!",
-      "page": 88
-    },
-    {
-      "identifier": "A2115",
-      "category": [
-        "column"
-      ],
-      "title": "DOHUNコーナー",
-      "page": 90
-    },
-    {
-      "identifier": "A2116",
-      "category": [
-        "comic"
-      ],
-      "description": "大評判連載第8弾",
-      "title": "餓狼伝説―餓えたる闘い―",
-      "page": 95
-    },
-    {
-      "identifier": "A2117",
-      "category": [
-        "misc"
-      ],
-      "title": "DISC BOX",
-      "page": 112
-    },
-    {
-      "identifier": "A2118",
-      "category": [
-        "misc"
-      ],
-      "title": "インフォメーション",
-      "page": 116
-    },
-    {
-      "identifier": "A2119",
-      "category": [
-        "misc"
-      ],
-      "title": "プレゼント",
-      "page": 118
-    },
-    {
-      "identifier": "A2120",
-      "category": [
-        "submission"
-      ],
-      "title": "ハイスコア",
-      "page": 125
-    },
-    {
-      "identifier": "A2121",
+      "identifier": "A2122",
       "category": [
         "strategy"
       ],
@@ -310,7 +317,7 @@
       "page": 136
     },
     {
-      "identifier": "A2122",
+      "identifier": "A2123",
       "category": [
         "strategy"
       ],
@@ -319,21 +326,13 @@
       "page": 138
     },
     {
-      "identifier": "A2123",
+      "identifier": "A2124",
       "category": [
         "strategy"
       ],
-      "description": "コスモを散らせるな!",
+      "description": "コスモを跳ばせるな!",
       "title": "コズモギャング・ザ・ビデオ",
       "page": 140
-    },
-    {
-      "identifier": "A2124",
-      "category": [
-        "column"
-      ],
-      "title": "がんばったぜコーナー",
-      "page": 134
     },
     {
       "identifier": "A2125",
@@ -358,8 +357,8 @@
       "category": [
         "advance"
       ],
-      "description": "これでキミもバッチリになれ!",
-      "title": "スーパーリアル麻雀 PIV",
+      "description": "これでキミもバッチリになった!",
+      "title": "スーパリアル麻雀 PIV",
       "page": 144
     },
     {

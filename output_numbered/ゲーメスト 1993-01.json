@@ -40,7 +40,7 @@
         "misc"
       ],
       "description": "全記録",
-      "title": "君の地元代表はどこ?",
+      "title": "君の地元代表はどこに?",
       "page": 10
     },
     {
@@ -65,7 +65,7 @@
       "category": [
         "misc"
       ],
-      "title": "ベスト8&キャラクター賞選手名鑑",
+      "title": "ベスト8&キャラクター選手名鑑",
       "page": 42
     },
     {
@@ -100,7 +100,7 @@
       "category": [
         "strategy"
       ],
-      "description": "最難関コースに突撃!!",
+      "description": "最難関コースに突入!!",
       "title": "バーチャレーシング",
       "page": 26
     },
@@ -109,7 +109,7 @@
       "category": [
         "strategy"
       ],
-      "description": "男はやっぱりふきでぇーい!!",
+      "description": "男はやっぱりふぶきでぇーい!",
       "title": "富士山バスター",
       "page": 28
     },
@@ -119,7 +119,7 @@
         "strategy"
       ],
       "description": "カルーく、つき抜けろ",
-      "title": "ジンジンジップ",
+      "title": "シンジングシップ",
       "page": 30
     },
     {
@@ -136,8 +136,8 @@
       "category": [
         "strategy"
       ],
-      "description": "カイルの仇、あもうとったね!!",
-      "title": "ドキューン!!",
+      "description": "カイルの仇、あ、もうとったね!!",
+      "title": "ドギューン!!",
       "page": 36
     },
     {
@@ -145,7 +145,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ボクは物知り博士君だい!",
+      "description": "ボクは物知り博士だい!",
       "title": "カプコンワールド2",
       "page": 68
     },
@@ -161,16 +161,16 @@
     {
       "identifier": "A2065",
       "category": [
-        "advance"
+        "review"
       ],
-      "description": "懐かしいほどかわいいのだ!!",
+      "description": "憎らしいほどかわいいのだ!!",
       "title": "コスモギャング ザ パズル",
       "page": 132
     },
     {
       "identifier": "A2066",
       "category": [
-        "advance"
+        "review"
       ],
       "description": "痛快! 波乗りシューティング",
       "title": "ライディングファイト",
@@ -179,7 +179,7 @@
     {
       "identifier": "A2067",
       "category": [
-        "advance"
+        "review"
       ],
       "description": "ついに出たぁ!!",
       "title": "クイズF-1 ワンツーフィニッシュ",
@@ -188,7 +188,7 @@
     {
       "identifier": "A2068",
       "category": [
-        "advance"
+        "review"
       ],
       "description": "8種類のガンダムが登場!!",
       "title": "SDガンダムネオバトリング",
@@ -197,7 +197,7 @@
     {
       "identifier": "A2069",
       "category": [
-        "advance"
+        "review"
       ],
       "title": "ガルメテス/ビッグファイト",
       "page": 136
@@ -263,9 +263,9 @@
     {
       "identifier": "A2077",
       "category": [
-        "submission"
+        "column"
       ],
-      "title": "DOH.JINコーナー",
+      "title": "DOH.JUNコーナー",
       "page": 86
     },
     {
@@ -274,7 +274,7 @@
         "comic"
       ],
       "description": "大評判連載第6弾",
-      "title": "餓狼伝説—新たなる闘い—",
+      "title": "餓狼伝説―新たなる闘い―",
       "page": 91
     },
     {
@@ -290,7 +290,7 @@
       "category": [
         "column"
       ],
-      "title": "風まかせ",
+      "title": "風船から話",
       "page": 83
     },
     {
@@ -299,7 +299,7 @@
         "column"
       ],
       "title": "We Love VGM",
-      "page": 103
+      "page": 109
     },
     {
       "identifier": "A2082",
@@ -328,7 +328,7 @@
     {
       "identifier": "A2085",
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ハイスコア",
       "page": 121
@@ -338,7 +338,7 @@
       "category": [
         "submission"
       ],
-      "title": "がんばったぜコーナー",
+      "title": "がんばったぞコーナー",
       "page": 130
     }
   ]

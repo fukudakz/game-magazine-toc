@@ -1,0 +1,366 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 118,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤の山場を攻略だ!",
+      "title": "極上パロディウス",
+      "page": 4
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "謎の格闘家の正体とは?",
+      "title": "スーパーストリートファイターIIX",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対CPU攻略!ゼウス編",
+      "title": "ワールドヒーローズ2JET",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦基本パターン",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "終盤を完全攻略",
+      "title": "ネオジオスプレイ",
+      "page": 45
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超必殺技公開",
+      "title": "電神魔傀",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス紹介＆攻略",
+      "title": "バーチャファイター",
+      "page": 89
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "投げ技を中心に攻める",
+      "title": "ライトブリンガー",
+      "page": 95
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "隠れキャラを確実に出せ",
+      "title": "ティンクルピット",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中級コースを完全走破",
+      "title": "DAYTONA USA",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ2は手強いぞ",
+      "title": "ツインイーグルII",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "序盤の攻め方はこうだ",
+      "title": "エイリアンVS.プレデター",
+      "page": 181
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スピードと知力が勝負だ",
+      "title": "だるま道場",
+      "page": 184
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "世界を目指せ!",
+      "title": "得点王2",
+      "page": 188
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "優勝する秘訣を伝授",
+      "title": "ゴルフィンググレイツ2",
+      "page": 190
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "すべて実名!これぞ本物!",
+      "title": "F-1 SUPER BATTLE",
+      "page": 192
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "実写取り込みの格闘ゲーム",
+      "title": "デッドリースポート",
+      "page": 194
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ガンガン撃ちまくれ",
+      "title": "リーサルエンフォーサー2",
+      "page": 195
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "懐かしの巨大ロボット",
+      "title": "マジンガーZ",
+      "page": 195
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "SF映画が3Dポリゴンに",
+      "title": "スターウォーズ",
+      "page": 196
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "レバーをぐりぐり回せ",
+      "title": "ドラゴンボールZ",
+      "page": 197
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコアスペシャル(中編)",
+      "page": 60
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "第6回ゲーム懸賞論文第2席発表!",
+      "page": 66
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "第3回 月2回刊記念超特大プレゼント＆全員プレゼント",
+      "page": 202
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第13回!",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳",
+      "page": 135
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "貴重情報",
+      "page": 50
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 51
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラー版 ゲーメストアイランド",
+      "page": 112
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームミュージアム",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "これも出します!",
+      "title": "単行本「サムライスピリッツIIの謎」",
+      "page": 52
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ついに出たぞ!",
+      "title": "単行本「ストII激闘拳」の謎",
+      "page": 59
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テレホンカード応募者全員プレゼントのお知らせ",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "今年の夏はこれを見ましょう!",
+      "title": "ゲームアニメ情報",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ゲームのことなら何でもおまかせ!",
+      "title": "インフォメーション",
+      "page": 156
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "いつもありがとう!",
+      "title": "バックナンバー常備店",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "当選おめでとう!",
+      "title": "プレゼント発表",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストだけのCD&ビデオ",
+      "page": 201
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "これを見逃すな!",
+      "title": "増刊&試刊本リスト",
+      "page": 204
+    }
+  ]
+}

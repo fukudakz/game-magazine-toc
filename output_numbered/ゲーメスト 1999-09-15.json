@@ -1,0 +1,473 @@
+{
+  "bib": {
+    "identifier": "I175",
+    "title": "ゲーメスト",
+    "volume": 273,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7726",
+      "category": [
+        "misc"
+      ],
+      "description": "緊急特集",
+      "title": "アーケードゲーム基板とゲーム業界の大いなる相関関係とは…!?",
+      "page": 117
+    },
+    {
+      "identifier": "A7727",
+      "category": [
+        "interview"
+      ],
+      "description": "特別企画",
+      "title": "ぐわんげ妖怪対談",
+      "lead": "～妖怪とこの世界の真実を求める～",
+      "page": 106
+    },
+    {
+      "identifier": "A7728",
+      "category": [
+        "misc"
+      ],
+      "description": "3号連続 夏休み直前企画",
+      "title": "第3回 ゲーセンに行こう！",
+      "page": 114
+    },
+    {
+      "identifier": "A7729",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略特集",
+      "title": "パワーショベルに乗ろう!!",
+      "page": 2
+    },
+    {
+      "identifier": "A7730",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ",
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": 4
+    },
+    {
+      "identifier": "A7731",
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "鉄拳TAG TOURNAMENT",
+      "page": 40
+    },
+    {
+      "identifier": "A7732",
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "DEAD OR ALIVE 2",
+      "page": 80
+    },
+    {
+      "identifier": "A7733",
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "ぐわんげ",
+      "page": 83
+    },
+    {
+      "identifier": "A7734",
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "ストリートファイターEX2 PLUS",
+      "page": 146
+    },
+    {
+      "identifier": "A7735",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 28
+    },
+    {
+      "identifier": "A7736",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "バトルグレイヴ",
+      "page": 45
+    },
+    {
+      "identifier": "A7737",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "ジャイアントグラム・全日本プロレス2",
+      "page": 48
+    },
+    {
+      "identifier": "A7738",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "ギガウイング",
+      "page": 50
+    },
+    {
+      "identifier": "A7739",
+      "category": [
+        "strategy"
+      ],
+      "description": "好評連載",
+      "title": "設定資料（ぐわんげ）",
+      "page": 101
+    },
+    {
+      "identifier": "A7740",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "大公開",
+      "page": 53
+    },
+    {
+      "identifier": "A7741",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "TCG入門",
+      "page": 54
+    },
+    {
+      "identifier": "A7742",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "猛者道場",
+      "page": 56
+    },
+    {
+      "identifier": "A7743",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "コラムの中庭",
+      "page": 60
+    },
+    {
+      "identifier": "A7744",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "ダストオフ・セピューマ",
+      "page": 64
+    },
+    {
+      "identifier": "A7745",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "ガリバー漫遊記",
+      "page": 68
+    },
+    {
+      "identifier": "A7746",
+      "category": [
+        "submission"
+      ],
+      "description": "好評連載",
+      "title": "ゲームズアイランド",
+      "page": 69
+    },
+    {
+      "identifier": "A7747",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "カラーアニメーション",
+      "page": 72
+    },
+    {
+      "identifier": "A7748",
+      "category": [
+        "misc"
+      ],
+      "description": "好評連載",
+      "title": "インフォメーション",
+      "page": 92
+    },
+    {
+      "identifier": "A7749",
+      "category": [
+        "strategy"
+      ],
+      "description": "好評連載",
+      "title": "初心者講座",
+      "page": 96
+    },
+    {
+      "identifier": "A7750",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載",
+      "title": "ごみっくエリア",
+      "page": 98
+    },
+    {
+      "identifier": "A7751",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載",
+      "title": "めざせバイス2",
+      "page": 128
+    },
+    {
+      "identifier": "A7752",
+      "category": [
+        "misc"
+      ],
+      "description": "好評連載",
+      "title": "プレゼント",
+      "page": 134
+    },
+    {
+      "identifier": "A7753",
+      "category": [
+        "misc"
+      ],
+      "description": "好評連載",
+      "title": "編集後記",
+      "page": 136
+    },
+    {
+      "identifier": "A7754",
+      "category": [
+        "submission"
+      ],
+      "description": "好評連載",
+      "title": "コンスポ",
+      "page": 164
+    },
+    {
+      "identifier": "A7755",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 90
+    },
+    {
+      "identifier": "A7756",
+      "category": [
+        "misc"
+      ],
+      "title": "ケータイMagazine・書籍発売のお知らせ",
+      "page": 91
+    },
+    {
+      "identifier": "A7757",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋板",
+      "page": 100
+    },
+    {
+      "identifier": "A7758",
+      "category": [
+        "misc"
+      ],
+      "title": "電脳戦隊バーチャロン オラトリオ・タングラム ver.5.04団体戦全国大会「バトル・オブ・クライマックス」開催のお知らせ",
+      "page": 110
+    },
+    {
+      "identifier": "A7759",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋「東京ゲームショウ'99秋」出展のお知らせ",
+      "page": 125
+    },
+    {
+      "identifier": "A7760",
+      "category": [
+        "misc"
+      ],
+      "title": "「キャピタルアンドレトカ」発売のお知らせ",
+      "page": 125
+    },
+    {
+      "identifier": "A7761",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 135
+    },
+    {
+      "identifier": "A7762",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 166
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "F355 チャレンジ",
+      "page": [
+        158
+      ]
+    },
+    {
+      "title": "ガイキング",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "ギタージャム",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "ギガウイング",
+      "page": [
+        53
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        120
+      ]
+    },
+    {
+      "title": "ぐわんげ",
+      "page": [
+        83
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "ジャイアントグラム・全日本プロレス2",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "消防士 プレイファイヤーファイターズ",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "スーパーリアル麻雀デルタ1999",
+      "page": [
+        44
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2プラス",
+      "page": [
+        146
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rdストライク",
+      "page": [
+        29,
+        34
+      ]
+    },
+    {
+      "title": "ソウルキャリバー（DC版）",
+      "page": [
+        8
+      ]
+    },
+    {
+      "title": "対戦ネットワーク3Dデジタルサーフィン",
+      "page": [
+        26
+      ]
+    },
+    {
+      "title": "タクティクスフォース",
+      "page": [
+        156
+      ]
+    },
+    {
+      "title": "鉄拳タッグトーナメント",
+      "page": [
+        40,
+        138
+      ]
+    },
+    {
+      "title": "デッドオアアライブ2",
+      "page": [
+        80
+      ]
+    },
+    {
+      "title": "バカバカパッション2",
+      "page": [
+        160
+      ]
+    },
+    {
+      "title": "バトルガレッガ",
+      "page": [
+        122
+      ]
+    },
+    {
+      "title": "バトルグレイヴ",
+      "page": [
+        45
+      ]
+    },
+    {
+      "title": "パワーショベルに乗ろう!!",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "フリップメイズ",
+      "page": [
+        82
+      ]
+    }
+  ]
+}

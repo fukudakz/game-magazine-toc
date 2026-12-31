@@ -1,0 +1,479 @@
+{
+  "bib": {
+    "identifier": "I96",
+    "title": "ゲーメスト",
+    "volume": 144,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3770",
+      "category": [
+        "advance"
+      ],
+      "description": "彩京の新作シューティング！シブい!!",
+      "title": "STRIKERS 1945",
+      "page": 2
+    },
+    {
+      "identifier": "A3771",
+      "category": [
+        "advance"
+      ],
+      "description": "全16キャラ登場!",
+      "title": "ワールドヒーローズ パーフェクト",
+      "page": 4
+    },
+    {
+      "identifier": "A3772",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ発売!どんどん攻略",
+      "title": "ツインビーやっほー!",
+      "page": 6
+    },
+    {
+      "identifier": "A3773",
+      "category": [
+        "strategy"
+      ],
+      "description": "基礎から上級攻略まで",
+      "title": "ヴァンパイア ハンター",
+      "page": 12
+    },
+    {
+      "identifier": "A3774",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前最新情報",
+      "title": "風雲黙示録",
+      "page": 31
+    },
+    {
+      "identifier": "A3775",
+      "category": [
+        "strategy"
+      ],
+      "description": "全コマンド公開!",
+      "title": "サイバーボッツ",
+      "page": 106
+    },
+    {
+      "identifier": "A3776",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームシステムを詳しく!",
+      "title": "首領蜂",
+      "page": 112
+    },
+    {
+      "identifier": "A3777",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ攻略開始!",
+      "title": "美少女戦士セーラームーン",
+      "page": 115
+    },
+    {
+      "identifier": "A3778",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUも対戦もおまかせ!",
+      "title": "餓狼伝説3",
+      "page": 37
+    },
+    {
+      "identifier": "A3779",
+      "category": [
+        "strategy"
+      ],
+      "description": "オモーニックのバーチャは熱い!",
+      "title": "バーチャファイター2",
+      "page": 46
+    },
+    {
+      "identifier": "A3780",
+      "category": [
+        "strategy"
+      ],
+      "description": "超ゴウキ攻略",
+      "title": "X-MEN",
+      "page": 54
+    },
+    {
+      "identifier": "A3781",
+      "category": [
+        "strategy"
+      ],
+      "description": "これでCPUもOK!",
+      "title": "ゴールデンアックス ザ・デュエル",
+      "page": 56
+    },
+    {
+      "identifier": "A3782",
+      "category": [
+        "strategy"
+      ],
+      "description": "超上級クリア",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 59
+    },
+    {
+      "identifier": "A3783",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラストステージ!ゼットンを倒せ!",
+      "title": "ウルトラ警備隊",
+      "page": 74
+    },
+    {
+      "identifier": "A3784",
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コースをATで",
+      "title": "エースドライバー",
+      "page": 77
+    },
+    {
+      "identifier": "A3785",
+      "category": [
+        "strategy"
+      ],
+      "description": "やっと再開!まだ続く!!",
+      "title": "バブルシンフォニー",
+      "page": 80
+    },
+    {
+      "identifier": "A3786",
+      "category": [
+        "strategy"
+      ],
+      "description": "やっぱり熱い対戦攻略",
+      "title": "アウトフォクシーズ",
+      "page": 82
+    },
+    {
+      "identifier": "A3787",
+      "category": [
+        "strategy"
+      ],
+      "description": "脳力強化も後半戦!",
+      "title": "脳力向上委員会",
+      "page": 84
+    },
+    {
+      "identifier": "A3788",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ最終回",
+      "title": "ぷよぷよ通",
+      "page": 86
+    },
+    {
+      "identifier": "A3789",
+      "category": [
+        "misc"
+      ],
+      "description": "大会リポート!",
+      "title": "鉄拳",
+      "page": 122
+    },
+    {
+      "identifier": "A3790",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技大公開",
+      "title": "ダブルドラゴン",
+      "page": 194
+    },
+    {
+      "identifier": "A3791",
+      "category": [
+        "strategy"
+      ],
+      "description": "見よ!この美しいCGを!",
+      "title": "エアーコンバット22",
+      "page": 198
+    },
+    {
+      "identifier": "A3792",
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎも熱いぞ",
+      "title": "ギャラクシーファイト",
+      "page": 202
+    },
+    {
+      "identifier": "A3793",
+      "category": [
+        "strategy"
+      ],
+      "description": "とにかくひたすら攻略!",
+      "title": "タイムボカン",
+      "page": 206
+    },
+    {
+      "identifier": "A3794",
+      "category": [
+        "strategy"
+      ],
+      "description": "3面まで徹底攻略",
+      "title": "P47Aces",
+      "page": 209
+    },
+    {
+      "identifier": "A3795",
+      "category": [
+        "strategy"
+      ],
+      "description": "避け攻撃もあるんです!",
+      "title": "水滸演武",
+      "page": 212
+    },
+    {
+      "identifier": "A3796",
+      "category": [
+        "strategy"
+      ],
+      "description": "帰ってきたあのゲーム!",
+      "title": "エレベーターアクション リターンズ",
+      "page": 215
+    },
+    {
+      "identifier": "A3797",
+      "category": [
+        "strategy"
+      ],
+      "description": "全戦技の謎に迫る",
+      "title": "マッハブレイカーズ",
+      "page": 218
+    },
+    {
+      "identifier": "A3798",
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー",
+      "page": 221
+    },
+    {
+      "identifier": "A3799",
+      "category": [
+        "advance"
+      ],
+      "title": "クールライダース",
+      "page": 224
+    },
+    {
+      "identifier": "A3800",
+      "category": [
+        "advance"
+      ],
+      "title": "ハイパーフェイス ワン",
+      "page": 225
+    },
+    {
+      "identifier": "A3801",
+      "category": [
+        "advance"
+      ],
+      "title": "ステークスウィナー",
+      "page": 226
+    },
+    {
+      "identifier": "A3802",
+      "category": [
+        "advance"
+      ],
+      "title": "エクストリーム・タッグバトル",
+      "page": 227
+    },
+    {
+      "identifier": "A3803",
+      "category": [
+        "advance"
+      ],
+      "title": "そこがねらい目GAME",
+      "page": 228
+    },
+    {
+      "identifier": "A3804",
+      "category": [
+        "advance"
+      ],
+      "title": "がんばれゴエモン2",
+      "page": 229
+    },
+    {
+      "identifier": "A3805",
+      "category": [
+        "advance"
+      ],
+      "title": "対戦アイドル麻雀ファイナルロマンス2",
+      "page": 230
+    },
+    {
+      "identifier": "A3806",
+      "category": [
+        "column"
+      ],
+      "description": "好評連載第17回!",
+      "title": "龍虎の拳2",
+      "page": 153
+    },
+    {
+      "identifier": "A3807",
+      "category": [
+        "column"
+      ],
+      "description": "好評再録",
+      "title": "石井ぜんじAOU講演",
+      "page": 190
+    },
+    {
+      "identifier": "A3808",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 96
+    },
+    {
+      "identifier": "A3809",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 97
+    },
+    {
+      "identifier": "A3810",
+      "category": [
+        "column"
+      ],
+      "title": "カラー版アイランド",
+      "page": 130
+    },
+    {
+      "identifier": "A3811",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 140
+    },
+    {
+      "identifier": "A3812",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 142
+    },
+    {
+      "identifier": "A3813",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "identifier": "A3814",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "identifier": "A3815",
+      "category": [
+        "misc"
+      ],
+      "description": "ついに発売!!",
+      "title": "ゲーム投稿雑誌ゲーメストワールド",
+      "page": 10
+    },
+    {
+      "identifier": "A3816",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア ハンター増刊のお知らせ",
+      "page": 11
+    },
+    {
+      "identifier": "A3817",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2 Act.2&ビデオのお知らせ",
+      "page": 45
+    },
+    {
+      "identifier": "A3818",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中!",
+      "title": "キャラクターファイルムック",
+      "page": 118
+    },
+    {
+      "identifier": "A3819",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、臨刊、CD、ビデオのお知らせ",
+      "page": 126
+    },
+    {
+      "identifier": "A3820",
+      "category": [
+        "column"
+      ],
+      "description": "みんな読んでね!",
+      "title": "梨香のゲーマーナイト",
+      "page": 171
+    },
+    {
+      "identifier": "A3821",
+      "category": [
+        "misc"
+      ],
+      "description": "みんな読んでね!",
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "identifier": "A3822",
+      "category": [
+        "misc"
+      ],
+      "description": "みんな行ってね!",
+      "title": "バックナンバー発売店",
+      "page": 176
+    },
+    {
+      "identifier": "A3823",
+      "category": [
+        "misc"
+      ],
+      "description": "私も欲しい!",
+      "title": "プレゼント",
+      "page": 188
+    }
+  ]
+}

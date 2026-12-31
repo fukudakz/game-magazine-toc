@@ -19,7 +19,7 @@
       "category": [
         "advance"
       ],
-      "description": "熱い！速い！硬い！多い！",
+      "description": "熱い! 速い! 硬い! 多い!",
       "title": "V-V",
       "page": 6
     },
@@ -48,7 +48,7 @@
     },
     {
       "category": [
-        "interview"
+        "misc"
       ],
       "title": "編集部座談会",
       "page": 46
@@ -65,7 +65,7 @@
       "category": [
         "strategy"
       ],
-      "description": "空中投げと連続技だ！",
+      "description": "空中投げと連続技だ!",
       "title": "ストリートファイターIIダッシュターボ",
       "page": 26
     },
@@ -81,7 +81,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ついに謎が明かされる！",
+      "description": "ついに謎が明かされる!",
       "title": "コスモギャング・ザ・パズル",
       "page": 32
     },
@@ -97,16 +97,16 @@
       "category": [
         "strategy"
       ],
-      "description": "8ケタ得点へ！",
+      "description": "8ケタ得点へ!",
       "title": "ガンネイル",
       "page": 37
     },
     {
       "category": [
-        "advance"
+        "review"
       ],
-      "description": "縦シュー絵巻じゃ!!",
-      "title": "戦国エース",
+      "description": "縦シューティング楽し!!",
+      "title": "鋼鉄エース",
       "page": 67
     },
     {
@@ -119,10 +119,10 @@
     },
     {
       "category": [
-        "advance"
+        "review"
       ],
       "description": "光の国がやって来た!!",
-      "title": "ウルトラ闘魂伝説",
+      "title": "ウルトラ闘技伝説",
       "page": 137
     },
     {
@@ -135,14 +135,14 @@
     },
     {
       "category": [
-        "advance"
+        "review"
       ],
       "title": "ワールドヒーローズ2",
       "page": 142
     },
     {
       "category": [
-        "advance"
+        "review"
       ],
       "title": "ぷよぷよ",
       "page": 143
@@ -151,6 +151,7 @@
       "category": [
         "advance"
       ],
+      "description": "アイレム",
       "title": "海底大戦争",
       "page": 68
     },
@@ -158,6 +159,7 @@
       "category": [
         "advance"
       ],
+      "description": "カプコン",
       "title": "キャディラックス",
       "page": 70
     },
@@ -207,17 +209,17 @@
     },
     {
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ゲーム懸賞論文",
       "page": 88
     },
     {
       "category": [
-        "column"
+        "comic"
       ],
       "description": "大評判連載第11弾",
-      "title": "餓狼伝説―新たなる闘い―",
+      "title": "餓狼伝説 —新たなる闘い—",
       "page": 95
     },
     {
@@ -229,7 +231,7 @@
     },
     {
       "category": [
-        "misc"
+        "column"
       ],
       "title": "DISC BOX",
       "page": 114

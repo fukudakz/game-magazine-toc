@@ -1,0 +1,364 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 188,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "期待の新作!スクープ記事入手",
+      "title": "ストリートファイターIII",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "噂のNEW GAME続報",
+      "title": "Gダライアス",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "餓狼伝説シリーズ最新作",
+      "title": "リアルバウト餓狼伝説スペシャル",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラを含めた画面写真公開",
+      "title": "鉄拳3",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "システムからキャラ別攻略まで",
+      "title": "サムライスピリッツ天草降臨",
+      "page": 21
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "VF3から始めた人は必ず読んでね",
+      "title": "バーチャファイター3",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "発表!!",
+      "title": "第10回ゲーメスト大賞",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "X-MEN Vs ストリートファイター",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "DEAD OR ALIVE",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レイストーム",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "対戦とっかえだま",
+      "page": 90
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳",
+      "page": 100
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 101
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "第2の隠しキャラ公開",
+      "title": "ストリートファイターEX",
+      "page": 110
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 123
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "description": "恒例",
+      "title": "お年賀状スペシャル",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 135
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "アイランドムックのお知らせ",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "X-MEN Vs ストリートファイター／ムック＆ビデオ、ウォーザードムック発売のお知らせ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "㊙屋台板",
+      "page": 141
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 145
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト＆ゲーメストワールドからのお知らせ",
+      "page": 148
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 151
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アクアジェット",
+      "page": 157
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 160
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウェーブランナー",
+      "page": 163
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キャサ夫のどんな感じ",
+      "page": 166
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 172
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 192
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し必殺技公開",
+      "title": "ウォーザード",
+      "page": 198
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイターズ",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ティンクルスタースプライツ",
+      "page": 212
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "わくわく7",
+      "page": 218
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "クイズなないろドリームス",
+      "page": 226
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "じゃんじゃんパラダイス",
+      "page": 228
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "マクロスプラス",
+      "page": 230
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイカーズ",
+      "page": 233
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "GTクラブ",
+      "page": 236
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダンシングアイ",
+      "page": 238
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 240
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ゆきぶたマン",
+      "page": 241
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ラビット",
+      "page": 242
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "わくわく7ムック発売のお知らせ",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 15
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツムック＆グッズのお知らせ",
+      "page": 34
+    }
+  ]
+}

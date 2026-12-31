@@ -1,0 +1,368 @@
+{
+  "bib": {
+    "identifier": "I74",
+    "title": "ゲーメスト",
+    "volume": 116,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2701",
+      "category": [
+        "strategy"
+      ],
+      "description": "1〜2面を大攻略!",
+      "title": "極上パロディウス",
+      "page": 2
+    },
+    {
+      "identifier": "A2702",
+      "category": [
+        "strategy"
+      ],
+      "description": "遂にラスボス紹介!",
+      "title": "スーパーストリートファイターIIX",
+      "page": 6
+    },
+    {
+      "identifier": "A2703",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦も対戦もまかせろ",
+      "title": "ワールドヒーローズ2JET",
+      "page": 23
+    },
+    {
+      "identifier": "A2704",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボスまで一気攻略",
+      "title": "レイフォース",
+      "page": 34
+    },
+    {
+      "identifier": "A2705",
+      "category": [
+        "strategy"
+      ],
+      "description": "パーティープレイ習得!!",
+      "title": "ダンジョンズ&ドラゴンズ",
+      "page": 40
+    },
+    {
+      "identifier": "A2706",
+      "category": [
+        "strategy"
+      ],
+      "description": "3人分のCPU戦徹底攻略",
+      "title": "龍虎の拳2",
+      "page": 46
+    },
+    {
+      "identifier": "A2707",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面に挑め!",
+      "title": "雷電II",
+      "page": 50
+    },
+    {
+      "identifier": "A2708",
+      "category": [
+        "misc"
+      ],
+      "title": "単行本「ストII波動拳の謎」が出る！",
+      "page": 55
+    },
+    {
+      "identifier": "A2709",
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤ステージはもらった",
+      "title": "ネビュラスレイ",
+      "page": 61
+    },
+    {
+      "identifier": "A2710",
+      "category": [
+        "strategy"
+      ],
+      "description": "円盤完全操作術",
+      "title": "フライングパワーディスク",
+      "page": 64
+    },
+    {
+      "identifier": "A2711",
+      "category": [
+        "strategy"
+      ],
+      "description": "超楽勝のポイント稼ぎ",
+      "title": "パックン",
+      "page": 66
+    },
+    {
+      "identifier": "A2712",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 68
+    },
+    {
+      "identifier": "A2713",
+      "category": [
+        "misc"
+      ],
+      "title": "今夏イチ押しのゲームアニメだ!",
+      "page": 69
+    },
+    {
+      "identifier": "A2714",
+      "category": [
+        "column"
+      ],
+      "title": "天守百景ほか…",
+      "page": 80
+    },
+    {
+      "identifier": "A2715",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A2716",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUに遅れを取るな!",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 90
+    },
+    {
+      "identifier": "A2717",
+      "category": [
+        "submission"
+      ],
+      "title": "コンボネタ",
+      "page": 98
+    },
+    {
+      "identifier": "A2718",
+      "category": [
+        "column"
+      ],
+      "title": "かわら版",
+      "page": 105
+    },
+    {
+      "identifier": "A2719",
+      "category": [
+        "misc"
+      ],
+      "title": "第6回ゲーム業界論文第2席発表!",
+      "page": 106
+    },
+    {
+      "identifier": "A2720",
+      "category": [
+        "submission"
+      ],
+      "title": "スーパーストIIX!攻略の投稿大募集!",
+      "page": 108
+    },
+    {
+      "identifier": "A2721",
+      "category": [
+        "misc"
+      ],
+      "title": "みんなで決める'94年・夏のゲーム大会",
+      "page": 109
+    },
+    {
+      "identifier": "A2722",
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 110
+    },
+    {
+      "identifier": "A2723",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "identifier": "A2724",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第12回!",
+      "title": "龍虎の拳",
+      "page": 121
+    },
+    {
+      "identifier": "A2725",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A2726",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 138
+    },
+    {
+      "identifier": "A2727",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム関連はおまかせ! インフォメーション",
+      "page": 140
+    },
+    {
+      "identifier": "A2728",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    },
+    {
+      "identifier": "A2729",
+      "category": [
+        "misc"
+      ],
+      "title": "コインは便利! バックナンバー常備店",
+      "page": 156
+    },
+    {
+      "identifier": "A2730",
+      "category": [
+        "misc"
+      ],
+      "title": "超極気分プレゼント発表",
+      "page": 158
+    },
+    {
+      "identifier": "A2731",
+      "category": [
+        "strategy"
+      ],
+      "description": "ダイヤグラム初登場",
+      "title": "バーチャファイター",
+      "page": 161
+    },
+    {
+      "identifier": "A2732",
+      "category": [
+        "strategy"
+      ],
+      "description": "コース別攻略改訂版",
+      "title": "DAYTONA USA",
+      "page": 167
+    },
+    {
+      "identifier": "A2733",
+      "category": [
+        "strategy"
+      ],
+      "description": "敵キャラを見極めろ!",
+      "title": "ティンクルピット",
+      "page": 170
+    },
+    {
+      "identifier": "A2734",
+      "category": [
+        "strategy"
+      ],
+      "description": "コースマップ一挙公開",
+      "title": "ゴルフィンググレイツ2",
+      "page": 174
+    },
+    {
+      "identifier": "A2735",
+      "category": [
+        "strategy"
+      ],
+      "description": "1面で戦略基礎攻略",
+      "title": "ライトブリンガー",
+      "page": 176
+    },
+    {
+      "identifier": "A2736",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよエリア1徹底攻略",
+      "title": "ツインイーグルII",
+      "page": 178
+    },
+    {
+      "identifier": "A2737",
+      "category": [
+        "strategy"
+      ],
+      "description": "SFXモンスター激突!",
+      "title": "エイリアンVSプレデター",
+      "page": 180
+    },
+    {
+      "identifier": "A2738",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミステリアス麻雀ゲーム",
+      "title": "ミラージュ妖獣麻雀伝",
+      "page": 182
+    },
+    {
+      "identifier": "A2739",
+      "category": [
+        "strategy"
+      ],
+      "description": "コミカルでディープなパズル",
+      "title": "だるま道場",
+      "page": 183
+    },
+    {
+      "identifier": "A2740",
+      "category": [
+        "misc"
+      ],
+      "title": "第2回 月2回刊記念超特大プレゼント＆全員プレゼント",
+      "page": 186
+    },
+    {
+      "identifier": "A2741",
+      "category": [
+        "misc"
+      ],
+      "title": "チェック欠かすな朝だ! 月刊誌＆別冊本リスト",
+      "page": 188
+    },
+    {
+      "identifier": "A2742",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストならではのCD、ビデオ",
+      "page": 189
+    }
+  ]
+}

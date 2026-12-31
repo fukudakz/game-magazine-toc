@@ -1,0 +1,456 @@
+{
+  "bib": {
+    "identifier": "I79",
+    "title": "ゲーメスト",
+    "volume": 122,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2936",
+      "category": [
+        "misc"
+      ],
+      "description": "メーカー特集",
+      "title": "What's ADK?",
+      "page": 86
+    },
+    {
+      "identifier": "A2937",
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ! 新キャラ4人と大レース",
+      "title": "疾風魔法大作戦",
+      "page": 3
+    },
+    {
+      "identifier": "A2938",
+      "category": [
+        "advance"
+      ],
+      "description": "ニュー・モビルスーツ14体のバトル!",
+      "title": "機動戦士ガンダム EX-REVUE",
+      "page": 6
+    },
+    {
+      "identifier": "A2939",
+      "category": [
+        "strategy"
+      ],
+      "description": "早くも10大モンスターの必殺技紹介!",
+      "title": "ヴァンパイア",
+      "page": 9
+    },
+    {
+      "identifier": "A2940",
+      "category": [
+        "strategy"
+      ],
+      "description": "5～6面の住人をキャラ別攻略",
+      "title": "エイリアンVS.プレデター",
+      "page": 18
+    },
+    {
+      "identifier": "A2941",
+      "category": [
+        "strategy"
+      ],
+      "description": "ロケットパンチで撃破!",
+      "title": "マジンガーZ",
+      "page": 28
+    },
+    {
+      "identifier": "A2942",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極対戦で磨く対戦技",
+      "title": "スーパーストリートファイターIIX",
+      "page": 34
+    },
+    {
+      "identifier": "A2943",
+      "category": [
+        "strategy"
+      ],
+      "description": "もう止まらない! 最速クリア",
+      "title": "バーチャファイター",
+      "page": 42
+    },
+    {
+      "identifier": "A2944",
+      "category": [
+        "strategy"
+      ],
+      "description": "出現パターン丸わかり",
+      "title": "リーサルエンフォーサーズII",
+      "page": 48
+    },
+    {
+      "identifier": "A2945",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦テクが超レベルアップ",
+      "title": "ファイターズヒストリー ダイナマイト",
+      "page": 50
+    },
+    {
+      "identifier": "A2946",
+      "category": [
+        "strategy"
+      ],
+      "description": "難関3面突破!",
+      "title": "ライトブリンガー",
+      "page": 54
+    },
+    {
+      "identifier": "A2947",
+      "category": [
+        "strategy"
+      ],
+      "description": "GAME29まで完璧!",
+      "title": "ティンクルピット",
+      "page": 57
+    },
+    {
+      "identifier": "A2948",
+      "category": [
+        "strategy"
+      ],
+      "description": "ポリゴン世界の驚異現象",
+      "title": "バーチャファイター",
+      "page": 104
+    },
+    {
+      "identifier": "A2949",
+      "category": [
+        "strategy"
+      ],
+      "description": "遂にお披露目◎ダイヤグラム",
+      "title": "ワールドヒーローズ2JET",
+      "page": 118
+    },
+    {
+      "identifier": "A2950",
+      "category": [
+        "strategy"
+      ],
+      "description": "撃って止まらん縦シューゲーム",
+      "title": "ツインイーグルII",
+      "page": 121
+    },
+    {
+      "identifier": "A2951",
+      "category": [
+        "strategy"
+      ],
+      "description": "塗り替えろ! 高速ラップ",
+      "title": "DAYTONA USA",
+      "page": 124
+    },
+    {
+      "identifier": "A2952",
+      "category": [
+        "strategy"
+      ],
+      "description": "タイム・アタックで余裕クリーンニング",
+      "title": "リッジレーサー",
+      "page": 128
+    },
+    {
+      "identifier": "A2953",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUをラクラク投了▽",
+      "title": "早指し将棋五月雨戦",
+      "page": 130
+    },
+    {
+      "identifier": "A2954",
+      "category": [
+        "strategy"
+      ],
+      "description": "全惑星エリアを抜けろ!",
+      "title": "トップハンター",
+      "page": 161
+    },
+    {
+      "identifier": "A2955",
+      "category": [
+        "strategy"
+      ],
+      "description": "どっからでも復活OK!!",
+      "title": "極上パロディウス",
+      "page": 166
+    },
+    {
+      "identifier": "A2956",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別に連続パターン解析",
+      "title": "対戦ぱずるだま",
+      "page": 177
+    },
+    {
+      "identifier": "A2957",
+      "category": [
+        "strategy"
+      ],
+      "description": "1～2ワールド100%攻略",
+      "title": "JOE & MAC RETURNS",
+      "page": 180
+    },
+    {
+      "identifier": "A2958",
+      "category": [
+        "advance"
+      ],
+      "description": "シューティング型フライトゲーム",
+      "title": "WING WAR",
+      "page": 182
+    },
+    {
+      "identifier": "A2959",
+      "category": [
+        "advance"
+      ],
+      "description": "カクカクの敵が迫る",
+      "title": "バーチャコップ",
+      "page": 184
+    },
+    {
+      "identifier": "A2960",
+      "category": [
+        "advance"
+      ],
+      "description": "連鎖パズルが帰ってきた!",
+      "title": "イチダントアール",
+      "page": 185
+    },
+    {
+      "identifier": "A2961",
+      "category": [
+        "advance"
+      ],
+      "description": "大江戸パズルの参上",
+      "title": "古今東西千夜一夜物語",
+      "page": 186
+    },
+    {
+      "identifier": "A2962",
+      "category": [
+        "misc"
+      ],
+      "title": "ピンボールPINBALL",
+      "page": 64
+    },
+    {
+      "identifier": "A2963",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア大会・開催決定大速報!",
+      "page": 68
+    },
+    {
+      "identifier": "A2964",
+      "category": [
+        "interview"
+      ],
+      "title": "銀狼伝説アニメ・錦織一清インタビュー",
+      "interviewee": [
+        "錦織一清"
+      ],
+      "page": 82
+    },
+    {
+      "identifier": "A2965",
+      "category": [
+        "misc"
+      ],
+      "title": "ストIIアニメ・キャスティング情報",
+      "page": 84
+    },
+    {
+      "identifier": "A2966",
+      "category": [
+        "strategy"
+      ],
+      "title": "サムスピ大会前の対戦攻略復習編",
+      "page": 173
+    },
+    {
+      "identifier": "A2967",
+      "category": [
+        "misc"
+      ],
+      "title": "おもちゃショーのぷよぷよ大会制覇!",
+      "page": 187
+    },
+    {
+      "identifier": "A2968",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム底の穴",
+      "page": 66
+    },
+    {
+      "identifier": "A2969",
+      "category": [
+        "column"
+      ],
+      "title": "レーザーの魂",
+      "page": 70
+    },
+    {
+      "identifier": "A2970",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 72
+    },
+    {
+      "identifier": "A2971",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A2972",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "identifier": "A2973",
+      "category": [
+        "column"
+      ],
+      "title": "夕刊かわら版",
+      "page": 113
+    },
+    {
+      "identifier": "A2974",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 136
+    },
+    {
+      "identifier": "A2975",
+      "category": [
+        "column"
+      ],
+      "title": "天使万博再び…",
+      "page": 137
+    },
+    {
+      "identifier": "A2976",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 138
+    },
+    {
+      "identifier": "A2977",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "identifier": "A2978",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 140
+    },
+    {
+      "identifier": "A2979",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    },
+    {
+      "identifier": "A2980",
+      "category": [
+        "misc"
+      ],
+      "title": "CD、ビデオはゲーメスト・ランド",
+      "page": 2
+    },
+    {
+      "identifier": "A2981",
+      "category": [
+        "misc"
+      ],
+      "title": "発売御礼! コミック増刊",
+      "page": 115
+    },
+    {
+      "identifier": "A2982",
+      "category": [
+        "misc"
+      ],
+      "title": "夏のイベント競演インフォメーション",
+      "page": 142
+    },
+    {
+      "identifier": "A2983",
+      "category": [
+        "misc"
+      ],
+      "title": "モニター読者発表だ!",
+      "page": 144
+    },
+    {
+      "identifier": "A2984",
+      "category": [
+        "misc"
+      ],
+      "title": "ドンドン増加中!!バックナンバー常備店",
+      "page": 156
+    },
+    {
+      "identifier": "A2985",
+      "category": [
+        "misc"
+      ],
+      "title": "超初心者! プレゼント発表",
+      "page": 158
+    },
+    {
+      "identifier": "A2986",
+      "category": [
+        "misc"
+      ],
+      "title": "天野先生の「龍虎の拳」コミック発売!",
+      "page": 176
+    },
+    {
+      "identifier": "A2987",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト増刊・既刊本ラインナップ",
+      "page": 188
+    }
+  ]
+}

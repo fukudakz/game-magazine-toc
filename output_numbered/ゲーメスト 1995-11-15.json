@@ -1,0 +1,511 @@
+{
+  "bib": {
+    "identifier": "I105",
+    "title": "ゲーメスト",
+    "volume": 155,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4224",
+      "category": [
+        "advance"
+      ],
+      "description": "AMアンケート堂々1位",
+      "title": "VIRTUAL ON",
+      "page": 2
+    },
+    {
+      "identifier": "A4225",
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近のコマンド公開",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 6
+    },
+    {
+      "identifier": "A4226",
+      "category": [
+        "advance"
+      ],
+      "description": "8キャラの性能が見えてきた",
+      "title": "ファイティングバイパーズ",
+      "page": 18
+    },
+    {
+      "identifier": "A4227",
+      "category": [
+        "advance"
+      ],
+      "description": "驚愕の多段追い合いを見よ!!",
+      "title": "ソウルエッジ",
+      "page": 24
+    },
+    {
+      "identifier": "A4228",
+      "category": [
+        "advance"
+      ],
+      "description": "大会直前シン・クラッシュ",
+      "title": "鉄拳2",
+      "page": 31
+    },
+    {
+      "identifier": "A4229",
+      "category": [
+        "advance"
+      ],
+      "description": "侮れないガードキャンセル",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 44
+    },
+    {
+      "identifier": "A4230",
+      "category": [
+        "advance"
+      ],
+      "description": "キャラの操作系統を掴め",
+      "title": "キャノンダンサー",
+      "page": 106
+    },
+    {
+      "identifier": "A4231",
+      "category": [
+        "advance"
+      ],
+      "description": "AMショー期待のレースゲーム",
+      "title": "ミッドナイトラン",
+      "page": 110
+    },
+    {
+      "identifier": "A4232",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦徹底攻略",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 50
+    },
+    {
+      "identifier": "A4233",
+      "category": [
+        "strategy"
+      ],
+      "description": "ちょっとイジ返し伝授",
+      "title": "ストリートファイターZERO",
+      "page": 57
+    },
+    {
+      "identifier": "A4234",
+      "category": [
+        "strategy"
+      ],
+      "description": "これが全キャラ変更点!",
+      "title": "バーチャファイター2.1",
+      "page": 62
+    },
+    {
+      "identifier": "A4235",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦はおまかせ",
+      "title": "ドラグーンマイト",
+      "page": 71
+    },
+    {
+      "identifier": "A4236",
+      "category": [
+        "strategy"
+      ],
+      "description": "迷宮攻略最終回",
+      "title": "グレート1000マイルズラリー2",
+      "page": 74
+    },
+    {
+      "identifier": "A4237",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠しモードの違い",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 76
+    },
+    {
+      "identifier": "A4238",
+      "category": [
+        "strategy"
+      ],
+      "description": "バイクレースの醍醐味",
+      "title": "サイバーサイクルズ",
+      "page": 78
+    },
+    {
+      "identifier": "A4239",
+      "category": [
+        "advance"
+      ],
+      "title": "’95AMショー総力特集",
+      "page": 83
+    },
+    {
+      "identifier": "A4240",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳2大会ルール詳細",
+      "page": 30
+    },
+    {
+      "identifier": "A4241",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ攻略をお届け",
+      "title": "ゲーム天国",
+      "page": 177
+    },
+    {
+      "identifier": "A4242",
+      "category": [
+        "strategy"
+      ],
+      "description": "2～3面ステージのポイント",
+      "title": "バルスター",
+      "page": 180
+    },
+    {
+      "identifier": "A4243",
+      "category": [
+        "strategy"
+      ],
+      "description": "おすすめ協力プレイ",
+      "title": "ソニックウィングス3",
+      "page": 184
+    },
+    {
+      "identifier": "A4244",
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目コツコツ攻略",
+      "title": "STRIKERS 1945",
+      "page": 188
+    },
+    {
+      "identifier": "A4245",
+      "category": [
+        "strategy"
+      ],
+      "description": "序盤のポイント紹介",
+      "title": "フェアリーランドストーリー",
+      "page": 190
+    },
+    {
+      "identifier": "A4246",
+      "category": [
+        "strategy"
+      ],
+      "description": "本格攻略のスタートだ!!",
+      "title": "超人学園ゴウカイザー",
+      "page": 192
+    },
+    {
+      "identifier": "A4247",
+      "category": [
+        "strategy"
+      ],
+      "description": "一族の血脈の濃さを見ろ",
+      "title": "豪血寺一族外伝",
+      "page": 195
+    },
+    {
+      "identifier": "A4248",
+      "category": [
+        "strategy"
+      ],
+      "description": "プレイが変わる情報露出",
+      "title": "レイフォース",
+      "page": 198
+    },
+    {
+      "identifier": "A4249",
+      "category": [
+        "strategy"
+      ],
+      "description": "別モードを発見!!",
+      "title": "INDY 500",
+      "page": 201
+    },
+    {
+      "identifier": "A4250",
+      "category": [
+        "review"
+      ],
+      "title": "ロックマン ザ・パワーバトル",
+      "page": 204
+    },
+    {
+      "identifier": "A4251",
+      "category": [
+        "review"
+      ],
+      "title": "スカイターゲット",
+      "page": 206
+    },
+    {
+      "identifier": "A4252",
+      "category": [
+        "review"
+      ],
+      "title": "ファンキーヘッドボクサーズ",
+      "page": 208
+    },
+    {
+      "identifier": "A4253",
+      "category": [
+        "review"
+      ],
+      "title": "サンドアール",
+      "page": 210
+    },
+    {
+      "identifier": "A4254",
+      "category": [
+        "review"
+      ],
+      "title": "スポーツフィッシング2",
+      "page": 212
+    },
+    {
+      "identifier": "A4255",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第5回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 83
+    },
+    {
+      "identifier": "A4256",
+      "category": [
+        "column"
+      ],
+      "title": "アーケーター",
+      "page": 93
+    },
+    {
+      "identifier": "A4257",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "identifier": "A4258",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A4259",
+      "category": [
+        "strategy"
+      ],
+      "title": "コンボ表",
+      "page": 111
+    },
+    {
+      "identifier": "A4260",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 117
+    },
+    {
+      "identifier": "A4261",
+      "category": [
+        "column"
+      ],
+      "title": "⑦魅力わが街",
+      "page": 121
+    },
+    {
+      "identifier": "A4262",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 122
+    },
+    {
+      "identifier": "A4263",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの扉",
+      "page": 124
+    },
+    {
+      "identifier": "A4264",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 150
+    },
+    {
+      "identifier": "A4265",
+      "category": [
+        "column"
+      ],
+      "title": "バスルーム",
+      "page": 152
+    },
+    {
+      "identifier": "A4266",
+      "category": [
+        "column"
+      ],
+      "title": "天使乃舞再び",
+      "page": 153
+    },
+    {
+      "identifier": "A4267",
+      "category": [
+        "column"
+      ],
+      "title": "DISCO BOX",
+      "page": 154
+    },
+    {
+      "identifier": "A4268",
+      "category": [
+        "column"
+      ],
+      "title": "格闘ゲームサイト",
+      "page": 155
+    },
+    {
+      "identifier": "A4269",
+      "category": [
+        "column"
+      ],
+      "title": "モニターズリポート",
+      "page": 156
+    },
+    {
+      "identifier": "A4270",
+      "category": [
+        "column"
+      ],
+      "title": "週刊うきうきハイスコア2",
+      "page": 162
+    },
+    {
+      "identifier": "A4271",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞を考える",
+      "page": 90
+    },
+    {
+      "identifier": "A4272",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX発売告知",
+      "page": 105
+    },
+    {
+      "identifier": "A4273",
+      "category": [
+        "misc"
+      ],
+      "title": "新春出張本番ラインナップ",
+      "page": 149
+    },
+    {
+      "identifier": "A4274",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・グッズ通信",
+      "page": 160
+    },
+    {
+      "identifier": "A4275",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーションページ",
+      "page": 170
+    },
+    {
+      "identifier": "A4276",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼントのお知らせ",
+      "page": 172
+    },
+    {
+      "identifier": "A4277",
+      "category": [
+        "misc"
+      ],
+      "title": "VF2Act.3発売迫る",
+      "page": 213
+    },
+    {
+      "identifier": "A4278",
+      "category": [
+        "misc"
+      ],
+      "title": "カプコン新画集の発売決定",
+      "page": 214
+    },
+    {
+      "identifier": "A4279",
+      "category": [
+        "misc"
+      ],
+      "title": "キングオブ'95ビデオ発売",
+      "page": 215
+    },
+    {
+      "identifier": "A4280",
+      "category": [
+        "misc"
+      ],
+      "title": "増刊・ビデオリスト",
+      "page": 216
+    },
+    {
+      "identifier": "A4281",
+      "category": [
+        "column"
+      ],
+      "title": "うきうき台詞アワー",
+      "page": 218
+    },
+    {
+      "identifier": "A4282",
+      "category": [
+        "column"
+      ],
+      "title": "宅配便ツアー番外編",
+      "page": 220
+    }
+  ]
+}

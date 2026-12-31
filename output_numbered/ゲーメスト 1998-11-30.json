@@ -1,0 +1,390 @@
+{
+  "bib": {
+    "identifier": "I162",
+    "title": "ゲーメスト",
+    "volume": 241,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7298",
+      "category": [
+        "misc"
+      ],
+      "title": "第12回 読者が選ぶゲーメスト大賞 投票受付開始",
+      "page": 30
+    },
+    {
+      "identifier": "A7299",
+      "category": [
+        "advance"
+      ],
+      "title": "ガントレットレジェンド（アタリ）",
+      "page": 2
+    },
+    {
+      "identifier": "A7300",
+      "category": [
+        "advance"
+      ],
+      "title": "パワーストーン（カプコン）",
+      "page": 6
+    },
+    {
+      "identifier": "A7301",
+      "category": [
+        "advance"
+      ],
+      "description": "幕末浪漫第二幕",
+      "title": "月華の剣士 ～月に咲く華 散りゆく花～",
+      "page": 10
+    },
+    {
+      "identifier": "A7302",
+      "category": [
+        "advance"
+      ],
+      "description": "巷で大人気",
+      "title": "beat mania 3rd MIX",
+      "page": 14
+    },
+    {
+      "identifier": "A7303",
+      "category": [
+        "interview",
+        "advance"
+      ],
+      "description": "鈴木副社長インタビューあり",
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "interviewee": [
+        "鈴木副社長"
+      ],
+      "page": 18
+    },
+    {
+      "identifier": "A7304",
+      "category": [
+        "advance"
+      ],
+      "description": "今、話題沸騰",
+      "title": "ダンスダンスレボリューション",
+      "page": 22
+    },
+    {
+      "identifier": "A7305",
+      "category": [
+        "advance"
+      ],
+      "description": "ストーリーを楽しもう！",
+      "title": "超鋼戦紀キカイオー",
+      "page": 24
+    },
+    {
+      "identifier": "A7306",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 170
+    },
+    {
+      "identifier": "A7307",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソウルキャリバー",
+      "page": 177
+    },
+    {
+      "identifier": "A7308",
+      "category": [
+        "strategy"
+      ],
+      "title": "スパイクアウト",
+      "page": 185
+    },
+    {
+      "identifier": "A7309",
+      "category": [
+        "strategy"
+      ],
+      "title": "SAMURAI SPIRITS2 アスラ斬魔伝",
+      "page": 188
+    },
+    {
+      "identifier": "A7310",
+      "category": [
+        "strategy"
+      ],
+      "title": "DEAD or ALIVE ++",
+      "page": 192
+    },
+    {
+      "identifier": "A7311",
+      "category": [
+        "comic"
+      ],
+      "description": "第23回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL ～闘いの先に～",
+      "page": 121
+    },
+    {
+      "identifier": "A7312",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集（SAMURAI SPIRITS2 アスラ斬魔伝）",
+      "page": 81
+    },
+    {
+      "identifier": "A7313",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 73
+    },
+    {
+      "identifier": "A7314",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 76
+    },
+    {
+      "identifier": "A7315",
+      "category": [
+        "column"
+      ],
+      "title": "コナミ応援団",
+      "page": 86
+    },
+    {
+      "identifier": "A7316",
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんです",
+      "page": 88
+    },
+    {
+      "identifier": "A7317",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "identifier": "A7318",
+      "category": [
+        "submission"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 98
+    },
+    {
+      "identifier": "A7319",
+      "category": [
+        "misc"
+      ],
+      "title": "コンスポ",
+      "page": 107
+    },
+    {
+      "identifier": "A7320",
+      "category": [
+        "column"
+      ],
+      "title": "キミキスのどんまい",
+      "page": 114
+    },
+    {
+      "identifier": "A7321",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 115
+    },
+    {
+      "identifier": "A7322",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 116
+    },
+    {
+      "identifier": "A7323",
+      "category": [
+        "submission"
+      ],
+      "title": "猛者通信",
+      "page": 118
+    },
+    {
+      "identifier": "A7324",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 156
+    },
+    {
+      "identifier": "A7325",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 166
+    },
+    {
+      "identifier": "A7326",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 168
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "カオスシード",
+      "page": [
+        196
+      ]
+    },
+    {
+      "title": "ガントレットレジェンド",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        22
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "SAMURAI SPIRITS2 アスラ斬魔伝",
+      "page": [
+        188
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        18
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "スパイクアウト",
+      "page": [
+        185
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        177
+      ]
+    },
+    {
+      "title": "ダンスダンスレボリューション",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "超鋼戦紀キカイオー",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "デイトナUSA",
+      "page": [
+        53
+      ]
+    },
+    {
+      "title": "デイトナUSA・GTランドマスター",
+      "page": [
+        62
+      ]
+    },
+    {
+      "title": "デッドオアアライブ++",
+      "page": [
+        192
+      ]
+    },
+    {
+      "title": "電車でGO! 高速道路編3000番台",
+      "page": [
+        60
+      ]
+    },
+    {
+      "title": "幕末浪漫第二幕 月華の剣士 ～月に咲く華 散りゆく花～",
+      "page": [
+        10
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "beat mania 3rd MIX",
+      "page": [
+        14
+      ]
+    },
+    {
+      "title": "ブランディア2",
+      "page": [
+        202
+      ]
+    },
+    {
+      "title": "ライデンファイターズJET",
+      "page": [
+        199
+      ]
+    },
+    {
+      "title": "レイディアントシルバーガン",
+      "page": [
+        56
+      ]
+    }
+  ]
+}

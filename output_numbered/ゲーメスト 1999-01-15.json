@@ -1,0 +1,557 @@
+{
+  "bib": {
+    "identifier": "I165",
+    "title": "ゲーメスト",
+    "volume": 245,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7393",
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZERO3日米決戦",
+      "page": 153
+    },
+    {
+      "identifier": "A7394",
+      "category": [
+        "misc"
+      ],
+      "title": "電車でGO（号）！で行くミステリートレイン",
+      "page": 156
+    },
+    {
+      "identifier": "A7395",
+      "category": [
+        "misc"
+      ],
+      "title": "G杯サイキックフォース2012",
+      "page": 158
+    },
+    {
+      "identifier": "A7396",
+      "category": [
+        "advance"
+      ],
+      "description": "いよいよ発売！",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 4
+    },
+    {
+      "identifier": "A7397",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略本格開始",
+      "title": "幕末浪漫第二幕 月華の剣士～月に咲く華、散りゆく花～",
+      "page": 16
+    },
+    {
+      "identifier": "A7398",
+      "category": [
+        "advance"
+      ],
+      "description": "伝説再び…",
+      "title": "レイクライシス",
+      "page": 30
+    },
+    {
+      "identifier": "A7399",
+      "category": [
+        "strategy"
+      ],
+      "description": "君だけに教えよう",
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": 16
+    },
+    {
+      "identifier": "A7400",
+      "category": [
+        "misc"
+      ],
+      "description": "もはや定番",
+      "title": "beatmania 3rdMIX",
+      "page": 34
+    },
+    {
+      "identifier": "A7401",
+      "category": [
+        "advance"
+      ],
+      "title": "パズループ",
+      "page": 93
+    },
+    {
+      "identifier": "A7402",
+      "category": [
+        "advance"
+      ],
+      "title": "フリップショット",
+      "page": 93
+    },
+    {
+      "identifier": "A7403",
+      "category": [
+        "advance"
+      ],
+      "title": "バカバカパッション",
+      "page": 94
+    },
+    {
+      "identifier": "A7404",
+      "category": [
+        "advance"
+      ],
+      "title": "ガンガンウォーズ",
+      "page": 95
+    },
+    {
+      "identifier": "A7405",
+      "category": [
+        "advance"
+      ],
+      "title": "てんこもりシューティング",
+      "page": 96
+    },
+    {
+      "identifier": "A7406",
+      "category": [
+        "advance"
+      ],
+      "title": "ギャルズパニックS",
+      "page": 96
+    },
+    {
+      "identifier": "A7407",
+      "category": [
+        "advance"
+      ],
+      "title": "アシュラブレード",
+      "page": 97
+    },
+    {
+      "identifier": "A7408",
+      "category": [
+        "strategy"
+      ],
+      "description": "ランダム面、クリアできた？",
+      "title": "ガンバード2",
+      "page": 162
+    },
+    {
+      "identifier": "A7409",
+      "category": [
+        "strategy"
+      ],
+      "description": "分岐が厳しい",
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": 168
+    },
+    {
+      "identifier": "A7410",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦格闘今の旬はこれだ！",
+      "title": "ファイティングレイヤー",
+      "page": 172
+    },
+    {
+      "identifier": "A7411",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 68
+    },
+    {
+      "identifier": "A7412",
+      "category": [
+        "column"
+      ],
+      "title": "初心者講座",
+      "page": 106
+    },
+    {
+      "identifier": "A7413",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集",
+      "page": 73
+    },
+    {
+      "identifier": "A7414",
+      "category": [
+        "misc"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 90
+    },
+    {
+      "identifier": "A7415",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 65
+    },
+    {
+      "identifier": "A7416",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 80
+    },
+    {
+      "identifier": "A7417",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A7418",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "identifier": "A7419",
+      "category": [
+        "misc"
+      ],
+      "title": "コンスポ",
+      "page": 99
+    },
+    {
+      "identifier": "A7420",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア通信",
+      "page": 140
+    },
+    {
+      "identifier": "A7421",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア2",
+      "page": 142
+    },
+    {
+      "identifier": "A7422",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 152
+    },
+    {
+      "identifier": "A7423",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストクラブ発刊のお知らせ",
+      "page": 2
+    },
+    {
+      "identifier": "A7424",
+      "category": [
+        "misc"
+      ],
+      "title": "月々の楽しみ発刊のお知らせ",
+      "page": 19
+    },
+    {
+      "identifier": "A7425",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックマーケット出展のお知らせ",
+      "page": 28
+    },
+    {
+      "identifier": "A7426",
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 39
+    },
+    {
+      "identifier": "A7427",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKETのお知らせ",
+      "page": 72
+    },
+    {
+      "identifier": "A7428",
+      "category": [
+        "misc"
+      ],
+      "title": "美少女ゲーム発売のお知らせ",
+      "page": 89
+    },
+    {
+      "identifier": "A7429",
+      "category": [
+        "misc"
+      ],
+      "title": "RYI FIGHTING発売のお知らせ",
+      "page": 98
+    },
+    {
+      "identifier": "A7430",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムック発売のお知らせ",
+      "page": 101
+    },
+    {
+      "identifier": "A7431",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 102
+    },
+    {
+      "identifier": "A7432",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通信",
+      "page": 105
+    },
+    {
+      "identifier": "A7433",
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発刊のお知らせ",
+      "page": 139
+    },
+    {
+      "identifier": "A7434",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストクラブ発刊のお知らせ",
+      "page": 186
+    },
+    {
+      "identifier": "A7435",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 151
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アシュラブレード",
+      "page": [
+        97
+      ]
+    },
+    {
+      "title": "カオスビート",
+      "page": [
+        176
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "ガンガンウォーズ",
+      "page": [
+        95
+      ]
+    },
+    {
+      "title": "ギャルズパニックS",
+      "page": [
+        96
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        137
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        26
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        16
+      ]
+    },
+    {
+      "title": "サムライスピリッツ～アスラ斬魔伝～",
+      "page": [
+        182
+      ]
+    },
+    {
+      "title": "ショックトルーパーズ2ndスカッド",
+      "page": [
+        173
+      ]
+    },
+    {
+      "title": "スターウォーズ・トリロジー・アーケード",
+      "page": [
+        104
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        43
+      ]
+    },
+    {
+      "title": "ソニックウィングス",
+      "page": [
+        168
+      ]
+    },
+    {
+      "title": "対戦ホットギミック快楽天",
+      "page": [
+        188
+      ]
+    },
+    {
+      "title": "ダライアス外伝",
+      "page": [
+        86
+      ]
+    },
+    {
+      "title": "デイトナUSA2",
+      "page": [
+        40
+      ]
+    },
+    {
+      "title": "デッドオアアライブ++",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "てんこもりシューティング",
+      "page": [
+        96
+      ]
+    },
+    {
+      "title": "電車でGO!2",
+      "page": [
+        146
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        14
+      ]
+    },
+    {
+      "title": "バカバカパッション",
+      "page": [
+        94
+      ]
+    },
+    {
+      "title": "幕末浪漫第二幕 月華の剣士",
+      "page": [
+        94
+      ]
+    },
+    {
+      "title": "beatmania 3rdMIX",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "パズループ",
+      "page": [
+        93
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "フリップショット",
+      "page": [
+        93
+      ]
+    },
+    {
+      "title": "プリント倶楽部",
+      "page": [
+        184
+      ]
+    },
+    {
+      "title": "マジカルドロップ3",
+      "page": [
+        105
+      ]
+    },
+    {
+      "title": "featuringミッキー",
+      "page": [
+        123
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        30
+      ]
+    }
+  ]
+}

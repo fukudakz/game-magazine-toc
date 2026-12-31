@@ -1,0 +1,285 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 255,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "対戦格闘キャラとは？",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "春のプライズ大作戦",
+      "page": 92
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "NAOMIその現在と未来",
+      "page": 154
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "AOU速報",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ストリートファイターIII 3rdストライク新キャライラスト大公開",
+      "page": 3
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "戦狼伝説 WILD AMBITION",
+      "page": 6
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パワーストーン",
+      "page": 14
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ジョジョの奇妙な冒険",
+      "page": 18
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バトルギア",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "グラディウスIV",
+      "page": 165
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガントレット・レジェンド",
+      "page": 170
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スパイクアウト・ファイナルエディション",
+      "page": 162
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "設定資料集（アシュラブレード、すくすく犬福）",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 53
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 60
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気印通信",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんでも",
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 82
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 99
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "忍者通信",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "忍者道場",
+      "page": 108
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 152
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アシュラブレード",
+      "page": [
+        54
+      ]
+    },
+    {
+      "title": "L.A.マシンガン",
+      "page": [
+        178
+      ]
+    },
+    {
+      "title": "戦狼伝説 WILD AMBITION",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ガントレット・レジェンド",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        40,
+        180
+      ]
+    },
+    {
+      "title": "ギガウイング",
+      "page": [
+        174
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        165
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        45
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        18
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": [
+        3
+      ]
+    },
+    {
+      "title": "スパイクアウト ファイナルエディション",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "サムライスピリッツ 月華の剣士",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        28
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        14
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        52
+      ]
+    }
+  ]
+}

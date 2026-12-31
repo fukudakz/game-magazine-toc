@@ -1,0 +1,429 @@
+{
+  "bib": {
+    "identifier": "I176",
+    "title": "ゲーメスト",
+    "volume": 274,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7763",
+      "category": [
+        "advance"
+      ],
+      "description": "徹底攻略 有明地獄変",
+      "title": "AMショーの歩き方",
+      "page": 2
+    },
+    {
+      "identifier": "A7764",
+      "category": [
+        "advance"
+      ],
+      "description": "AMショーの目玉タイトルはこれだ！",
+      "title": "ビーマニシリーズ最新作",
+      "page": 3
+    },
+    {
+      "identifier": "A7765",
+      "category": [
+        "advance"
+      ],
+      "title": "SPAWN（仮）",
+      "page": 4
+    },
+    {
+      "identifier": "A7766",
+      "category": [
+        "advance"
+      ],
+      "title": "ストライダー飛竜2",
+      "page": 6
+    },
+    {
+      "identifier": "A7767",
+      "category": [
+        "advance"
+      ],
+      "title": "DEAD OR ALIVE 2",
+      "page": 8
+    },
+    {
+      "identifier": "A7768",
+      "category": [
+        "misc"
+      ],
+      "description": "AMショー特別企画",
+      "title": "AMショー あなたの知らない世界 ～知って得するショーの裏側～",
+      "page": 112
+    },
+    {
+      "identifier": "A7769",
+      "category": [
+        "review"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": 16
+    },
+    {
+      "identifier": "A7770",
+      "category": [
+        "review"
+      ],
+      "title": "鉄拳TAG TOURNAMENT",
+      "page": 14
+    },
+    {
+      "identifier": "A7771",
+      "category": [
+        "review"
+      ],
+      "title": "対戦ホットギミック3 デジタルサーフィン",
+      "page": 145
+    },
+    {
+      "identifier": "A7772",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 34
+    },
+    {
+      "identifier": "A7773",
+      "category": [
+        "strategy"
+      ],
+      "title": "ぐわんげ",
+      "page": 148
+    },
+    {
+      "identifier": "A7774",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターEX2 PLUS",
+      "page": 154
+    },
+    {
+      "identifier": "A7775",
+      "category": [
+        "column"
+      ],
+      "title": "近況報告",
+      "page": 58
+    },
+    {
+      "identifier": "A7776",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 62
+    },
+    {
+      "identifier": "A7777",
+      "category": [
+        "column"
+      ],
+      "title": "ダストオブヒューマン",
+      "page": 66
+    },
+    {
+      "identifier": "A7778",
+      "category": [
+        "misc"
+      ],
+      "title": "コナミエレログ通信",
+      "page": 72
+    },
+    {
+      "identifier": "A7779",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A7780",
+      "category": [
+        "submission"
+      ],
+      "title": "カプコンアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A7781",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 90
+    },
+    {
+      "identifier": "A7782",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 96
+    },
+    {
+      "identifier": "A7783",
+      "category": [
+        "column"
+      ],
+      "title": "帰ってきたレゲーの魂（スターウォーズ）",
+      "page": 102
+    },
+    {
+      "identifier": "A7784",
+      "category": [
+        "strategy"
+      ],
+      "title": "設定資料集（バカップルパッション2）",
+      "page": 105
+    },
+    {
+      "identifier": "A7785",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアクロニクル",
+      "page": 132
+    },
+    {
+      "identifier": "A7786",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 132
+    },
+    {
+      "identifier": "A7787",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 142
+    },
+    {
+      "identifier": "A7788",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 144
+    },
+    {
+      "identifier": "A7789",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 168
+    },
+    {
+      "identifier": "A7790",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストグッズ・書籍・コミック発売のお知らせ",
+      "page": 57
+    },
+    {
+      "identifier": "A7791",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 93
+    },
+    {
+      "identifier": "A7792",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック・グッズ発売のお知らせ",
+      "page": 94
+    },
+    {
+      "identifier": "A7793",
+      "category": [
+        "misc"
+      ],
+      "title": "新声社イベント出展のお知らせ",
+      "page": 95
+    },
+    {
+      "identifier": "A7794",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋広告",
+      "page": 104
+    },
+    {
+      "identifier": "A7795",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 143
+    },
+    {
+      "identifier": "A7796",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 172
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アイドル雀士スーチーパイIII",
+      "page": [
+        92
+      ]
+    },
+    {
+      "title": "F355 チャレンジ",
+      "page": [
+        164
+      ]
+    },
+    {
+      "title": "ギガウィング",
+      "page": [
+        44
+      ]
+    },
+    {
+      "title": "ギタージャム",
+      "page": [
+        158
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "グレート魔法大作戦（仮）",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ぐわんげ",
+      "page": [
+        148
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": [
+        16
+      ]
+    },
+    {
+      "title": "ジャイアントグラム 全日本プロレス2",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "消防士 ブレイブファイヤーファイターズ",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ストライダー飛竜2",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2プラス",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rdストライク",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "スポーツ（仮）",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "対戦ホットギミック3デジタルサーフィン",
+      "page": [
+        145
+      ]
+    },
+    {
+      "title": "タッチ・デ・ウノー！",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "鉄拳タッグトーナメント",
+      "page": [
+        14,
+        82,
+        108
+      ]
+    },
+    {
+      "title": "デッド・オア・アライブ2",
+      "page": [
+        8
+      ]
+    },
+    {
+      "title": "バカップルパッション2",
+      "page": [
+        160
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        52,
+        88
+      ]
+    },
+    {
+      "title": "ビートマニア5thMIX",
+      "page": [
+        3
+      ]
+    },
+    {
+      "title": "ファイナルファイトリベンジ",
+      "page": [
+        110
+      ]
+    },
+    {
+      "title": "ポップンミュージック3",
+      "page": [
+        3
+      ]
+    }
+  ]
+}

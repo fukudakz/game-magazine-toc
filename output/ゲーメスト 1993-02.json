@@ -2,7 +2,7 @@
   "bib": {
     "identifier": "RCGSa0000000",
     "title": "ゲーメスト",
-    "volume": 84,
+    "volume": 85,
     "issued": "1993",
     "llm-model": "gpt-6-luna"
   },
@@ -28,7 +28,7 @@
         "misc"
       ],
       "title": "ベストアクション",
-      "lead": "やはり格闘ゲームか?",
+      "lead": "やはり格闘ゲームが?",
       "page": 13
     },
     {
@@ -59,7 +59,7 @@
       "category": [
         "misc"
       ],
-      "title": "胸がすく投票式",
+      "title": "腹がすく授賞式",
       "page": 17
     },
     {
@@ -119,10 +119,110 @@
     },
     {
       "category": [
-        "misc"
+        "column"
       ],
       "title": "編集部座談会",
       "page": 28
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "お年賀状スペシャル！",
+      "page": 67
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "遅れてすみません",
+      "title": "大発表ゲーム感想論!!",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "怪獣王子の天使万歳",
+      "page": 52
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 59
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "かわら版",
+      "page": 87
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 90
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第8弾",
+      "title": "餓狼伝説―餓たる闘い―",
+      "page": 95
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 116
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 125
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "がんばったぞコーナー",
+      "page": 134
     },
     {
       "category": [
@@ -174,100 +274,6 @@
     },
     {
       "category": [
-        "column"
-      ],
-      "title": "怪獣王子の天使万歳",
-      "page": 52
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "東京ガリバー通信",
-      "page": 58
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "ゲーメストアイランド",
-      "page": 59
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "description": "新春大特集",
-      "title": "お年賀状スペシャル!",
-      "page": 67
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "コンスポ",
-      "page": 80
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "かわら版",
-      "page": 87
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "description": "遅れてすみません",
-      "title": "大流行ゲーム感謝論!!",
-      "page": 88
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "DOHUNコーナー",
-      "page": 90
-    },
-    {
-      "category": [
-        "comic"
-      ],
-      "description": "大評判連載第8弾",
-      "title": "餓狼伝説―餓えたる闘い―",
-      "page": 95
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "DISC BOX",
-      "page": 112
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "インフォメーション",
-      "page": 116
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "プレゼント",
-      "page": 118
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "title": "ハイスコア",
-      "page": 125
-    },
-    {
-      "category": [
         "strategy"
       ],
       "description": "金の斧で敵をなぎ倒せ!",
@@ -286,16 +292,9 @@
       "category": [
         "strategy"
       ],
-      "description": "コスモを散らせるな!",
+      "description": "コスモを跳ばせるな!",
       "title": "コズモギャング・ザ・ビデオ",
       "page": 140
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "がんばったぜコーナー",
-      "page": 134
     },
     {
       "category": [
@@ -317,8 +316,8 @@
       "category": [
         "advance"
       ],
-      "description": "これでキミもバッチリになれ!",
-      "title": "スーパーリアル麻雀 PIV",
+      "description": "これでキミもバッチリになった!",
+      "title": "スーパリアル麻雀 PIV",
       "page": 144
     },
     {

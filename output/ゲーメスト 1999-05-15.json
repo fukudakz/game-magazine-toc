@@ -1,0 +1,343 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 260,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ！",
+      "title": "「鉄拳」最新作",
+      "page": 2
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "第2回",
+      "title": "船水紀孝氏インタビュー",
+      "interviewee": [
+        "船水紀孝"
+      ],
+      "page": 62
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "武力～BURIKI ONE in TOKYO～",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クレイジータクシー",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "エアラインパイロッツ",
+      "page": 25
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ギガウィング",
+      "page": 20
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルバクレイド",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグX",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ジョジョの奇妙な冒険",
+      "page": 24
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "グラディウスIV",
+      "page": 153
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集（スーパーリアル麻雀VS）",
+      "page": 105
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ストリートファイター・アーケード通信",
+      "page": 88
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 57
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中身",
+      "page": 64
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 73
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 82
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 91
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "猛者通信",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 100
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "読者論文",
+      "page": 102
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア2",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 144
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アンダーグラウンド",
+      "page": [
+        87
+      ]
+    },
+    {
+      "title": "エアラインパイロッツ",
+      "page": [
+        25
+      ]
+    },
+    {
+      "title": "餓狼伝説WILD AMBITION",
+      "page": [
+        40
+      ]
+    },
+    {
+      "title": "ガントレットレジェンド",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        44
+      ]
+    },
+    {
+      "title": "ギガウィング",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "ギャロップレーサー3",
+      "page": [
+        86
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        156
+      ]
+    },
+    {
+      "title": "クレイジータクシー",
+      "page": [
+        16
+      ]
+    },
+    {
+      "title": "500GP",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "スパイクアウト・ファイナルエディション",
+      "page": [
+        122
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "ゾンビリベンジ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "対戦ホットギミック快楽天",
+      "page": [
+        132
+      ]
+    },
+    {
+      "title": "鉄拳最新作（仮）",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "バトルバクレイド",
+      "page": [
+        28
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        115
+      ]
+    },
+    {
+      "title": "バランスストライク",
+      "page": [
+        168
+      ]
+    },
+    {
+      "title": "武力～BURIKI ONE in TOKYO～",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "メタルスラッグX",
+      "page": [
+        30
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        128
+      ]
+    },
+    {
+      "title": "電撃スクールエンジェル",
+      "page": [
+        168
+      ]
+    }
+  ]
+}

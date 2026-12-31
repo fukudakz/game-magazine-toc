@@ -1,0 +1,473 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 146,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "コナミ格ゲーの登場!",
+      "title": "ドラグーンマイト",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "豪血寺きたぜ!",
+      "title": "豪血寺外伝 最強伝説",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "今度は自機10機種",
+      "title": "ソニックウィングス3",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "PCエンジンのあのキャラが…",
+      "title": "天外魔境真伝",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "全キャラコマンド公開",
+      "title": "ストリートファイターZERO",
+      "page": 20
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新ボス登場!その名は…",
+      "title": "ワールドヒーローズパーフェクト",
+      "page": 32
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "あの兄が帰ってくる!",
+      "title": "餓狼伝説3",
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ別に徹底攻略",
+      "title": "首領蜂",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "究極の対戦攻略",
+      "title": "ヴァンパイアハンター",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "「1」がテクスチャーで復活!",
+      "title": "バーチャファイターリミックス",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "スペシャル攻略のススメ",
+      "title": "ツインビーやっほー!",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "起き攻め徹底分析",
+      "title": "ヴァンパイアハンター",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラウをクラッシュせよ!",
+      "title": "バーチャファイター2",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "エンディングを迎える…",
+      "title": "アウトフォクシーズ",
+      "page": 71
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "真・獅子王見参!",
+      "title": "風雲黙示録",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦ボス攻略",
+      "title": "水滸演武",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中世格闘にこそ極まる",
+      "title": "ゴールデンアックス・ザ・デュエル",
+      "page": 81
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これで最終回!",
+      "title": "ダブルドラゴン",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ攻略大詰め",
+      "title": "P-47 Aces",
+      "page": 88
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ルーミ&アルバン稼ぎ",
+      "title": "ギャラクシーファイト",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "パワーアップコマンドもあるよ",
+      "title": "バブルシンフォニー",
+      "page": 123
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボス4機種を使いこなせ!",
+      "title": "サイバーボッツ",
+      "page": 169
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "オススメ機種はコレだ!",
+      "title": "STRIKERS1945",
+      "page": 176
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "T.T.パターンを見よ",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 179
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "機種ごとに戦略を組み立てる",
+      "title": "エアーコンバット22",
+      "page": 184
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "潰せ潰せ潰せぇ〜!!",
+      "title": "エレベーターアクションリターンズ",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "日本代表を使いこなせ",
+      "title": "バーチャストライカー",
+      "page": 188
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "祝・ジャッキー来日",
+      "title": "ジャッキーチェン クンフーマスター",
+      "page": 190
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "超人学園ゴウカイザー",
+      "page": 193
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バイパーフェイズワン",
+      "page": 196
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "GREAT 1000 MILES RALLY2",
+      "page": 198
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "レールチェイス2",
+      "page": 199
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "サイバーサイクルズ",
+      "page": 200
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クールライダーズ",
+      "page": 202
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ネットワーク",
+      "page": 204
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "エジホン探偵事務所",
+      "page": 205
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ススめ!マイルスマイルズ",
+      "page": 206
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 117
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "闘わら板",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケーター",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム感覚論文",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "モータースポーツ",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万華鏡",
+      "page": 141
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 142
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH. JUNコーナー",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 148
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストナイト",
+      "page": 149
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "狙うはハイスコア2",
+      "page": 154
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "情報スクウェア・インフォメーション",
+      "page": 150
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー・グッズ通信販売",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "基板大放出!プレゼントページ",
+      "page": 164
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "夏のイベントお知らせ",
+      "page": 192
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアハンタームック発売中",
+      "page": 207
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "LoveS秋葉原のVF2決戦!",
+      "page": 208
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX創刊のお知らせ",
+      "page": 210
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "餓狼伝説3ガムック・ビデオで登場",
+      "page": 212
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "VF2 AC2 NOW ON SALE",
+      "page": 214
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "増刊・ビデオのラインナップ",
+      "page": 216
+    }
+  ]
+}

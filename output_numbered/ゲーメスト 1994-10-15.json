@@ -1,0 +1,468 @@
+{
+  "bib": {
+    "identifier": "I82",
+    "title": "ゲーメスト",
+    "volume": 127,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3090",
+      "category": [
+        "advance"
+      ],
+      "description": "画面写真入手スクープ!",
+      "title": "バーチャファイター2",
+      "page": 2
+    },
+    {
+      "identifier": "A3091",
+      "category": [
+        "advance"
+      ],
+      "description": "1画面筐体で名作復活!",
+      "title": "ダライアス外伝",
+      "page": 6
+    },
+    {
+      "identifier": "A3092",
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラクタースクープだ!",
+      "title": "真サムライスピリッツ",
+      "page": 8
+    },
+    {
+      "identifier": "A3093",
+      "category": [
+        "strategy"
+      ],
+      "description": "10キャラの必殺技紹介!",
+      "title": "スーパーマッスルボマー",
+      "page": 20
+    },
+    {
+      "identifier": "A3094",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦＆CPU本格攻略",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 26
+    },
+    {
+      "identifier": "A3095",
+      "category": [
+        "strategy"
+      ],
+      "description": "デミトリ完璧対戦攻略",
+      "title": "ヴァンパイア",
+      "page": 42
+    },
+    {
+      "identifier": "A3096",
+      "category": [
+        "strategy"
+      ],
+      "title": "ヴァンパイア",
+      "page": 46
+    },
+    {
+      "identifier": "A3097",
+      "category": [
+        "strategy"
+      ],
+      "description": "8〜10面で1周クリア",
+      "title": "ソニックウィングス2",
+      "page": 54
+    },
+    {
+      "identifier": "A3098",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ最終面突入",
+      "title": "マジンガーZ",
+      "page": 58
+    },
+    {
+      "identifier": "A3099",
+      "category": [
+        "strategy"
+      ],
+      "description": "カゲ対戦攻略完全版",
+      "title": "バーチャファイター",
+      "page": 62
+    },
+    {
+      "identifier": "A3100",
+      "category": [
+        "strategy"
+      ],
+      "description": "中級タイムトライアル!",
+      "title": "DAYTONA USA",
+      "page": 66
+    },
+    {
+      "identifier": "A3101",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボスはもらった!",
+      "title": "ジオストーム",
+      "page": 69
+    },
+    {
+      "identifier": "A3102",
+      "category": [
+        "strategy"
+      ],
+      "description": "初級マニュアル攻略",
+      "title": "リッジレーサー2",
+      "page": 72
+    },
+    {
+      "identifier": "A3103",
+      "category": [
+        "strategy"
+      ],
+      "description": "連鎖の作り方・応用編",
+      "title": "スタックコラムス",
+      "page": 74
+    },
+    {
+      "identifier": "A3104",
+      "category": [
+        "strategy"
+      ],
+      "description": "異色のクレーンゲーム",
+      "title": "フラッシュチャンス",
+      "page": 76
+    },
+    {
+      "identifier": "A3105",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームの穴",
+      "page": 80
+    },
+    {
+      "identifier": "A3106",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳再び",
+      "page": 82
+    },
+    {
+      "identifier": "A3107",
+      "category": [
+        "misc"
+      ],
+      "title": "「サムライスピリッツ」の謎本が登場",
+      "page": 83
+    },
+    {
+      "identifier": "A3108",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー海賊",
+      "page": 84
+    },
+    {
+      "identifier": "A3109",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアランド",
+      "page": 85
+    },
+    {
+      "identifier": "A3110",
+      "category": [
+        "strategy"
+      ],
+      "description": "連続技で対戦はもらった!",
+      "title": "痛快GANGAN行進曲",
+      "page": 94
+    },
+    {
+      "identifier": "A3111",
+      "category": [
+        "misc"
+      ],
+      "title": "お待たせ!「ヴァンパイア」増刊登場!!",
+      "page": 102
+    },
+    {
+      "identifier": "A3112",
+      "category": [
+        "misc"
+      ],
+      "title": "ストII豪華増刊リリース決定!",
+      "page": 104
+    },
+    {
+      "identifier": "A3113",
+      "category": [
+        "misc"
+      ],
+      "title": "「キングオブファイターズ'94」増刊も出るぞ!",
+      "page": 105
+    },
+    {
+      "identifier": "A3114",
+      "category": [
+        "column"
+      ],
+      "title": "コスモス",
+      "page": 106
+    },
+    {
+      "identifier": "A3115",
+      "category": [
+        "column"
+      ],
+      "title": "星屑から板",
+      "page": 113
+    },
+    {
+      "identifier": "A3116",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 114
+    },
+    {
+      "identifier": "A3117",
+      "category": [
+        "column"
+      ],
+      "title": "馬場環境",
+      "page": 115
+    },
+    {
+      "identifier": "A3118",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 116
+    },
+    {
+      "identifier": "A3119",
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 118
+    },
+    {
+      "identifier": "A3120",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 120
+    },
+    {
+      "identifier": "A3121",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第3回!",
+      "creator": [
+        "天野邦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 121
+    },
+    {
+      "identifier": "A3122",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "identifier": "A3123",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 141
+    },
+    {
+      "identifier": "A3124",
+      "category": [
+        "misc"
+      ],
+      "title": "鈴鹿情報も載ってるインフォメーション",
+      "page": 142
+    },
+    {
+      "identifier": "A3125",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 144
+    },
+    {
+      "identifier": "A3126",
+      "category": [
+        "misc"
+      ],
+      "title": "ここなら買える!!バックナンバー常備店",
+      "page": 154
+    },
+    {
+      "identifier": "A3127",
+      "category": [
+        "misc"
+      ],
+      "title": "出血御礼!プレゼント発表",
+      "page": 158
+    },
+    {
+      "identifier": "A3128",
+      "category": [
+        "strategy"
+      ],
+      "description": "2,3面を大攻略",
+      "title": "疾風魔法大作戦",
+      "page": 161
+    },
+    {
+      "identifier": "A3129",
+      "category": [
+        "strategy"
+      ],
+      "description": "ジオン＆ドム攻略",
+      "title": "機動戦士ガンダムEX-REVUE",
+      "page": 164
+    },
+    {
+      "identifier": "A3130",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦基礎を伝授!",
+      "title": "カイザー ナックル",
+      "page": 168
+    },
+    {
+      "identifier": "A3131",
+      "category": [
+        "strategy"
+      ],
+      "description": "自機別ドッグファイト",
+      "title": "WING WAR",
+      "page": 171
+    },
+    {
+      "identifier": "A3132",
+      "category": [
+        "strategy"
+      ],
+      "description": "初級面のナゾに迫る!",
+      "title": "雷電DX",
+      "page": 178
+    },
+    {
+      "identifier": "A3133",
+      "category": [
+        "strategy"
+      ],
+      "description": "自機5機の性能を完全網羅",
+      "title": "ガンバード",
+      "page": 182
+    },
+    {
+      "identifier": "A3134",
+      "category": [
+        "advance"
+      ],
+      "description": "新画面写真独占入手",
+      "title": "スーパーリアル麻雀PV",
+      "page": 186
+    },
+    {
+      "identifier": "A3135",
+      "category": [
+        "strategy"
+      ],
+      "description": "連鎖早わかり分解図",
+      "title": "対戦ぱずるだま",
+      "page": 188
+    },
+    {
+      "identifier": "A3136",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミニゲーム別攻略編",
+      "title": "イチダントアール",
+      "page": 190
+    },
+    {
+      "identifier": "A3137",
+      "category": [
+        "advance"
+      ],
+      "description": "大正巫女の格闘ゲームスクープ",
+      "title": "超人学園ゴウカイザー",
+      "page": 192
+    },
+    {
+      "identifier": "A3138",
+      "category": [
+        "advance"
+      ],
+      "description": "名作がNEO-GEO復活",
+      "title": "ダブルドラゴン",
+      "page": 193
+    },
+    {
+      "identifier": "A3139",
+      "category": [
+        "advance"
+      ],
+      "description": "タンクの躍動感を堪能",
+      "title": "デザートタンク",
+      "page": 194
+    },
+    {
+      "identifier": "A3140",
+      "category": [
+        "advance"
+      ],
+      "description": "テクモの期待印新シュー",
+      "title": "エイトフォース",
+      "page": 195
+    },
+    {
+      "identifier": "A3141",
+      "category": [
+        "misc"
+      ],
+      "title": "今秋も発売決定の増刊・既刊本リスト",
+      "page": 197
+    },
+    {
+      "identifier": "A3142",
+      "category": [
+        "misc"
+      ],
+      "title": "CD・ビデオリリース予定",
+      "page": 198
+    }
+  ]
+}

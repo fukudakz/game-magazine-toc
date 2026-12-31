@@ -1,0 +1,422 @@
+{
+  "bib": {
+    "identifier": "I150",
+    "title": "ゲーメスト",
+    "volume": 215,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6747",
+      "category": [
+        "review"
+      ],
+      "description": "カプコン歴代ヒーロー＆ヒロイン総出演",
+      "title": "MARVEL VS. CAPCOM CLASH OF SUPER HEROES",
+      "page": 2
+    },
+    {
+      "identifier": "A6748",
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラついに登場",
+      "title": "ファイティングバイパーズ2（仮）",
+      "page": 8
+    },
+    {
+      "identifier": "A6749",
+      "category": [
+        "advance"
+      ],
+      "description": "サターンのにやけ顔、再び",
+      "title": "スターグラディエイター2",
+      "page": 10
+    },
+    {
+      "identifier": "A6750",
+      "category": [
+        "advance"
+      ],
+      "description": "アリカ待望の最新作",
+      "title": "ストリートファイターEX2",
+      "page": 12
+    },
+    {
+      "identifier": "A6751",
+      "category": [
+        "strategy"
+      ],
+      "description": "ムサシ公認！",
+      "title": "月華の剣士",
+      "page": 14
+    },
+    {
+      "identifier": "A6752",
+      "category": [
+        "strategy"
+      ],
+      "description": "初心者底上げ計画始動！",
+      "title": "私立ジャスティス学園",
+      "page": 26
+    },
+    {
+      "identifier": "A6753",
+      "category": [
+        "review"
+      ],
+      "description": "今度は新幹線",
+      "title": "電車でGO!2 高速編",
+      "page": 38
+    },
+    {
+      "identifier": "A6754",
+      "category": [
+        "interview"
+      ],
+      "description": "祝！発売記念 開発者インタビュー",
+      "title": "タイトーGM2名物男 開発者・菊池正行氏が語る『電車でGO!2 高速編』",
+      "interviewee": [
+        "菊池正行"
+      ],
+      "page": 40
+    },
+    {
+      "identifier": "A6755",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 42
+    },
+    {
+      "identifier": "A6756",
+      "category": [
+        "strategy"
+      ],
+      "title": "花組対戦コラムス",
+      "page": 50
+    },
+    {
+      "identifier": "A6757",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウィンターヒート",
+      "page": 51
+    },
+    {
+      "identifier": "A6758",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 52
+    },
+    {
+      "identifier": "A6759",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウォータースキー",
+      "page": 54
+    },
+    {
+      "identifier": "A6760",
+      "category": [
+        "strategy"
+      ],
+      "title": "モーターレイド",
+      "page": 57
+    },
+    {
+      "identifier": "A6761",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 62
+    },
+    {
+      "identifier": "A6762",
+      "category": [
+        "strategy"
+      ],
+      "title": "侍魂 SAMURAI SPIRITS",
+      "page": 64
+    },
+    {
+      "identifier": "A6763",
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 66
+    },
+    {
+      "identifier": "A6764",
+      "category": [
+        "comic"
+      ],
+      "title": "第7話 ストリートファイターIII RYU-FINAL ～闘いの先に～",
+      "page": 69
+    },
+    {
+      "identifier": "A6765",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 86
+    },
+    {
+      "identifier": "A6766",
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ロ通信",
+      "page": 92
+    },
+    {
+      "identifier": "A6767",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 93
+    },
+    {
+      "identifier": "A6768",
+      "category": [
+        "review"
+      ],
+      "title": "オペレーションチャレンジ ORATORIO TANGRAM",
+      "page": 104
+    },
+    {
+      "identifier": "A6769",
+      "category": [
+        "review"
+      ],
+      "title": "グッドバス",
+      "page": 106
+    },
+    {
+      "identifier": "A6770",
+      "category": [
+        "misc"
+      ],
+      "title": "SSソフト 速攻生徒会",
+      "page": 110
+    },
+    {
+      "identifier": "A6771",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 112
+    },
+    {
+      "identifier": "A6772",
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ？",
+      "page": 120
+    },
+    {
+      "identifier": "A6773",
+      "category": [
+        "submission"
+      ],
+      "title": "DOUJINコーナー",
+      "page": 122
+    },
+    {
+      "identifier": "A6774",
+      "category": [
+        "column"
+      ],
+      "title": "小林まつみの素敵なLove for You",
+      "page": 124
+    },
+    {
+      "identifier": "A6775",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまるかじりコーナー",
+      "page": 125
+    },
+    {
+      "identifier": "A6776",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたび",
+      "page": 126
+    },
+    {
+      "identifier": "A6777",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 128
+    },
+    {
+      "identifier": "A6778",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 130
+    },
+    {
+      "identifier": "A6779",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 131
+    },
+    {
+      "identifier": "A6780",
+      "category": [
+        "review"
+      ],
+      "title": "エアガイツ",
+      "page": 150
+    },
+    {
+      "identifier": "A6781",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 162
+    },
+    {
+      "identifier": "A6782",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 174
+    },
+    {
+      "identifier": "A6783",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 176
+    },
+    {
+      "identifier": "A6784",
+      "category": [
+        "strategy"
+      ],
+      "title": "アームドポリス バトライダー",
+      "page": 178
+    },
+    {
+      "identifier": "A6785",
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイターズ2",
+      "page": 186
+    },
+    {
+      "identifier": "A6786",
+      "category": [
+        "review"
+      ],
+      "title": "ブレイジングスター",
+      "page": 190
+    },
+    {
+      "identifier": "A6787",
+      "category": [
+        "review"
+      ],
+      "title": "メタルスラッグ2",
+      "page": 192
+    },
+    {
+      "identifier": "A6788",
+      "category": [
+        "review"
+      ],
+      "title": "子育てクイズ マイエンジェル2",
+      "page": 194
+    },
+    {
+      "identifier": "A6789",
+      "category": [
+        "advance"
+      ],
+      "title": "リベログランデ",
+      "page": 196
+    },
+    {
+      "identifier": "A6790",
+      "category": [
+        "advance"
+      ],
+      "title": "デッド オア アライブ プラスプラス",
+      "page": 198
+    },
+    {
+      "identifier": "A6791",
+      "category": [
+        "advance"
+      ],
+      "title": "クールボーダーズ レーシングジャム",
+      "page": 199
+    },
+    {
+      "identifier": "A6792",
+      "category": [
+        "misc"
+      ],
+      "title": "ハーレーダビッドソン",
+      "page": 202
+    },
+    {
+      "identifier": "A6793",
+      "category": [
+        "misc"
+      ],
+      "title": "スキーチャンプ",
+      "page": 203
+    },
+    {
+      "identifier": "A6794",
+      "category": [
+        "misc"
+      ],
+      "title": "モトクロスGO!",
+      "page": 204
+    },
+    {
+      "identifier": "A6795",
+      "category": [
+        "misc"
+      ],
+      "title": "ファイティング武術",
+      "page": 206
+    },
+    {
+      "identifier": "A6796",
+      "category": [
+        "misc"
+      ],
+      "title": "ゼロガンナー",
+      "page": 210
+    }
+  ]
+}

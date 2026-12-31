@@ -1,0 +1,367 @@
+{
+  "bib": {
+    "identifier": "I94",
+    "title": "ゲーメスト",
+    "volume": 141,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3667",
+      "category": [
+        "advance"
+      ],
+      "description": "これで新キャラもバッチリ!!",
+      "title": "ヴァンパイア ハンター",
+      "page": 2
+    },
+    {
+      "identifier": "A3668",
+      "category": [
+        "advance"
+      ],
+      "description": "コマンド大会開催!!",
+      "title": "餓狼伝説3",
+      "page": 21
+    },
+    {
+      "identifier": "A3669",
+      "category": [
+        "advance"
+      ],
+      "description": "イベント情報もあり!",
+      "title": "ツインビー ヤッホー!",
+      "page": 33
+    },
+    {
+      "identifier": "A3670",
+      "category": [
+        "advance"
+      ],
+      "description": "実写取り込みのデジタイズ格闘",
+      "title": "ストリートファイター ザ・ムービー",
+      "page": 36
+    },
+    {
+      "identifier": "A3671",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに発売! 美少女戦士登場!!",
+      "title": "美少女戦士セーラームーン",
+      "page": 38
+    },
+    {
+      "identifier": "A3672",
+      "category": [
+        "strategy"
+      ],
+      "description": "ダイヤグラム公開!",
+      "title": "X-MEN",
+      "page": 40
+    },
+    {
+      "identifier": "A3673",
+      "category": [
+        "strategy"
+      ],
+      "description": "5キャラ対戦攻略",
+      "title": "バーチャファイター2",
+      "page": 43
+    },
+    {
+      "identifier": "A3674",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ4、5、6突破",
+      "title": "ウルトラ警備隊",
+      "page": 56
+    },
+    {
+      "identifier": "A3675",
+      "category": [
+        "strategy"
+      ],
+      "description": "クイズだって攻略する!",
+      "title": "クイズ殿様の野望2 全国版",
+      "page": 60
+    },
+    {
+      "identifier": "A3676",
+      "category": [
+        "strategy"
+      ],
+      "description": "超上級って何!?",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 72
+    },
+    {
+      "identifier": "A3677",
+      "category": [
+        "strategy"
+      ],
+      "description": "中級をさらに速く!",
+      "title": "エースドライバー",
+      "page": 76
+    },
+    {
+      "identifier": "A3678",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラストステージまで突っ走れ!",
+      "title": "グレート1000マイルズラリー",
+      "page": 78
+    },
+    {
+      "identifier": "A3679",
+      "category": [
+        "strategy"
+      ],
+      "description": "得点効率を考える",
+      "title": "ぷよぷよ通",
+      "page": 80
+    },
+    {
+      "identifier": "A3680",
+      "category": [
+        "strategy"
+      ],
+      "description": "連続技、CPU攻略",
+      "title": "ダブルドラゴン",
+      "page": 104
+    },
+    {
+      "identifier": "A3681",
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムアタック!!",
+      "title": "鉄拳",
+      "page": 176
+    },
+    {
+      "identifier": "A3682",
+      "category": [
+        "strategy"
+      ],
+      "description": "ムズいCPUもコレでOK!",
+      "title": "ギャラクシーファイト",
+      "page": 185
+    },
+    {
+      "identifier": "A3683",
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ連続技特集!",
+      "title": "水滸演武",
+      "page": 194
+    },
+    {
+      "identifier": "A3684",
+      "category": [
+        "strategy"
+      ],
+      "description": "新しい対戦ゲーを攻略!",
+      "title": "アウトフォクシーズ",
+      "page": 198
+    },
+    {
+      "identifier": "A3685",
+      "category": [
+        "advance"
+      ],
+      "title": "ゴールデンアックス・ザ・デュエル",
+      "page": 205
+    },
+    {
+      "identifier": "A3686",
+      "category": [
+        "advance"
+      ],
+      "title": "ぱくぱくアニマル",
+      "page": 206
+    },
+    {
+      "identifier": "A3687",
+      "category": [
+        "advance"
+      ],
+      "title": "タイムボカン",
+      "page": 207
+    },
+    {
+      "identifier": "A3688",
+      "category": [
+        "advance"
+      ],
+      "title": "スピードキング",
+      "page": 208
+    },
+    {
+      "identifier": "A3689",
+      "category": [
+        "misc"
+      ],
+      "title": "AOUエキスポ特集",
+      "page": 62
+    },
+    {
+      "identifier": "A3690",
+      "category": [
+        "strategy",
+        "column"
+      ],
+      "description": "好評連載第15回!",
+      "title": "龍虎の拳2",
+      "page": 135
+    },
+    {
+      "identifier": "A3691",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 94
+    },
+    {
+      "identifier": "A3692",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 95
+    },
+    {
+      "identifier": "A3693",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 112
+    },
+    {
+      "identifier": "A3694",
+      "category": [
+        "submission"
+      ],
+      "title": "カラー版 ゲーメストアイランド",
+      "page": 115
+    },
+    {
+      "identifier": "A3695",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 124
+    },
+    {
+      "identifier": "A3696",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 126
+    },
+    {
+      "identifier": "A3697",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 152
+    },
+    {
+      "identifier": "A3698",
+      "category": [
+        "misc"
+      ],
+      "title": "めざせハイスコア",
+      "page": 160
+    },
+    {
+      "identifier": "A3699",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2 Act.2ムックのお知らせ",
+      "page": 42
+    },
+    {
+      "identifier": "A3700",
+      "category": [
+        "misc"
+      ],
+      "title": "パーソナリティも決まったよ! ゲーメストのラジオ",
+      "page": 153
+    },
+    {
+      "identifier": "A3701",
+      "category": [
+        "misc"
+      ],
+      "title": "新コーナー誕生! インフォメーション",
+      "page": 154
+    },
+    {
+      "identifier": "A3702",
+      "category": [
+        "misc"
+      ],
+      "title": "探してたモノがここにある! バックナンバー常備店",
+      "page": 158
+    },
+    {
+      "identifier": "A3703",
+      "category": [
+        "misc"
+      ],
+      "title": "AOUショー記念第2弾プレゼント",
+      "page": 170
+    },
+    {
+      "identifier": "A3704",
+      "category": [
+        "misc"
+      ],
+      "title": "間もなく発売! 鉄拳ムック",
+      "page": 181
+    },
+    {
+      "identifier": "A3705",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア ハンター大会のお知らせ",
+      "page": 182
+    },
+    {
+      "identifier": "A3706",
+      "category": [
+        "misc"
+      ],
+      "title": "ギャラクシーファイトムックのお知らせ",
+      "page": 184
+    },
+    {
+      "identifier": "A3707",
+      "category": [
+        "misc"
+      ],
+      "title": "ついに創刊!「ゲーメストワールド」のお知らせ",
+      "page": 201
+    },
+    {
+      "identifier": "A3708",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、既刊、CD、ビデオのお知らせ",
+      "page": 202
+    }
+  ]
+}

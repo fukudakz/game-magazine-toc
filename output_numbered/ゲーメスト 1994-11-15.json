@@ -1,0 +1,458 @@
+{
+  "bib": {
+    "identifier": "I84",
+    "title": "ゲーメスト",
+    "volume": 130,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3191",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコのポリゴン格闘ゲーム登場",
+      "title": "鉄拳",
+      "page": 2
+    },
+    {
+      "identifier": "A3192",
+      "category": [
+        "advance"
+      ],
+      "description": "AMショー見参！F1ゲーム",
+      "title": "エースドライバー",
+      "page": 4
+    },
+    {
+      "identifier": "A3193",
+      "category": [
+        "advance"
+      ],
+      "description": "アメコミがアクションゲームになった",
+      "title": "X-MEN",
+      "page": 6
+    },
+    {
+      "identifier": "A3194",
+      "category": [
+        "strategy"
+      ],
+      "description": "A～Fゾーン徹底攻略",
+      "title": "ダライアス外伝",
+      "page": 8
+    },
+    {
+      "identifier": "A3195",
+      "category": [
+        "strategy"
+      ],
+      "description": "これが新キャラの基本だ",
+      "title": "真サムライスピリッツ",
+      "page": 16
+    },
+    {
+      "identifier": "A3196",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別CPUパターン解析",
+      "title": "スーパーマッスルボマー",
+      "page": 24
+    },
+    {
+      "identifier": "A3197",
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラ・オフィシャルCG入手",
+      "title": "バーチャファイター2",
+      "page": 29
+    },
+    {
+      "identifier": "A3198",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボスの名はルガール！",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 32
+    },
+    {
+      "identifier": "A3199",
+      "category": [
+        "strategy"
+      ],
+      "description": "旧キャラの謎",
+      "title": "裏・餓狼伝説2",
+      "page": 97
+    },
+    {
+      "identifier": "A3200",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦・CPU戦のツボを一刺し",
+      "title": "ヴァンパイア",
+      "page": 50
+    },
+    {
+      "identifier": "A3201",
+      "category": [
+        "strategy"
+      ],
+      "description": "3人のボスキャラ出現！",
+      "title": "カイザーナックル",
+      "page": 60
+    },
+    {
+      "identifier": "A3202",
+      "category": [
+        "strategy"
+      ],
+      "description": "めざせ全1ハイスコア",
+      "title": "痛快ガンガン行進曲",
+      "page": 65
+    },
+    {
+      "identifier": "A3203",
+      "category": [
+        "strategy"
+      ],
+      "description": "初級・中級フルスロットル！",
+      "title": "DAYTONA USA",
+      "page": 68
+    },
+    {
+      "identifier": "A3204",
+      "category": [
+        "strategy"
+      ],
+      "description": "ジオン・ド・ドメルがマイキャラ化",
+      "title": "機動戦士ガンダムEX-REVUE",
+      "page": 70
+    },
+    {
+      "identifier": "A3205",
+      "category": [
+        "strategy"
+      ],
+      "description": "見たかタンクの底力！",
+      "title": "デザートタンク",
+      "page": 73
+    },
+    {
+      "identifier": "A3206",
+      "category": [
+        "strategy"
+      ],
+      "description": "ザコキャラ完全データ集",
+      "title": "ダライアス外伝",
+      "page": 76
+    },
+    {
+      "identifier": "A3207",
+      "category": [
+        "strategy"
+      ],
+      "description": "5～6面を駆け抜ける",
+      "title": "ガンバード",
+      "page": 161
+    },
+    {
+      "identifier": "A3208",
+      "category": [
+        "strategy"
+      ],
+      "description": "続・ステージ攻略",
+      "title": "疾風魔法大作戦",
+      "page": 166
+    },
+    {
+      "identifier": "A3209",
+      "category": [
+        "interview"
+      ],
+      "description": "開発スタッフ・内田さん直撃",
+      "title": "WING WAR",
+      "page": 170
+    },
+    {
+      "identifier": "A3210",
+      "category": [
+        "strategy"
+      ],
+      "description": "進め8面の大空！",
+      "title": "雷電DX",
+      "page": 176
+    },
+    {
+      "identifier": "A3211",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ本格攻略開始！",
+      "title": "バーチャコップ",
+      "page": 178
+    },
+    {
+      "identifier": "A3212",
+      "category": [
+        "strategy"
+      ],
+      "description": "理不尽世界の縦シュー攻略",
+      "title": "ずんずん教の野望",
+      "page": 180
+    },
+    {
+      "identifier": "A3213",
+      "category": [
+        "review"
+      ],
+      "title": "パワードギア",
+      "page": 182
+    },
+    {
+      "identifier": "A3214",
+      "category": [
+        "review"
+      ],
+      "title": "スーパーリアル麻雀PV",
+      "page": 186
+    },
+    {
+      "identifier": "A3215",
+      "category": [
+        "review"
+      ],
+      "title": "美少女雀士セーラームーン",
+      "page": 188
+    },
+    {
+      "identifier": "A3216",
+      "category": [
+        "review"
+      ],
+      "title": "クイズ＆ドラゴンズ",
+      "page": 190
+    },
+    {
+      "identifier": "A3217",
+      "category": [
+        "review"
+      ],
+      "title": "サッカースーパースターズ",
+      "page": 192
+    },
+    {
+      "identifier": "A3218",
+      "category": [
+        "review"
+      ],
+      "title": "レッドプラネット",
+      "page": 193
+    },
+    {
+      "identifier": "A3219",
+      "category": [
+        "review"
+      ],
+      "title": "ガンバード",
+      "page": 194
+    },
+    {
+      "identifier": "A3220",
+      "category": [
+        "review"
+      ],
+      "title": "パワースパイクスII",
+      "page": 195
+    },
+    {
+      "identifier": "A3221",
+      "category": [
+        "review"
+      ],
+      "title": "ダブルドラゴン",
+      "page": 196
+    },
+    {
+      "identifier": "A3222",
+      "category": [
+        "review"
+      ],
+      "title": "超人学園ゴウカイザー",
+      "page": 197
+    },
+    {
+      "identifier": "A3223",
+      "category": [
+        "review"
+      ],
+      "title": "グレート1000マイルズラリー",
+      "page": 198
+    },
+    {
+      "identifier": "A3224",
+      "category": [
+        "review"
+      ],
+      "title": "プレイジングトルネード",
+      "page": 199
+    },
+    {
+      "identifier": "A3225",
+      "category": [
+        "review"
+      ],
+      "title": "がんばれギンくん",
+      "page": 200
+    },
+    {
+      "identifier": "A3226",
+      "category": [
+        "misc"
+      ],
+      "title": "熱闘！ヴァンパイア大会",
+      "page": 46
+    },
+    {
+      "identifier": "A3227",
+      "category": [
+        "interview"
+      ],
+      "title": "豪血寺2開発者インタビュー",
+      "page": 100
+    },
+    {
+      "identifier": "A3228",
+      "category": [
+        "interview"
+      ],
+      "description": "ストII楽譜集緊急企画!!",
+      "title": "モニター読者VSさわたり対談",
+      "interviewee": [
+        "さわたり"
+      ],
+      "page": 84
+    },
+    {
+      "identifier": "A3229",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第5回！",
+      "title": "龍虎の拳2",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "page": 117
+    },
+    {
+      "identifier": "A3230",
+      "category": [
+        "column"
+      ],
+      "title": "天地万有",
+      "page": 83
+    },
+    {
+      "identifier": "A3231",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の穴",
+      "page": 86
+    },
+    {
+      "identifier": "A3232",
+      "category": [
+        "column"
+      ],
+      "title": "ガバリ一通信",
+      "page": 88
+    },
+    {
+      "identifier": "A3233",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "identifier": "A3234",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "identifier": "A3235",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 102
+    },
+    {
+      "identifier": "A3236",
+      "category": [
+        "submission"
+      ],
+      "title": "＠風から板",
+      "page": 113
+    },
+    {
+      "identifier": "A3237",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの詩",
+      "page": 114
+    },
+    {
+      "identifier": "A3238",
+      "category": [
+        "misc"
+      ],
+      "title": "DOH!!JINコーナー",
+      "page": 118
+    },
+    {
+      "identifier": "A3239",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 120
+    },
+    {
+      "identifier": "A3240",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "identifier": "A3241",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 141
+    },
+    {
+      "identifier": "A3242",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    }
+  ]
+}

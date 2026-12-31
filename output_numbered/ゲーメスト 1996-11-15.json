@@ -1,0 +1,474 @@
+{
+  "bib": {
+    "identifier": "I126",
+    "title": "ゲーメスト",
+    "volume": 183,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A5351",
+      "category": [
+        "advance"
+      ],
+      "description": "スコープ・名作、新たな鼓動",
+      "title": "G-ダライアス",
+      "page": 2
+    },
+    {
+      "identifier": "A5352",
+      "category": [
+        "strategy"
+      ],
+      "description": "決めろ!ヴァリアブル",
+      "title": "X-MEN VS. STREET FIGHTER",
+      "page": 4
+    },
+    {
+      "identifier": "A5353",
+      "category": [
+        "strategy"
+      ],
+      "description": "未公開コマンド&技活用法",
+      "title": "バーチャファイター3",
+      "page": 18
+    },
+    {
+      "identifier": "A5354",
+      "category": [
+        "strategy"
+      ],
+      "description": "新旧18キャラ待夢",
+      "title": "サムライスピリッツ天草降臨",
+      "page": 34
+    },
+    {
+      "identifier": "A5355",
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎのススメ、めざせ億点攻略",
+      "title": "蒼穹紅蓮隊",
+      "page": 40
+    },
+    {
+      "identifier": "A5356",
+      "category": [
+        "advance"
+      ],
+      "description": "新情報、新キャラ紹介",
+      "title": "ウォーザード",
+      "page": 46
+    },
+    {
+      "identifier": "A5357",
+      "category": [
+        "strategy"
+      ],
+      "description": "おまたせ技表公開!!",
+      "title": "DEAD OR ALIVE",
+      "page": 107
+    },
+    {
+      "identifier": "A5358",
+      "category": [
+        "strategy"
+      ],
+      "title": "クイズ七色ドリームス 虹色町の奇跡",
+      "page": 214
+    },
+    {
+      "identifier": "A5359",
+      "category": [
+        "strategy"
+      ],
+      "title": "ステークスウィナー2",
+      "page": 218
+    },
+    {
+      "identifier": "A5360",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダンシングアイ",
+      "page": 220
+    },
+    {
+      "identifier": "A5361",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦重視!",
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 62
+    },
+    {
+      "identifier": "A5362",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略大詰め!",
+      "title": "プロップサイクル",
+      "page": 78
+    },
+    {
+      "identifier": "A5363",
+      "category": [
+        "interview"
+      ],
+      "description": "プロデューサー内田氏インタビュー",
+      "interviewee": [
+        "内田氏"
+      ],
+      "title": "ダイナマイト刑事",
+      "page": 116
+    },
+    {
+      "identifier": "A5364",
+      "category": [
+        "strategy"
+      ],
+      "description": "ボスCG公開",
+      "title": "レイストーム",
+      "page": 186
+    },
+    {
+      "identifier": "A5365",
+      "category": [
+        "strategy"
+      ],
+      "description": "流派別連続技",
+      "title": "ファイターズインパクト",
+      "page": 198
+    },
+    {
+      "identifier": "A5366",
+      "category": [
+        "strategy"
+      ],
+      "title": "ラストブロンクス",
+      "page": 74
+    },
+    {
+      "identifier": "A5367",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 84
+    },
+    {
+      "identifier": "A5368",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャロン",
+      "page": 88
+    },
+    {
+      "identifier": "A5369",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド",
+      "page": 145
+    },
+    {
+      "identifier": "A5370",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイトベースボール",
+      "page": 148
+    },
+    {
+      "identifier": "A5371",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24h",
+      "page": 152
+    },
+    {
+      "identifier": "A5372",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロックマン2 ザ パワーファイターズ",
+      "page": 156
+    },
+    {
+      "identifier": "A5373",
+      "category": [
+        "strategy"
+      ],
+      "title": "餓狼 SUPER TAG BATTLE",
+      "page": 194
+    },
+    {
+      "identifier": "A5374",
+      "category": [
+        "strategy"
+      ],
+      "title": "プリクラ大作戦",
+      "page": 204
+    },
+    {
+      "identifier": "A5375",
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンレーサー",
+      "page": 206
+    },
+    {
+      "identifier": "A5376",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガ・ツーリングカーチャンピオンシップ",
+      "page": 208
+    },
+    {
+      "identifier": "A5377",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウェーブランナー",
+      "page": 212
+    },
+    {
+      "identifier": "A5378",
+      "category": [
+        "advance"
+      ],
+      "title": "対戦とっかえだま",
+      "page": 224
+    },
+    {
+      "identifier": "A5379",
+      "category": [
+        "advance"
+      ],
+      "title": "セカンドアース グラディア",
+      "page": 226
+    },
+    {
+      "identifier": "A5380",
+      "category": [
+        "advance"
+      ],
+      "title": "ネオ・ボンバーマン",
+      "page": 227
+    },
+    {
+      "identifier": "A5381",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 95
+    },
+    {
+      "identifier": "A5382",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通過",
+      "page": 96
+    },
+    {
+      "identifier": "A5383",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A5384",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "identifier": "A5385",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 132
+    },
+    {
+      "identifier": "A5386",
+      "category": [
+        "column"
+      ],
+      "title": "㊙風雲板",
+      "page": 137
+    },
+    {
+      "identifier": "A5387",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A5388",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 139
+    },
+    {
+      "identifier": "A5389",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 140
+    },
+    {
+      "identifier": "A5390",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 166
+    },
+    {
+      "identifier": "A5391",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 168
+    },
+    {
+      "identifier": "A5392",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 170
+    },
+    {
+      "identifier": "A5393",
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア2",
+      "page": 172
+    },
+    {
+      "identifier": "A5394",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 180
+    },
+    {
+      "identifier": "A5395",
+      "category": [
+        "misc"
+      ],
+      "title": "AMショー結果発表",
+      "page": 54
+    },
+    {
+      "identifier": "A5396",
+      "category": [
+        "misc"
+      ],
+      "title": "ギャルゲー特集",
+      "page": 122
+    },
+    {
+      "identifier": "A5397",
+      "category": [
+        "misc"
+      ],
+      "title": "KOF'96ムックのお知らせ",
+      "page": 32
+    },
+    {
+      "identifier": "A5398",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 137
+    },
+    {
+      "identifier": "A5399",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 182
+    },
+    {
+      "identifier": "A5400",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 228
+    },
+    {
+      "identifier": "A5401",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 229
+    },
+    {
+      "identifier": "A5402",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムックラインナップ",
+      "page": 230
+    },
+    {
+      "identifier": "A5403",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストビデオからのお知らせ",
+      "page": 232
+    },
+    {
+      "identifier": "A5404",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 233
+    },
+    {
+      "identifier": "A5405",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムックからのお知らせ",
+      "page": 234
+    },
+    {
+      "identifier": "A5406",
+      "category": [
+        "misc"
+      ],
+      "title": "ガンブレードNYスコアキャンペーン結果発表",
+      "page": 223
+    }
+  ]
+}

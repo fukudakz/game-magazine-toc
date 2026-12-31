@@ -1,0 +1,447 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 170,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "旧キャラ対戦基礎！",
+      "title": "ストリートファイターZERO2",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "接近戦・遠距離戦セオリーを掴め",
+      "title": "サイキックフォース",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全技の属性徹底検証",
+      "title": "アートオブファイティング 龍虎の拳外伝",
+      "page": 22
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "SNK開発トップインタビュー",
+      "page": 27
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "5～6ステージ攻略",
+      "title": "D&Dシャドーオーバーミスタラ",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "隠れキャラが発覚!!",
+      "title": "ソウルエッジ",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キャンセルと起き上がり講座",
+      "title": "VIRTUAL ON",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "テリー＆ボブ対戦攻略",
+      "title": "リアルバウト餓狼伝説",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ別攻略完結編",
+      "title": "スカルファング",
+      "page": 63
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ジェーン対戦応用テク",
+      "title": "ファイティングバイパーズ",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦徹底解析",
+      "title": "ファンキーヘッドボクサーズ",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "究極攻略ここに終局",
+      "title": "究極タイガーII",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "抜けろ!! 3～4ステージ",
+      "title": "ダートダッシュ",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "6面右ルートのポイント",
+      "title": "スカイターゲット",
+      "page": 78
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム虎の巻",
+      "page": 82
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使放電",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム悪質論文",
+      "page": 92
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 94
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "創刊10周年企画",
+      "title": "アーケードゲーム業界サミット",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "創刊10周年記念会員プレゼント",
+      "page": 110
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新システムが見えてきた",
+      "title": "ラストブロンクス",
+      "page": 112
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ポリゴンならではの迫力！",
+      "title": "ゼビウス3D/G",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "機種別性能を知れ！",
+      "title": "戦国ブレード",
+      "page": 116
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "機種別クリアパターン！",
+      "title": "セクシーパロディウス",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXの発行物",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイルランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙かわら版",
+      "page": 137
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "ストリートファイターZERO",
+      "creator": [
+        "中平正彦"
+      ],
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 161
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 162
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "松本亨のゲームズナイト",
+      "page": 163
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 164
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "怒るスコア",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者プレゼント",
+      "page": 180
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "変更点の山！CPU戦",
+      "title": "バーチャファイターキッズ",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "100%撃墜が見える",
+      "title": "19XX",
+      "page": 188
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤面の難所を越えて…",
+      "title": "アクウギャレット",
+      "page": 192
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "練習面アイテム＆攻略",
+      "title": "バブルメモリーズ",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "使える初級ステージ攻略",
+      "title": "MANX TT",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "クリアのために逃げろ！",
+      "title": "バトルガレッガ",
+      "page": 198
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "渾身のラスボスCG",
+      "title": "スカイターゲット",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "3ゲーム攻略",
+      "title": "ナムコクラシックコレクションVol.2",
+      "page": 203
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "シメは伊集院",
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 206
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ZERO2大会詳報！",
+      "page": 208
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "闘姫伝承",
+      "page": 209
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "DEAD OR ALIVE",
+      "page": 210
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "わくわく7",
+      "page": 214
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ガンブレードNY",
+      "page": 216
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スーパーリアル麻雀PVI",
+      "page": 218
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "巨獣ハイスクール",
+      "page": 220
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "エースドライバー",
+      "page": 222
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スラムダンク2",
+      "page": 224
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストックのお知らせ",
+      "page": 225
+    }
+  ]
+}

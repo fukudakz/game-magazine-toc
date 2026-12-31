@@ -1,0 +1,508 @@
+{
+  "bib": {
+    "identifier": "I163",
+    "title": "ゲーメスト",
+    "volume": 242,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7327",
+      "category": [
+        "strategy"
+      ],
+      "description": "総力特集",
+      "title": "新時代アクションゲームを紐解く",
+      "page": 81
+    },
+    {
+      "identifier": "A7328",
+      "category": [
+        "advance"
+      ],
+      "description": "新情報をゲット！",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 4
+    },
+    {
+      "identifier": "A7329",
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！",
+      "title": "幕末浪漫第二幕 月華の剣士～月に咲く華、散りゆく花～",
+      "page": 6
+    },
+    {
+      "identifier": "A7330",
+      "category": [
+        "strategy"
+      ],
+      "description": "「ハウス」を極めろ！",
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": 16
+    },
+    {
+      "identifier": "A7331",
+      "category": [
+        "strategy"
+      ],
+      "description": "君だけに教えよう",
+      "title": "beatmania 3rdMIX",
+      "page": 12
+    },
+    {
+      "identifier": "A7332",
+      "category": [
+        "advance"
+      ],
+      "description": "アリカ期待のニュータイトル",
+      "title": "ファイティングレイヤー",
+      "page": 20
+    },
+    {
+      "identifier": "A7333",
+      "category": [
+        "advance"
+      ],
+      "description": "予習はいいか？",
+      "title": "ガンバード2",
+      "page": 24
+    },
+    {
+      "identifier": "A7334",
+      "category": [
+        "strategy"
+      ],
+      "description": "充実なる対戦攻略",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 26
+    },
+    {
+      "identifier": "A7335",
+      "category": [
+        "advance"
+      ],
+      "title": "料理王",
+      "page": 103
+    },
+    {
+      "identifier": "A7336",
+      "category": [
+        "advance"
+      ],
+      "title": "スターウォーズ・トリロジー・アーケード",
+      "page": 104
+    },
+    {
+      "identifier": "A7337",
+      "category": [
+        "advance"
+      ],
+      "title": "コナミ 80sコレクション",
+      "page": 106
+    },
+    {
+      "identifier": "A7338",
+      "category": [
+        "strategy"
+      ],
+      "description": "最後のタイムリリース遂に公開",
+      "title": "ソウルキャリバー",
+      "page": 43
+    },
+    {
+      "identifier": "A7339",
+      "category": [
+        "strategy"
+      ],
+      "description": "踊ってる？",
+      "title": "ダンスダンスレボリューション",
+      "page": 100
+    },
+    {
+      "identifier": "A7340",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦格闘今の旬はこれだ！",
+      "title": "デッドオアアライブ++",
+      "page": 162
+    },
+    {
+      "identifier": "A7341",
+      "category": [
+        "strategy"
+      ],
+      "description": "決戦間近！",
+      "title": "超鋼戦紀キカイオー",
+      "page": 168
+    },
+    {
+      "identifier": "A7342",
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 121
+    },
+    {
+      "identifier": "A7343",
+      "category": [
+        "column"
+      ],
+      "title": "まだまだ読み尽くせん",
+      "page": 92
+    },
+    {
+      "identifier": "A7344",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 58
+    },
+    {
+      "identifier": "A7345",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 114
+    },
+    {
+      "identifier": "A7346",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集",
+      "page": 65
+    },
+    {
+      "identifier": "A7347",
+      "category": [
+        "misc"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 90
+    },
+    {
+      "identifier": "A7348",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 55
+    },
+    {
+      "identifier": "A7349",
+      "category": [
+        "column"
+      ],
+      "title": "東京パワー巡回",
+      "page": 72
+    },
+    {
+      "identifier": "A7350",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A7351",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 158
+    },
+    {
+      "identifier": "A7352",
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 107
+    },
+    {
+      "identifier": "A7353",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア2",
+      "page": 50
+    },
+    {
+      "identifier": "A7354",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 160
+    },
+    {
+      "identifier": "A7355",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 2
+    },
+    {
+      "identifier": "A7356",
+      "category": [
+        "misc"
+      ],
+      "title": "プライズポスターコレクション発売のお知らせ",
+      "page": 19
+    },
+    {
+      "identifier": "A7357",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKETのお知らせ",
+      "page": 64
+    },
+    {
+      "identifier": "A7358",
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 89
+    },
+    {
+      "identifier": "A7359",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞募集要項",
+      "page": 98
+    },
+    {
+      "identifier": "A7360",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムック発売のお知らせ",
+      "page": 109
+    },
+    {
+      "identifier": "A7361",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲメプラ通信",
+      "page": 110
+    },
+    {
+      "identifier": "A7362",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋通信",
+      "page": 113
+    },
+    {
+      "identifier": "A7363",
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発売のお知らせ",
+      "page": 144
+    },
+    {
+      "identifier": "A7364",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 161
+    },
+    {
+      "identifier": "A7365",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 159
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "オーシャンハンター",
+      "page": [
+        94
+      ]
+    },
+    {
+      "title": "カプコン80'Sアーケードギャラリー",
+      "page": [
+        176
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "コナミ80'Sアーケードギャラリー",
+      "page": [
+        106
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        137
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        26
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        16
+      ]
+    },
+    {
+      "title": "サムライスピリッツ アスラ斬魔伝",
+      "page": [
+        182
+      ]
+    },
+    {
+      "title": "ショックトルーパーズ セカンドスカッド",
+      "page": [
+        183
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        43
+      ]
+    },
+    {
+      "title": "スターウォーズ・トリロジー・アーケード",
+      "page": [
+        104
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "対戦ホットギミック 快楽天",
+      "page": [
+        188
+      ]
+    },
+    {
+      "title": "ダンスダンスレボリューション",
+      "page": [
+        100
+      ]
+    },
+    {
+      "title": "デイトナUSA2",
+      "page": [
+        40
+      ]
+    },
+    {
+      "title": "デッドオアアライブ++",
+      "page": [
+        162
+      ]
+    },
+    {
+      "title": "電車でGO!2 3000番台",
+      "page": [
+        146
+      ]
+    },
+    {
+      "title": "バーチャファイター2 Ver.B",
+      "page": [
+        92
+      ]
+    },
+    {
+      "title": "幕末浪漫第二幕 月華の剣士～月に咲く華、散りゆく花～",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "beatmania 3rdMIX",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "ビーストバスターズ2nd ナイトメア",
+      "page": [
+        142
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "ブラッディロア2",
+      "page": [
+        180
+      ]
+    },
+    {
+      "title": "ポップンミュージック",
+      "page": [
+        184
+      ]
+    },
+    {
+      "title": "ライデンファイターズJET",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "料理王",
+      "page": [
+        103
+      ]
+    },
+    {
+      "title": "レイディアントシルバーガン",
+      "page": [
+        50
+      ]
+    }
+  ]
+}

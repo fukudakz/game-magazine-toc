@@ -1,0 +1,453 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 191,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに発売期待!",
+      "title": "ストリートファイターⅢ",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技公開!",
+      "title": "鉄拳3",
+      "page": 16
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新システムを大予想!",
+      "title": "バーチャストライカー2",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ツインタップ登場!",
+      "title": "SCUD RACE",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦麻雀が熱い!",
+      "title": "プラニュースターズ",
+      "page": 122
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ホラーガンシューティング!",
+      "title": "ザハウスオブザデッド",
+      "page": 125
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超美麗シューティング!",
+      "title": "ソルディバイド",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ポリゴンシューティングだ!",
+      "title": "とべ!ポリスターズ",
+      "page": 188
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "バリバリ撃ちまくれ!",
+      "title": "サンダーハリケーン",
+      "page": 190
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超逃げが熱い!",
+      "title": "怒首領蜂",
+      "page": 192
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "NEO GEO 64 最新情報スクープ公開!",
+      "title": "リアルバウト餓狼伝説スペシャル",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "大会向け講座開始!",
+      "title": "ストリートファイターEX",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "初心者救済講座絶好調!",
+      "title": "バーチャファイター3",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略最終回!",
+      "title": "ウォーザード",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "すごい連携技を紹介!",
+      "title": "X-MEN VS. ストリートファイター",
+      "page": 68
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サムライスピリッツ天草降臨",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイカーズ",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ソニックウィングスリミテッド",
+      "page": 195
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパーローG",
+      "page": 203
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ラビット",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "GTI-CLUB",
+      "page": 207
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "清水市代女流四段監修 女流将棋教室",
+      "page": 210
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "緊急篇",
+      "page": 211
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アルマジロレーシング",
+      "page": 221
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "アルカノイドリターンズ",
+      "page": 222
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "マジカルドロップⅢ",
+      "page": 224
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ファイターズインパクトA",
+      "page": 226
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ハングパイロット",
+      "page": 228
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ゴラムス97",
+      "page": 229
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 230
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クイズ!!シンムーン～知力体力時の運～",
+      "page": 232
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ロク通信",
+      "page": 96
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイルランド",
+      "page": 133
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOJINコーナー",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 143
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万魔ふたたび",
+      "page": 144
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ティンクルスタースプライツ特別情報",
+      "page": 145
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 166
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 180
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "ティンクルスタースプライツ開発者インタビュー",
+      "page": 116
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "K.O.F.'97人気キャラクター発表",
+      "page": 213
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "＠屋号宅配便リポート",
+      "page": 233
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 115
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ウォーザード&ストリートファイターEXムック発売のお知らせ",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターEX大会のお知らせ",
+      "page": 129
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部からのお知らせ",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "㊙扉板",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 165
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 179
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ムック発売のお知らせ",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "リアルバウト餓狼伝説スペシャルムック発売のお知らせ",
+      "page": 217
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストアイランドムック&雀鬼塾認定試験(仮)発売のお知らせ",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "＠屋号新店舗のお知らせ",
+      "page": 234
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 237,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "beat mania 特集",
+      "page": 97
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "AMショー速報～最強ゲームはこれだ！～予告編～",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "グラディウスIV～復活（仮称）～",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "レイクライシス",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": 6
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦をマスター！",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "連携技特集＆キャラ別対戦攻略",
+      "title": "ストリートファイターZERO3",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "闘いの謎を固めろ！",
+      "title": "ソウルキャリバー",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ攻略開始！",
+      "title": "ガンバード2",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "超鋼戦紀キカイオー",
+      "page": 169
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "SAMURAI SPIRIT2 アスラ斬魔伝",
+      "page": 174
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "DEAD or ALIVE ++",
+      "page": 179
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "creator": [
+        "平本アキラ"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 76
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド＆キャラクター人気投票",
+      "page": 108
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "初心者講座",
+      "page": 116
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "猛者通信",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 73
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ黄昏の通信",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カプコンなんでも屋",
+      "page": 88
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コンスポ",
+      "page": 105
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHINJINコーナー",
+      "page": 115
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア",
+      "page": 156
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 166
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'98ムックのお知らせ",
+      "page": 12
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZERO3ムック発刊のお知らせ",
+      "page": 21
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サイキックフォース2012ムック＆ビデオ発売のお知らせ",
+      "page": 38
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サイキックフォース2012大会のお知らせ",
+      "page": 39
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "レイディアントシルバーガンビデオ発売のお知らせ",
+      "page": 54
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋",
+      "page": 113
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックス発売のお知らせ",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "G-Modelからのお知らせ",
+      "page": 161
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 167
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新声社イベント出展のお知らせ",
+      "page": 194
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新声社発売ラインナップ",
+      "page": 204
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "ガンバード2",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "グラディウスIV～復活（仮称）～",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        10
+      ]
+    },
+    {
+      "title": "SAMURAI SPIRIT2 アスラ斬魔伝",
+      "page": [
+        174
+      ]
+    },
+    {
+      "title": "ショックトルーパーズ セカンドスカッド",
+      "page": [
+        202
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        18
+      ]
+    },
+    {
+      "title": "スパイクアウト",
+      "page": [
+        185
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        26
+      ]
+    },
+    {
+      "title": "超鋼戦紀キカイオー",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "デイトナUSA2",
+      "page": [
+        151
+      ]
+    },
+    {
+      "title": "DEAD or ALIVE ++",
+      "page": [
+        179
+      ]
+    },
+    {
+      "title": "テトリス・ザ・グランドマスター",
+      "page": [
+        60
+      ]
+    },
+    {
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ハウス・オブ・ザ・デッド2",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "ビーストバスターズ2nd ナイトメア",
+      "page": [
+        58
+      ]
+    },
+    {
+      "title": "ブラッディロア2",
+      "page": [
+        194
+      ]
+    },
+    {
+      "title": "ライデンファイターズJET",
+      "page": [
+        197
+      ]
+    },
+    {
+      "title": "レイクライシス",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "レディアントシルバーガン",
+      "page": [
+        54
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "bib": {
+    "identifier": "I146",
+    "title": "ゲーメスト",
+    "volume": 204,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6487",
+      "category": [
+        "advance"
+      ],
+      "description": "新たなるサイキッカーの闘いが始まる！",
+      "title": "サイキックフォース2012",
+      "page": 2
+    },
+    {
+      "identifier": "A6488",
+      "category": [
+        "interview"
+      ],
+      "description": "突撃開発者インタビュー！",
+      "title": "エアガイツ",
+      "page": 6
+    },
+    {
+      "identifier": "A6489",
+      "category": [
+        "advance"
+      ],
+      "description": "続報最新VR情報公開！",
+      "title": "電脳戦機バーチャロン ORATORIO TANGRAM",
+      "page": 10
+    },
+    {
+      "identifier": "A6490",
+      "category": [
+        "advance"
+      ],
+      "description": "愛と友情と熱血の物語!!",
+      "title": "私立ジャスティス学園",
+      "page": 14
+    },
+    {
+      "identifier": "A6491",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直後最新情報公開!!",
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 118
+    },
+    {
+      "identifier": "A6492",
+      "category": [
+        "advance"
+      ],
+      "title": "侍魂",
+      "page": 18
+    },
+    {
+      "identifier": "A6493",
+      "category": [
+        "advance"
+      ],
+      "title": "Gダライアスver.2",
+      "page": 230
+    },
+    {
+      "identifier": "A6494",
+      "category": [
+        "advance"
+      ],
+      "title": "ヴァンパイアセイヴァー2&ハンター2",
+      "page": 113
+    },
+    {
+      "identifier": "A6495",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーリアル麻雀P7",
+      "page": 126
+    },
+    {
+      "identifier": "A6496",
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 126
+    },
+    {
+      "identifier": "A6497",
+      "category": [
+        "advance"
+      ],
+      "title": "ウインターヒート",
+      "page": 224
+    },
+    {
+      "identifier": "A6498",
+      "category": [
+        "advance"
+      ],
+      "title": "ファイティング武術",
+      "page": 186
+    },
+    {
+      "identifier": "A6499",
+      "category": [
+        "advance"
+      ],
+      "title": "ル・マン24",
+      "page": 240
+    },
+    {
+      "identifier": "A6500",
+      "category": [
+        "advance"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 218
+    },
+    {
+      "identifier": "A6501",
+      "category": [
+        "advance"
+      ],
+      "title": "セガ・ウォータースキー",
+      "page": 242
+    },
+    {
+      "identifier": "A6502",
+      "category": [
+        "strategy"
+      ],
+      "description": "やってみると奥が深いのだ！",
+      "title": "ポケットファイター",
+      "page": 20
+    },
+    {
+      "identifier": "A6503",
+      "category": [
+        "strategy"
+      ],
+      "title": "MSH vs. STREET FIGHTER",
+      "page": 42
+    },
+    {
+      "identifier": "A6504",
+      "category": [
+        "strategy"
+      ],
+      "title": "鉄拳3",
+      "page": 50
+    },
+    {
+      "identifier": "A6505",
+      "category": [
+        "strategy"
+      ],
+      "title": "ヴァンパイアセイヴァー",
+      "page": 57
+    },
+    {
+      "identifier": "A6506",
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!",
+      "page": 156
+    },
+    {
+      "identifier": "A6507",
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレースプラス",
+      "page": 163
+    },
+    {
+      "identifier": "A6508",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロストワールド",
+      "page": 166
+    },
+    {
+      "identifier": "A6509",
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 170
+    },
+    {
+      "identifier": "A6510",
+      "category": [
+        "strategy"
+      ],
+      "title": "K.O.F.'97",
+      "page": 67
+    },
+    {
+      "identifier": "A6511",
+      "category": [
+        "strategy"
+      ],
+      "title": "コットン2",
+      "page": 244
+    },
+    {
+      "identifier": "A6512",
+      "category": [
+        "strategy"
+      ],
+      "title": "ソーラーアサルト",
+      "page": 248
+    },
+    {
+      "identifier": "A6513",
+      "category": [
+        "misc"
+      ],
+      "title": "AMショーリポート 最強ゲームはどれだ!?",
+      "page": 36
+    },
+    {
+      "identifier": "A6514",
+      "category": [
+        "interview"
+      ],
+      "title": "AMショー座談会",
+      "page": 98
+    },
+    {
+      "identifier": "A6515",
+      "category": [
+        "comic"
+      ],
+      "title": "連載開始! ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 81
+    },
+    {
+      "identifier": "A6516",
+      "category": [
+        "comic"
+      ],
+      "title": "月華の剣士",
+      "page": 193
+    },
+    {
+      "identifier": "A6517",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 104
+    },
+    {
+      "identifier": "A6518",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A6519",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 138
+    },
+    {
+      "identifier": "A6520",
+      "category": [
+        "column"
+      ],
+      "title": "カラーランド",
+      "page": 141
+    },
+    {
+      "identifier": "A6521",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 148
+    },
+    {
+      "identifier": "A6522",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 150
+    },
+    {
+      "identifier": "A6523",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 151
+    },
+    {
+      "identifier": "A6524",
+      "category": [
+        "column"
+      ],
+      "title": "小森まなみの素敵にLove for You",
+      "page": 152
+    },
+    {
+      "identifier": "A6525",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまるごとゲームコーナー",
+      "page": 153
+    },
+    {
+      "identifier": "A6526",
+      "category": [
+        "column"
+      ],
+      "title": "DUST OF HUMAN",
+      "page": 154
+    },
+    {
+      "identifier": "A6527",
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 156
+    },
+    {
+      "identifier": "A6528",
+      "category": [
+        "column"
+      ],
+      "title": "天使のいたずら",
+      "page": 160
+    },
+    {
+      "identifier": "A6529",
+      "category": [
+        "column"
+      ],
+      "title": "月華の剣士情報発信局",
+      "page": 201
+    },
+    {
+      "identifier": "A6530",
+      "category": [
+        "column"
+      ],
+      "title": "むかつきバサハンコーナー",
+      "page": 204
+    },
+    {
+      "identifier": "A6531",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 212
+    },
+    {
+      "identifier": "A6532",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァー全国大会予選リポート",
+      "page": 132
+    },
+    {
+      "identifier": "A6533",
+      "category": [
+        "submission"
+      ],
+      "title": "闇のイラスト＆コスプレ／ノミネート作品発表",
+      "page": 134
+    },
+    {
+      "identifier": "A6534",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'97ムック発売のお知らせ",
+      "page": 71
+    },
+    {
+      "identifier": "A6535",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト＆ゲーメストワールドからのお知らせ",
+      "page": 209
+    },
+    {
+      "identifier": "A6536",
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEST EX MOOK発売のお知らせ",
+      "page": 139
+    },
+    {
+      "identifier": "A6537",
+      "category": [
+        "misc"
+      ],
+      "title": "200号プレゼント発表",
+      "page": 213
+    },
+    {
+      "identifier": "A6538",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザからのお知らせ",
+      "page": 142
+    },
+    {
+      "identifier": "A6539",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 215
+    },
+    {
+      "identifier": "A6540",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」からのお知らせ",
+      "page": 145
+    },
+    {
+      "identifier": "A6541",
+      "category": [
+        "misc"
+      ],
+      "title": "彩京イラストレーションズ発売のお知らせ",
+      "page": 221
+    },
+    {
+      "identifier": "A6542",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋大阪",
+      "page": 146
+    },
+    {
+      "identifier": "A6543",
+      "category": [
+        "misc"
+      ],
+      "title": "キュイラスランド5（仮）発売のお知らせ",
+      "page": 237
+    },
+    {
+      "identifier": "A6544",
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEST WORLD MOOK発売のお知らせ",
+      "page": 149
+    },
+    {
+      "identifier": "A6545",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 250
+    },
+    {
+      "identifier": "A6546",
+      "category": [
+        "misc"
+      ],
+      "title": "超劇場ビデオ発売のお知らせ",
+      "page": 173
+    },
+    {
+      "identifier": "A6547",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3関連商品発売のお知らせ",
+      "page": 252
+    },
+    {
+      "identifier": "A6548",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店のお知らせ",
+      "page": 202
+    },
+    {
+      "identifier": "A6549",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァー関連商品発売のお知らせ",
+      "page": 253
+    },
+    {
+      "identifier": "A6550",
+      "category": [
+        "misc"
+      ],
+      "title": "すばらしい本屋さんのお知らせ",
+      "page": 203
+    }
+  ]
+}

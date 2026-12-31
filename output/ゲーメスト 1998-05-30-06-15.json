@@ -1,0 +1,388 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 224,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "シューティング時代ふたたび",
+      "page": 100
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エスプレイド",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レイディアントシルバーガン",
+      "page": 114
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガーディアンフォース",
+      "page": 118
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "またSTREET FIGHTERと共に…",
+      "title": "ストリートファイターZERO3",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "システムを把握しろ！",
+      "title": "電脳戦機バーチャロン ORATORIO TANGRAM",
+      "page": 4
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ技紹介",
+      "title": "ストリートファイターEX2",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ナムコ新武器格闘",
+      "title": "ソウルキャリバー",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "リアルバウト餓狼伝説2 ザ・ニューカマーズ",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スターグラディエイター2",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティングバイパーズ2",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "タイムクライシス2",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エアガイツ",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "MARVEL VS. CAPCOM CLASH OF SUPER HEROES",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アームドポリス バトライダー",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 146
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ゲットバス",
+      "page": 150
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 153
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!2 高速編",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 199
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ2",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "魚ポコ",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バスアングラー",
+      "page": 208
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビートマニア・セカンドミックス",
+      "page": 210
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "テクモワールドカップ'98",
+      "page": 212
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "第13話",
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 65
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ笑ロコロ通信",
+      "page": 86
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "逆攻生会",
+      "page": 214
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 130
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 132
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小林まなの森流にLove for You",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万馬券ふたたび",
+      "page": 138
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 170
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 182
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 184
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "シューティングビデオ・ラインナップ",
+      "page": 120
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "月華の剣士ムック＆リアルバウト餓狼伝説2ムック発売のお知らせ",
+      "page": 25
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "エアガイツムック発売のお知らせ",
+      "page": 47
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "私立ジャスティス学園ムック発売のお知らせ",
+      "page": 57
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKET（クロスマーケット）発売のお知らせ",
+      "page": 88
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」認定店からのお知らせ",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "EXムックからのお知らせ",
+      "page": 123
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "七瀬美グッズラインナップ",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キャルズアイランド復刻版発売のお知らせ",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発売のお知らせ",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」からのお知らせ",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 183
+    }
+  ]
+}

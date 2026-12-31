@@ -1,0 +1,420 @@
+{
+  "bib": {
+    "identifier": "I71",
+    "title": "ゲーメスト",
+    "volume": 109,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2564",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに発見!",
+      "title": "これがリョウ・サカザキ使用コマンドだ!!",
+      "page": 3
+    },
+    {
+      "identifier": "A2565",
+      "category": [
+        "strategy"
+      ],
+      "description": "全12キャラを徹底解剖だ!",
+      "title": "龍虎の拳2",
+      "page": 4
+    },
+    {
+      "identifier": "A2566",
+      "category": [
+        "advance"
+      ],
+      "description": "星にやさしい戦士の物語",
+      "title": "アルティメットエコロジー",
+      "page": 14
+    },
+    {
+      "identifier": "A2567",
+      "category": [
+        "advance"
+      ],
+      "description": "パワーアップして堂々登場",
+      "title": "ワールドヒーローズ2JET",
+      "page": 17
+    },
+    {
+      "identifier": "A2568",
+      "category": [
+        "advance"
+      ],
+      "description": "新世代格闘に挑戦しよう",
+      "title": "バーチャファイター",
+      "page": 21
+    },
+    {
+      "identifier": "A2569",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終ボス直前攻略",
+      "title": "究極戦隊ダダンダーン",
+      "page": 28
+    },
+    {
+      "identifier": "A2570",
+      "category": [
+        "strategy"
+      ],
+      "description": "前半面の難関を突破せよ",
+      "title": "雷電II",
+      "page": 33
+    },
+    {
+      "identifier": "A2571",
+      "category": [
+        "strategy"
+      ],
+      "description": "最新トレンド&対戦技術",
+      "title": "餓狼伝説スペシャル",
+      "page": 36
+    },
+    {
+      "identifier": "A2572",
+      "category": [
+        "strategy"
+      ],
+      "description": "超㊙情報満載!",
+      "title": "スーパーストリートファイターII",
+      "page": 37
+    },
+    {
+      "identifier": "A2573",
+      "category": [
+        "strategy"
+      ],
+      "description": "序盤はこれでクリアだ!",
+      "title": "パックン",
+      "page": 43
+    },
+    {
+      "identifier": "A2574",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略はこれでOK!",
+      "title": "豪血寺一族",
+      "page": 46
+    },
+    {
+      "identifier": "A2575",
+      "category": [
+        "strategy"
+      ],
+      "description": "本格格闘技の極意",
+      "title": "バトルクロード",
+      "page": 48
+    },
+    {
+      "identifier": "A2576",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面の難関突破だ!",
+      "title": "野獣刑事リークマン",
+      "page": 56
+    },
+    {
+      "identifier": "A2577",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極対戦情報満載!",
+      "title": "サイバースレッド",
+      "page": 58
+    },
+    {
+      "identifier": "A2578",
+      "category": [
+        "strategy"
+      ],
+      "description": "後半面を完全紹介",
+      "title": "レイフォース",
+      "page": 172
+    },
+    {
+      "identifier": "A2579",
+      "category": [
+        "strategy"
+      ],
+      "description": "タイムトライアルに挑戦!",
+      "title": "リッジレーサー",
+      "page": 174
+    },
+    {
+      "identifier": "A2580",
+      "category": [
+        "advance"
+      ],
+      "description": "バンプレスト初の格闘!!",
+      "title": "電神魔傀",
+      "page": 160
+    },
+    {
+      "identifier": "A2581",
+      "category": [
+        "advance"
+      ],
+      "description": "パワーアップして帰ってきた",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 162
+    },
+    {
+      "identifier": "A2582",
+      "category": [
+        "advance"
+      ],
+      "description": "絶品のグラフィックで再登場",
+      "title": "ツインイーグル2",
+      "page": 164
+    },
+    {
+      "identifier": "A2583",
+      "category": [
+        "advance"
+      ],
+      "description": "伝説のRPGがついに登場",
+      "title": "ダンジョンズ&ドラゴンズ",
+      "page": 166
+    },
+    {
+      "identifier": "A2584",
+      "category": [
+        "advance"
+      ],
+      "description": "同キャラ対戦可能で復活",
+      "title": "マッスルボマーDUO",
+      "page": 168
+    },
+    {
+      "identifier": "A2585",
+      "category": [
+        "advance"
+      ],
+      "description": "スーチーパイの秘密大公開!!",
+      "title": "アイドル雀士スーチーパイSPECIAL",
+      "page": 170
+    },
+    {
+      "identifier": "A2586",
+      "category": [
+        "advance"
+      ],
+      "description": "今度は落下!?",
+      "title": "ボンバーマンぱにっくボンバー",
+      "page": 178
+    },
+    {
+      "identifier": "A2587",
+      "category": [
+        "misc"
+      ],
+      "description": "ついに日本一決定!",
+      "title": "全日本餓狼伝説スペシャルチャンピオンシップ",
+      "lead": "餓狼伝説スペシャル全国大会・冬の陣、おかげさまで大成功のうちに幕を閉じることができました。参加してくれたみんな、どうもありがとう!!",
+      "page": 86
+    },
+    {
+      "identifier": "A2588",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技初公開! CD発売記念!!",
+      "title": "戦国エース",
+      "page": 89
+    },
+    {
+      "identifier": "A2589",
+      "category": [
+        "misc"
+      ],
+      "title": "究極戦隊ダダンダーン開発者イラスト大公開!",
+      "page": 90
+    },
+    {
+      "identifier": "A2590",
+      "category": [
+        "submission"
+      ],
+      "description": "最優秀作品発表!",
+      "title": "第6回 ゲーム漫画論文",
+      "page": 104
+    },
+    {
+      "identifier": "A2591",
+      "category": [
+        "misc"
+      ],
+      "description": "ついに発売!",
+      "title": "ゲーメストCD制作日誌",
+      "page": 107
+    },
+    {
+      "identifier": "A2592",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第7回!",
+      "title": "龍虎の拳",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "page": 119
+    },
+    {
+      "identifier": "A2593",
+      "category": [
+        "column"
+      ],
+      "title": "驚異現象",
+      "page": 60
+    },
+    {
+      "identifier": "A2594",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 62
+    },
+    {
+      "identifier": "A2595",
+      "category": [
+        "column"
+      ],
+      "title": "東京ゲリバー通信",
+      "page": 74
+    },
+    {
+      "identifier": "A2596",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 75
+    },
+    {
+      "identifier": "A2597",
+      "category": [
+        "column"
+      ],
+      "title": "夕星宅配便",
+      "page": 96
+    },
+    {
+      "identifier": "A2598",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 97
+    },
+    {
+      "identifier": "A2599",
+      "category": [
+        "column"
+      ],
+      "title": "夕星から版",
+      "page": 104
+    },
+    {
+      "identifier": "A2600",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 106
+    },
+    {
+      "identifier": "A2601",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 109
+    },
+    {
+      "identifier": "A2602",
+      "category": [
+        "column"
+      ],
+      "title": "天馬万馬券予想",
+      "page": 110
+    },
+    {
+      "identifier": "A2603",
+      "category": [
+        "submission"
+      ],
+      "title": "DOH.JINコーナー",
+      "page": 136
+    },
+    {
+      "identifier": "A2604",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A2605",
+      "category": [
+        "misc"
+      ],
+      "title": "通販の鬼! 読者サービス部",
+      "page": 100
+    },
+    {
+      "identifier": "A2606",
+      "category": [
+        "submission"
+      ],
+      "title": "みんなで作ろう! 増刊投稿募集!!",
+      "page": 108
+    },
+    {
+      "identifier": "A2607",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーマー生活必需情報! イベントインフォメーション",
+      "page": 136
+    },
+    {
+      "identifier": "A2608",
+      "category": [
+        "misc"
+      ],
+      "title": "今度は君が買う番だ! プレゼント",
+      "page": 138
+    },
+    {
+      "identifier": "A2609",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの宝庫! ゲーメスト入荷店",
+      "page": 144
+    },
+    {
+      "identifier": "A2610",
+      "category": [
+        "misc"
+      ],
+      "title": "怒濤の刊行・ゲーメスト増刊ビデオはこれだ!",
+      "page": 176
+    }
+  ]
+}

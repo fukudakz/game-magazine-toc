@@ -13,7 +13,7 @@
       ],
       "description": "ついにベールを脱いだ最新作",
       "title": "スーパーストリートファイターII",
-      "lead": "気合いも100倍！攻略パワー大爆発!!",
+      "lead": "気合いも100倍！ 攻略パワー大爆発!!",
       "page": 3
     },
     {
@@ -68,7 +68,7 @@
       "category": [
         "strategy"
       ],
-      "description": "グフ・ノーマル 1コインクリア",
+      "description": "グフ・ノーマル1コインクリア",
       "title": "機動戦士ガンダム",
       "page": 52
     },
@@ -79,6 +79,46 @@
       "description": "対戦攻略－第2部－",
       "title": "サムライスピリッツ",
       "page": 75
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超期待の最新格闘ゲーム！",
+      "title": "餓狼伝説スペシャル",
+      "page": 151
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "変幻自在のキャラを操れ！",
+      "title": "メタモルフィックフォース",
+      "page": 157
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新時代のオプションシューティング",
+      "title": "ノストラダムス",
+      "page": 158
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "生かすも殺すも君の腕しだい",
+      "title": "ぐっすんおよよ",
+      "page": 159
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ダイナミックなレース展開！",
+      "title": "グランドエフェクト",
+      "page": 160
     },
     {
       "category": [
@@ -96,14 +136,14 @@
     },
     {
       "category": [
-        "submission"
+        "misc"
       ],
       "title": "100号記念大大アンケート",
       "page": 97
     },
     {
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ゲーム業界論文 第3席",
       "page": 100
@@ -112,8 +152,7 @@
       "category": [
         "misc"
       ],
-      "description": "大盛況！",
-      "title": "サイン会リポート",
+      "title": "大盛況！サイン会リポート",
       "page": 102
     },
     {
@@ -158,7 +197,7 @@
     },
     {
       "category": [
-        "column"
+        "submission"
       ],
       "title": "ゲーメストアイランド",
       "page": 67
@@ -181,7 +220,7 @@
       "category": [
         "column"
       ],
-      "title": "DOH JINコーナー",
+      "title": "DOHJINコーナー",
       "page": 128
     },
     {
@@ -223,15 +262,14 @@
       "category": [
         "misc"
       ],
-      "title": "ゲーメスト増刊ビデオ",
+      "title": "ゲーメスト増刊＆ビデオ",
       "page": 16
     },
     {
       "category": [
         "misc"
       ],
-      "description": "好評発売中！",
-      "title": "コミックゲーメスト",
+      "title": "好評発売中！コミックゲーメスト",
       "page": 56
     },
     {
@@ -245,14 +283,21 @@
       "category": [
         "misc"
       ],
-      "title": "新声社・単行本のご案内（ストII学習）",
+      "title": "ゲ欄から版",
+      "page": 95
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新宿・神谷本店のご案内（ストII学会）",
       "page": 103
     },
     {
       "category": [
         "misc"
       ],
-      "title": "ゲーメストバックナンバー常備店",
+      "title": "ゲームスタックナンバー常備店",
       "page": 135
     },
     {
@@ -261,46 +306,6 @@
       ],
       "title": "増刊サムライスピリッツ・イラスト募集！",
       "page": 161
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "超期待の最新格闘ゲーム！",
-      "title": "餓狼伝説スペシャル",
-      "page": 151
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "変幻自在のキャラを操れ！",
-      "title": "メタモルフィックフォース",
-      "page": 157
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "新時代のオプションシューティング",
-      "title": "ノストラダムス",
-      "page": 158
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "生かすも殺すも君の腕しだい",
-      "title": "ぐっすんおよよ",
-      "page": 159
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "ダイナミックなレース展開！",
-      "title": "グランドエフェクト",
-      "page": 160
     }
   ]
 }

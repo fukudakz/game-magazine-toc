@@ -1,0 +1,456 @@
+{
+  "bib": {
+    "identifier": "I99",
+    "title": "ゲーメスト",
+    "volume": 147,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3931",
+      "category": [
+        "advance"
+      ],
+      "description": "10連コンボ再び！",
+      "title": "鉄拳2",
+      "page": 2
+    },
+    {
+      "identifier": "A3932",
+      "category": [
+        "advance"
+      ],
+      "description": "ゴウも？ベガ？出てくるの!?",
+      "title": "ストリートファイターZERO",
+      "page": 4
+    },
+    {
+      "identifier": "A3933",
+      "category": [
+        "advance"
+      ],
+      "description": "かなりイイッすよ、コレ！",
+      "title": "天外魔境真伝",
+      "page": 17
+    },
+    {
+      "identifier": "A3934",
+      "category": [
+        "advance"
+      ],
+      "description": "コナミ新作格闘第2報",
+      "title": "ドラグーンマイト",
+      "page": 22
+    },
+    {
+      "identifier": "A3935",
+      "category": [
+        "strategy"
+      ],
+      "description": "ネオジオもゴクウも使えます！",
+      "title": "ワールドヒーローズパーフェクト",
+      "page": 26
+    },
+    {
+      "identifier": "A3936",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUに必ず勝つ！",
+      "title": "餓狼伝説3",
+      "page": 32
+    },
+    {
+      "identifier": "A3937",
+      "category": [
+        "strategy"
+      ],
+      "description": "もっとキャラ別攻略！",
+      "title": "ヴァンパイア ハンター",
+      "page": 38
+    },
+    {
+      "identifier": "A3938",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラウに勝とう！",
+      "title": "バーチャファイター2",
+      "page": 50
+    },
+    {
+      "identifier": "A3939",
+      "category": [
+        "strategy"
+      ],
+      "description": "基本戦術を身につける",
+      "title": "バーチャストライカー",
+      "page": 67
+    },
+    {
+      "identifier": "A3940",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 70
+    },
+    {
+      "identifier": "A3941",
+      "category": [
+        "strategy"
+      ],
+      "title": "グレート1000マイルズラリー2",
+      "page": 74
+    },
+    {
+      "identifier": "A3942",
+      "category": [
+        "strategy"
+      ],
+      "title": "エースドライバー",
+      "page": 76
+    },
+    {
+      "identifier": "A3943",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ上陸2面！",
+      "title": "P-47 Aces",
+      "page": 79
+    },
+    {
+      "identifier": "A3944",
+      "category": [
+        "strategy"
+      ],
+      "description": "パッチリ稼いでいこう",
+      "title": "首領蜂",
+      "page": 94
+    },
+    {
+      "identifier": "A3945",
+      "category": [
+        "strategy"
+      ],
+      "description": "3、4面もぬかりなく！",
+      "title": "STRIKERS 1945",
+      "page": 99
+    },
+    {
+      "identifier": "A3946",
+      "category": [
+        "strategy"
+      ],
+      "title": "ツインビーヤッホー！",
+      "page": 110
+    },
+    {
+      "identifier": "A3947",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 84
+    },
+    {
+      "identifier": "A3948",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 85
+    },
+    {
+      "identifier": "A3949",
+      "category": [
+        "misc"
+      ],
+      "title": "コンスポ",
+      "page": 118
+    },
+    {
+      "identifier": "A3950",
+      "category": [
+        "column"
+      ],
+      "title": "カラー版アイランド",
+      "page": 121
+    },
+    {
+      "identifier": "A3951",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 130
+    },
+    {
+      "identifier": "A3952",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 132
+    },
+    {
+      "identifier": "A3953",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 154
+    },
+    {
+      "identifier": "A3954",
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコア",
+      "page": 164
+    },
+    {
+      "identifier": "A3955",
+      "category": [
+        "misc"
+      ],
+      "description": "電撃乱舞！",
+      "title": "ゲームストEX",
+      "page": 104
+    },
+    {
+      "identifier": "A3956",
+      "category": [
+        "misc"
+      ],
+      "title": "天外魔境真伝ムック発売のお知らせ",
+      "page": 107
+    },
+    {
+      "identifier": "A3957",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームストの情報、現状、CD、ビデオのお知らせ",
+      "page": 114
+    },
+    {
+      "identifier": "A3958",
+      "category": [
+        "misc"
+      ],
+      "title": "夏休み特大企画！宅配便サマースペシャル！",
+      "page": 116
+    },
+    {
+      "identifier": "A3959",
+      "category": [
+        "misc"
+      ],
+      "description": "みんなで行こう！",
+      "title": "バーチャファイター2合宿ツアー！",
+      "page": 117
+    },
+    {
+      "identifier": "A3960",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームストワールドVol.20のお知らせ",
+      "page": 152
+    },
+    {
+      "identifier": "A3961",
+      "category": [
+        "column"
+      ],
+      "description": "腕試すな！",
+      "title": "松本梨香のゲームサーチ",
+      "page": 155
+    },
+    {
+      "identifier": "A3962",
+      "category": [
+        "misc"
+      ],
+      "description": "見逃すな！",
+      "title": "プレゼント",
+      "page": 156
+    },
+    {
+      "identifier": "A3963",
+      "category": [
+        "misc"
+      ],
+      "description": "ここに駆け込め！",
+      "title": "パックンチョ常備店",
+      "page": 160
+    },
+    {
+      "identifier": "A3964",
+      "category": [
+        "misc"
+      ],
+      "description": "おもろい情報満載！",
+      "title": "インフォメーション",
+      "page": 162
+    },
+    {
+      "identifier": "A3965",
+      "category": [
+        "strategy"
+      ],
+      "description": "ここが決め手!! 読むほどに強くなる超攻略!!",
+      "title": "サイバーボッツ",
+      "page": 182
+    },
+    {
+      "identifier": "A3966",
+      "category": [
+        "strategy"
+      ],
+      "description": "メタリックなCGが美しい！",
+      "title": "バイパーフェイズワン",
+      "page": 188
+    },
+    {
+      "identifier": "A3967",
+      "category": [
+        "strategy"
+      ],
+      "description": "もちろんデュアル使えます！",
+      "title": "バーチャファイターリミックス",
+      "page": 190
+    },
+    {
+      "identifier": "A3968",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面だ！やっと…",
+      "title": "アウトフォクシーズ",
+      "page": 192
+    },
+    {
+      "identifier": "A3969",
+      "category": [
+        "strategy"
+      ],
+      "description": "空高く舞い上がれ！",
+      "title": "エアーコンバット22",
+      "page": 195
+    },
+    {
+      "identifier": "A3970",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラストちょびっと攻略",
+      "title": "美少女戦士セーラームーン",
+      "page": 198
+    },
+    {
+      "identifier": "A3971",
+      "category": [
+        "advance"
+      ],
+      "title": "バルスター",
+      "page": 200
+    },
+    {
+      "identifier": "A3972",
+      "category": [
+        "advance"
+      ],
+      "title": "クールライダーズ",
+      "page": 201
+    },
+    {
+      "identifier": "A3973",
+      "category": [
+        "advance"
+      ],
+      "title": "PANG!3",
+      "page": 202
+    },
+    {
+      "identifier": "A3974",
+      "category": [
+        "column"
+      ],
+      "title": "森口博子のクイズでヒューヒュー！ヒュー！",
+      "page": 203
+    },
+    {
+      "identifier": "A3975",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパースラム",
+      "page": 204
+    },
+    {
+      "identifier": "A3976",
+      "category": [
+        "advance"
+      ],
+      "title": "BAYWATCH",
+      "page": 205
+    },
+    {
+      "identifier": "A3977",
+      "category": [
+        "interview"
+      ],
+      "title": "サイバーボッツ 開発者インタビュー",
+      "page": 134
+    },
+    {
+      "identifier": "A3978",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア キャラクター原案集",
+      "page": 137
+    },
+    {
+      "identifier": "A3979",
+      "category": [
+        "interview"
+      ],
+      "description": "大張正己氏インタビュー！",
+      "title": "超人学園ゴウカイザー",
+      "interviewee": [
+        "大張正己"
+      ],
+      "page": 178
+    },
+    {
+      "identifier": "A3980",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア ハンターブック&ビデオのお知らせ",
+      "page": 199
+    },
+    {
+      "identifier": "A3981",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳伝説3ムック&ビデオのお知らせ",
+      "page": 206
+    },
+    {
+      "identifier": "A3982",
+      "category": [
+        "misc"
+      ],
+      "description": "創刊！",
+      "title": "ゲームスト文庫",
+      "page": 207
+    }
+  ]
+}

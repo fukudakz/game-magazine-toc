@@ -1,0 +1,425 @@
+{
+  "bib": {
+    "identifier": "I115",
+    "title": "ゲーメスト",
+    "volume": 169,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4743",
+      "category": [
+        "advance"
+      ],
+      "description": "お待ちかねの続報",
+      "title": "バーチャファイター3",
+      "page": 2
+    },
+    {
+      "identifier": "A4744",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略開始",
+      "title": "ストリートファイターZERO2",
+      "page": 4
+    },
+    {
+      "identifier": "A4745",
+      "category": [
+        "strategy"
+      ],
+      "description": "必殺技コマンド公開",
+      "title": "アート オブ ファイティング 龍虎の拳外伝",
+      "page": 18
+    },
+    {
+      "identifier": "A4746",
+      "category": [
+        "advance"
+      ],
+      "description": "もはや定番の横シューティング",
+      "title": "セクシーパロディウス",
+      "page": 24
+    },
+    {
+      "identifier": "A4747",
+      "category": [
+        "advance"
+      ],
+      "description": "重要な基本システムを解説",
+      "title": "サイキックフォース",
+      "page": 30
+    },
+    {
+      "identifier": "A4748",
+      "category": [
+        "advance"
+      ],
+      "description": "発売が待ち遠しい",
+      "title": "戦国ブレード",
+      "page": 34
+    },
+    {
+      "identifier": "A4749",
+      "category": [
+        "advance"
+      ],
+      "description": "ショーでも好アクション",
+      "title": "わくわくセブン",
+      "page": 114
+    },
+    {
+      "identifier": "A4750",
+      "category": [
+        "advance"
+      ],
+      "description": "期待の3D格闘",
+      "title": "DEAD OR ALIVE",
+      "page": 227
+    },
+    {
+      "identifier": "A4751",
+      "category": [
+        "strategy"
+      ],
+      "description": "中ボス、ボスをキャラ別徹底攻略",
+      "title": "ダンジョンズ＆ドラゴンズ シャドー オーバー ミスタラ",
+      "page": 38
+    },
+    {
+      "identifier": "A4752",
+      "category": [
+        "strategy"
+      ],
+      "description": "極めろ!連続技",
+      "title": "リアルバウト餓狼伝説",
+      "page": 53
+    },
+    {
+      "identifier": "A4753",
+      "category": [
+        "strategy"
+      ],
+      "description": "マーラーを使っているか!",
+      "title": "ファイティングバイパーズ",
+      "page": 57
+    },
+    {
+      "identifier": "A4754",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス攻略",
+      "title": "沙羅曼蛇2",
+      "page": 60
+    },
+    {
+      "identifier": "A4755",
+      "category": [
+        "strategy"
+      ],
+      "description": "二つのモードを徹底攻略",
+      "title": "スカルファング",
+      "page": 73
+    },
+    {
+      "identifier": "A4756",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラクシューコースを突っ走れ!",
+      "title": "マンクスTT",
+      "page": 77
+    },
+    {
+      "identifier": "A4757",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミスは許されないステージ1・2",
+      "title": "ダートダッシュ",
+      "page": 80
+    },
+    {
+      "identifier": "A4758",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略もいよいよ大詰め",
+      "title": "サンドアール",
+      "page": 82
+    },
+    {
+      "identifier": "A4759",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ続くぞ",
+      "title": "バーチャファイター2.1",
+      "page": 84
+    },
+    {
+      "identifier": "A4760",
+      "category": [
+        "strategy"
+      ],
+      "description": "狙え100%",
+      "title": "スカイターゲット",
+      "page": 86
+    },
+    {
+      "identifier": "A4761",
+      "category": [
+        "strategy"
+      ],
+      "description": "中ボスたちに手こずっていないか?",
+      "title": "バーチャロン",
+      "page": 108
+    },
+    {
+      "identifier": "A4762",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略開始",
+      "title": "ソウルエッジ",
+      "page": 122
+    },
+    {
+      "identifier": "A4763",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラクター別攻略スタート",
+      "title": "神凰拳",
+      "page": 201
+    },
+    {
+      "identifier": "A4764",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠しコマンド公開",
+      "title": "バトルガレッガ",
+      "page": 210
+    },
+    {
+      "identifier": "A4765",
+      "category": [
+        "strategy"
+      ],
+      "description": "初心者でもOK",
+      "title": "アクウギャレット",
+      "page": 215
+    },
+    {
+      "identifier": "A4766",
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎも重要、ステージ5",
+      "title": "スカイターゲット",
+      "page": 218
+    },
+    {
+      "identifier": "A4767",
+      "category": [
+        "strategy"
+      ],
+      "description": "あの3キャラクターが使用できる",
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 220
+    },
+    {
+      "identifier": "A4768",
+      "category": [
+        "strategy"
+      ],
+      "description": "とうとう最終面に突入だ!",
+      "title": "19XX",
+      "page": 224
+    },
+    {
+      "identifier": "A4769",
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャファイターキッズ",
+      "page": 230
+    },
+    {
+      "identifier": "A4770",
+      "category": [
+        "advance"
+      ],
+      "title": "ゼビウス3D/G",
+      "page": 232
+    },
+    {
+      "identifier": "A4771",
+      "category": [
+        "advance"
+      ],
+      "title": "ラストブロンクス",
+      "page": 233
+    },
+    {
+      "identifier": "A4772",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第15回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "STREET FIGHTER ZERO",
+      "page": 153
+    },
+    {
+      "identifier": "A4773",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 96
+    },
+    {
+      "identifier": "A4774",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストランド",
+      "page": 97
+    },
+    {
+      "identifier": "A4775",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "identifier": "A4776",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 133
+    },
+    {
+      "identifier": "A4777",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 138
+    },
+    {
+      "identifier": "A4778",
+      "category": [
+        "column"
+      ],
+      "title": "DOOHJINコーナー",
+      "page": 140
+    },
+    {
+      "identifier": "A4779",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 142
+    },
+    {
+      "identifier": "A4780",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "identifier": "A4781",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 186
+    },
+    {
+      "identifier": "A4782",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャロン攻略ムック発売のお知らせ",
+      "page": 116
+    },
+    {
+      "identifier": "A4783",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールド、ギャルズアイランドのお知らせ",
+      "page": 117
+    },
+    {
+      "identifier": "A4784",
+      "category": [
+        "misc"
+      ],
+      "title": "ソウルエッジムック発売のお知らせ",
+      "page": 118
+    },
+    {
+      "identifier": "A4785",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX、ゲーメストムックのお知らせ",
+      "page": 119
+    },
+    {
+      "identifier": "A4786",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 169
+    },
+    {
+      "identifier": "A4787",
+      "category": [
+        "misc"
+      ],
+      "title": "土曜深夜は熱血系のゲームナイト",
+      "page": 171
+    },
+    {
+      "identifier": "A4788",
+      "category": [
+        "misc"
+      ],
+      "title": "気になる情報満載!インフォメーション",
+      "page": 172
+    },
+    {
+      "identifier": "A4789",
+      "category": [
+        "misc"
+      ],
+      "title": "まずは葉書を送らないと当たらない プレゼント",
+      "page": 174
+    },
+    {
+      "identifier": "A4790",
+      "category": [
+        "misc"
+      ],
+      "title": "買い損ねたら…バックナンバー常備店",
+      "page": 176
+    }
+  ]
+}

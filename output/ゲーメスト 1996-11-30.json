@@ -1,0 +1,355 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 184,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全技完全公開！",
+      "title": "バーチャファイター3",
+      "page": 3
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "システムからキャラ別攻略まで紹介だ！",
+      "title": "X-MENvs.ストリートファイター",
+      "page": 18
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "修羅と羅刹、2種類の必殺技公開",
+      "title": "サムライスピリッツ天草降臨",
+      "page": 34
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近！期待大!!",
+      "title": "ウォーザード",
+      "page": 102
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "「つかみ」からの攻防が熱い！",
+      "title": "DEAD OR ALIVE",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "強キャラクラッシュ！",
+      "title": "THE KING OF FIGHTERS'96",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "4画面の稼ぎを8＆16ロック両方で攻略",
+      "title": "レイストーム",
+      "page": 56
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "敵機はすべて破壊しているか！",
+      "title": "蒼穹紅蓮隊",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "鳳凰スーパータッグバトル",
+      "page": 71
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブロックサイクル",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "SIDE BY SIDE",
+      "page": 81
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイターズインパクト",
+      "page": 191
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "プリクラ大作戦",
+      "page": 200
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダンシングアイ",
+      "page": 204
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ブロックサイクル",
+      "page": 208
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウエスタンチャンプ",
+      "page": 210
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ラストブロンクス",
+      "page": 212
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ステークスウィナー2",
+      "page": 214
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ライデンファイターズ",
+      "page": 216
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "麻雀ハイパーリアクション2",
+      "page": 218
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "対戦とっかえだま王",
+      "page": 220
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ギャルズパニック4遊",
+      "page": 222
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳育び",
+      "page": 92
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 93
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "コンスポ",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "㊙屋玉板",
+      "page": 133
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 138
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "対戦アイランド",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 146
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 180
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 16
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ムック発売のお知らせ",
+      "page": 44
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ビデオ＆ファンブック発売のお知らせ",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト大賞ノミネート作品発表",
+      "page": 124
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 139
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "単行本発売のお知らせ",
+      "page": 147
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 167
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ＆X-MENvsストリートファイタームック発売のお知らせ",
+      "page": 224
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "レイストームムック＆ビデオ発売のお知らせ",
+      "page": 225
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DEAD OR ALIVEムック発売のお知らせ",
+      "page": 226
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 227
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 228
+    }
+  ]
+}

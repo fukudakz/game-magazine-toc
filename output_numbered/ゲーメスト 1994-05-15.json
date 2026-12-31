@@ -1,0 +1,363 @@
+{
+  "bib": {
+    "identifier": "I73",
+    "title": "ゲーメスト",
+    "volume": 114,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2661",
+      "category": [
+        "strategy"
+      ],
+      "description": "16キャラを完全制覇!!",
+      "title": "スーパーストリートファイターIIX",
+      "page": 2
+    },
+    {
+      "identifier": "A2662",
+      "category": [
+        "strategy"
+      ],
+      "description": "パロディ満載! ステージ攻略",
+      "title": "極上パロディウス",
+      "page": 18
+    },
+    {
+      "identifier": "A2663",
+      "category": [
+        "strategy"
+      ],
+      "description": "ドワーフ＆クレリック基本編",
+      "title": "ダンジョンズ＆ドラゴンズ",
+      "page": 22
+    },
+    {
+      "identifier": "A2664",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPU戦はもらった!",
+      "title": "ワールドヒーローズ2JET",
+      "page": 26
+    },
+    {
+      "identifier": "A2665",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦だけで完全フォロー",
+      "title": "ワールドヒーローズ2JET",
+      "page": 34
+    },
+    {
+      "identifier": "A2666",
+      "category": [
+        "strategy"
+      ],
+      "description": "ギースを倒せ!!",
+      "title": "龍虎の拳2",
+      "page": 41
+    },
+    {
+      "identifier": "A2667",
+      "category": [
+        "strategy"
+      ],
+      "description": "対ボス戦集中攻略",
+      "title": "レイフォース",
+      "page": 46
+    },
+    {
+      "identifier": "A2668",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別クリア",
+      "title": "ダンジョンズ＆ドラゴンズ",
+      "page": 51
+    },
+    {
+      "identifier": "A2669",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ宇宙面だ!",
+      "title": "雷電II",
+      "page": 57
+    },
+    {
+      "identifier": "A2670",
+      "category": [
+        "strategy"
+      ],
+      "description": "超必殺技が見える",
+      "title": "電神魔傀",
+      "page": 60
+    },
+    {
+      "identifier": "A2671",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦が超熱え!!",
+      "title": "フライングパワーディスク",
+      "page": 62
+    },
+    {
+      "identifier": "A2672",
+      "category": [
+        "strategy"
+      ],
+      "description": "スラムダンカー必見",
+      "title": "スラムダンク",
+      "page": 64
+    },
+    {
+      "identifier": "A2673",
+      "category": [
+        "strategy"
+      ],
+      "description": "ポイント稼ぎはまかせろ!",
+      "title": "バッグン",
+      "page": 66
+    },
+    {
+      "identifier": "A2674",
+      "category": [
+        "strategy"
+      ],
+      "description": "第1回ステージ攻略",
+      "title": "ネビュラスレイ",
+      "page": 89
+    },
+    {
+      "identifier": "A2675",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技独占公開!",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 161
+    },
+    {
+      "identifier": "A2676",
+      "category": [
+        "strategy"
+      ],
+      "description": "4キャラ分の全技が見えた!",
+      "title": "バーチャファイター",
+      "page": 165
+    },
+    {
+      "identifier": "A2677",
+      "category": [
+        "strategy"
+      ],
+      "description": "誰よりも速く",
+      "title": "DAYTONA USA",
+      "page": 170
+    },
+    {
+      "identifier": "A2678",
+      "category": [
+        "strategy"
+      ],
+      "description": "序盤ステージだけだ",
+      "title": "ティンクルピット",
+      "page": 175
+    },
+    {
+      "identifier": "A2679",
+      "category": [
+        "advance"
+      ],
+      "description": "待望! 最新開発情報",
+      "title": "スーパーリアル麻雀PV",
+      "page": 181
+    },
+    {
+      "identifier": "A2680",
+      "category": [
+        "advance"
+      ],
+      "description": "トリックショットを使いこなせ",
+      "title": "ツインイーグルII",
+      "page": 184
+    },
+    {
+      "identifier": "A2681",
+      "category": [
+        "advance"
+      ],
+      "description": "プロゴルファーに仲間入り",
+      "title": "ゴルフィンググレイツ2",
+      "page": 187
+    },
+    {
+      "identifier": "A2682",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲームシステム最終チェック!",
+      "title": "ライトブリンガー",
+      "page": 188
+    },
+    {
+      "identifier": "A2683",
+      "category": [
+        "advance"
+      ],
+      "description": "今度は4人同時プレイだ!!",
+      "title": "おてんきパラダイス",
+      "page": 189
+    },
+    {
+      "identifier": "A2684",
+      "category": [
+        "submission"
+      ],
+      "description": "第1席発表",
+      "title": "第6回ゲーム愛護論文",
+      "page": 108
+    },
+    {
+      "identifier": "A2685",
+      "category": [
+        "submission"
+      ],
+      "description": "全1ラッシュ!",
+      "title": "めざせハイスコア・スペシャル",
+      "page": 137
+    },
+    {
+      "identifier": "A2686",
+      "category": [
+        "column"
+      ],
+      "description": "待望の連載開始!!",
+      "title": "國府田マリ子のGAME MUSEUM",
+      "page": 150
+    },
+    {
+      "identifier": "A2687",
+      "category": [
+        "misc"
+      ],
+      "description": "集え!!",
+      "title": "スーパーストリートファイターIIX大会",
+      "page": 180
+    },
+    {
+      "identifier": "A2688",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第11回!",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳",
+      "page": 121
+    },
+    {
+      "identifier": "A2689",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 70
+    },
+    {
+      "identifier": "A2690",
+      "category": [
+        "column"
+      ],
+      "title": "暴見現念",
+      "page": 71
+    },
+    {
+      "identifier": "A2691",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 80
+    },
+    {
+      "identifier": "A2692",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A2693",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 89
+    },
+    {
+      "identifier": "A2694",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋かわら版",
+      "page": 105
+    },
+    {
+      "identifier": "A2695",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム魔の穴",
+      "page": 106
+    },
+    {
+      "identifier": "A2696",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 110
+    },
+    {
+      "identifier": "A2697",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "identifier": "A2698",
+      "category": [
+        "column"
+      ],
+      "title": "天使万来!?",
+      "page": 113
+    },
+    {
+      "identifier": "A2699",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 114
+    },
+    {
+      "identifier": "A2700",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 150
+    }
+  ]
+}

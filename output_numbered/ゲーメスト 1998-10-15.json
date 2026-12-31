@@ -1,0 +1,444 @@
+{
+  "bib": {
+    "identifier": "I160",
+    "title": "ゲーメスト",
+    "volume": 235,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7225",
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 2
+    },
+    {
+      "identifier": "A7226",
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "ビートマニア3rd REMIX",
+      "page": 4
+    },
+    {
+      "identifier": "A7227",
+      "category": [
+        "strategy"
+      ],
+      "description": "充実な対戦攻略を君に",
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": 8
+    },
+    {
+      "identifier": "A7228",
+      "category": [
+        "strategy"
+      ],
+      "description": "ISMを徹底解剖",
+      "title": "ストリートファイターZERO3",
+      "page": 20
+    },
+    {
+      "identifier": "A7229",
+      "category": [
+        "advance"
+      ],
+      "description": "3Dアクションの新機軸",
+      "title": "スパイクアウト",
+      "page": 32
+    },
+    {
+      "identifier": "A7230",
+      "category": [
+        "advance"
+      ],
+      "description": "懐かしいあのキャラが帰ってきた",
+      "title": "ファイティングレイヤー",
+      "page": 35
+    },
+    {
+      "identifier": "A7231",
+      "category": [
+        "strategy"
+      ],
+      "description": "吉光襲来！",
+      "title": "ソウルキャリバー",
+      "page": 154
+    },
+    {
+      "identifier": "A7232",
+      "category": [
+        "strategy"
+      ],
+      "description": "期待のシューティングを解剖",
+      "title": "雷電ファイターズJET",
+      "page": 163
+    },
+    {
+      "identifier": "A7233",
+      "category": [
+        "strategy"
+      ],
+      "description": "大会に備える",
+      "title": "サイキックフォース2012",
+      "page": 42
+    },
+    {
+      "identifier": "A7234",
+      "category": [
+        "strategy"
+      ],
+      "description": "アジムを君の手で操れ！",
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 50
+    },
+    {
+      "identifier": "A7235",
+      "category": [
+        "strategy"
+      ],
+      "description": "堂々最終回！",
+      "title": "ストリートファイターEX2",
+      "page": 58
+    },
+    {
+      "identifier": "A7236",
+      "category": [
+        "comic"
+      ],
+      "description": "第20回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 113
+    },
+    {
+      "identifier": "A7237",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 76
+    },
+    {
+      "identifier": "A7238",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 106
+    },
+    {
+      "identifier": "A7239",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集～超魔界村キカイオー",
+      "page": 129
+    },
+    {
+      "identifier": "A7240",
+      "category": [
+        "misc"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 90
+    },
+    {
+      "identifier": "A7241",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 73
+    },
+    {
+      "identifier": "A7242",
+      "category": [
+        "column"
+      ],
+      "title": "東京ゲーマー通信",
+      "page": 80
+    },
+    {
+      "identifier": "A7243",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "identifier": "A7244",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "identifier": "A7245",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 99
+    },
+    {
+      "identifier": "A7246",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 112
+    },
+    {
+      "identifier": "A7247",
+      "category": [
+        "misc"
+      ],
+      "title": "ハイスコア'98",
+      "page": 142
+    },
+    {
+      "identifier": "A7248",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 152
+    },
+    {
+      "identifier": "A7249",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発売のお知らせ",
+      "page": 6
+    },
+    {
+      "identifier": "A7250",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ98ムック発売のお知らせ",
+      "page": 11
+    },
+    {
+      "identifier": "A7251",
+      "category": [
+        "misc"
+      ],
+      "title": "サイキックフォース2012大会のお知らせ",
+      "page": 36
+    },
+    {
+      "identifier": "A7252",
+      "category": [
+        "misc"
+      ],
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム ムック発売のお知らせ",
+      "page": 50
+    },
+    {
+      "identifier": "A7253",
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 89
+    },
+    {
+      "identifier": "A7254",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムック発売のお知らせ",
+      "page": 98
+    },
+    {
+      "identifier": "A7255",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKETのお知らせ",
+      "page": 136
+    },
+    {
+      "identifier": "A7256",
+      "category": [
+        "misc"
+      ],
+      "title": "コミック発売のお知らせ",
+      "page": 137
+    },
+    {
+      "identifier": "A7257",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 151
+    },
+    {
+      "identifier": "A7258",
+      "category": [
+        "misc"
+      ],
+      "title": "AMショー出展のお知らせ",
+      "page": 153
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "コットンブーメラン",
+      "page": [
+        173
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'98",
+      "page": [
+        8
+      ]
+    },
+    {
+      "title": "サムライスピリッツ アスラ斬魔伝",
+      "page": [
+        168
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "すくすく犬福",
+      "page": [
+        181
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2",
+      "page": [
+        58
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        20
+      ]
+    },
+    {
+      "title": "スパイクアウト",
+      "page": [
+        32
+      ]
+    },
+    {
+      "title": "スペースボンバー",
+      "page": [
+        70
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "対戦ホットギミック快楽天",
+      "page": [
+        186
+      ]
+    },
+    {
+      "title": "ダイナマイト刑事",
+      "page": [
+        66
+      ]
+    },
+    {
+      "title": "タイムクライシスII",
+      "page": [
+        68
+      ]
+    },
+    {
+      "title": "デイトナUSA2",
+      "page": [
+        138
+      ]
+    },
+    {
+      "title": "テトリス・ザ・グランドマスター",
+      "page": [
+        67
+      ]
+    },
+    {
+      "title": "電車でGO!2 3000番台",
+      "page": [
+        92
+      ]
+    },
+    {
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": [
+        50
+      ]
+    },
+    {
+      "title": "ビーストバスター～Second Nightmare",
+      "page": [
+        188
+      ]
+    },
+    {
+      "title": "ビートマニア3rd REMIX",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        35
+      ]
+    },
+    {
+      "title": "ブラッディロア2",
+      "page": [
+        178
+      ]
+    },
+    {
+      "title": "雷電ファイターズJET",
+      "page": [
+        163
+      ]
+    },
+    {
+      "title": "レイディアントシルバーガン",
+      "page": [
+        62
+      ]
+    }
+  ]
+}

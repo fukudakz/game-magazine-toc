@@ -1,0 +1,372 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 215,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "review"
+      ],
+      "description": "カプコン歴代ヒーロー＆ヒロイン総出演",
+      "title": "MARVEL VS. CAPCOM CLASH OF SUPER HEROES",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラついに登場",
+      "title": "ファイティングバイパーズ2（仮）",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "サターンのにやけ顔、再び",
+      "title": "スターグラディエイター2",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "アリカ待望の最新作",
+      "title": "ストリートファイターEX2",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ムサシ公認！",
+      "title": "月華の剣士",
+      "page": 14
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "初心者底上げ計画始動！",
+      "title": "私立ジャスティス学園",
+      "page": 26
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "今度は新幹線",
+      "title": "電車でGO!2 高速編",
+      "page": 38
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "祝！発売記念 開発者インタビュー",
+      "title": "タイトーGM2名物男 開発者・菊池正行氏が語る『電車でGO!2 高速編』",
+      "interviewee": [
+        "菊池正行"
+      ],
+      "page": 40
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 42
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "花組対戦コラムス",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウィンターヒート",
+      "page": 51
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ウォータースキー",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "モーターレイド",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガラリー2",
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "侍魂 SAMURAI SPIRITS",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "レーシングジャム",
+      "page": 66
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "第7話 ストリートファイターIII RYU-FINAL ～闘いの先に～",
+      "page": 69
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気ロ通信",
+      "page": 92
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 93
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "オペレーションチャレンジ ORATORIO TANGRAM",
+      "page": 104
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "グッドバス",
+      "page": 106
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SSソフト 速攻生徒会",
+      "page": 110
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 112
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ？",
+      "page": 120
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOUJINコーナー",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "小林まつみの素敵なLove for You",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまるかじりコーナー",
+      "page": 125
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたび",
+      "page": 126
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 128
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 130
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 131
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "エアガイツ",
+      "page": 150
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 176
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アームドポリス バトライダー",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイターズ2",
+      "page": 186
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ブレイジングスター",
+      "page": 190
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "メタルスラッグ2",
+      "page": 192
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "子育てクイズ マイエンジェル2",
+      "page": 194
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "リベログランデ",
+      "page": 196
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "デッド オア アライブ プラスプラス",
+      "page": 198
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クールボーダーズ レーシングジャム",
+      "page": 199
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ハーレーダビッドソン",
+      "page": 202
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "スキーチャンプ",
+      "page": 203
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "モトクロスGO!",
+      "page": 204
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ファイティング武術",
+      "page": 206
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゼロガンナー",
+      "page": 210
+    }
+  ]
+}

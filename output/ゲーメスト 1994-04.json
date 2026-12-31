@@ -1,0 +1,396 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 111,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ついに登場!",
+      "title": "スーパーストリートファイターIIX",
+      "page": 4
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "開催決定!",
+      "title": "全日本スーパーストリートファイターIIX対戦大会!!",
+      "page": 21
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "笑いの殿堂が復活!",
+      "title": "極上パロディウス",
+      "page": 22
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新たなるシステムが満載!",
+      "title": "ワールドヒーローズ2JET",
+      "page": 28
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カーの興奮がここにある!",
+      "title": "レーシングフォース",
+      "page": 30
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超必殺技で差をつけろ!",
+      "title": "龍虎の拳2",
+      "page": 32
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対CPU戦攻略でGo!",
+      "title": "龍虎の拳2",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "主人公対戦を極めろ!",
+      "title": "餓狼伝説スペシャル",
+      "page": 41
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最難関地帯大攻略!",
+      "title": "雷電II",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "究極攻略で突き進め!",
+      "title": "究極戦隊ダダンダーン",
+      "page": 48
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "特報! 通常技コマンド大公開!",
+      "title": "バーチャファイター",
+      "page": 53
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略&点数稼ぎ特集!",
+      "title": "パックン",
+      "page": 63
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "大人気対戦ベストで勝負!",
+      "title": "スラムダンク",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "伝説のRPG攻略大特集",
+      "title": "ダンジョンズ&ドラゴンズ",
+      "page": 91
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最新連続技大全集",
+      "title": "スーパーストリートファイターII",
+      "page": 188
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "今度の奴らは気合い十分",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 166
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "期待の格闘!! 発売直前情報",
+      "title": "電神魔傀",
+      "page": 168
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ファンタジーARPG登場!",
+      "title": "ライトブリンガー",
+      "page": 169
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "魅力の敵キャラに急接近",
+      "title": "アルティメットエコロジー",
+      "page": 170
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "究極のテニスゲーム登場!",
+      "title": "アルティメットテニス",
+      "page": 173
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "お待ちかねの第5弾",
+      "title": "スーパーリアル麻雀PⅤ",
+      "page": 174
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "絶品のグラフィックを見よ!",
+      "title": "ツインイーグルII",
+      "page": 172
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコ伝統のアクションゲーム",
+      "title": "ティンクルピット",
+      "page": 176
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "実写ばりのガンシューティング登場!",
+      "title": "アンダーファイヤー",
+      "page": 177
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "落下パズルボンバーン",
+      "title": "パニックボンバー",
+      "page": 179
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ピンボールシミュレーション",
+      "title": "グランドクロス",
+      "page": 180
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超連射シューティング登場!",
+      "title": "ネビュラス レイ",
+      "page": 181
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "高難度横シューに挑戦",
+      "title": "ファイヤーバレル",
+      "page": 186
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト・月2回発行のおしらせ",
+      "page": 36
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "白熱の日本一決定戦",
+      "title": "サイバースレッド日本一決定戦",
+      "page": 183
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "優秀作発表!",
+      "title": "第6回 ゲーム漫画賞講評",
+      "page": 108
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第9回!",
+      "title": "龍虎の拳",
+      "page": 123
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 68
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 70
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "震撼現場",
+      "page": 71
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 72
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 101
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "夕刊かわら版",
+      "page": 107
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 110
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳すぺ…",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISK BOX",
+      "page": 142
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 153
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "新刊紹介登場!!・ゲーメスト増刊シリーズ",
+      "page": 96
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "注文殺到! 読者サービス部",
+      "page": 104
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "情報戦で差をつけろ!",
+      "title": "インフォメーション",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "何でもかんでもくれたる!",
+      "title": "プレゼントコーナー",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "質問なBはここで覚える!",
+      "title": "バックナンバー常備店",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "AV時代のゲーマー必読品!",
+      "title": "ゲーメストビデオ&CD",
+      "page": 182
+    }
+  ]
+}

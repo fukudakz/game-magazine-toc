@@ -1,0 +1,387 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 148,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カトキハジメM.Sが格ゲー登場",
+      "title": "MS・ザ・バトル（仮）",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ライバルの名は八神 庵",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ベガ・豪鬼情報満載!!",
+      "title": "ストリートファイターZERO",
+      "page": 15
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "インスト技初公開",
+      "title": "鉄拳2",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別連続技講座",
+      "title": "天外魔境真伝",
+      "page": 38
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "リッジレーサー3 改め…",
+      "title": "レイブレーサー",
+      "page": 97
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "3キャラからセレクト可能",
+      "title": "バーチャコップ2",
+      "page": 102
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ポリゴン球技ゲーム誕生",
+      "title": "ファイナルアーチ",
+      "page": 105
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カーレース再現!!",
+      "title": "INDY500",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "連続技徹底分析",
+      "title": "ワールドヒーローズPERFECT",
+      "page": 114
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "作戦名“砂漠の嵐”!?",
+      "title": "湾岸戦争",
+      "page": 120
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "心斎橋で対戦イベント開催",
+      "title": "バーチャファイター2",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ペイロン・クラッシュ",
+      "title": "ヴァンパイア ハンター",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マリーCPU戦攻略",
+      "title": "餓狼伝説3",
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "デビロット姫の部屋",
+      "title": "サイバーボッツ",
+      "page": 65
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "PK戦徹底攻略",
+      "title": "バーチャストライカー",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "マニュアル攻略の深み",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ1コース攻略",
+      "title": "GREAT1000MILES RALLY2",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "弾避けの妙！5面攻略",
+      "title": "首領蜂",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎもクリアもおまかせ",
+      "title": "STRIKERS1945",
+      "page": 184
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "黄色のベルがオレを呼ぶ",
+      "title": "ツインビーヤッホー!",
+      "page": 189
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "初級を初級でGO!",
+      "title": "サイバーサイクルズ",
+      "page": 192
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ボーナスの謎に迫る",
+      "title": "バイパーフェイズワン",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "遂に攻略最終回",
+      "title": "エアーコンバット22",
+      "page": 196
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "10面までをビジュアル攻略",
+      "title": "スズメ！マイルスマイル",
+      "page": 200
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "レールチェイス2",
+      "page": 204
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スピードキング",
+      "page": 206
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "バルスター",
+      "page": 208
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SUPER SLAMS",
+      "page": 209
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マジカルドロップ",
+      "page": 210
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "スーパーリアル花札 恋こいしましょ",
+      "page": 211
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "FIGHTER CAMP",
+      "page": 212
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "ストリートファイターZERO開発者インタビュー",
+      "page": 24
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "コミック予告編",
+      "title": "ストリートファイターZERO",
+      "page": 139
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 83
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームの巣",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 125
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "販売現場",
+      "page": 131
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの湯",
+      "page": 132
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム番組放送",
+      "page": 134
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "モニターズリポート",
+      "page": 136
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天狗万歳",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 147
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 156
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "基板プレゼントもあるよ！",
+      "page": 172
+    }
+  ]
+}

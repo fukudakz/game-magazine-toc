@@ -1,0 +1,434 @@
+{
+  "bib": {
+    "identifier": "I152",
+    "title": "ゲーメスト",
+    "volume": 219,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6853",
+      "category": [
+        "advance"
+      ],
+      "title": "会場に行けなかったあなたに!",
+      "page": 34
+    },
+    {
+      "identifier": "A6854",
+      "category": [
+        "advance"
+      ],
+      "title": "会場に行けなかったあなたに!",
+      "page": 42
+    },
+    {
+      "identifier": "A6855",
+      "category": [
+        "advance"
+      ],
+      "description": "AOUショーの感覚を君に!",
+      "title": "電脳戦機バーチャロン オラトリオ・タングラム",
+      "page": 2
+    },
+    {
+      "identifier": "A6856",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前! 全キャラ揃い踏み",
+      "title": "リアルバウト餓狼伝説2 ザ・ニューカマーズ",
+      "page": 8
+    },
+    {
+      "identifier": "A6857",
+      "category": [
+        "advance"
+      ],
+      "description": "ぶち壊せ! 11人の毒蛇たちよ",
+      "title": "ファイティングバイパーズ2",
+      "page": 16
+    },
+    {
+      "identifier": "A6858",
+      "category": [
+        "advance"
+      ],
+      "description": "クラウド降臨",
+      "title": "エアガイツ",
+      "page": 82
+    },
+    {
+      "identifier": "A6859",
+      "category": [
+        "advance"
+      ],
+      "title": "ストリートファイターEX2",
+      "page": 92
+    },
+    {
+      "identifier": "A6860",
+      "category": [
+        "advance"
+      ],
+      "title": "レイディアント シルバーガン",
+      "page": 94
+    },
+    {
+      "identifier": "A6861",
+      "category": [
+        "advance"
+      ],
+      "title": "電車でGO!2 高速編",
+      "page": 98
+    },
+    {
+      "identifier": "A6862",
+      "category": [
+        "advance"
+      ],
+      "title": "セガラリー2",
+      "page": 156
+    },
+    {
+      "identifier": "A6863",
+      "category": [
+        "advance"
+      ],
+      "title": "メタルスラッグ2",
+      "page": 160
+    },
+    {
+      "identifier": "A6864",
+      "category": [
+        "advance"
+      ],
+      "title": "バトルトライスト",
+      "page": 164
+    },
+    {
+      "identifier": "A6865",
+      "category": [
+        "advance"
+      ],
+      "title": "堕落天使",
+      "page": 168
+    },
+    {
+      "identifier": "A6866",
+      "category": [
+        "strategy"
+      ],
+      "description": "君だけに教えよう!",
+      "title": "MARVEL VS. CAPCOM CLASH OF SUPER HEROES",
+      "page": 24
+    },
+    {
+      "identifier": "A6867",
+      "category": [
+        "strategy"
+      ],
+      "description": "6面中もこれでバッチリ!",
+      "title": "アームドポリス バトライダー",
+      "page": 102
+    },
+    {
+      "identifier": "A6868",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 46
+    },
+    {
+      "identifier": "A6869",
+      "category": [
+        "strategy"
+      ],
+      "title": "私立ジャスティス学園",
+      "page": 66
+    },
+    {
+      "identifier": "A6870",
+      "category": [
+        "strategy"
+      ],
+      "title": "ブレイジングスター",
+      "page": 70
+    },
+    {
+      "identifier": "A6871",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 122
+    },
+    {
+      "identifier": "A6872",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 129
+    },
+    {
+      "identifier": "A6873",
+      "category": [
+        "strategy"
+      ],
+      "title": "月華の剣士",
+      "page": 132
+    },
+    {
+      "identifier": "A6874",
+      "category": [
+        "strategy"
+      ],
+      "title": "電脳ファイターズ2",
+      "page": 175
+    },
+    {
+      "identifier": "A6875",
+      "category": [
+        "strategy"
+      ],
+      "title": "プラネット",
+      "page": 178
+    },
+    {
+      "identifier": "A6876",
+      "category": [
+        "strategy"
+      ],
+      "title": "バスアングラー",
+      "page": 180
+    },
+    {
+      "identifier": "A6877",
+      "category": [
+        "advance"
+      ],
+      "title": "子育てクイズ マイエンジェル3",
+      "page": 183
+    },
+    {
+      "identifier": "A6878",
+      "category": [
+        "advance"
+      ],
+      "title": "ぽっぷんぽっぷ",
+      "page": 184
+    },
+    {
+      "identifier": "A6879",
+      "category": [
+        "advance"
+      ],
+      "title": "魚ポコ",
+      "page": 185
+    },
+    {
+      "identifier": "A6880",
+      "category": [
+        "comic"
+      ],
+      "description": "第10話",
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 73
+    },
+    {
+      "identifier": "A6881",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 72
+    },
+    {
+      "identifier": "A6882",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "identifier": "A6883",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 108
+    },
+    {
+      "identifier": "A6884",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 114
+    },
+    {
+      "identifier": "A6885",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 115
+    },
+    {
+      "identifier": "A6886",
+      "category": [
+        "column"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 116
+    },
+    {
+      "identifier": "A6887",
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 118
+    },
+    {
+      "identifier": "A6888",
+      "category": [
+        "column"
+      ],
+      "title": "小粋なみの素敵にLove for You",
+      "page": 120
+    },
+    {
+      "identifier": "A6889",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 121
+    },
+    {
+      "identifier": "A6890",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコア2",
+      "page": 136
+    },
+    {
+      "identifier": "A6891",
+      "category": [
+        "column"
+      ],
+      "title": "プレゼント",
+      "page": 150
+    },
+    {
+      "identifier": "A6892",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 152
+    },
+    {
+      "identifier": "A6893",
+      "category": [
+        "misc"
+      ],
+      "title": "ずっといっしょトレーディングカード発売のお知らせ",
+      "page": 39
+    },
+    {
+      "identifier": "A6894",
+      "category": [
+        "misc"
+      ],
+      "title": "ジャスティス学園ムック発売のお知らせ",
+      "page": 69
+    },
+    {
+      "identifier": "A6895",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムックからのお知らせ",
+      "page": 109
+    },
+    {
+      "identifier": "A6896",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザからのお知らせ",
+      "page": 110
+    },
+    {
+      "identifier": "A6897",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋瓦版",
+      "page": 113
+    },
+    {
+      "identifier": "A6898",
+      "category": [
+        "misc"
+      ],
+      "title": "月華の剣士ムック発売のお知らせ",
+      "page": 135
+    },
+    {
+      "identifier": "A6899",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発刊のお知らせ",
+      "page": 139
+    },
+    {
+      "identifier": "A6900",
+      "category": [
+        "misc"
+      ],
+      "title": "サクラ大戦ムック発売のお知らせ",
+      "page": 151
+    },
+    {
+      "identifier": "A6901",
+      "category": [
+        "misc"
+      ],
+      "title": "東京ゲームショー新春出展ブースのお知らせ",
+      "page": 152
+    },
+    {
+      "identifier": "A6902",
+      "category": [
+        "misc"
+      ],
+      "title": "インストレーション発刊のお知らせ",
+      "page": 169
+    },
+    {
+      "identifier": "A6903",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-MODEL」からのお知らせ",
+      "page": 187
+    },
+    {
+      "identifier": "A6904",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKET（クロスマーケット）発刊のお知らせ",
+      "page": 188
+    }
+  ]
+}

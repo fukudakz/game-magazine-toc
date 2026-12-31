@@ -1,7 +1,7 @@
 {
   "bib": {
     "identifier": "RCGSa0000000",
-    "title": "月刊ゲーメスト",
+    "title": "ゲーメスト",
     "volume": 101,
     "issued": "1993",
     "llm-model": "gpt-6-luna"
@@ -19,7 +19,7 @@
       "category": [
         "advance"
       ],
-      "description": "新旧キャラ揃いぶみ格闘絵巻！",
+      "description": "新旧キャラ揃いぶみ格闘図鑑！",
       "title": "餓狼伝説スペシャル",
       "page": 8
     },
@@ -27,7 +27,7 @@
       "category": [
         "strategy"
       ],
-      "description": "究極攻略大特集 対戦＆対CPU戦",
+      "description": "究極攻略大特集対戦＆対CPU戦",
       "title": "サムライスピリッツ",
       "page": 13
     },
@@ -35,7 +35,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ピットインなしで走りきれ！",
+      "description": "ヒットしないで走りきれ！",
       "title": "グランドエフェクト",
       "page": 27
     },
@@ -67,7 +67,10 @@
       "category": [
         "misc"
       ],
-      "title": "石井ぜんじのAMショー大総括",
+      "creator": [
+        "石井ぜんじ"
+      ],
+      "title": "AMショー大総括",
       "page": 49
     },
     {
@@ -88,32 +91,91 @@
       "category": [
         "comic"
       ],
-      "title": "マンガリポート",
       "creator": [
         "古葉美一"
       ],
+      "title": "マンガリポート",
       "page": 56
     },
     {
       "category": [
-        "misc"
+        "review"
       ],
-      "title": "祝！新創刊コミックゲーメスト",
-      "page": 58
+      "description": "情無用のデスマッチ",
+      "title": "サイバースレッド",
+      "page": 150
     },
     {
       "category": [
-        "column"
+        "review"
       ],
-      "title": "東京ガリバー通信",
-      "page": 68
+      "description": "弱きものよ血命の名を語るべからず！",
+      "title": "豪血寺一族",
+      "page": 152
     },
     {
       "category": [
-        "submission"
+        "review"
       ],
-      "title": "ゲーメストアイランド",
-      "page": 69
+      "description": "思わず自分も避けちゃう!?",
+      "title": "バーチャファイター",
+      "page": 153
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "家庭用ゲーム覇者ついに登場！",
+      "title": "ソニック ザ ヘッジホッグ",
+      "page": 155
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "陽気でフレンドリーなバーチャルロボット!!",
+      "title": "ポリネットウォリアーズ",
+      "page": 156
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "反射神経とテクニックで勝負だ！",
+      "title": "ニューマンアスレチックス",
+      "page": 157
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "超本格的怪獣アクション!!",
+      "title": "ゴジラ",
+      "page": 158
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "オレのサイクロン号には誰にも負けない！",
+      "title": "仮面ライダー倶楽部バトルレーサー",
+      "page": 159
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "４人の闘う正義の使徒",
+      "title": "野球格闘リーグマン",
+      "page": 160
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "かわいい顔して高難度",
+      "title": "ぐっすんおよよ",
+      "page": 161
     },
     {
       "category": [
@@ -126,22 +188,44 @@
       "category": [
         "column"
       ],
-      "title": "コンスポ",
-      "page": 85
-    },
-    {
-      "category": [
-        "misc"
-      ],
-      "title": "読者サービス部",
-      "page": 90
+      "title": "東京ガリバー通信",
+      "page": 68
     },
     {
       "category": [
         "column"
       ],
-      "title": "㊙屋かわら版",
+      "title": "ゲーメストアイランド",
+      "page": 69
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 85
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
       "page": 93
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 98
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "大評判連載第4弾",
+      "title": "龍虎の拳",
+      "page": 109
     },
     {
       "category": [
@@ -154,27 +238,12 @@
       "category": [
         "column"
       ],
-      "title": "DISC BOX",
-      "page": 98
-    },
-    {
-      "category": [
-        "column"
-      ],
-      "title": "天使ぱんざい",
+      "title": "天使ばんざい",
       "page": 100
     },
     {
       "category": [
-        "comic"
-      ],
-      "description": "大評判連載第4弾",
-      "title": "龍虎の拳",
-      "page": 109
-    },
-    {
-      "category": [
-        "submission"
+        "misc"
       ],
       "title": "DOHJINコーナー",
       "page": 126
@@ -185,13 +254,6 @@
       ],
       "title": "インフォメーション",
       "page": 127
-    },
-    {
-      "category": [
-        "submission"
-      ],
-      "title": "がんばったぜコーナー",
-      "page": 128
     },
     {
       "category": [
@@ -209,83 +271,24 @@
     },
     {
       "category": [
-        "advance"
+        "column"
       ],
-      "description": "情無用のデスマッチ",
-      "title": "サイバースレッド",
-      "page": 150
+      "title": "がんばったぜコーナー",
+      "page": 128
     },
     {
       "category": [
-        "advance"
+        "misc"
       ],
-      "description": "弱きものよ血の名を語るべからず！",
-      "title": "豪血寺一族",
-      "page": 152
+      "title": "祝！新創刊コミックゲーメスト",
+      "page": 58
     },
     {
       "category": [
-        "advance"
+        "misc"
       ],
-      "description": "思わず自分も避けちゃう!?",
-      "title": "バーチャファイター",
-      "page": 153
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "家庭用ゲーム覇者ついに登場！",
-      "title": "ソニック ザ ヘッジホッグ",
-      "page": 155
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "陽気でフレンドリーなバーチャルロボット!!",
-      "title": "ポリネットウォリアーズ",
-      "page": 156
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "反射神経とテクニックで勝負だ！",
-      "title": "ニューマンアスレチックス",
-      "page": 157
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "超本格的怪獣アクション!!",
-      "title": "ゴジラ",
-      "page": 158
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "オレのサイクロン号は誰にも負けない！",
-      "title": "仮面ライダー倶楽部バトルレーサー",
-      "page": 159
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "4人の闘う正義の使徒",
-      "title": "野球格闘リーグマン",
-      "page": 160
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "かわいい顔して高難度",
-      "title": "ぐっすんおよよ",
-      "page": 161
+      "title": "読者サービス部",
+      "page": 90
     },
     {
       "category": [

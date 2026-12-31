@@ -1,0 +1,494 @@
+{
+  "bib": {
+    "identifier": "I102",
+    "title": "ゲーメスト",
+    "volume": 151,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4073",
+      "category": [
+        "advance"
+      ],
+      "description": "X-MENもスパイダーマンも!!",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 2
+    },
+    {
+      "identifier": "A4074",
+      "category": [
+        "advance"
+      ],
+      "description": "こんなに変わったニューバージョン",
+      "title": "バーチャファイター2.1",
+      "page": 8
+    },
+    {
+      "identifier": "A4075",
+      "category": [
+        "advance"
+      ],
+      "description": "柴舟とルガールの秘密",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 12
+    },
+    {
+      "identifier": "A4076",
+      "category": [
+        "advance"
+      ],
+      "description": "10連コンボコマンド公開",
+      "title": "鉄拳2",
+      "page": 26
+    },
+    {
+      "identifier": "A4077",
+      "category": [
+        "strategy"
+      ],
+      "description": "スーパーコンボの極意伝授!",
+      "title": "ストリートファイターZERO",
+      "page": 38
+    },
+    {
+      "identifier": "A4078",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ倒せるぞ!",
+      "title": "バーチャファイター2",
+      "page": 58
+    },
+    {
+      "identifier": "A4079",
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コースもバッチリ!",
+      "title": "サイバーボッツ",
+      "page": 64
+    },
+    {
+      "identifier": "A4080",
+      "category": [
+        "strategy"
+      ],
+      "description": "まだ走れるぞ!",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 67
+    },
+    {
+      "identifier": "A4081",
+      "category": [
+        "strategy"
+      ],
+      "description": "2面目ラスボス攻略",
+      "title": "首領蜂",
+      "page": 72
+    },
+    {
+      "identifier": "A4082",
+      "category": [
+        "strategy"
+      ],
+      "description": "ここまでくればあと一息",
+      "title": "ススメ! マイルスマイル",
+      "page": 81
+    },
+    {
+      "identifier": "A4083",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠しチームはこんなに強い!?",
+      "title": "バーチャストライカー",
+      "page": 84
+    },
+    {
+      "identifier": "A4084",
+      "category": [
+        "strategy"
+      ],
+      "description": "ショートカットでドリフト切れ!",
+      "title": "グレート1000マイルラリー2",
+      "page": 86
+    },
+    {
+      "identifier": "A4085",
+      "category": [
+        "strategy"
+      ],
+      "description": "設定資料公開",
+      "title": "スーパーリアル麻雀P7",
+      "page": 88
+    },
+    {
+      "identifier": "A4086",
+      "category": [
+        "strategy"
+      ],
+      "description": "実は奥が深いんです",
+      "title": "天外魔境真伝",
+      "page": 114
+    },
+    {
+      "identifier": "A4087",
+      "category": [
+        "strategy"
+      ],
+      "description": "超ボンバーって何だ?",
+      "title": "ドラグーンマイト",
+      "page": 120
+    },
+    {
+      "identifier": "A4088",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ2公開!",
+      "title": "バーチャコップ2",
+      "page": 126
+    },
+    {
+      "identifier": "A4089",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム宅配便サマーツアー",
+      "page": 132
+    },
+    {
+      "identifier": "A4090",
+      "category": [
+        "column"
+      ],
+      "title": "天使乃湯あたりたび",
+      "page": 104
+    },
+    {
+      "identifier": "A4091",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A4092",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーページアイランド",
+      "page": 113
+    },
+    {
+      "identifier": "A4093",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 138
+    },
+    {
+      "identifier": "A4094",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 146
+    },
+    {
+      "identifier": "A4095",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 148
+    },
+    {
+      "identifier": "A4096",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック 第2回 中平正彦先生登場!",
+      "title": "STREET FIGHTER ZERO",
+      "page": 161
+    },
+    {
+      "identifier": "A4097",
+      "category": [
+        "misc"
+      ],
+      "description": "近日発売!",
+      "title": "ザ・キング・オブ・ファイターズ'95ムック",
+      "page": 130
+    },
+    {
+      "identifier": "A4098",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中!!",
+      "title": "天外魔境真伝ムック",
+      "page": 131
+    },
+    {
+      "identifier": "A4099",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストのムック、取材、CD、ビデオのお知らせ",
+      "page": 136
+    },
+    {
+      "identifier": "A4100",
+      "category": [
+        "misc"
+      ],
+      "description": "待望!",
+      "title": "『K.O.F.'95』大特集!! ゲーメストワールド",
+      "page": 160
+    },
+    {
+      "identifier": "A4101",
+      "category": [
+        "column"
+      ],
+      "description": "読む方必見!",
+      "title": "松本零士のゲーメストナイト",
+      "page": 179
+    },
+    {
+      "identifier": "A4102",
+      "category": [
+        "misc"
+      ],
+      "description": "読み応え有り!",
+      "title": "インフォメーション",
+      "page": 180
+    },
+    {
+      "identifier": "A4103",
+      "category": [
+        "misc"
+      ],
+      "description": "見応え有り!",
+      "title": "プレゼント",
+      "page": 196
+    },
+    {
+      "identifier": "A4104",
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZEROムック発売のお知らせ",
+      "page": 234
+    },
+    {
+      "identifier": "A4105",
+      "category": [
+        "misc"
+      ],
+      "description": "発売間近!!",
+      "title": "鉄拳2ACT1",
+      "page": 235
+    },
+    {
+      "identifier": "A4106",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト文庫作品集",
+      "page": 248
+    },
+    {
+      "identifier": "A4107",
+      "category": [
+        "misc"
+      ],
+      "description": "キミはもう読んだか!?",
+      "title": "月刊ゲーメストEX",
+      "page": 250
+    },
+    {
+      "identifier": "A4108",
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 178
+    },
+    {
+      "identifier": "A4109",
+      "category": [
+        "submission"
+      ],
+      "title": "お見せ!ハイスコア",
+      "page": 186
+    },
+    {
+      "identifier": "A4110",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ攻略開始",
+      "title": "ソニックウィングス3",
+      "page": 202
+    },
+    {
+      "identifier": "A4111",
+      "category": [
+        "strategy"
+      ],
+      "description": "このノリはもう最強!?",
+      "title": "豪血寺外伝 最強伝説",
+      "page": 206
+    },
+    {
+      "identifier": "A4112",
+      "category": [
+        "strategy"
+      ],
+      "description": "スピード感がスゲーぜっ!",
+      "title": "インディ500",
+      "page": 212
+    },
+    {
+      "identifier": "A4113",
+      "category": [
+        "strategy"
+      ],
+      "description": "BGMもノリノリ!",
+      "title": "レイフォース",
+      "page": 216
+    },
+    {
+      "identifier": "A4114",
+      "category": [
+        "strategy"
+      ],
+      "description": "エンディングの謎も教えます!",
+      "title": "STRIKERS 1945",
+      "page": 218
+    },
+    {
+      "identifier": "A4115",
+      "category": [
+        "strategy"
+      ],
+      "description": "本命?大穴!?",
+      "title": "ステークスウィナー",
+      "page": 223
+    },
+    {
+      "identifier": "A4116",
+      "category": [
+        "strategy"
+      ],
+      "description": "これでラスト!",
+      "title": "ツインビーヤッホー!",
+      "page": 226
+    },
+    {
+      "identifier": "A4117",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ4も100%目指せ!",
+      "title": "バイパーフェイズワン",
+      "page": 228
+    },
+    {
+      "identifier": "A4118",
+      "category": [
+        "strategy"
+      ],
+      "description": "出現パターンを覚えろ!",
+      "title": "レールチェイス2",
+      "page": 230
+    },
+    {
+      "identifier": "A4119",
+      "category": [
+        "strategy"
+      ],
+      "description": "底見シー!!",
+      "title": "スーパースラムズ",
+      "page": 232
+    },
+    {
+      "identifier": "A4120",
+      "category": [
+        "advance"
+      ],
+      "title": "VIRTUAL ON",
+      "page": 236
+    },
+    {
+      "identifier": "A4121",
+      "category": [
+        "advance"
+      ],
+      "title": "メタルスラッグ",
+      "page": 238
+    },
+    {
+      "identifier": "A4122",
+      "category": [
+        "advance"
+      ],
+      "title": "SEGA MANX T.T.",
+      "page": 240
+    },
+    {
+      "identifier": "A4123",
+      "category": [
+        "advance"
+      ],
+      "title": "ゴール! ゴール! ゴール!",
+      "page": 241
+    },
+    {
+      "identifier": "A4124",
+      "category": [
+        "advance"
+      ],
+      "title": "キャノンサンダー",
+      "page": 242
+    },
+    {
+      "identifier": "A4125",
+      "category": [
+        "advance"
+      ],
+      "title": "電撃",
+      "page": 243
+    },
+    {
+      "identifier": "A4126",
+      "category": [
+        "advance"
+      ],
+      "title": "ゲーム天国",
+      "page": 244
+    },
+    {
+      "identifier": "A4127",
+      "category": [
+        "advance"
+      ],
+      "title": "麻雀 Angel Kiss",
+      "page": 245
+    },
+    {
+      "identifier": "A4128",
+      "category": [
+        "advance"
+      ],
+      "title": "アルペンレーサー",
+      "page": 246
+    }
+  ]
+}

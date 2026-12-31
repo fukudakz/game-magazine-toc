@@ -1,0 +1,400 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 269,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "第1回",
+      "title": "ゲーメストライター",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "新連載",
+      "title": "帰ってきたレゲーの魂",
+      "page": 102
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ",
+      "title": "ストライダー飛竜2",
+      "page": 2
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": 4
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "鉄拳タッグトーナメント",
+      "page": 8
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "ストリートファイターEX2 PLUS",
+      "page": 14
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "description": "一押し",
+      "title": "ぐわんげ",
+      "page": 24
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": 154
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "バトルバクレイド",
+      "page": 34
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "ギガウィング",
+      "page": 38
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略",
+      "title": "バトルギア",
+      "page": 121
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集〈バカバカパッション2〉",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 57
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 62
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ダストオブヒューマン",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "コナミ完璧攻略通信",
+      "page": 72
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 73
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "コンボ道",
+      "page": 91
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "忍者通信",
+      "page": 98
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 100
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアクローズアップ",
+      "page": 132
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコア",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックマーケット56出展のお知らせ",
+      "page": 85
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストへのお知らせ",
+      "page": 86
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック・書籍発売のお知らせ",
+      "page": 87
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームコミックス、CD発売のお知らせ",
+      "page": 93
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 94
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストグッズ・書籍発売のお知らせ",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "マルゲ屋板長",
+      "page": 97
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "G-MODELからのお知らせ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 143
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 144
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "F355 challenge",
+      "page": [
+        30
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "ギガウィング",
+      "page": [
+        38
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "クレイジータクシー",
+      "page": [
+        45
+      ]
+    },
+    {
+      "title": "ぐわんげ",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "500GP",
+      "page": [
+        126
+      ]
+    },
+    {
+      "title": "ザ・キング・オブ・ファイターズ'99",
+      "page": [
+        4
+      ]
+    },
+    {
+      "title": "ジャイアントグラム全日本プロレス2",
+      "page": [
+        170
+      ]
+    },
+    {
+      "title": "消防士",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "プレイングフォーユー",
+      "page": [
+        173
+      ]
+    },
+    {
+      "title": "スーパーリアル麻雀VS",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "スーパーロボット大戦α 1999",
+      "page": [
+        110
+      ]
+    },
+    {
+      "title": "ストライダー飛竜2",
+      "page": [
+        2
+      ]
+    },
+    {
+      "title": "ストリートファイターEX2プラス",
+      "page": [
+        14
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd ストライク",
+      "page": [
+        154
+      ]
+    },
+    {
+      "title": "ソウルキャリバー",
+      "page": [
+        124
+      ]
+    },
+    {
+      "title": "鉄拳タッグトーナメント",
+      "page": [
+        8
+      ]
+    },
+    {
+      "title": "バカバカパッション2",
+      "page": [
+        28
+      ]
+    },
+    {
+      "title": "バトルギア",
+      "page": [
+        121
+      ]
+    },
+    {
+      "title": "バトルバクレイド",
+      "page": [
+        34
+      ]
+    },
+    {
+      "title": "武力-BURIKI・ONE-",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ホットギミック3",
+      "page": [
+        84
+      ]
+    }
+  ]
+}

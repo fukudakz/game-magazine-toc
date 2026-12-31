@@ -1,0 +1,655 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 128,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "各キャラの変更点を探る!",
+      "title": "真サムライスピリッツ",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新たなる必殺技は?",
+      "title": "バーチャファイター2",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超必殺技公開!",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 18
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラをより詳しく!",
+      "title": "真・豪血寺一族2",
+      "page": 97
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "噂のシューティング第2報",
+      "title": "ダライアス外伝",
+      "page": 104
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "目押しはすごく重要なのだ",
+      "title": "ヴァンパイア",
+      "page": 33
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "機体別に対戦攻略!",
+      "title": "WING WAR",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目も怖くない!",
+      "title": "ソニックウィングス2",
+      "page": 57
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "初級を完全クリア",
+      "title": "デザートタンク",
+      "page": 61
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全技表掲載!",
+      "title": "バーチャファイター",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "得点計算はこうなってる!",
+      "title": "対戦ぱずるだま",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まだまだ速くなる!",
+      "title": "リッジレーサー2",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "前半の4面までを攻略",
+      "title": "ガンバード",
+      "page": 178
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "熱いぞ!タイムアタック",
+      "title": "痛快GANGAN行進曲",
+      "page": 182
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "突っ走って撃て!",
+      "title": "疾風魔法大作戦",
+      "page": 186
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し必殺技があった",
+      "title": "カイザーナックル",
+      "page": 189
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "上級ステージの中盤を",
+      "title": "雷電DX",
+      "page": 192
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "驚異現象はこんなにある",
+      "title": "DAYTONA USA",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス攻略だ!",
+      "title": "機動戦士ガンダム EX-REVUE",
+      "page": 195
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "1コインクリアを目指せ!",
+      "title": "イチダントアール",
+      "page": 199
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ロボットアクション!",
+      "title": "パワードギア",
+      "page": 204
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "いつ会えるの? 待ち遠しい!",
+      "title": "スーパーリアル麻雀PV",
+      "page": 206
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "明るく楽しく激しく!",
+      "title": "ブレイジングトルネード",
+      "page": 207
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ついに完成!",
+      "title": "バーチャコップ",
+      "page": 208
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "なんとも不思議な!!?",
+      "title": "ずんずん教の野望",
+      "page": 209
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第4回!",
+      "creator": [
+        "天獅子悦也",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 137
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳!?",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋宅配便",
+      "page": 110
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 114
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラー版",
+      "page": 117
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームストアイランド",
+      "page": 121
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーマー最終形態 ARCADIER",
+      "page": 122
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHUNコーナー",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 128
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 154
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "駆け出しマリ子のゲームミュージアム",
+      "page": 155
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 162
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "お知らせ! OK! くれぇっ!",
+      "title": "「ザ・キング・オブ・ファイターズ'94」増刊号登場!",
+      "page": 32
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "発売されたぞ!",
+      "title": "増刊「真サムライスピリッツ」シリーズ攻略",
+      "page": 63
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "早くも発売決定!",
+      "title": "「真サムライスピリッツ」増刊号",
+      "page": 112
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "CD-ROM付きのストI楽譜集が出るのだ!",
+      "page": 113
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "いろんな情報だぞ!",
+      "title": "インフォメーション",
+      "page": 115
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ココに行けばあるぞ!",
+      "title": "バックナンバー常備店",
+      "page": 160
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "今月もたくさん!",
+      "title": "プレゼント",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「ヴァンパイア」は増刊とビデオがドドンと発売!",
+      "page": 200
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストが作ったCD-ROMとビデオ、増刊及び別冊リスト",
+      "page": 202
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "美少女戦士セーラームーン",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "機動戦士ガンダムEX-REVUE",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "エイトフォース",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "カイザーナックル",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "豪血寺一族2",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ガンバード",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ドリームサッカー'94",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "カルマアイ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "GANHARD",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ガンズ・アンド・ローゼズ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "タンクドリーム",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "Vゴールサッカー",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "がんばれギンくん",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "脳力向上委員会",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ダライアス外伝",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "スペースインベーダーデラックス",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "スーパーストライカー（仮称）",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "早押しクイズ熱血宣言",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "スーパーマッスルボマー",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "パワードギア",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "クイズ&ドラゴンズ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "GREAT 100 MILES RALLY",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "大江戸ファイト",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "究極!!PC原人",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "バックンバンバン",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "真サムライスピリッツ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "疾風魔法大作戦",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ブレイジングトルネード",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "スーパーリアル麻雀PV",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ドラゴンボールZ 超武闘伝 BATTLE",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "サッカースーパースターズ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ギャラクシーファイト",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "バーチャルバッティング",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "DOUBLE DRAGON",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "超人学園ゴウカイザー",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "天誅の罠 死闘編",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ドリフトアウト'94",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "連珠（仮称）",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "パズルコレクション（仮称）",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "バーチャコップ",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ぷよぷよ通",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "バーチャファイター2",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "ゴールデンアックス・ザ・デュエル",
+      "page": [
+        169
+      ]
+    },
+    {
+      "title": "イーグルショットゴルフ",
+      "page": [
+        169
+      ]
+    }
+  ]
+}

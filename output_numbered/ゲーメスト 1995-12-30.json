@@ -1,0 +1,435 @@
+{
+  "bib": {
+    "identifier": "I108",
+    "title": "ゲーメスト",
+    "volume": 159,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4386",
+      "category": [
+        "strategy"
+      ],
+      "description": "キミはこの戦法を知っているか!?",
+      "title": "サムライスピリッツ斬紅郎無双剣",
+      "page": 2
+    },
+    {
+      "identifier": "A4387",
+      "category": [
+        "strategy"
+      ],
+      "description": "基本システムのおさらい",
+      "title": "バーチャロン",
+      "page": 20
+    },
+    {
+      "identifier": "A4388",
+      "category": [
+        "advance"
+      ],
+      "description": "発売間近! こんなキャラです",
+      "title": "闘神伝2",
+      "page": 26
+    },
+    {
+      "identifier": "A4389",
+      "category": [
+        "strategy"
+      ],
+      "description": "ゼビウス攻略!",
+      "title": "ナムコクラシックコレクションVol.1",
+      "page": 64
+    },
+    {
+      "identifier": "A4390",
+      "category": [
+        "advance"
+      ],
+      "description": "ゲームシステムがわかってきた!",
+      "title": "ソウル・エッジ",
+      "page": 114
+    },
+    {
+      "identifier": "A4391",
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ基礎攻略",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 32
+    },
+    {
+      "identifier": "A4392",
+      "category": [
+        "strategy"
+      ],
+      "description": "ダッシュ技はこう使え!",
+      "title": "ファイティングバイパーズ",
+      "page": 44
+    },
+    {
+      "identifier": "A4393",
+      "category": [
+        "strategy"
+      ],
+      "description": "バージョンBでの闘い方",
+      "title": "鉄拳2",
+      "page": 50
+    },
+    {
+      "identifier": "A4394",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUも熱いぞ!",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 58
+    },
+    {
+      "identifier": "A4395",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ大連載スタート!",
+      "title": "バーチャファイター2.1",
+      "page": 64
+    },
+    {
+      "identifier": "A4396",
+      "category": [
+        "strategy"
+      ],
+      "description": "エキスパートモード完走!",
+      "title": "セガラリーチャンピオンシップ",
+      "page": 77
+    },
+    {
+      "identifier": "A4397",
+      "category": [
+        "strategy"
+      ],
+      "description": "レースモード2をすべろー!",
+      "title": "アルペンレーサー",
+      "page": 81
+    },
+    {
+      "identifier": "A4398",
+      "category": [
+        "strategy"
+      ],
+      "description": "ベースカーで走ろう",
+      "title": "インディ500",
+      "page": 84
+    },
+    {
+      "identifier": "A4399",
+      "category": [
+        "strategy"
+      ],
+      "description": "もうすぐラスト!",
+      "title": "バルスター",
+      "page": 87
+    },
+    {
+      "identifier": "A4400",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ発売! スコアアタックもね!",
+      "title": "ゲーム天国",
+      "page": 194
+    },
+    {
+      "identifier": "A4401",
+      "category": [
+        "strategy"
+      ],
+      "description": "これでコワくないステージ4",
+      "title": "キャンディサー",
+      "page": 198
+    },
+    {
+      "identifier": "A4402",
+      "category": [
+        "strategy"
+      ],
+      "description": "超音速シューティング",
+      "title": "スカイターゲット",
+      "page": 202
+    },
+    {
+      "identifier": "A4403",
+      "category": [
+        "strategy"
+      ],
+      "description": "敵の攻撃パターンをつかめっ!",
+      "title": "ロックマン ザ・パワーバトル",
+      "page": 206
+    },
+    {
+      "identifier": "A4404",
+      "category": [
+        "strategy"
+      ],
+      "description": "撃ちまくれ〜っ!",
+      "title": "銃武者羅",
+      "page": 209
+    },
+    {
+      "identifier": "A4405",
+      "category": [
+        "strategy"
+      ],
+      "description": "誰にも負けないぜっ!",
+      "title": "超人学園ゴウカイザー",
+      "page": 212
+    },
+    {
+      "identifier": "A4406",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついにラス面攻略!",
+      "title": "バイパーフェイズ1",
+      "page": 214
+    },
+    {
+      "identifier": "A4407",
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ2のボスを撃て!",
+      "title": "バーチャコップ2",
+      "page": 216
+    },
+    {
+      "identifier": "A4408",
+      "category": [
+        "misc"
+      ],
+      "title": "ときめきメモリアル対戦ぱずるだま",
+      "page": 226
+    },
+    {
+      "identifier": "A4409",
+      "category": [
+        "misc"
+      ],
+      "title": "ぷるるん",
+      "page": 229
+    },
+    {
+      "identifier": "A4410",
+      "category": [
+        "misc"
+      ],
+      "title": "MANX T.T.",
+      "page": 231
+    },
+    {
+      "identifier": "A4411",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 228
+    },
+    {
+      "identifier": "A4412",
+      "category": [
+        "misc"
+      ],
+      "title": "超獣ブリキンガー",
+      "page": 230
+    },
+    {
+      "identifier": "A4413",
+      "category": [
+        "misc"
+      ],
+      "description": "特集",
+      "title": "ゲームができるまで",
+      "page": 90
+    },
+    {
+      "identifier": "A4414",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳2大会リポート",
+      "page": 220
+    },
+    {
+      "identifier": "A4415",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第8回 中平正彦先生執筆!",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "STREET FIGHTER ZERO",
+      "page": 145
+    },
+    {
+      "identifier": "A4416",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A4417",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 134
+    },
+    {
+      "identifier": "A4418",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "identifier": "A4419",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 162
+    },
+    {
+      "identifier": "A4420",
+      "category": [
+        "submission"
+      ],
+      "title": "カラー版アイランド",
+      "page": 125
+    },
+    {
+      "identifier": "A4421",
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "identifier": "A4422",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 132
+    },
+    {
+      "identifier": "A4423",
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ斬紅郎のお知らせ",
+      "page": 19
+    },
+    {
+      "identifier": "A4424",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2 Act1・2・3のお知らせ",
+      "page": 104
+    },
+    {
+      "identifier": "A4425",
+      "category": [
+        "misc"
+      ],
+      "title": "KOF'95ファンブック発売のお知らせ",
+      "page": 130
+    },
+    {
+      "identifier": "A4426",
+      "category": [
+        "misc"
+      ],
+      "title": "みんなで行こう!名古屋店",
+      "page": 131
+    },
+    {
+      "identifier": "A4427",
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中!",
+      "title": "ゲーメストワールド",
+      "page": 144
+    },
+    {
+      "identifier": "A4428",
+      "category": [
+        "misc"
+      ],
+      "description": "読まなきゃ損する!",
+      "title": "インフォメーション",
+      "page": 164
+    },
+    {
+      "identifier": "A4429",
+      "category": [
+        "misc"
+      ],
+      "title": "松本製菓のゲーマーズナイト",
+      "page": 167
+    },
+    {
+      "identifier": "A4430",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー発売中",
+      "page": 168
+    },
+    {
+      "identifier": "A4431",
+      "category": [
+        "misc"
+      ],
+      "description": "当たるといいね!",
+      "title": "プレゼント",
+      "page": 188
+    },
+    {
+      "identifier": "A4432",
+      "category": [
+        "misc"
+      ],
+      "description": "近日発売!",
+      "title": "アーケードゲームムック",
+      "page": 223
+    },
+    {
+      "identifier": "A4433",
+      "category": [
+        "misc"
+      ],
+      "description": "ゲーメストEXも好評発売中!",
+      "title": "ゲーメストEX",
+      "page": 224
+    },
+    {
+      "identifier": "A4434",
+      "category": [
+        "misc"
+      ],
+      "title": "サイバーボッツムックのお知らせ",
+      "page": 232
+    }
+  ]
+}

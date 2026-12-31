@@ -1,0 +1,376 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 135,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "サイバースレッドの続編登場!",
+      "title": "サイバーコマンド",
+      "page": 2
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "5キャラ続々完全公開!",
+      "title": "バーチャファイター2",
+      "page": 8
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "秘奥義・天覇封神斬公開!!",
+      "title": "真サムライスピリッツ",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "発売前の必須システム講座",
+      "title": "X-MEN",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス3体完全攻略!",
+      "title": "ダライアス外伝",
+      "page": 47
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "テールトの謎門ゾーン攻略",
+      "title": "ダライアス外伝",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "女キャラの対戦地位向上編",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "キース様CPU戦攻略",
+      "title": "豪血寺一族2",
+      "page": 60
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ザラゾフCPU戦完全パターン",
+      "title": "スーパーマッスルボマー",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超隠し技でハイスコア狙い",
+      "title": "ライトブリンガー",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面もサックサク♡",
+      "title": "オペレーション ラグナロク",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ドリフト・マニアに捧げる",
+      "title": "ドリフトアウト'94",
+      "page": 72
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "20周設定を制覇せよ!",
+      "title": "V.R.",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ポリゴン極限の連続技を見よ!",
+      "title": "鉄拳",
+      "page": 101
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中級バトルを極めろ!",
+      "title": "エースドライバー",
+      "page": 104
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "オススメNEO-GEO格闘だ!",
+      "title": "ギャラクシーファイト",
+      "page": 165
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "今一番アツい面クリ攻略",
+      "title": "バブルシンフォニー",
+      "page": 170
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "開発秘話を直撃取材!",
+      "title": "バーチャコップ",
+      "page": 174
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ヤンニャンの弾消し講座",
+      "title": "ガンバード",
+      "page": 177
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "終盤ステージを乗り切れ!!",
+      "title": "パワード ギア",
+      "page": 182
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これぞ連鎖の極意ナリ",
+      "title": "ぷよぷよ通",
+      "page": 186
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "セガラリーチャンピオンシップ1995",
+      "page": 188
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アイドル雀士スーチーパイII",
+      "page": 193
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "クイズキング・オブ・ファイターズ",
+      "page": 196
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "超人学園ゴウカイザー",
+      "page": 198
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "クイズ殿様の野望2",
+      "page": 200
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲームαの穴",
+      "page": 84
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 86
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "モニタースリポート",
+      "page": 87
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 93
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 110
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 113
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋から板",
+      "page": 117
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レーザーの場",
+      "page": 120
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 122
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 124
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第9回!",
+      "title": "龍虎の拳2",
+      "page": 125
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天狗万博",
+      "page": 141
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 144
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 150
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "潜入!!ネオジオ3番店!",
+      "page": 82
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "見逃しは致命傷! 最新情報インフォメーション",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "開いててよかったバックナンバー常備店",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ポスター大放出誌上プレゼント",
+      "page": 160
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト誌上シリーズお知らせ",
+      "page": 201
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "年末おなじみカレンダー・福袋一覧!",
+      "page": 202
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "真魂増刊の下巻が早くも登場!",
+      "page": 206
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー完全リスト",
+      "page": 208
+    }
+  ]
+}

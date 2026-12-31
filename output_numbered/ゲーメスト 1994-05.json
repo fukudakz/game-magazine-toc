@@ -1,0 +1,451 @@
+{
+  "bib": {
+    "identifier": "I75",
+    "title": "ゲーメスト",
+    "volume": 113,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2743",
+      "category": [
+        "strategy"
+      ],
+      "description": "龍虎乱舞コマンド公開!!",
+      "title": "龍虎の拳2",
+      "page": 4
+    },
+    {
+      "identifier": "A2744",
+      "category": [
+        "strategy"
+      ],
+      "description": "各ステージ＆ビジュアル攻略",
+      "title": "極上パロディウス",
+      "page": 8
+    },
+    {
+      "identifier": "A2745",
+      "category": [
+        "strategy"
+      ],
+      "description": "発売バージョン大解剖",
+      "title": "スーパーストリートファイターIIX",
+      "page": 12
+    },
+    {
+      "identifier": "A2746",
+      "category": [
+        "misc"
+      ],
+      "description": "詳報!",
+      "title": "スーパーストリートファイターIIX対戦大会",
+      "page": 24
+    },
+    {
+      "identifier": "A2747",
+      "category": [
+        "strategy"
+      ],
+      "description": "全キャラ必殺技コマンド",
+      "title": "ワールドヒーローズ2JET",
+      "page": 26
+    },
+    {
+      "identifier": "A2748",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別CPU戦攻略",
+      "title": "龍虎の拳2",
+      "page": 35
+    },
+    {
+      "identifier": "A2749",
+      "category": [
+        "strategy"
+      ],
+      "description": "4人の特性を見極めろ!",
+      "title": "ダンジョンズ＆ドラゴンズ",
+      "page": 40
+    },
+    {
+      "identifier": "A2750",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し必殺技でキメろ!",
+      "title": "バーチャファイター",
+      "page": 46
+    },
+    {
+      "identifier": "A2751",
+      "category": [
+        "strategy"
+      ],
+      "description": "LEVEL5完全突破!",
+      "title": "雷電II",
+      "page": 51
+    },
+    {
+      "identifier": "A2752",
+      "category": [
+        "strategy"
+      ],
+      "description": "どうせやるなら徹底攻略",
+      "title": "究極戦隊ダダンダーン",
+      "page": 54
+    },
+    {
+      "identifier": "A2753",
+      "category": [
+        "strategy"
+      ],
+      "description": "見たか! 縦シューの底力",
+      "title": "レイフォース",
+      "page": 94
+    },
+    {
+      "identifier": "A2754",
+      "category": [
+        "advance"
+      ],
+      "description": "AOUショーの台風の目!",
+      "title": "DAYTONA USA",
+      "page": 169
+    },
+    {
+      "identifier": "A2755",
+      "category": [
+        "advance"
+      ],
+      "description": "新キャラ4人で勝負!",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 172
+    },
+    {
+      "identifier": "A2756",
+      "category": [
+        "strategy"
+      ],
+      "description": "ミッション1,2攻略",
+      "title": "ネビュラスレイ",
+      "page": 174
+    },
+    {
+      "identifier": "A2757",
+      "category": [
+        "advance"
+      ],
+      "description": "ポップなパズルアクション",
+      "title": "ティンクルピット",
+      "page": 176
+    },
+    {
+      "identifier": "A2758",
+      "category": [
+        "advance"
+      ],
+      "description": "緑がまぶしいゴルフゲーム",
+      "title": "ゴルフィンググレイツ2",
+      "page": 178
+    },
+    {
+      "identifier": "A2759",
+      "category": [
+        "advance"
+      ],
+      "title": "へべれけのぽぷーん",
+      "page": 179
+    },
+    {
+      "identifier": "A2760",
+      "category": [
+        "advance"
+      ],
+      "description": "本格アクションゲーム登場",
+      "title": "ジオストーム",
+      "page": 180
+    },
+    {
+      "identifier": "A2761",
+      "category": [
+        "advance"
+      ],
+      "description": "ファンタジー世界に浸る",
+      "title": "ライトブリンガー",
+      "page": 181
+    },
+    {
+      "identifier": "A2762",
+      "category": [
+        "advance"
+      ],
+      "title": "リッジレーサー／スターウォーズ",
+      "page": 182
+    },
+    {
+      "identifier": "A2763",
+      "category": [
+        "advance"
+      ],
+      "title": "ファイナルラップR／ジュラシックパーク",
+      "page": 183
+    },
+    {
+      "identifier": "A2764",
+      "category": [
+        "advance"
+      ],
+      "title": "トップハンター／おてんきパラダイス／得点王2／THE J.リーグ'94",
+      "page": 184
+    },
+    {
+      "identifier": "A2765",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーバレー'94／ファイトフィーバー／フライングパワーディスク／スラップショット",
+      "page": 185
+    },
+    {
+      "identifier": "A2766",
+      "category": [
+        "advance"
+      ],
+      "title": "電神魔傀／だるま道場／牌牌2／タイスタイタス",
+      "page": 186
+    },
+    {
+      "identifier": "A2767",
+      "category": [
+        "advance"
+      ],
+      "title": "極／早押し将棋 五月晴戦",
+      "page": 187
+    },
+    {
+      "identifier": "A2768",
+      "category": [
+        "review"
+      ],
+      "description": "ウェポンを使いこなせ!",
+      "title": "ツインイーグルII",
+      "page": 190
+    },
+    {
+      "identifier": "A2769",
+      "category": [
+        "review"
+      ],
+      "description": "爽快テーブルゲーム!",
+      "title": "まじかるスピード",
+      "page": 191
+    },
+    {
+      "identifier": "A2770",
+      "category": [
+        "review"
+      ],
+      "description": "おなじみゲームがゲーセンに",
+      "title": "究極PC原人",
+      "page": 192
+    },
+    {
+      "identifier": "A2771",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト・月2回発行であいさつ",
+      "page": 34
+    },
+    {
+      "identifier": "A2772",
+      "category": [
+        "advance"
+      ],
+      "description": "新作ずらりの",
+      "title": "1994AOUショー!!",
+      "page": 64
+    },
+    {
+      "identifier": "A2773",
+      "category": [
+        "misc"
+      ],
+      "title": "スーパーストIIX大会追加参加だ!!",
+      "page": 110
+    },
+    {
+      "identifier": "A2774",
+      "category": [
+        "interview"
+      ],
+      "title": "岡田マリ子＆桂さんインタビュー",
+      "page": 116
+    },
+    {
+      "identifier": "A2775",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第10回!",
+      "title": "龍虎の拳",
+      "page": 125
+    },
+    {
+      "identifier": "A2776",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの湯",
+      "page": 74
+    },
+    {
+      "identifier": "A2777",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 76
+    },
+    {
+      "identifier": "A2778",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 84
+    },
+    {
+      "identifier": "A2779",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 85
+    },
+    {
+      "identifier": "A2780",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 102
+    },
+    {
+      "identifier": "A2781",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストかわら版",
+      "page": 107
+    },
+    {
+      "identifier": "A2782",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 112
+    },
+    {
+      "identifier": "A2783",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 114
+    },
+    {
+      "identifier": "A2784",
+      "category": [
+        "column"
+      ],
+      "title": "天狗道場",
+      "page": 115
+    },
+    {
+      "identifier": "A2785",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 148
+    },
+    {
+      "identifier": "A2786",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 159
+    },
+    {
+      "identifier": "A2787",
+      "category": [
+        "misc"
+      ],
+      "title": "月2回発行記念! 全員プレゼント",
+      "page": 73
+    },
+    {
+      "identifier": "A2788",
+      "category": [
+        "misc"
+      ],
+      "title": "いよいよ登場!! 15日発売号だ!!",
+      "page": 98
+    },
+    {
+      "identifier": "A2789",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーマー必携のゲーメストビデオ＆CD",
+      "page": 105
+    },
+    {
+      "identifier": "A2790",
+      "category": [
+        "submission"
+      ],
+      "title": "別冊付録用レビュー原稿大募集",
+      "page": 111
+    },
+    {
+      "identifier": "A2791",
+      "category": [
+        "misc"
+      ],
+      "title": "新情報誌これから盛りだくさんインフォメーション",
+      "page": 150
+    },
+    {
+      "identifier": "A2792",
+      "category": [
+        "misc"
+      ],
+      "title": "出血サービス! プレゼント・コーナー",
+      "page": 152
+    },
+    {
+      "identifier": "A2793",
+      "category": [
+        "misc"
+      ],
+      "title": "聞いてよかった♡バックナンバー常備店",
+      "page": 154
+    },
+    {
+      "identifier": "A2794",
+      "category": [
+        "misc"
+      ],
+      "description": "読むだけで200%!",
+      "title": "ゲームスト増刊",
+      "page": 188
+    }
+  ]
+}

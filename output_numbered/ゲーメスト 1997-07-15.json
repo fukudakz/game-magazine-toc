@@ -1,0 +1,488 @@
+{
+  "bib": {
+    "identifier": "I139",
+    "title": "ゲーメスト",
+    "volume": 197,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6084",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに登場！",
+      "title": "ザ・キング・オブ・ファイターズ'97",
+      "page": 2
+    },
+    {
+      "identifier": "A6085",
+      "category": [
+        "advance"
+      ],
+      "title": "マーヴルスーパーヒーローズ VS ストリートファイター",
+      "page": 10
+    },
+    {
+      "identifier": "A6086",
+      "category": [
+        "strategy"
+      ],
+      "description": "新キャラクターで遊ぼう！",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 34
+    },
+    {
+      "identifier": "A6087",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターIII",
+      "page": 58
+    },
+    {
+      "identifier": "A6088",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 70
+    },
+    {
+      "identifier": "A6089",
+      "category": [
+        "strategy"
+      ],
+      "title": "怒首領蜂",
+      "page": 81
+    },
+    {
+      "identifier": "A6090",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターEX plus",
+      "page": 89
+    },
+    {
+      "identifier": "A6091",
+      "category": [
+        "strategy"
+      ],
+      "title": "スカッドレース",
+      "page": 96
+    },
+    {
+      "identifier": "A6092",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパーG",
+      "page": 100
+    },
+    {
+      "identifier": "A6093",
+      "category": [
+        "advance"
+      ],
+      "description": "映画公開シンクロ企画ゲーム！",
+      "title": "ロストワールド",
+      "page": 113
+    },
+    {
+      "identifier": "A6094",
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー2",
+      "page": 116
+    },
+    {
+      "identifier": "A6095",
+      "category": [
+        "strategy"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 146
+    },
+    {
+      "identifier": "A6096",
+      "category": [
+        "advance"
+      ],
+      "title": "ソルディバイド",
+      "page": 186
+    },
+    {
+      "identifier": "A6097",
+      "category": [
+        "advance"
+      ],
+      "title": "ブラッディロア",
+      "page": 194
+    },
+    {
+      "identifier": "A6098",
+      "category": [
+        "advance"
+      ],
+      "title": "トップスケーター",
+      "page": 198
+    },
+    {
+      "identifier": "A6099",
+      "category": [
+        "advance"
+      ],
+      "title": "バトルサーキット",
+      "page": 201
+    },
+    {
+      "identifier": "A6100",
+      "category": [
+        "strategy"
+      ],
+      "description": "返し返され俺困っちゃう",
+      "title": "鉄拳3",
+      "page": 12
+    },
+    {
+      "identifier": "A6101",
+      "category": [
+        "strategy"
+      ],
+      "title": "グルーヴオンファイト",
+      "page": 146
+    },
+    {
+      "identifier": "A6102",
+      "category": [
+        "strategy"
+      ],
+      "title": "とべ！ポリスターズ",
+      "page": 219
+    },
+    {
+      "identifier": "A6103",
+      "category": [
+        "strategy"
+      ],
+      "description": "速度制限を回避せよ！",
+      "title": "電車でGO!",
+      "page": 208
+    },
+    {
+      "identifier": "A6104",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・ハウス・オブ・ザ・デッド",
+      "page": 213
+    },
+    {
+      "identifier": "A6105",
+      "category": [
+        "strategy"
+      ],
+      "title": "マキシマムフォース",
+      "page": 222
+    },
+    {
+      "identifier": "A6106",
+      "category": [
+        "strategy"
+      ],
+      "title": "マジカルドロップIII",
+      "page": 224
+    },
+    {
+      "identifier": "A6107",
+      "category": [
+        "strategy"
+      ],
+      "title": "ハングパイロット",
+      "page": 226
+    },
+    {
+      "identifier": "A6108",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド2",
+      "page": 228
+    },
+    {
+      "identifier": "A6109",
+      "category": [
+        "strategy"
+      ],
+      "title": "アルマジロレーシング",
+      "page": 230
+    },
+    {
+      "identifier": "A6110",
+      "category": [
+        "advance"
+      ],
+      "title": "ギャルズパニックスS",
+      "page": 232
+    },
+    {
+      "identifier": "A6111",
+      "category": [
+        "advance"
+      ],
+      "title": "麻雀学園祭",
+      "page": 234
+    },
+    {
+      "identifier": "A6112",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 104
+    },
+    {
+      "identifier": "A6113",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "identifier": "A6114",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 122
+    },
+    {
+      "identifier": "A6115",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 125
+    },
+    {
+      "identifier": "A6116",
+      "category": [
+        "submission"
+      ],
+      "title": "DOJINコーナー",
+      "page": 132
+    },
+    {
+      "identifier": "A6117",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 134
+    },
+    {
+      "identifier": "A6118",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 135
+    },
+    {
+      "identifier": "A6119",
+      "category": [
+        "column"
+      ],
+      "title": "小島あきなの素敵にLove for You",
+      "page": 136
+    },
+    {
+      "identifier": "A6120",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集 グルーヴオンファイト",
+      "page": 137
+    },
+    {
+      "identifier": "A6121",
+      "category": [
+        "column"
+      ],
+      "title": "どんな感じ？",
+      "page": 153
+    },
+    {
+      "identifier": "A6122",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 156
+    },
+    {
+      "identifier": "A6123",
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳!!ふたたび",
+      "page": 158
+    },
+    {
+      "identifier": "A6124",
+      "category": [
+        "column"
+      ],
+      "title": "むざけたバイスコア2",
+      "page": 168
+    },
+    {
+      "identifier": "A6125",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 176
+    },
+    {
+      "identifier": "A6126",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 182
+    },
+    {
+      "identifier": "A6127",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3全国大会ジャワティバトル甲子園開催のお知らせ",
+      "page": 80
+    },
+    {
+      "identifier": "A6128",
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部からのお知らせ",
+      "page": 126
+    },
+    {
+      "identifier": "A6129",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲー友板",
+      "page": 129
+    },
+    {
+      "identifier": "A6130",
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターIIIムック＆ビデオ＆ファンブック発売のお知らせ",
+      "page": 130
+    },
+    {
+      "identifier": "A6131",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 131
+    },
+    {
+      "identifier": "A6132",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームストアイランドムック発売のお知らせ",
+      "page": 152
+    },
+    {
+      "identifier": "A6133",
+      "category": [
+        "misc"
+      ],
+      "title": "GAME VOICEムック発売のお知らせ",
+      "page": 159
+    },
+    {
+      "identifier": "A6134",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト＆ゲームストワールドからのお知らせ",
+      "page": 179
+    },
+    {
+      "identifier": "A6135",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 180
+    },
+    {
+      "identifier": "A6136",
+      "category": [
+        "misc"
+      ],
+      "title": "人気募集のお知らせ",
+      "page": 181
+    },
+    {
+      "identifier": "A6137",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 183
+    },
+    {
+      "identifier": "A6138",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」オープンのお知らせ",
+      "page": 185
+    },
+    {
+      "identifier": "A6139",
+      "category": [
+        "misc"
+      ],
+      "title": "電車でGO! ムック発売のお知らせ",
+      "page": 207
+    },
+    {
+      "identifier": "A6140",
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイアセイヴァーグラフィック本発売のお知らせ",
+      "page": 217
+    },
+    {
+      "identifier": "A6141",
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ムック発売のお知らせ",
+      "page": 218
+    },
+    {
+      "identifier": "A6142",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム＆ビデオファンからのお知らせ",
+      "page": 231
+    }
+  ]
+}

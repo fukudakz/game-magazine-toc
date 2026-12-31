@@ -8,17 +8,17 @@
   },
   "article": [
     {
-      "identifier": "A2366",
+      "identifier": "A2369",
       "category": [
         "advance"
       ],
       "description": "ついにベールを脱いだ最新作",
       "title": "スーパーストリートファイターII",
-      "lead": "気合いも100倍！攻略パワー大爆発!!",
+      "lead": "気合いも100倍！ 攻略パワー大爆発!!",
       "page": 3
     },
     {
-      "identifier": "A2367",
+      "identifier": "A2370",
       "category": [
         "strategy"
       ],
@@ -27,7 +27,7 @@
       "page": 20
     },
     {
-      "identifier": "A2368",
+      "identifier": "A2371",
       "category": [
         "strategy"
       ],
@@ -36,7 +36,7 @@
       "page": 32
     },
     {
-      "identifier": "A2369",
+      "identifier": "A2372",
       "category": [
         "strategy"
       ],
@@ -45,7 +45,7 @@
       "page": 35
     },
     {
-      "identifier": "A2370",
+      "identifier": "A2373",
       "category": [
         "strategy"
       ],
@@ -54,7 +54,7 @@
       "page": 38
     },
     {
-      "identifier": "A2371",
+      "identifier": "A2374",
       "category": [
         "strategy"
       ],
@@ -63,7 +63,7 @@
       "page": 46
     },
     {
-      "identifier": "A2372",
+      "identifier": "A2375",
       "category": [
         "strategy"
       ],
@@ -72,16 +72,16 @@
       "page": 50
     },
     {
-      "identifier": "A2373",
+      "identifier": "A2376",
       "category": [
         "strategy"
       ],
-      "description": "グフ・ノーマル 1コインクリア",
+      "description": "グフ・ノーマル1コインクリア",
       "title": "機動戦士ガンダム",
       "page": 52
     },
     {
-      "identifier": "A2374",
+      "identifier": "A2377",
       "category": [
         "strategy"
       ],
@@ -90,7 +90,52 @@
       "page": 75
     },
     {
-      "identifier": "A2375",
+      "identifier": "A2378",
+      "category": [
+        "advance"
+      ],
+      "description": "超期待の最新格闘ゲーム！",
+      "title": "餓狼伝説スペシャル",
+      "page": 151
+    },
+    {
+      "identifier": "A2379",
+      "category": [
+        "advance"
+      ],
+      "description": "変幻自在のキャラを操れ！",
+      "title": "メタモルフィックフォース",
+      "page": 157
+    },
+    {
+      "identifier": "A2380",
+      "category": [
+        "advance"
+      ],
+      "description": "新時代のオプションシューティング",
+      "title": "ノストラダムス",
+      "page": 158
+    },
+    {
+      "identifier": "A2381",
+      "category": [
+        "advance"
+      ],
+      "description": "生かすも殺すも君の腕しだい",
+      "title": "ぐっすんおよよ",
+      "page": 159
+    },
+    {
+      "identifier": "A2382",
+      "category": [
+        "advance"
+      ],
+      "description": "ダイナミックなレース展開！",
+      "title": "グランドエフェクト",
+      "page": 160
+    },
+    {
+      "identifier": "A2383",
       "category": [
         "misc"
       ],
@@ -98,7 +143,7 @@
       "page": 80
     },
     {
-      "identifier": "A2376",
+      "identifier": "A2384",
       "category": [
         "misc"
       ],
@@ -106,32 +151,31 @@
       "page": 82
     },
     {
-      "identifier": "A2377",
+      "identifier": "A2385",
       "category": [
-        "submission"
+        "misc"
       ],
       "title": "100号記念大大アンケート",
       "page": 97
     },
     {
-      "identifier": "A2378",
+      "identifier": "A2386",
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ゲーム業界論文 第3席",
       "page": 100
     },
     {
-      "identifier": "A2379",
+      "identifier": "A2387",
       "category": [
         "misc"
       ],
-      "description": "大盛況！",
-      "title": "サイン会リポート",
+      "title": "大盛況！サイン会リポート",
       "page": 102
     },
     {
-      "identifier": "A2380",
+      "identifier": "A2388",
       "category": [
         "comic"
       ],
@@ -144,7 +188,7 @@
       "page": 111
     },
     {
-      "identifier": "A2381",
+      "identifier": "A2389",
       "category": [
         "column"
       ],
@@ -152,7 +196,7 @@
       "page": 65
     },
     {
-      "identifier": "A2382",
+      "identifier": "A2390",
       "category": [
         "misc"
       ],
@@ -160,7 +204,7 @@
       "page": 58
     },
     {
-      "identifier": "A2383",
+      "identifier": "A2391",
       "category": [
         "column"
       ],
@@ -168,7 +212,7 @@
       "page": 59
     },
     {
-      "identifier": "A2384",
+      "identifier": "A2392",
       "category": [
         "column"
       ],
@@ -176,15 +220,15 @@
       "page": 66
     },
     {
-      "identifier": "A2385",
+      "identifier": "A2393",
       "category": [
-        "column"
+        "submission"
       ],
       "title": "ゲーメストアイランド",
       "page": 67
     },
     {
-      "identifier": "A2386",
+      "identifier": "A2394",
       "category": [
         "column"
       ],
@@ -192,7 +236,7 @@
       "page": 88
     },
     {
-      "identifier": "A2387",
+      "identifier": "A2395",
       "category": [
         "column"
       ],
@@ -200,15 +244,15 @@
       "page": 104
     },
     {
-      "identifier": "A2388",
+      "identifier": "A2396",
       "category": [
         "column"
       ],
-      "title": "DOH JINコーナー",
+      "title": "DOHJINコーナー",
       "page": 128
     },
     {
-      "identifier": "A2389",
+      "identifier": "A2397",
       "category": [
         "column"
       ],
@@ -216,7 +260,7 @@
       "page": 130
     },
     {
-      "identifier": "A2390",
+      "identifier": "A2398",
       "category": [
         "misc"
       ],
@@ -224,7 +268,7 @@
       "page": 132
     },
     {
-      "identifier": "A2391",
+      "identifier": "A2399",
       "category": [
         "misc"
       ],
@@ -232,7 +276,7 @@
       "page": 134
     },
     {
-      "identifier": "A2392",
+      "identifier": "A2400",
       "category": [
         "submission"
       ],
@@ -240,7 +284,7 @@
       "page": 141
     },
     {
-      "identifier": "A2393",
+      "identifier": "A2401",
       "category": [
         "submission"
       ],
@@ -248,24 +292,23 @@
       "page": 150
     },
     {
-      "identifier": "A2394",
+      "identifier": "A2402",
       "category": [
         "misc"
       ],
-      "title": "ゲーメスト増刊ビデオ",
+      "title": "ゲーメスト増刊＆ビデオ",
       "page": 16
     },
     {
-      "identifier": "A2395",
+      "identifier": "A2403",
       "category": [
         "misc"
       ],
-      "description": "好評発売中！",
-      "title": "コミックゲーメスト",
+      "title": "好評発売中！コミックゲーメスト",
       "page": 56
     },
     {
-      "identifier": "A2396",
+      "identifier": "A2404",
       "category": [
         "misc"
       ],
@@ -273,73 +316,36 @@
       "page": 91
     },
     {
-      "identifier": "A2397",
+      "identifier": "A2405",
       "category": [
         "misc"
       ],
-      "title": "新声社・単行本のご案内（ストII学習）",
+      "title": "ゲ欄から版",
+      "page": 95
+    },
+    {
+      "identifier": "A2406",
+      "category": [
+        "misc"
+      ],
+      "title": "新宿・神谷本店のご案内（ストII学会）",
       "page": 103
     },
     {
-      "identifier": "A2398",
+      "identifier": "A2407",
       "category": [
         "misc"
       ],
-      "title": "ゲーメストバックナンバー常備店",
+      "title": "ゲームスタックナンバー常備店",
       "page": 135
     },
     {
-      "identifier": "A2399",
+      "identifier": "A2408",
       "category": [
         "submission"
       ],
       "title": "増刊サムライスピリッツ・イラスト募集！",
       "page": 161
-    },
-    {
-      "identifier": "A2400",
-      "category": [
-        "advance"
-      ],
-      "description": "超期待の最新格闘ゲーム！",
-      "title": "餓狼伝説スペシャル",
-      "page": 151
-    },
-    {
-      "identifier": "A2401",
-      "category": [
-        "advance"
-      ],
-      "description": "変幻自在のキャラを操れ！",
-      "title": "メタモルフィックフォース",
-      "page": 157
-    },
-    {
-      "identifier": "A2402",
-      "category": [
-        "advance"
-      ],
-      "description": "新時代のオプションシューティング",
-      "title": "ノストラダムス",
-      "page": 158
-    },
-    {
-      "identifier": "A2403",
-      "category": [
-        "advance"
-      ],
-      "description": "生かすも殺すも君の腕しだい",
-      "title": "ぐっすんおよよ",
-      "page": 159
-    },
-    {
-      "identifier": "A2404",
-      "category": [
-        "advance"
-      ],
-      "description": "ダイナミックなレース展開！",
-      "title": "グランドエフェクト",
-      "page": 160
     }
   ]
 }

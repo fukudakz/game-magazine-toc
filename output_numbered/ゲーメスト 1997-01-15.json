@@ -1,0 +1,448 @@
+{
+  "bib": {
+    "identifier": "I131",
+    "title": "ゲーメスト",
+    "volume": 187,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A5625",
+      "category": [
+        "advance"
+      ],
+      "description": "新システムが明らかに!",
+      "title": "ストリートファイターIII",
+      "page": 4
+    },
+    {
+      "identifier": "A5626",
+      "category": [
+        "advance"
+      ],
+      "description": "新システムABCとは!",
+      "title": "Gダライアス",
+      "page": 8
+    },
+    {
+      "identifier": "A5627",
+      "category": [
+        "advance"
+      ],
+      "description": "遂に画面写真公開!!",
+      "title": "鉄拳3",
+      "page": 10
+    },
+    {
+      "identifier": "A5628",
+      "category": [
+        "advance"
+      ],
+      "description": "あのキャラがついに復活!!",
+      "title": "リアルバウト餓狼伝説スペシャル",
+      "page": 14
+    },
+    {
+      "identifier": "A5629",
+      "category": [
+        "advance"
+      ],
+      "description": "特集",
+      "title": "噂の続編ゲーム50タイトルに迫る!",
+      "page": 17
+    },
+    {
+      "identifier": "A5630",
+      "category": [
+        "advance"
+      ],
+      "title": "スーパーカー(仮)",
+      "page": 178
+    },
+    {
+      "identifier": "A5631",
+      "category": [
+        "advance"
+      ],
+      "title": "ティンクルスタースプライツ",
+      "page": 182
+    },
+    {
+      "identifier": "A5632",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦で勝つためには",
+      "title": "サムライスピリッツ天草降臨",
+      "page": 26
+    },
+    {
+      "identifier": "A5633",
+      "category": [
+        "strategy"
+      ],
+      "description": "盛り上がるマキシマム",
+      "title": "バーチャファイター3",
+      "page": 38
+    },
+    {
+      "identifier": "A5634",
+      "category": [
+        "strategy"
+      ],
+      "description": "各キャラ別対戦基礎講座",
+      "title": "DEAD OR ALIVE",
+      "page": 46
+    },
+    {
+      "identifier": "A5635",
+      "category": [
+        "strategy"
+      ],
+      "description": "魔法をつかいこなせ!!",
+      "title": "ウォーザード",
+      "page": 56
+    },
+    {
+      "identifier": "A5636",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラクター能力評価発表!!",
+      "title": "X-MEN vs. STREET FIGHTER",
+      "page": 66
+    },
+    {
+      "identifier": "A5637",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略開始!",
+      "title": "ストリートファイターEX",
+      "page": 106
+    },
+    {
+      "identifier": "A5638",
+      "category": [
+        "strategy"
+      ],
+      "description": "副都心＆湾岸マップ公開!!",
+      "title": "トーキョーウォーズ",
+      "page": 116
+    },
+    {
+      "identifier": "A5639",
+      "category": [
+        "strategy"
+      ],
+      "description": "わくわくする全キャラ攻略",
+      "title": "わくわく7",
+      "page": 188
+    },
+    {
+      "identifier": "A5640",
+      "category": [
+        "strategy"
+      ],
+      "title": "対戦とっかえだま",
+      "page": 78
+    },
+    {
+      "identifier": "A5641",
+      "category": [
+        "strategy"
+      ],
+      "title": "アクアジェット",
+      "page": 81
+    },
+    {
+      "identifier": "A5642",
+      "category": [
+        "strategy"
+      ],
+      "title": "レイストーム",
+      "page": 84
+    },
+    {
+      "identifier": "A5643",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド",
+      "page": 145
+    },
+    {
+      "identifier": "A5644",
+      "category": [
+        "strategy"
+      ],
+      "title": "パズルボブル3",
+      "page": 148
+    },
+    {
+      "identifier": "A5645",
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 196
+    },
+    {
+      "identifier": "A5646",
+      "category": [
+        "strategy"
+      ],
+      "title": "ライデンファイターズ",
+      "page": 202
+    },
+    {
+      "identifier": "A5647",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダンシングアイ",
+      "page": 207
+    },
+    {
+      "identifier": "A5648",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウェーブランナー",
+      "page": 212
+    },
+    {
+      "identifier": "A5649",
+      "category": [
+        "strategy"
+      ],
+      "title": "マクロスプラス",
+      "page": 214
+    },
+    {
+      "identifier": "A5650",
+      "category": [
+        "strategy"
+      ],
+      "title": "マジカルドロップ",
+      "page": 216
+    },
+    {
+      "identifier": "A5651",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 218
+    },
+    {
+      "identifier": "A5652",
+      "category": [
+        "review"
+      ],
+      "title": "ぷよぷよSUN",
+      "page": 222
+    },
+    {
+      "identifier": "A5653",
+      "category": [
+        "review"
+      ],
+      "title": "鋼闘士",
+      "page": 224
+    },
+    {
+      "identifier": "A5654",
+      "category": [
+        "review"
+      ],
+      "title": "じゃんけんパラダイス",
+      "page": 226
+    },
+    {
+      "identifier": "A5655",
+      "category": [
+        "review"
+      ],
+      "title": "BREAKERS",
+      "page": 228
+    },
+    {
+      "identifier": "A5656",
+      "category": [
+        "review"
+      ],
+      "title": "ファイナルロマンス4",
+      "page": 230
+    },
+    {
+      "identifier": "A5657",
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 94
+    },
+    {
+      "identifier": "A5658",
+      "category": [
+        "submission"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "identifier": "A5659",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A5660",
+      "category": [
+        "column"
+      ],
+      "title": "カプコンアイランド",
+      "page": 129
+    },
+    {
+      "identifier": "A5661",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 132
+    },
+    {
+      "identifier": "A5662",
+      "category": [
+        "column"
+      ],
+      "title": "格闘伝板",
+      "page": 137
+    },
+    {
+      "identifier": "A5663",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "identifier": "A5664",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 139
+    },
+    {
+      "identifier": "A5665",
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 140
+    },
+    {
+      "identifier": "A5666",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 142
+    },
+    {
+      "identifier": "A5667",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 150
+    },
+    {
+      "identifier": "A5668",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 152
+    },
+    {
+      "identifier": "A5669",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 158
+    },
+    {
+      "identifier": "A5670",
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア",
+      "page": 162
+    },
+    {
+      "identifier": "A5671",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 170
+    },
+    {
+      "identifier": "A5672",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムックからのお知らせ",
+      "page": 105
+    },
+    {
+      "identifier": "A5673",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 128
+    },
+    {
+      "identifier": "A5674",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムックからのお知らせ",
+      "page": 131
+    },
+    {
+      "identifier": "A5675",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX／アイランドムックのお知らせ",
+      "page": 173
+    },
+    {
+      "identifier": "A5676",
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメスト／ゲーメストワールドからのお知らせ",
+      "page": 174
+    },
+    {
+      "identifier": "A5677",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムックからのお知らせ",
+      "page": 231
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 180,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "超スクープ！",
+      "title": "ソーラーアサルト",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "あの名作がポリゴンで戻ってきた！",
+      "title": "ストリートファイター外伝（仮題）",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カプコンの新作アクションゲーム",
+      "title": "ウォーザード",
+      "page": 6
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "「ZERO2」から「Ⅲ」へ",
+      "title": "ストリートファイターⅢ",
+      "page": 9
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カプコンキャラ総登場！",
+      "title": "X-MEN VS ストリートファイター",
+      "page": 10
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "インスト技コマンド公開",
+      "title": "バーチャファイター3",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "まだあった、未公開コマンド",
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 28
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "1面の稼ぎをおさらいだ",
+      "title": "レイストーム",
+      "page": 44
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "殺意の波動が使用可能？",
+      "title": "ストリートファイターZERO2 ALPHA",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 114
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ファイターズインパクト",
+      "page": 118
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "やはりビルシュタインは使用可能だった",
+      "title": "スターグラディエイター",
+      "page": 201
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "目指せ！パーフェクト!!",
+      "title": "ブロックサイクル",
+      "page": 216
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターZERO2",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サイキックフォース",
+      "page": 62
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "D&D シャドーオーバーミスタラ",
+      "page": 66
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼビウス 3D/G",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24H",
+      "page": 77
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーパズルファイターIIX",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "SIDE BY SIDE",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "戦国ブレード",
+      "page": 86
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "神凰拳",
+      "page": 88
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ナムコクラシックコレクションVOL.2",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストームブレード",
+      "page": 92
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ",
+      "page": 94
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "デッド オア アライブ",
+      "page": 122
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "プリクラ大作戦",
+      "page": 220
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "闘姫伝承",
+      "page": 224
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ロックマン2 ザ・パワーファイターズ",
+      "page": 228
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガンブレードNY",
+      "page": 232
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "サイキックフォースEX",
+      "page": 236
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "クイズ七色ドリームス 虹色町の奇跡",
+      "page": 238
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アクアジェット",
+      "page": 239
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ジェットウェーブ",
+      "page": 240
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ステークスウィナー",
+      "page": 241
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 250
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "子育てクイズマイエンジェル",
+      "page": 244
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ロジック プロ",
+      "page": 246
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "伝言板",
+      "page": 104
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "筐体板",
+      "page": 145
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストエキスポリポート",
+      "page": 132
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "カプコン南青山記念イベントインタビュー",
+      "page": 136
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "title": "中平正彦「ストリートファイターZEROコミック」対談",
+      "page": 138
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "DOH JINコーナー",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 150
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "モニターズリポート",
+      "page": 151
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦対局ランド",
+      "page": 168
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム裏事情",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー購読",
+      "page": 176
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 178
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせハイスコア",
+      "page": 180
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 196
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXからのお知らせ",
+      "page": 169
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 171
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 175
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 179
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96ムック発売のお知らせ",
+      "page": 234
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3 ACT.0.5発売のお知らせ",
+      "page": 235
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SNKイラストレーション集、餓狼画集コレクション発売のお知らせ",
+      "page": 247
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "野郎組、キャンバスアイランド発売のお知らせ",
+      "page": 248
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 249
+    }
+  ]
+}

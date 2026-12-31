@@ -1,0 +1,665 @@
+{
+  "bib": {
+    "identifier": "I149",
+    "title": "ゲーメスト",
+    "volume": 211,
+    "issued": "1998",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A6680",
+      "category": [
+        "advance"
+      ],
+      "description": "喧嘩の方法教えます！",
+      "title": "私立ジャスティス学園",
+      "page": 2
+    },
+    {
+      "identifier": "A6681",
+      "category": [
+        "advance"
+      ],
+      "description": "剣客12人それぞれの闘いが始まる！",
+      "title": "幕末浪漫 月華の剣士",
+      "page": 16
+    },
+    {
+      "identifier": "A6682",
+      "category": [
+        "strategy"
+      ],
+      "description": "これが剣術だ！",
+      "title": "侍魂 SAMURAI SPIRITS",
+      "page": 29
+    },
+    {
+      "identifier": "A6683",
+      "category": [
+        "advance"
+      ],
+      "description": "キャラクター発表！",
+      "title": "新・武器格闘（仮）",
+      "page": 32
+    },
+    {
+      "identifier": "A6684",
+      "category": [
+        "advance"
+      ],
+      "description": "発売はもうちょっと先",
+      "title": "サイキックフォース2012",
+      "page": 35
+    },
+    {
+      "identifier": "A6685",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトライダー",
+      "page": 58
+    },
+    {
+      "identifier": "A6686",
+      "category": [
+        "strategy"
+      ],
+      "title": "エアガイツ",
+      "page": 146
+    },
+    {
+      "identifier": "A6687",
+      "category": [
+        "strategy"
+      ],
+      "title": "ゲットバス",
+      "page": 170
+    },
+    {
+      "identifier": "A6688",
+      "category": [
+        "strategy"
+      ],
+      "description": "好評連載初心者コーナー",
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": 42
+    },
+    {
+      "identifier": "A6689",
+      "category": [
+        "strategy"
+      ],
+      "title": "鉄拳3",
+      "page": 52
+    },
+    {
+      "identifier": "A6690",
+      "category": [
+        "strategy"
+      ],
+      "title": "ポケットファイター",
+      "page": 48
+    },
+    {
+      "identifier": "A6691",
+      "category": [
+        "strategy"
+      ],
+      "title": "ヴァンパイアセイヴァー＆セイヴァー2＆ハンター2",
+      "page": 83
+    },
+    {
+      "identifier": "A6692",
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーリアル麻雀P7",
+      "page": 100
+    },
+    {
+      "identifier": "A6693",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイティング武術",
+      "page": 101
+    },
+    {
+      "identifier": "A6694",
+      "category": [
+        "strategy"
+      ],
+      "title": "プチカラット",
+      "page": 130
+    },
+    {
+      "identifier": "A6695",
+      "category": [
+        "strategy"
+      ],
+      "title": "モーターレイド",
+      "page": 134
+    },
+    {
+      "identifier": "A6696",
+      "category": [
+        "strategy"
+      ],
+      "title": "ル・マン24",
+      "page": 136
+    },
+    {
+      "identifier": "A6697",
+      "category": [
+        "strategy"
+      ],
+      "title": "電車でGO!",
+      "page": 86
+    },
+    {
+      "identifier": "A6698",
+      "category": [
+        "strategy"
+      ],
+      "title": "K.O.F.'97",
+      "page": 98
+    },
+    {
+      "identifier": "A6699",
+      "category": [
+        "strategy"
+      ],
+      "title": "ストライカーズ1945II",
+      "page": 178
+    },
+    {
+      "identifier": "A6700",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3tb",
+      "page": 186
+    },
+    {
+      "identifier": "A6701",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガ・ウォータースキー",
+      "page": 138
+    },
+    {
+      "identifier": "A6702",
+      "category": [
+        "strategy"
+      ],
+      "title": "ロストワールド",
+      "page": 140
+    },
+    {
+      "identifier": "A6703",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウィンターヒート",
+      "page": 177
+    },
+    {
+      "identifier": "A6704",
+      "category": [
+        "strategy"
+      ],
+      "title": "モトクロスゴー",
+      "page": 190
+    },
+    {
+      "identifier": "A6705",
+      "category": [
+        "strategy"
+      ],
+      "title": "花組対戦コラムス",
+      "page": 192
+    },
+    {
+      "identifier": "A6706",
+      "category": [
+        "misc"
+      ],
+      "title": "ファインドラブ",
+      "page": 195
+    },
+    {
+      "identifier": "A6707",
+      "category": [
+        "misc"
+      ],
+      "title": "対戦ホットギミック",
+      "page": 196
+    },
+    {
+      "identifier": "A6708",
+      "category": [
+        "advance"
+      ],
+      "description": "NEW GAME初弾",
+      "title": "RAIDEN FIGHTERS2",
+      "page": 194
+    },
+    {
+      "identifier": "A6709",
+      "category": [
+        "misc"
+      ],
+      "title": "ファイナルロマンス4",
+      "page": 198
+    },
+    {
+      "identifier": "A6710",
+      "category": [
+        "misc"
+      ],
+      "title": "ゼロガンナー",
+      "page": 200
+    },
+    {
+      "identifier": "A6711",
+      "category": [
+        "comic"
+      ],
+      "description": "第5話",
+      "title": "ストリートファイターIII RYU-FINAL～闘いの先に～",
+      "page": 65
+    },
+    {
+      "identifier": "A6712",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 88
+    },
+    {
+      "identifier": "A6713",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームズアイランド",
+      "page": 89
+    },
+    {
+      "identifier": "A6714",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 106
+    },
+    {
+      "identifier": "A6715",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 109
+    },
+    {
+      "identifier": "A6716",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 115
+    },
+    {
+      "identifier": "A6717",
+      "category": [
+        "column"
+      ],
+      "title": "DOJINコーナー",
+      "page": 116
+    },
+    {
+      "identifier": "A6718",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 118
+    },
+    {
+      "identifier": "A6719",
+      "category": [
+        "column"
+      ],
+      "title": "天使族ふたたび",
+      "page": 119
+    },
+    {
+      "identifier": "A6720",
+      "category": [
+        "column"
+      ],
+      "title": "小林なみの素敵にLove for You",
+      "page": 120
+    },
+    {
+      "identifier": "A6721",
+      "category": [
+        "column"
+      ],
+      "title": "岡本吉起のまる得コーナー",
+      "page": 121
+    },
+    {
+      "identifier": "A6722",
+      "category": [
+        "column"
+      ],
+      "title": "猛者通信",
+      "page": 122
+    },
+    {
+      "identifier": "A6723",
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 124
+    },
+    {
+      "identifier": "A6724",
+      "category": [
+        "column"
+      ],
+      "title": "DUST OF HUMAN",
+      "page": 126
+    },
+    {
+      "identifier": "A6725",
+      "category": [
+        "column"
+      ],
+      "title": "みせサバイスコア2",
+      "page": 158
+    },
+    {
+      "identifier": "A6726",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 166
+    },
+    {
+      "identifier": "A6727",
+      "category": [
+        "misc"
+      ],
+      "title": "編集後記",
+      "page": 168
+    },
+    {
+      "identifier": "A6728",
+      "category": [
+        "column"
+      ],
+      "title": "電脳戦艦バーチャロン",
+      "page": 176
+    },
+    {
+      "identifier": "A6729",
+      "category": [
+        "misc"
+      ],
+      "title": "私立ジャスティス学園ムック発売のお知らせ",
+      "page": 15
+    },
+    {
+      "identifier": "A6730",
+      "category": [
+        "misc"
+      ],
+      "title": "月華の剣士攻略本、K.O.F.'97ビデオ発売のお知らせ",
+      "page": 17
+    },
+    {
+      "identifier": "A6731",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKET（クロスマーケット）発売のお知らせ",
+      "page": 82
+    },
+    {
+      "identifier": "A6732",
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEST EX MOOK発売のお知らせ",
+      "page": 107
+    },
+    {
+      "identifier": "A6733",
+      "category": [
+        "misc"
+      ],
+      "title": "キャルアイランドB5発売のお知らせ",
+      "page": 109
+    },
+    {
+      "identifier": "A6734",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザからのお知らせ",
+      "page": 110
+    },
+    {
+      "identifier": "A6735",
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋販売",
+      "page": 113
+    },
+    {
+      "identifier": "A6736",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームセンター「G-Model」からのお知らせ",
+      "page": 114
+    },
+    {
+      "identifier": "A6737",
+      "category": [
+        "misc"
+      ],
+      "title": "GAMEST WORLD MOOK発売のお知らせ",
+      "page": 117
+    },
+    {
+      "identifier": "A6738",
+      "category": [
+        "misc"
+      ],
+      "title": "ポケットファイター攻略本発売のお知らせ",
+      "page": 151
+    },
+    {
+      "identifier": "A6739",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー発売のお知らせ",
+      "page": 156
+    },
+    {
+      "identifier": "A6740",
+      "category": [
+        "misc"
+      ],
+      "title": "すばらしい本屋さんのお知らせ",
+      "page": 157
+    },
+    {
+      "identifier": "A6741",
+      "category": [
+        "misc"
+      ],
+      "title": "ザ・ベストゲーム2発売のお知らせ",
+      "page": 163
+    },
+    {
+      "identifier": "A6742",
+      "category": [
+        "misc"
+      ],
+      "title": "怒首領蜂ビデオ発売のお知らせ",
+      "page": 167
+    },
+    {
+      "identifier": "A6743",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 167
+    },
+    {
+      "identifier": "A6744",
+      "category": [
+        "misc"
+      ],
+      "title": "彩京イラストレーションズ発売のお知らせ",
+      "page": 185
+    },
+    {
+      "identifier": "A6745",
+      "category": [
+        "misc"
+      ],
+      "title": "G-Model限定版OPENのお知らせ",
+      "page": 203
+    },
+    {
+      "identifier": "A6746",
+      "category": [
+        "misc"
+      ],
+      "title": "コミケ企業ブース出店のお知らせ",
+      "page": 204
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "ストリートファイターIII 2nd IMPACT GIANT ATTACK",
+      "page": [
+        42
+      ]
+    },
+    {
+      "title": "鉄拳3",
+      "page": [
+        52
+      ]
+    },
+    {
+      "title": "ポケットファイター",
+      "page": [
+        48
+      ]
+    },
+    {
+      "title": "ヴァンパイアセイヴァー＆セイヴァー2＆ハンター2",
+      "page": [
+        83
+      ]
+    },
+    {
+      "title": "スーパーリアル麻雀P7",
+      "page": [
+        100
+      ]
+    },
+    {
+      "title": "ファイティング武術",
+      "page": [
+        101
+      ]
+    },
+    {
+      "title": "プチカラット",
+      "page": [
+        130
+      ]
+    },
+    {
+      "title": "モーターレイド",
+      "page": [
+        134
+      ]
+    },
+    {
+      "title": "ル・マン24",
+      "page": [
+        136
+      ]
+    },
+    {
+      "title": "電車でGO!",
+      "page": [
+        86
+      ]
+    },
+    {
+      "title": "K.O.F.'97",
+      "page": [
+        98
+      ]
+    },
+    {
+      "title": "ストライカーズ1945II",
+      "page": [
+        178
+      ]
+    },
+    {
+      "title": "バーチャファイター3tb",
+      "page": [
+        186
+      ]
+    },
+    {
+      "title": "セガ・ウォータースキー",
+      "page": [
+        138
+      ]
+    },
+    {
+      "title": "ロストワールド",
+      "page": [
+        140
+      ]
+    },
+    {
+      "title": "ウィンターヒート",
+      "page": [
+        177
+      ]
+    },
+    {
+      "title": "モトクロスゴー",
+      "page": [
+        190
+      ]
+    },
+    {
+      "title": "花組対戦コラムス",
+      "page": [
+        192
+      ]
+    }
+  ]
+}

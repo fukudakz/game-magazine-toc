@@ -1,0 +1,461 @@
+{
+  "bib": {
+    "identifier": "I103",
+    "title": "ゲーメスト",
+    "volume": 152,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A4129",
+      "category": [
+        "advance"
+      ],
+      "description": "AM2研の新作格闘ゲーム登場",
+      "title": "ファイティングバイパーズ",
+      "page": 2
+    },
+    {
+      "identifier": "A4130",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコの鉄拳シリーズに次ぐ格ゲー",
+      "title": "ソウルエッジ",
+      "page": 6
+    },
+    {
+      "identifier": "A4131",
+      "category": [
+        "advance"
+      ],
+      "description": "待望のカプコン縦シュー",
+      "title": "19XX",
+      "page": 8
+    },
+    {
+      "identifier": "A4132",
+      "category": [
+        "strategy"
+      ],
+      "description": "10キャラの新技紹介!!",
+      "title": "マーヴル・スーパーヒーローズ",
+      "page": 10
+    },
+    {
+      "identifier": "A4133",
+      "category": [
+        "strategy"
+      ],
+      "description": "中ボス・隠れキャラ攻略",
+      "title": "鉄拳2",
+      "page": 20
+    },
+    {
+      "identifier": "A4134",
+      "category": [
+        "strategy"
+      ],
+      "description": "柴舟+オメガ使用コマンド",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 44
+    },
+    {
+      "identifier": "A4135",
+      "category": [
+        "strategy"
+      ],
+      "description": "2周目攻略だ",
+      "title": "STRIKERS 1945",
+      "page": 105
+    },
+    {
+      "identifier": "A4136",
+      "category": [
+        "advance"
+      ],
+      "description": "タイトー新作シューティングDEBUT!!",
+      "title": "逆鱗弾",
+      "page": 108
+    },
+    {
+      "identifier": "A4137",
+      "category": [
+        "advance"
+      ],
+      "description": "バーナーでもG-LOCでもない",
+      "title": "スカイターゲット",
+      "page": 110
+    },
+    {
+      "identifier": "A4138",
+      "category": [
+        "strategy"
+      ],
+      "description": "終盤までの攻略を伝授",
+      "title": "ソニックウィングス3",
+      "page": 112
+    },
+    {
+      "identifier": "A4139",
+      "category": [
+        "strategy"
+      ],
+      "description": "ジャレコ・キャラ大出演",
+      "title": "ゲーム天国",
+      "page": 116
+    },
+    {
+      "identifier": "A4140",
+      "category": [
+        "strategy"
+      ],
+      "description": "ニューメーションを解析だ",
+      "title": "バイパーフェイズワン",
+      "page": 120
+    },
+    {
+      "identifier": "A4141",
+      "category": [
+        "strategy"
+      ],
+      "description": "巨大ボスを撃ちぬけ",
+      "title": "首領蜂",
+      "page": 122
+    },
+    {
+      "identifier": "A4142",
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦8キャラ攻略",
+      "title": "ザ・キング・オブ・ファイターズ'95",
+      "page": 50
+    },
+    {
+      "identifier": "A4143",
+      "category": [
+        "strategy"
+      ],
+      "description": "ムービーモードで稼げ!!",
+      "title": "ストリートファイターZERO",
+      "page": 58
+    },
+    {
+      "identifier": "A4144",
+      "category": [
+        "strategy"
+      ],
+      "description": "天外マニアに捧げる…",
+      "title": "天外魔境真伝",
+      "page": 68
+    },
+    {
+      "identifier": "A4145",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略最終回!!",
+      "title": "ススム！マイルスマイル",
+      "page": 70
+    },
+    {
+      "identifier": "A4146",
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤コース攻略",
+      "title": "グレート1000マイルズラリー2",
+      "page": 73
+    },
+    {
+      "identifier": "A4147",
+      "category": [
+        "strategy"
+      ],
+      "description": "隠しモード公開",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 76
+    },
+    {
+      "identifier": "A4148",
+      "category": [
+        "strategy"
+      ],
+      "description": "リオン究極の対戦攻略",
+      "title": "バーチャファイター2",
+      "page": 80
+    },
+    {
+      "identifier": "A4149",
+      "category": [
+        "strategy"
+      ],
+      "description": "全選手データを網羅",
+      "title": "ファイナルアーチ",
+      "page": 82
+    },
+    {
+      "identifier": "A4150",
+      "category": [
+        "strategy"
+      ],
+      "title": "ステークスウィナー",
+      "page": 85
+    },
+    {
+      "identifier": "A4151",
+      "category": [
+        "strategy"
+      ],
+      "title": "INDY500",
+      "page": 200
+    },
+    {
+      "identifier": "A4152",
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ",
+      "page": 212
+    },
+    {
+      "identifier": "A4153",
+      "category": [
+        "strategy"
+      ],
+      "title": "レールチェイス2",
+      "page": 218
+    },
+    {
+      "identifier": "A4154",
+      "category": [
+        "strategy"
+      ],
+      "title": "レイヴレーサー",
+      "page": 193
+    },
+    {
+      "identifier": "A4155",
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター2.1",
+      "page": 204
+    },
+    {
+      "identifier": "A4156",
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンレーサー",
+      "page": 214
+    },
+    {
+      "identifier": "A4157",
+      "category": [
+        "strategy"
+      ],
+      "title": "デンジャラスカーブス",
+      "page": 220
+    },
+    {
+      "identifier": "A4158",
+      "category": [
+        "strategy"
+      ],
+      "title": "ドラグーンマイト",
+      "page": 196
+    },
+    {
+      "identifier": "A4159",
+      "category": [
+        "strategy"
+      ],
+      "title": "龍虎外伝",
+      "page": 206
+    },
+    {
+      "identifier": "A4160",
+      "category": [
+        "strategy"
+      ],
+      "title": "サイバーサイクルズ",
+      "page": 216
+    },
+    {
+      "identifier": "A4161",
+      "category": [
+        "advance"
+      ],
+      "title": "ファンシーペット ポケッターズ",
+      "page": 222
+    },
+    {
+      "identifier": "A4162",
+      "category": [
+        "advance"
+      ],
+      "title": "サンダール",
+      "page": 223
+    },
+    {
+      "identifier": "A4163",
+      "category": [
+        "advance"
+      ],
+      "title": "VIRTUAL ON",
+      "page": 224
+    },
+    {
+      "identifier": "A4164",
+      "category": [
+        "advance"
+      ],
+      "title": "超級フリキンガー",
+      "page": 226
+    },
+    {
+      "identifier": "A4165",
+      "category": [
+        "advance"
+      ],
+      "title": "プロ麻雀 極S",
+      "page": 227
+    },
+    {
+      "identifier": "A4166",
+      "category": [
+        "interview"
+      ],
+      "description": "豪血寺外伝",
+      "title": "イラストレーターインタビュー",
+      "page": 211
+    },
+    {
+      "identifier": "A4167",
+      "category": [
+        "comic"
+      ],
+      "description": "コミック第3回",
+      "creator": [
+        "中平正彦"
+      ],
+      "title": "ストリートファイターZERO",
+      "page": 153
+    },
+    {
+      "identifier": "A4168",
+      "category": [
+        "column"
+      ],
+      "title": "アーケード",
+      "page": 93
+    },
+    {
+      "identifier": "A4169",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 96
+    },
+    {
+      "identifier": "A4170",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームスタジアランド",
+      "page": 97
+    },
+    {
+      "identifier": "A4171",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "identifier": "A4172",
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 133
+    },
+    {
+      "identifier": "A4173",
+      "category": [
+        "column"
+      ],
+      "title": "⑦番から版",
+      "page": 137
+    },
+    {
+      "identifier": "A4174",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームの穴",
+      "page": 140
+    },
+    {
+      "identifier": "A4175",
+      "category": [
+        "column"
+      ],
+      "title": "天使遊戯",
+      "page": 144
+    },
+    {
+      "identifier": "A4176",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 145
+    },
+    {
+      "identifier": "A4177",
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIINコーナー",
+      "page": 146
+    },
+    {
+      "identifier": "A4178",
+      "category": [
+        "column"
+      ],
+      "title": "モータースポート",
+      "page": 148
+    },
+    {
+      "identifier": "A4179",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 174
+    },
+    {
+      "identifier": "A4180",
+      "category": [
+        "column"
+      ],
+      "title": "松本英のゲーマーズナイト",
+      "page": 175
+    },
+    {
+      "identifier": "A4181",
+      "category": [
+        "column"
+      ],
+      "title": "狙え！ハイスコア",
+      "page": 178
+    }
+  ]
+}

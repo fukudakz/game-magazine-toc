@@ -1,0 +1,354 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 121,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "カプコン期待の新作!",
+      "title": "ヴァンパイア",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ニューバージョン登場!",
+      "title": "雷電DX",
+      "page": 8
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "乱入対戦可能のパズル",
+      "title": "ぱずるだま",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "2人同時プレイアクション!",
+      "title": "TOP HUNTER",
+      "page": 12
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "後半ステージを大攻略!",
+      "title": "極上パロディウス",
+      "page": 15
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "4面を徹底攻略",
+      "title": "エイリアンVSプレデター",
+      "page": 23
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これぞ究極対決!",
+      "title": "スーパーストリートファイターIIX",
+      "page": 30
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ダイヤグラム初掲載!",
+      "title": "ワールドヒーローズ2 JET",
+      "page": 43
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "あの「牛」を攻略",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 49
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤ステージをチェック!",
+      "title": "ライトブリンガー",
+      "page": 52
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "難所面もこれでOK",
+      "title": "ライングルピット",
+      "page": 61
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "奥が深い最速クリア",
+      "title": "バーチャファイター",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "空にそびえる巨大ロボ!",
+      "title": "マジンガーZ",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "帝国はとても強い!",
+      "title": "スターウォーズ",
+      "page": 164
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "もっともっと速く",
+      "title": "DAYTONA USA-TWIN TYPE",
+      "page": 168
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "アンコールに応えて再び",
+      "title": "リッジレーサー／リッジレーサー2",
+      "page": 172
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "原始のアイツらが帰ってきた",
+      "title": "ジョー＆マックリターンズ",
+      "page": 178
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ポリゴンのガンシューティング!",
+      "title": "バーチャコップ",
+      "page": 180
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "天気いい日はゴルフ",
+      "title": "スーパーグルショット",
+      "page": 181
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "コミカルアクション",
+      "title": "ZUPAPA!",
+      "page": 182
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "グルグル回すパズル",
+      "title": "ぐるりん",
+      "page": 175
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "NEO-GEOの格闘アクション",
+      "title": "天喰の章 死闘篇",
+      "page": 183
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "データイーストのピンボール新作",
+      "title": "WWFロイヤルランブル",
+      "page": 184
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "第6回ゲーメスト大賞読者賞第3席発表!",
+      "page": 108
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おもちゃショーリポート",
+      "page": 185
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第15回!",
+      "title": "龍虎の拳",
+      "creator": [
+        "天野雅俊",
+        "石井ぜんじ"
+      ],
+      "page": 121
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳?!",
+      "page": 80
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 81
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "コンボ集",
+      "page": 98
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "カラー版",
+      "page": 101
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鬼羅五段",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム満点 ARCAD...",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 110
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH,IINコーナー",
+      "page": 114
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "DISC BOX",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "闘門マリオのゲームミュージアム",
+      "page": 138
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "めざせハイスコア",
+      "page": 146
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "単行本「餓狼伝説 サウスタウンの覇王」がもうすぐ出るぞ!",
+      "page": 68
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーム関連情報誌! インフォメーション",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ここに行けばあります! バックナンバー常備店",
+      "page": 156
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "キミの名前はあるかな? プレゼント当選者発表",
+      "page": 158
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストオリジナルのCD&ビデオ",
+      "page": 161
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「サムライスピリッツ」夏のゲーム大会参加者募集のお知らせ",
+      "page": 162
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "これは誰だかな? 第??回読者投稿リスト",
+      "page": 186
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "bib": {
+    "identifier": "I167",
+    "title": "ゲーメスト",
+    "volume": 253,
+    "issued": "1999",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A7475",
+      "category": [
+        "advance"
+      ],
+      "description": "特集",
+      "title": "AOU SHOW 最強ゲームはどれだ！",
+      "page": 89
+    },
+    {
+      "identifier": "A7476",
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "ストリートファイターIII 3rd STRIKE Fight for the Future",
+      "page": 6
+    },
+    {
+      "identifier": "A7477",
+      "category": [
+        "advance"
+      ],
+      "description": "SCOOP",
+      "title": "バトルシューティング（仮）",
+      "page": 8
+    },
+    {
+      "identifier": "A7478",
+      "category": [
+        "strategy"
+      ],
+      "description": "これからが勝負のとき",
+      "title": "ジョジョの奇妙な冒険",
+      "page": 12
+    },
+    {
+      "identifier": "A7479",
+      "category": [
+        "strategy"
+      ],
+      "description": "2面3面はこれで大丈夫",
+      "title": "グラディウス IV",
+      "page": 24
+    },
+    {
+      "identifier": "A7480",
+      "category": [
+        "strategy"
+      ],
+      "description": "ギース技表完全公開！",
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": 30
+    },
+    {
+      "identifier": "A7481",
+      "category": [
+        "strategy"
+      ],
+      "description": "今が旬！やっとけ",
+      "title": "パワーストーン",
+      "page": 166
+    },
+    {
+      "identifier": "A7482",
+      "category": [
+        "strategy"
+      ],
+      "description": "全アイテムリストを君に",
+      "title": "ガントレット・レジェンド",
+      "page": 174
+    },
+    {
+      "identifier": "A7483",
+      "category": [
+        "strategy"
+      ],
+      "description": "さらに極まっていく",
+      "title": "幕末浪漫第二幕 月華の剣士 ～月に咲く華、散りゆく花～",
+      "page": 38
+    },
+    {
+      "identifier": "A7484",
+      "category": [
+        "column"
+      ],
+      "title": "コラムの中庭",
+      "page": 66
+    },
+    {
+      "identifier": "A7485",
+      "category": [
+        "strategy"
+      ],
+      "title": "初心者講座",
+      "page": 120
+    },
+    {
+      "identifier": "A7486",
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集",
+      "page": 126
+    },
+    {
+      "identifier": "A7487",
+      "category": [
+        "submission"
+      ],
+      "title": "キャラクター人気投票",
+      "page": 86
+    },
+    {
+      "identifier": "A7488",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 61
+    },
+    {
+      "identifier": "A7489",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 76
+    },
+    {
+      "identifier": "A7490",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 77
+    },
+    {
+      "identifier": "A7491",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 162
+    },
+    {
+      "identifier": "A7492",
+      "category": [
+        "review"
+      ],
+      "title": "コンスポ",
+      "page": 193
+    },
+    {
+      "identifier": "A7493",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア伝伝",
+      "page": 152
+    },
+    {
+      "identifier": "A7494",
+      "category": [
+        "submission"
+      ],
+      "title": "ハイスコア2",
+      "page": 154
+    },
+    {
+      "identifier": "A7495",
+      "category": [
+        "column"
+      ],
+      "title": "編集後記",
+      "page": 164
+    },
+    {
+      "identifier": "A7496",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストムック発刊のお知らせ",
+      "page": 10
+    },
+    {
+      "identifier": "A7497",
+      "category": [
+        "misc"
+      ],
+      "title": "トレーディングカード発売のお知らせ",
+      "page": 88
+    },
+    {
+      "identifier": "A7498",
+      "category": [
+        "misc"
+      ],
+      "title": "魔女っ子大作戦 大魔法辞典ムック発刊のお知らせ",
+      "page": 113
+    },
+    {
+      "identifier": "A7499",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MARKETのお知らせ",
+      "page": 132
+    },
+    {
+      "identifier": "A7500",
+      "category": [
+        "misc"
+      ],
+      "title": "RYU-FINAL単行本発刊のお知らせ",
+      "page": 151
+    },
+    {
+      "identifier": "A7501",
+      "category": [
+        "misc"
+      ],
+      "title": "美少女系ムック発刊のお知らせ",
+      "page": 171
+    },
+    {
+      "identifier": "A7502",
+      "category": [
+        "misc"
+      ],
+      "title": "EXムック発刊のお知らせ",
+      "page": 195
+    },
+    {
+      "identifier": "A7503",
+      "category": [
+        "misc"
+      ],
+      "title": "グッズプラザ",
+      "page": 114
+    },
+    {
+      "identifier": "A7504",
+      "category": [
+        "column"
+      ],
+      "title": "マルゲ屋瓦版",
+      "page": 117
+    },
+    {
+      "identifier": "A7505",
+      "category": [
+        "misc"
+      ],
+      "title": "次号予告",
+      "page": 163
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "アシュラブレード",
+      "page": [
+        125
+      ]
+    },
+    {
+      "title": "LA・マシンガンズ",
+      "page": [
+        184
+      ]
+    },
+    {
+      "title": "餓狼伝説 WILD AMBITION",
+      "page": [
+        30
+      ]
+    },
+    {
+      "title": "ガントレット・レジェンド",
+      "page": [
+        174
+      ]
+    },
+    {
+      "title": "ガンバード2",
+      "page": [
+        133
+      ]
+    },
+    {
+      "title": "ギガウィング",
+      "page": [
+        172
+      ]
+    },
+    {
+      "title": "グラディウスIV",
+      "page": [
+        24
+      ]
+    },
+    {
+      "title": "サイキックフォース2012",
+      "page": [
+        56
+      ]
+    },
+    {
+      "title": "ザ・ハウス・オブ・ザ・デッド2",
+      "page": [
+        47
+      ]
+    },
+    {
+      "title": "ジョジョの奇妙な冒険",
+      "page": [
+        12
+      ]
+    },
+    {
+      "title": "ショックトルーパーズ 2nd Squad",
+      "page": [
+        173
+      ]
+    },
+    {
+      "title": "ストリートファイターZERO3",
+      "page": [
+        70
+      ]
+    },
+    {
+      "title": "ストリートファイターIII 3rd STRIKE",
+      "page": [
+        6
+      ]
+    },
+    {
+      "title": "パワーストーン",
+      "page": [
+        166
+      ]
+    },
+    {
+      "title": "ファイティングレイヤー",
+      "page": [
+        144
+      ]
+    },
+    {
+      "title": "ポップンミュージック",
+      "page": [
+        190
+      ]
+    },
+    {
+      "title": "レイストーム",
+      "page": [
+        44
+      ]
+    }
+  ]
+}

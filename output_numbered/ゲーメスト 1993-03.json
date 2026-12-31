@@ -21,7 +21,7 @@
       "category": [
         "strategy"
       ],
-      "description": "派手に攻めてセコく奪え!!",
+      "description": "派手に攻めて セコく奪え!!",
       "title": "餓狼伝説2",
       "page": 6
     },
@@ -75,7 +75,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ウィリアムスでチャンピオンを狙え!",
+      "description": "ウィリアムズでチャンピオンを狙え!",
       "title": "F-1グランプリ2",
       "page": 36
     },
@@ -93,68 +93,61 @@
       "category": [
         "strategy"
       ],
-      "title": "ストIIダッシュにコピー品が横行!!",
-      "page": 44
-    },
-    {
-      "identifier": "A2139",
-      "category": [
-        "column"
-      ],
-      "title": "なんですか?",
-      "page": 46
-    },
-    {
-      "identifier": "A2140",
-      "category": [
-        "column"
-      ],
-      "title": "東京ガリバー通信",
-      "page": 58
-    },
-    {
-      "identifier": "A2141",
-      "category": [
-        "column"
-      ],
-      "title": "ゲームストアイランド",
-      "page": 59
-    },
-    {
-      "identifier": "A2142",
-      "category": [
-        "strategy"
-      ],
       "description": "グリッドの正しい使い方を教えます",
       "title": "グリッドシーカー",
       "page": 67
     },
     {
+      "identifier": "A2139",
+      "category": [
+        "review"
+      ],
+      "title": "フック",
+      "page": 131
+    },
+    {
+      "identifier": "A2140",
+      "category": [
+        "review"
+      ],
+      "title": "得点王",
+      "page": 134
+    },
+    {
+      "identifier": "A2141",
+      "category": [
+        "review"
+      ],
+      "title": "ビッグファイト",
+      "page": 135
+    },
+    {
+      "identifier": "A2142",
+      "category": [
+        "review"
+      ],
+      "title": "マッスルボマー／ウルトラ闘魂伝説",
+      "page": 136
+    },
+    {
       "identifier": "A2143",
       "category": [
-        "comic"
+        "review"
       ],
-      "title": "コミックゲーメスト",
-      "page": 72
+      "title": "ガンネイル／ダークエッジ",
+      "page": 137
     },
     {
       "identifier": "A2144",
       "category": [
-        "column"
+        "misc"
       ],
-      "title": "コンスポ",
-      "page": 76
+      "description": "真面目に追求! コピー基板問題を考える",
+      "title": "ストIIダッシュにコピー品が横行!!",
+      "page": 44
     },
     {
       "identifier": "A2145",
-      "category": [
-        "column"
-      ],
-      "title": "ゲ屋かわら版",
-      "page": 83
-    },
-    {
-      "identifier": "A2146",
       "category": [
         "column"
       ],
@@ -163,15 +156,7 @@
       "page": 84
     },
     {
-      "identifier": "A2147",
-      "category": [
-        "misc"
-      ],
-      "title": "パズル",
-      "page": 86
-    },
-    {
-      "identifier": "A2148",
+      "identifier": "A2146",
       "category": [
         "column"
       ],
@@ -179,16 +164,63 @@
       "page": 88
     },
     {
+      "identifier": "A2147",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 46
+    },
+    {
+      "identifier": "A2148",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 58
+    },
+    {
       "identifier": "A2149",
       "category": [
-        "comic"
+        "column"
       ],
-      "description": "大評判連載第2弾",
-      "title": "餓狼伝説—新たなる闘い—",
-      "page": 91
+      "title": "ゲームストアイランド",
+      "page": 59
     },
     {
       "identifier": "A2150",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 76
+    },
+    {
+      "identifier": "A2151",
+      "category": [
+        "column"
+      ],
+      "title": "ゲ屋かわら版",
+      "page": 83
+    },
+    {
+      "identifier": "A2152",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 86
+    },
+    {
+      "identifier": "A2153",
+      "category": [
+        "comic"
+      ],
+      "title": "餓狼伝説 —新たなる闘い—",
+      "page": 91
+    },
+    {
+      "identifier": "A2154",
       "category": [
         "column"
       ],
@@ -196,7 +228,7 @@
       "page": 108
     },
     {
-      "identifier": "A2151",
+      "identifier": "A2155",
       "category": [
         "column"
       ],
@@ -204,15 +236,15 @@
       "page": 110
     },
     {
-      "identifier": "A2152",
+      "identifier": "A2156",
       "category": [
         "column"
       ],
-      "title": "DOUJINコーナー",
+      "title": "DOH JINコーナー",
       "page": 112
     },
     {
-      "identifier": "A2153",
+      "identifier": "A2157",
       "category": [
         "misc"
       ],
@@ -220,7 +252,7 @@
       "page": 116
     },
     {
-      "identifier": "A2154",
+      "identifier": "A2158",
       "category": [
         "misc"
       ],
@@ -228,63 +260,28 @@
       "page": 118
     },
     {
-      "identifier": "A2155",
+      "identifier": "A2159",
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ハイスコア",
       "page": 121
     },
     {
-      "identifier": "A2156",
+      "identifier": "A2160",
       "category": [
         "submission"
       ],
-      "title": "がんばったゼコーナー",
+      "title": "がんばったぜコーナー",
       "page": 130
-    },
-    {
-      "identifier": "A2157",
-      "category": [
-        "review"
-      ],
-      "description": "子供たちを救いだせ!",
-      "title": "フック",
-      "page": 131
-    },
-    {
-      "identifier": "A2158",
-      "category": [
-        "review"
-      ],
-      "description": "戦略型シミュレーション・サッカー登場!!",
-      "title": "得点王",
-      "page": 134
-    },
-    {
-      "identifier": "A2159",
-      "category": [
-        "review"
-      ],
-      "description": "ブッ倒した連中はオレのモノ!",
-      "title": "ビッグファイト",
-      "page": 135
-    },
-    {
-      "identifier": "A2160",
-      "category": [
-        "review"
-      ],
-      "title": "マッスルボマー／ウルトラ闘魂伝説",
-      "page": 136
     },
     {
       "identifier": "A2161",
       "category": [
-        "review"
+        "comic"
       ],
-      "title": "ガンネイル／ダークエッジ",
-      "page": 137
+      "title": "コミックゲーメスト",
+      "page": 72
     },
     {
       "identifier": "A2162",
@@ -299,7 +296,7 @@
       "category": [
         "misc"
       ],
-      "title": "増刊 ギャルズアイランド2",
+      "title": "増刊 ギャラクシーアイランド2",
       "page": 140
     }
   ]

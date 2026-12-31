@@ -1,0 +1,412 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 181,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スクープ・アトラス初のポリゴン",
+      "title": "ULTIMATE DOMAIN（仮）",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "驚きの対決!",
+      "title": "X-MEN VS.ストリートファイター",
+      "page": 4
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "技表公開!!",
+      "title": "バーチャファイター3",
+      "page": 10
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ドラマチックバトルが面白い!",
+      "title": "ストリートファイターZERO2 ALPHA",
+      "page": 42
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前点数システム公開",
+      "title": "蒼穹紅蓮隊",
+      "page": 177
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ジャンプシステムを解析",
+      "title": "DEAD OR ALIVE",
+      "page": 180
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "セガ・ラリーチームによる最新作!",
+      "title": "セガ・ツーリングカーチャンピオンシップ",
+      "page": 182
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "各流派を使いこなせ!!",
+      "title": "ファイターズインパクト",
+      "page": 184
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新感覚ゲーム!!",
+      "title": "ウォーザード",
+      "page": 202
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "最新速報!ネオジオ期待の新作",
+      "title": "鳳凰 SUPER TAG BATTLE",
+      "page": 204
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "育成フリークよ今ここに",
+      "title": "クイズ七色ドリームス 虹色町の奇跡",
+      "page": 206
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "格闘ゲームの新たな風",
+      "title": "GROOVE ON FIGHT",
+      "page": 208
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "技出ない方お答えします",
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 26
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "待望の対戦攻略開始!",
+      "title": "ラストブロンクス",
+      "page": 50
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎプレイ重視!",
+      "title": "レイストーム",
+      "page": 114
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "風乗りはたいへん",
+      "title": "フロップサイクル",
+      "page": 190
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スターグラディエイター",
+      "page": 56
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "D&D シャドーオーバーミスタラ",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャロン",
+      "page": 76
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 78
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24h",
+      "page": 137
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーストリートファイター2X",
+      "page": 140
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ワインディングヒート",
+      "page": 142
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ロックマン ザ パワーファイターズ",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンレーサー",
+      "page": 198
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サイドバイサイド",
+      "page": 200
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ウェーブランナー",
+      "page": 210
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "雀々しましょ",
+      "page": 212
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "どんちゃんがんばれ",
+      "page": 73
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦アイランド",
+      "page": 86
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 88
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 105
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プライズゲーム景品特集",
+      "page": 106
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲ風伝板",
+      "page": 129
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケードデータ",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 148
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳",
+      "page": 140
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 150
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 152
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "インフォメーション",
+      "page": 158
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 160
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "狙うぞハイスコア2",
+      "page": 162
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 170
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムックのお知らせ",
+      "page": 24
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 144
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "マルゲ屋からのお知らせ",
+      "page": 173
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストックからのお知らせ",
+      "page": 218
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストビデオからのお知らせ",
+      "page": 219
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX・ゲーメストワールドからのお知らせ",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムックからのお知らせ",
+      "page": 221
+    }
+  ]
+}

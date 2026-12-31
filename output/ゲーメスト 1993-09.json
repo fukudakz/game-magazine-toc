@@ -11,7 +11,7 @@
       "category": [
         "advance"
       ],
-      "description": "頂点に君臨する傑作は誰だ",
+      "description": "頂点に君臨する餓狼は誰だ",
       "title": "餓狼伝説スペシャル",
       "page": 4
     },
@@ -43,7 +43,7 @@
       "category": [
         "strategy"
       ],
-      "description": "大人気で絶好調!! 盛りだくさんの3部構成だ!!",
+      "description": "大人気で絶好調！盛りだくさんの3部構成だ!!",
       "title": "ワールドヒーローズ2",
       "page": 20
     },
@@ -75,7 +75,7 @@
       "category": [
         "strategy"
       ],
-      "description": "新たなるスタートのために",
+      "description": "新たなるスターのために",
       "title": "戦国エース",
       "page": 43
     },
@@ -107,7 +107,7 @@
       "category": [
         "strategy"
       ],
-      "description": "最終ボスのジオンを目指せ！",
+      "description": "最終ボスのジオングを目指せ！",
       "title": "ガンダム",
       "page": 56
     },
@@ -121,7 +121,7 @@
     },
     {
       "category": [
-        "strategy"
+        "misc"
       ],
       "description": "ふたりだけの秘密",
       "title": "戦国エースエンディング集",
@@ -129,50 +129,11 @@
     },
     {
       "category": [
-        "strategy"
+        "misc"
       ],
       "description": "やっぱり突然やってきた",
       "title": "魔法大作戦名場面集",
       "page": 81
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "宇宙が俺を呼んでいる…",
-      "title": "ハイパーデュエル",
-      "page": 151
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "多彩な必殺技を使いこなせ！",
-      "title": "バーニングライバル",
-      "page": 154
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "激アツバトルスポーツ",
-      "title": "ヘビースマッシュ",
-      "page": 156
-    },
-    {
-      "category": [
-        "advance"
-      ],
-      "description": "スケールの大きいシューティング！",
-      "title": "龍神",
-      "page": 158
-    },
-    {
-      "category": [
-        "review"
-      ],
-      "title": "エメラルディア／おいしいパズルはいりませんか",
-      "page": 159
     },
     {
       "category": [
@@ -261,7 +222,7 @@
     },
     {
       "category": [
-        "column"
+        "submission"
       ],
       "title": "ハイスコアラー",
       "page": 141
@@ -307,6 +268,245 @@
       ],
       "title": "ワールドヒーローズ2増刊号、ビデオのお知らせ",
       "page": 160
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "宇宙が俺を呼んでいる…",
+      "title": "ハイパーデュエル",
+      "page": 151
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "多彩な必殺技を使いこなせ！",
+      "title": "バーニングライバル",
+      "page": 154
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "激アツバトルスポーツ",
+      "title": "ヘビースマッシュ",
+      "page": 156
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "スケールの大きいシューティング！",
+      "title": "龍神",
+      "page": 158
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "エメラルディア／おいしいパズルはいりませんか",
+      "page": 159
+    }
+  ],
+  "gameIndex": [
+    {
+      "title": "四川省II",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "マーシャルチャンピオン",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "タントアール",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "クイズチャンネルクエスチョン",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "スーパーワールドスタジアム'93（激闘版）",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "キース＆レイジー",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ナックルバッシュ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "超時空要塞マクロスII",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "魔法大作戦",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "くらぶおよよ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "サムライスピリッツ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "餓狼伝説スペシャル",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ギャルズパニックII",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "マッスルボマー",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "メタモルフィックフォース",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "エイリアンコマンド",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "バーニングライバル",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "トップランキングスター",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "N.B.A. JAM",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "龍神",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ヘビースマッシュ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ミラクルアドベンチャー",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ナイトスラッシャーズ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ジュラシックパーク",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "ハイパーデュエル",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "エアコンバット",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "エメラルディア",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "機動戦士ガンダム",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "仮面ライダー倶楽部バトルレーサー",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "バステルアイランド",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "バンバンバスターズ",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "爆烈クラッシュレース",
+      "page": [
+        149
+      ]
+    },
+    {
+      "title": "シュマイザー・ロボ",
+      "page": [
+        149
+      ]
     }
   ]
 }

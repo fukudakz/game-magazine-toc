@@ -1,0 +1,405 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 193,
+    "issued": "1997",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ついに発売!",
+      "title": "鉄拳3",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新キャライラスト大公開!",
+      "title": "ヴァンパイアセイヴァー",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ブロッキングは使ってる!?",
+      "title": "ストリートファイターIII",
+      "page": 22
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略も佳境にさしかかる!?",
+      "title": "リアルバウト餓狼伝説スペシャル",
+      "page": 39
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャファイター3",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ソニックウィングスリミテッド",
+      "page": 62
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー2",
+      "page": 98
+    },
+    {
+      "category": [
+        "interview"
+      ],
+      "description": "開発者インタビュー敢行",
+      "title": "電車でGO!",
+      "page": 100
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "EX plus発売!",
+      "title": "ストリートファイターEX",
+      "page": 108
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "4面徹底攻略!",
+      "title": "怒首領蜂",
+      "page": 124
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦アイランド",
+      "page": 80
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム無責任放談",
+      "page": 82
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "アーケーダー",
+      "page": 85
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コナミ元気倶楽部",
+      "page": 88
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "トップスケーター",
+      "page": 208
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ブランニュースターズ",
+      "page": 211
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "スカッドレース",
+      "page": 214
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ポリゴンシューティング!",
+      "title": "とべ!ポリスターズ",
+      "page": 198
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "ウニョーン",
+      "title": "マジカルドロップ3",
+      "page": 204
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "GTI CLUB",
+      "page": 222
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "セガスーパ-G",
+      "page": 224
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンレーサー2",
+      "page": 226
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "まじかるで〜と 卒業告白大作戦",
+      "page": 230
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "アルカノイドリターンズ",
+      "page": 232
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "レーシングジャム",
+      "page": 236
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "はさんでMeナイト",
+      "page": 237
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 138
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアトランド",
+      "page": 141
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHOINコーナー",
+      "page": 146
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 150
+    },
+    {
+      "category": [
+        "comic"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "設定資料集 OVAヴァンパイアハンター＆ヴァンパイアセイヴァー",
+      "page": 153
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "めざせハイスコア",
+      "page": 174
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "おでかけしたいゲームリスト",
+      "page": 184
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 185
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 188
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "リアルバウト餓狼伝説スペシャルムック発売のお知らせ",
+      "page": 75
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "コミックゲーメストからのお知らせ",
+      "page": 76
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲームナビからのお知らせ",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターIIIムック発売のお知らせ",
+      "page": 132
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "鉄拳3ムック発売のお知らせ",
+      "page": 133
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "東京ゲームショウ出展のお知らせ",
+      "page": 134
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト新店舗のお知らせ",
+      "page": 135
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ラジオ放送開始のお知らせ",
+      "page": 136
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムックシリーズ発売のお知らせ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者サービス部からのお知らせ",
+      "page": 142
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店のお知らせ",
+      "page": 169
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 187
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "発売予告",
+      "page": 190
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "価格改定のお知らせ",
+      "page": 191
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プリティクラブからのお知らせ",
+      "page": 220
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 228
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストアイランドムック発売のお知らせ",
+      "page": 229
+    }
+  ]
+}

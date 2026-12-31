@@ -1,0 +1,425 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 144,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "彩京の新作シューティング！シブい!!",
+      "title": "STRIKERS 1945",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "全16キャラ登場!",
+      "title": "ワールドヒーローズ パーフェクト",
+      "page": 4
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ発売!どんどん攻略",
+      "title": "ツインビーやっほー!",
+      "page": 6
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "基礎から上級攻略まで",
+      "title": "ヴァンパイア ハンター",
+      "page": 12
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前最新情報",
+      "title": "風雲黙示録",
+      "page": 31
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全コマンド公開!",
+      "title": "サイバーボッツ",
+      "page": 106
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ゲームシステムを詳しく!",
+      "title": "首領蜂",
+      "page": 112
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ステージ攻略開始!",
+      "title": "美少女戦士セーラームーン",
+      "page": 115
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUも対戦もおまかせ!",
+      "title": "餓狼伝説3",
+      "page": 37
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "オモーニックのバーチャは熱い!",
+      "title": "バーチャファイター2",
+      "page": 46
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超ゴウキ攻略",
+      "title": "X-MEN",
+      "page": 54
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "これでCPUもOK!",
+      "title": "ゴールデンアックス ザ・デュエル",
+      "page": 56
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "超上級クリア",
+      "title": "セガラリー・チャンピオンシップ",
+      "page": 59
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "ラストステージ!ゼットンを倒せ!",
+      "title": "ウルトラ警備隊",
+      "page": 74
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "上級コースをATで",
+      "title": "エースドライバー",
+      "page": 77
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "やっと再開!まだ続く!!",
+      "title": "バブルシンフォニー",
+      "page": 80
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "やっぱり熱い対戦攻略",
+      "title": "アウトフォクシーズ",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "脳力強化も後半戦!",
+      "title": "脳力向上委員会",
+      "page": 84
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ最終回",
+      "title": "ぷよぷよ通",
+      "page": 86
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "大会リポート!",
+      "title": "鉄拳",
+      "page": 122
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "隠し技大公開",
+      "title": "ダブルドラゴン",
+      "page": 194
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "見よ!この美しいCGを!",
+      "title": "エアーコンバット22",
+      "page": 198
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎも熱いぞ",
+      "title": "ギャラクシーファイト",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "とにかくひたすら攻略!",
+      "title": "タイムボカン",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "3面まで徹底攻略",
+      "title": "P47Aces",
+      "page": 209
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "避け攻撃もあるんです!",
+      "title": "水滸演武",
+      "page": 212
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "帰ってきたあのゲーム!",
+      "title": "エレベーターアクション リターンズ",
+      "page": 215
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "全戦技の謎に迫る",
+      "title": "マッハブレイカーズ",
+      "page": 218
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "バーチャストライカー",
+      "page": 221
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "クールライダース",
+      "page": 224
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ハイパーフェイス ワン",
+      "page": 225
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "ステークスウィナー",
+      "page": 226
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "エクストリーム・タッグバトル",
+      "page": 227
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "そこがねらい目GAME",
+      "page": 228
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "がんばれゴエモン2",
+      "page": 229
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "対戦アイドル麻雀ファイナルロマンス2",
+      "page": 230
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "好評連載第17回!",
+      "title": "龍虎の拳2",
+      "page": 153
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "好評再録",
+      "title": "石井ぜんじAOU講演",
+      "page": 190
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 96
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 97
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラー版アイランド",
+      "page": 130
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 142
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "ついに発売!!",
+      "title": "ゲーム投稿雑誌ゲーメストワールド",
+      "page": 10
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ヴァンパイア ハンター増刊のお知らせ",
+      "page": 11
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2 Act.2&ビデオのお知らせ",
+      "page": 45
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "好評発売中!",
+      "title": "キャラクターファイルムック",
+      "page": 118
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、臨刊、CD、ビデオのお知らせ",
+      "page": 126
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "みんな読んでね!",
+      "title": "梨香のゲーマーナイト",
+      "page": 171
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "みんな読んでね!",
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "みんな行ってね!",
+      "title": "バックナンバー発売店",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "私も欲しい!",
+      "title": "プレゼント",
+      "page": 188
+    }
+  ]
+}

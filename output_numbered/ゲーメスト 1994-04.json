@@ -1,0 +1,446 @@
+{
+  "bib": {
+    "identifier": "I72",
+    "title": "ゲーメスト",
+    "volume": 111,
+    "issued": "1994",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A2611",
+      "category": [
+        "advance"
+      ],
+      "description": "ついに登場!",
+      "title": "スーパーストリートファイターIIX",
+      "page": 4
+    },
+    {
+      "identifier": "A2612",
+      "category": [
+        "misc"
+      ],
+      "description": "開催決定!",
+      "title": "全日本スーパーストリートファイターIIX対戦大会!!",
+      "page": 21
+    },
+    {
+      "identifier": "A2613",
+      "category": [
+        "advance"
+      ],
+      "description": "笑いの殿堂が復活!",
+      "title": "極上パロディウス",
+      "page": 22
+    },
+    {
+      "identifier": "A2614",
+      "category": [
+        "advance"
+      ],
+      "description": "新たなるシステムが満載!",
+      "title": "ワールドヒーローズ2JET",
+      "page": 28
+    },
+    {
+      "identifier": "A2615",
+      "category": [
+        "advance"
+      ],
+      "description": "カーの興奮がここにある!",
+      "title": "レーシングフォース",
+      "page": 30
+    },
+    {
+      "identifier": "A2616",
+      "category": [
+        "advance"
+      ],
+      "description": "超必殺技で差をつけろ!",
+      "title": "龍虎の拳2",
+      "page": 32
+    },
+    {
+      "identifier": "A2617",
+      "category": [
+        "strategy"
+      ],
+      "description": "対CPU戦攻略でGo!",
+      "title": "龍虎の拳2",
+      "page": 37
+    },
+    {
+      "identifier": "A2618",
+      "category": [
+        "strategy"
+      ],
+      "description": "主人公対戦を極めろ!",
+      "title": "餓狼伝説スペシャル",
+      "page": 41
+    },
+    {
+      "identifier": "A2619",
+      "category": [
+        "strategy"
+      ],
+      "description": "最難関地帯大攻略!",
+      "title": "雷電II",
+      "page": 44
+    },
+    {
+      "identifier": "A2620",
+      "category": [
+        "strategy"
+      ],
+      "description": "究極攻略で突き進め!",
+      "title": "究極戦隊ダダンダーン",
+      "page": 48
+    },
+    {
+      "identifier": "A2621",
+      "category": [
+        "strategy"
+      ],
+      "description": "特報! 通常技コマンド大公開!",
+      "title": "バーチャファイター",
+      "page": 53
+    },
+    {
+      "identifier": "A2622",
+      "category": [
+        "strategy"
+      ],
+      "description": "攻略&点数稼ぎ特集!",
+      "title": "パックン",
+      "page": 63
+    },
+    {
+      "identifier": "A2623",
+      "category": [
+        "strategy"
+      ],
+      "description": "大人気対戦ベストで勝負!",
+      "title": "スラムダンク",
+      "page": 66
+    },
+    {
+      "identifier": "A2624",
+      "category": [
+        "strategy"
+      ],
+      "description": "伝説のRPG攻略大特集",
+      "title": "ダンジョンズ&ドラゴンズ",
+      "page": 91
+    },
+    {
+      "identifier": "A2625",
+      "category": [
+        "strategy"
+      ],
+      "description": "最新連続技大全集",
+      "title": "スーパーストリートファイターII",
+      "page": 188
+    },
+    {
+      "identifier": "A2626",
+      "category": [
+        "advance"
+      ],
+      "description": "今度の奴らは気合い十分",
+      "title": "ファイターズヒストリーダイナマイト",
+      "page": 166
+    },
+    {
+      "identifier": "A2627",
+      "category": [
+        "advance"
+      ],
+      "description": "期待の格闘!! 発売直前情報",
+      "title": "電神魔傀",
+      "page": 168
+    },
+    {
+      "identifier": "A2628",
+      "category": [
+        "advance"
+      ],
+      "description": "ファンタジーARPG登場!",
+      "title": "ライトブリンガー",
+      "page": 169
+    },
+    {
+      "identifier": "A2629",
+      "category": [
+        "advance"
+      ],
+      "description": "魅力の敵キャラに急接近",
+      "title": "アルティメットエコロジー",
+      "page": 170
+    },
+    {
+      "identifier": "A2630",
+      "category": [
+        "advance"
+      ],
+      "description": "究極のテニスゲーム登場!",
+      "title": "アルティメットテニス",
+      "page": 173
+    },
+    {
+      "identifier": "A2631",
+      "category": [
+        "advance"
+      ],
+      "description": "お待ちかねの第5弾",
+      "title": "スーパーリアル麻雀PⅤ",
+      "page": 174
+    },
+    {
+      "identifier": "A2632",
+      "category": [
+        "advance"
+      ],
+      "description": "絶品のグラフィックを見よ!",
+      "title": "ツインイーグルII",
+      "page": 172
+    },
+    {
+      "identifier": "A2633",
+      "category": [
+        "advance"
+      ],
+      "description": "ナムコ伝統のアクションゲーム",
+      "title": "ティンクルピット",
+      "page": 176
+    },
+    {
+      "identifier": "A2634",
+      "category": [
+        "advance"
+      ],
+      "description": "実写ばりのガンシューティング登場!",
+      "title": "アンダーファイヤー",
+      "page": 177
+    },
+    {
+      "identifier": "A2635",
+      "category": [
+        "advance"
+      ],
+      "description": "落下パズルボンバーン",
+      "title": "パニックボンバー",
+      "page": 179
+    },
+    {
+      "identifier": "A2636",
+      "category": [
+        "advance"
+      ],
+      "description": "ピンボールシミュレーション",
+      "title": "グランドクロス",
+      "page": 180
+    },
+    {
+      "identifier": "A2637",
+      "category": [
+        "advance"
+      ],
+      "description": "超連射シューティング登場!",
+      "title": "ネビュラス レイ",
+      "page": 181
+    },
+    {
+      "identifier": "A2638",
+      "category": [
+        "advance"
+      ],
+      "description": "高難度横シューに挑戦",
+      "title": "ファイヤーバレル",
+      "page": 186
+    },
+    {
+      "identifier": "A2639",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト・月2回発行のおしらせ",
+      "page": 36
+    },
+    {
+      "identifier": "A2640",
+      "category": [
+        "misc"
+      ],
+      "description": "白熱の日本一決定戦",
+      "title": "サイバースレッド日本一決定戦",
+      "page": 183
+    },
+    {
+      "identifier": "A2641",
+      "category": [
+        "misc"
+      ],
+      "description": "優秀作発表!",
+      "title": "第6回 ゲーム漫画賞講評",
+      "page": 108
+    },
+    {
+      "identifier": "A2642",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第9回!",
+      "title": "龍虎の拳",
+      "page": 123
+    },
+    {
+      "identifier": "A2643",
+      "category": [
+        "column"
+      ],
+      "title": "レゲーの魂",
+      "page": 68
+    },
+    {
+      "identifier": "A2644",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか?",
+      "page": 70
+    },
+    {
+      "identifier": "A2645",
+      "category": [
+        "column"
+      ],
+      "title": "震撼現場",
+      "page": 71
+    },
+    {
+      "identifier": "A2646",
+      "category": [
+        "column"
+      ],
+      "title": "東京ガリバー通信",
+      "page": 72
+    },
+    {
+      "identifier": "A2647",
+      "category": [
+        "column"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 83
+    },
+    {
+      "identifier": "A2648",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 101
+    },
+    {
+      "identifier": "A2649",
+      "category": [
+        "column"
+      ],
+      "title": "夕刊かわら版",
+      "page": 107
+    },
+    {
+      "identifier": "A2650",
+      "category": [
+        "misc"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 110
+    },
+    {
+      "identifier": "A2651",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 112
+    },
+    {
+      "identifier": "A2652",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳すぺ…",
+      "page": 113
+    },
+    {
+      "identifier": "A2653",
+      "category": [
+        "column"
+      ],
+      "title": "DISK BOX",
+      "page": 142
+    },
+    {
+      "identifier": "A2654",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 153
+    },
+    {
+      "identifier": "A2655",
+      "category": [
+        "misc"
+      ],
+      "title": "新刊紹介登場!!・ゲーメスト増刊シリーズ",
+      "page": 96
+    },
+    {
+      "identifier": "A2656",
+      "category": [
+        "misc"
+      ],
+      "title": "注文殺到! 読者サービス部",
+      "page": 104
+    },
+    {
+      "identifier": "A2657",
+      "category": [
+        "misc"
+      ],
+      "description": "情報戦で差をつけろ!",
+      "title": "インフォメーション",
+      "page": 144
+    },
+    {
+      "identifier": "A2658",
+      "category": [
+        "misc"
+      ],
+      "description": "何でもかんでもくれたる!",
+      "title": "プレゼントコーナー",
+      "page": 146
+    },
+    {
+      "identifier": "A2659",
+      "category": [
+        "misc"
+      ],
+      "description": "質問なBはここで覚える!",
+      "title": "バックナンバー常備店",
+      "page": 148
+    },
+    {
+      "identifier": "A2660",
+      "category": [
+        "misc"
+      ],
+      "description": "AV時代のゲーマー必読品!",
+      "title": "ゲーメストビデオ&CD",
+      "page": 182
+    }
+  ]
+}

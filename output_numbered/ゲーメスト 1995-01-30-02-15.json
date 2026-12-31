@@ -1,0 +1,364 @@
+{
+  "bib": {
+    "identifier": "I89",
+    "title": "ゲーメスト",
+    "volume": 136,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3439",
+      "category": [
+        "misc"
+      ],
+      "title": "第8回 読者が選ぶゲーメスト大賞発表!!",
+      "page": 39
+    },
+    {
+      "identifier": "A3440",
+      "category": [
+        "advance"
+      ],
+      "description": "もうキミはプレイしたか!?",
+      "title": "X-MEN",
+      "page": 2
+    },
+    {
+      "identifier": "A3441",
+      "category": [
+        "advance"
+      ],
+      "description": "継承技の残りを公開!",
+      "title": "バーチャファイター2",
+      "page": 14
+    },
+    {
+      "identifier": "A3442",
+      "category": [
+        "advance"
+      ],
+      "description": "新感覚の３Ｄ格闘",
+      "title": "鉄拳",
+      "page": 28
+    },
+    {
+      "identifier": "A3443",
+      "category": [
+        "strategy"
+      ],
+      "description": "全コースをお見せしましょう!",
+      "title": "セガ・ラリー チャンピオンシップ",
+      "page": 114
+    },
+    {
+      "identifier": "A3444",
+      "category": [
+        "strategy"
+      ],
+      "description": "秘奥義のすべて",
+      "title": "真サムライスピリッツ",
+      "page": 33
+    },
+    {
+      "identifier": "A3445",
+      "category": [
+        "strategy"
+      ],
+      "description": "中盤を突き進め",
+      "title": "バブルシンフォニー",
+      "page": 65
+    },
+    {
+      "identifier": "A3446",
+      "category": [
+        "strategy"
+      ],
+      "description": "ドリフトが気持ちいい",
+      "title": "ドリフトアウト'94",
+      "page": 78
+    },
+    {
+      "identifier": "A3447",
+      "category": [
+        "strategy"
+      ],
+      "description": "大賞受賞記念!",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 82
+    },
+    {
+      "identifier": "A3448",
+      "category": [
+        "strategy"
+      ],
+      "description": "いよいよ対戦攻略だ!",
+      "title": "ギャラクシーファイト",
+      "page": 124
+    },
+    {
+      "identifier": "A3449",
+      "category": [
+        "strategy"
+      ],
+      "description": "キャラ別に攻略せよ",
+      "title": "サイバーコマンド",
+      "page": 194
+    },
+    {
+      "identifier": "A3450",
+      "category": [
+        "strategy"
+      ],
+      "title": "エースドライバー",
+      "page": 204
+    },
+    {
+      "identifier": "A3451",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダライアス外伝",
+      "page": 208
+    },
+    {
+      "identifier": "A3452",
+      "category": [
+        "strategy"
+      ],
+      "description": "ついに最終面!",
+      "title": "パワードギア",
+      "page": 215
+    },
+    {
+      "identifier": "A3453",
+      "category": [
+        "strategy"
+      ],
+      "description": "CPUのアルゴリズムは!?",
+      "title": "ぷよぷよ通",
+      "page": 219
+    },
+    {
+      "identifier": "A3454",
+      "category": [
+        "advance"
+      ],
+      "description": "サタンも出ます!",
+      "title": "ドラゴンボールZ2",
+      "page": 227
+    },
+    {
+      "identifier": "A3455",
+      "category": [
+        "advance"
+      ],
+      "description": "タイトーの新作パズルゲーム",
+      "title": "パズルボブル",
+      "page": 228
+    },
+    {
+      "identifier": "A3456",
+      "category": [
+        "advance"
+      ],
+      "description": "コース紹介",
+      "title": "グレート1000マイルズラリー",
+      "page": 229
+    },
+    {
+      "identifier": "A3457",
+      "category": [
+        "advance"
+      ],
+      "description": "ちょっと変わったガンシューティング",
+      "title": "ガンバード",
+      "page": 230
+    },
+    {
+      "identifier": "A3458",
+      "category": [
+        "misc"
+      ],
+      "title": "セガ鈴木常務講演会",
+      "page": 84
+    },
+    {
+      "identifier": "A3459",
+      "category": [
+        "misc"
+      ],
+      "title": "名古屋AMショーリポート",
+      "page": 86
+    },
+    {
+      "identifier": "A3460",
+      "category": [
+        "misc"
+      ],
+      "title": "第9回ゲーメスト杯争奪 豪血寺一族2チャンピオンシップ大会リポート",
+      "page": 122
+    },
+    {
+      "identifier": "A3461",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第10回!",
+      "creator": [
+        "天野弓彦",
+        "石井ぜんじ"
+      ],
+      "title": "龍虎の拳2",
+      "page": 153
+    },
+    {
+      "identifier": "A3462",
+      "category": [
+        "column"
+      ],
+      "title": "天使万歳ふたたび",
+      "page": 96
+    },
+    {
+      "identifier": "A3463",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 97
+    },
+    {
+      "identifier": "A3464",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 130
+    },
+    {
+      "identifier": "A3465",
+      "category": [
+        "column"
+      ],
+      "title": "カラー版",
+      "page": 133
+    },
+    {
+      "identifier": "A3466",
+      "category": [
+        "column"
+      ],
+      "description": "ゲーム最強形態",
+      "title": "ARCADER",
+      "page": 138
+    },
+    {
+      "identifier": "A3467",
+      "category": [
+        "column"
+      ],
+      "title": "DOJINコーナー",
+      "page": 142
+    },
+    {
+      "identifier": "A3468",
+      "category": [
+        "column"
+      ],
+      "title": "パズル",
+      "page": 144
+    },
+    {
+      "identifier": "A3469",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 170
+    },
+    {
+      "identifier": "A3470",
+      "category": [
+        "column"
+      ],
+      "title": "原田マリ子のゲームミュージアム",
+      "page": 171
+    },
+    {
+      "identifier": "A3471",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 178
+    },
+    {
+      "identifier": "A3472",
+      "category": [
+        "misc"
+      ],
+      "title": "真サムライスピリッツ増刊号とビデオが発売!",
+      "page": 120
+    },
+    {
+      "identifier": "A3473",
+      "category": [
+        "misc"
+      ],
+      "title": "「ゲーメストのパズルだよ」単行本のお知らせ",
+      "page": 141
+    },
+    {
+      "identifier": "A3474",
+      "category": [
+        "misc"
+      ],
+      "description": "情報たっくさん!",
+      "title": "インフォメーション",
+      "page": 172
+    },
+    {
+      "identifier": "A3475",
+      "category": [
+        "misc"
+      ],
+      "description": "ここに置いてあるのだ!",
+      "title": "バックナンバー常備店",
+      "page": 175
+    },
+    {
+      "identifier": "A3476",
+      "category": [
+        "misc"
+      ],
+      "description": "年末年始スペシャル! いっぱいあるぞ!",
+      "title": "プレゼント",
+      "page": 188
+    },
+    {
+      "identifier": "A3477",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター2増刊号が早くも登場!!",
+      "page": 222
+    },
+    {
+      "identifier": "A3478",
+      "category": [
+        "misc"
+      ],
+      "title": "ダライアス外伝のCD付きで発売!!",
+      "page": 223
+    },
+    {
+      "identifier": "A3479",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストの増刊、既刊、ビデオ、CDのお知らせ",
+      "page": 224
+    }
+  ]
+}

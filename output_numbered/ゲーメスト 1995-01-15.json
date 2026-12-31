@@ -1,0 +1,425 @@
+{
+  "bib": {
+    "identifier": "I88",
+    "title": "ゲーメスト",
+    "volume": 135,
+    "issued": "1995",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A3390",
+      "category": [
+        "advance"
+      ],
+      "description": "サイバースレッドの続編登場!",
+      "title": "サイバーコマンド",
+      "page": 2
+    },
+    {
+      "identifier": "A3391",
+      "category": [
+        "strategy"
+      ],
+      "description": "5キャラ続々完全公開!",
+      "title": "バーチャファイター2",
+      "page": 8
+    },
+    {
+      "identifier": "A3392",
+      "category": [
+        "strategy"
+      ],
+      "description": "秘奥義・天覇封神斬公開!!",
+      "title": "真サムライスピリッツ",
+      "page": 28
+    },
+    {
+      "identifier": "A3393",
+      "category": [
+        "strategy"
+      ],
+      "description": "発売前の必須システム講座",
+      "title": "X-MEN",
+      "page": 44
+    },
+    {
+      "identifier": "A3394",
+      "category": [
+        "strategy"
+      ],
+      "description": "ラスボス3体完全攻略!",
+      "title": "ダライアス外伝",
+      "page": 47
+    },
+    {
+      "identifier": "A3395",
+      "category": [
+        "strategy"
+      ],
+      "description": "テールトの謎門ゾーン攻略",
+      "title": "ダライアス外伝",
+      "page": 54
+    },
+    {
+      "identifier": "A3396",
+      "category": [
+        "strategy"
+      ],
+      "description": "女キャラの対戦地位向上編",
+      "title": "ザ・キング・オブ・ファイターズ'94",
+      "page": 58
+    },
+    {
+      "identifier": "A3397",
+      "category": [
+        "strategy"
+      ],
+      "description": "キース様CPU戦攻略",
+      "title": "豪血寺一族2",
+      "page": 60
+    },
+    {
+      "identifier": "A3398",
+      "category": [
+        "strategy"
+      ],
+      "description": "ザラゾフCPU戦完全パターン",
+      "title": "スーパーマッスルボマー",
+      "page": 64
+    },
+    {
+      "identifier": "A3399",
+      "category": [
+        "strategy"
+      ],
+      "description": "超隠し技でハイスコア狙い",
+      "title": "ライトブリンガー",
+      "page": 66
+    },
+    {
+      "identifier": "A3400",
+      "category": [
+        "strategy"
+      ],
+      "description": "最終面もサックサク♡",
+      "title": "オペレーション ラグナロク",
+      "page": 70
+    },
+    {
+      "identifier": "A3401",
+      "category": [
+        "strategy"
+      ],
+      "description": "ドリフト・マニアに捧げる",
+      "title": "ドリフトアウト'94",
+      "page": 72
+    },
+    {
+      "identifier": "A3402",
+      "category": [
+        "strategy"
+      ],
+      "description": "20周設定を制覇せよ!",
+      "title": "V.R.",
+      "page": 80
+    },
+    {
+      "identifier": "A3403",
+      "category": [
+        "strategy"
+      ],
+      "description": "ポリゴン極限の連続技を見よ!",
+      "title": "鉄拳",
+      "page": 101
+    },
+    {
+      "identifier": "A3404",
+      "category": [
+        "strategy"
+      ],
+      "description": "中級バトルを極めろ!",
+      "title": "エースドライバー",
+      "page": 104
+    },
+    {
+      "identifier": "A3405",
+      "category": [
+        "strategy"
+      ],
+      "description": "オススメNEO-GEO格闘だ!",
+      "title": "ギャラクシーファイト",
+      "page": 165
+    },
+    {
+      "identifier": "A3406",
+      "category": [
+        "strategy"
+      ],
+      "description": "今一番アツい面クリ攻略",
+      "title": "バブルシンフォニー",
+      "page": 170
+    },
+    {
+      "identifier": "A3407",
+      "category": [
+        "interview"
+      ],
+      "description": "開発秘話を直撃取材!",
+      "title": "バーチャコップ",
+      "page": 174
+    },
+    {
+      "identifier": "A3408",
+      "category": [
+        "strategy"
+      ],
+      "description": "ヤンニャンの弾消し講座",
+      "title": "ガンバード",
+      "page": 177
+    },
+    {
+      "identifier": "A3409",
+      "category": [
+        "strategy"
+      ],
+      "description": "終盤ステージを乗り切れ!!",
+      "title": "パワード ギア",
+      "page": 182
+    },
+    {
+      "identifier": "A3410",
+      "category": [
+        "strategy"
+      ],
+      "description": "これぞ連鎖の極意ナリ",
+      "title": "ぷよぷよ通",
+      "page": 186
+    },
+    {
+      "identifier": "A3411",
+      "category": [
+        "review"
+      ],
+      "title": "セガラリーチャンピオンシップ1995",
+      "page": 188
+    },
+    {
+      "identifier": "A3412",
+      "category": [
+        "review"
+      ],
+      "title": "アイドル雀士スーチーパイII",
+      "page": 193
+    },
+    {
+      "identifier": "A3413",
+      "category": [
+        "review"
+      ],
+      "title": "クイズキング・オブ・ファイターズ",
+      "page": 196
+    },
+    {
+      "identifier": "A3414",
+      "category": [
+        "review"
+      ],
+      "title": "超人学園ゴウカイザー",
+      "page": 198
+    },
+    {
+      "identifier": "A3415",
+      "category": [
+        "review"
+      ],
+      "title": "クイズ殿様の野望2",
+      "page": 200
+    },
+    {
+      "identifier": "A3416",
+      "category": [
+        "column"
+      ],
+      "title": "ゲームαの穴",
+      "page": 84
+    },
+    {
+      "identifier": "A3417",
+      "category": [
+        "column"
+      ],
+      "title": "なんですか",
+      "page": 86
+    },
+    {
+      "identifier": "A3418",
+      "category": [
+        "submission"
+      ],
+      "title": "モニタースリポート",
+      "page": 87
+    },
+    {
+      "identifier": "A3419",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 93
+    },
+    {
+      "identifier": "A3420",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 110
+    },
+    {
+      "identifier": "A3421",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 113
+    },
+    {
+      "identifier": "A3422",
+      "category": [
+        "column"
+      ],
+      "title": "㊙屋から板",
+      "page": 117
+    },
+    {
+      "identifier": "A3423",
+      "category": [
+        "column"
+      ],
+      "title": "レーザーの場",
+      "page": 120
+    },
+    {
+      "identifier": "A3424",
+      "category": [
+        "column"
+      ],
+      "title": "DOH-JINコーナー",
+      "page": 122
+    },
+    {
+      "identifier": "A3425",
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 124
+    },
+    {
+      "identifier": "A3426",
+      "category": [
+        "comic"
+      ],
+      "description": "好評連載第9回!",
+      "title": "龍虎の拳2",
+      "page": 125
+    },
+    {
+      "identifier": "A3427",
+      "category": [
+        "column"
+      ],
+      "title": "天狗万博",
+      "page": 141
+    },
+    {
+      "identifier": "A3428",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 144
+    },
+    {
+      "identifier": "A3429",
+      "category": [
+        "column"
+      ],
+      "title": "GAME MUSEUM",
+      "page": 145
+    },
+    {
+      "identifier": "A3430",
+      "category": [
+        "column"
+      ],
+      "title": "めざせハイスコア",
+      "page": 150
+    },
+    {
+      "identifier": "A3431",
+      "category": [
+        "misc"
+      ],
+      "title": "潜入!!ネオジオ3番店!",
+      "page": 82
+    },
+    {
+      "identifier": "A3432",
+      "category": [
+        "misc"
+      ],
+      "title": "見逃しは致命傷! 最新情報インフォメーション",
+      "page": 146
+    },
+    {
+      "identifier": "A3433",
+      "category": [
+        "misc"
+      ],
+      "title": "開いててよかったバックナンバー常備店",
+      "page": 148
+    },
+    {
+      "identifier": "A3434",
+      "category": [
+        "misc"
+      ],
+      "title": "ポスター大放出誌上プレゼント",
+      "page": 160
+    },
+    {
+      "identifier": "A3435",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメスト誌上シリーズお知らせ",
+      "page": 201
+    },
+    {
+      "identifier": "A3436",
+      "category": [
+        "misc"
+      ],
+      "title": "年末おなじみカレンダー・福袋一覧!",
+      "page": 202
+    },
+    {
+      "identifier": "A3437",
+      "category": [
+        "misc"
+      ],
+      "title": "真魂増刊の下巻が早くも登場!",
+      "page": 206
+    },
+    {
+      "identifier": "A3438",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー完全リスト",
+      "page": 208
+    }
+  ]
+}

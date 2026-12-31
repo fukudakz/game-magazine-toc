@@ -1,0 +1,526 @@
+{
+  "bib": {
+    "identifier": "I128",
+    "title": "ゲーメスト",
+    "volume": 185,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "identifier": "A5455",
+      "category": [
+        "advance"
+      ],
+      "description": "超スクープ!!期待の一作!!",
+      "title": "鉄拳3",
+      "page": 2
+    },
+    {
+      "identifier": "A5456",
+      "category": [
+        "strategy"
+      ],
+      "description": "逸早く新キャラ攻略",
+      "title": "サムライスピリッツ天草降臨",
+      "page": 4
+    },
+    {
+      "identifier": "A5457",
+      "category": [
+        "strategy"
+      ],
+      "description": "より深く!!各キャラ対戦攻略",
+      "title": "X-MEN VS. STREET FIGHTER",
+      "page": 16
+    },
+    {
+      "identifier": "A5458",
+      "category": [
+        "strategy"
+      ],
+      "description": "本格攻略開始!!",
+      "title": "バーチャファイター3",
+      "page": 30
+    },
+    {
+      "identifier": "A5459",
+      "category": [
+        "advance"
+      ],
+      "description": "モデル3の驚異!!",
+      "title": "セガAM2研新作レース",
+      "page": 44
+    },
+    {
+      "identifier": "A5460",
+      "category": [
+        "strategy"
+      ],
+      "description": "生死をかけた連続技!!",
+      "title": "DEAD OR ALIVE",
+      "page": 46
+    },
+    {
+      "identifier": "A5461",
+      "category": [
+        "strategy"
+      ],
+      "description": "3D格ゲーに新たな風",
+      "title": "ストリートファイターEX",
+      "page": 52
+    },
+    {
+      "identifier": "A5462",
+      "category": [
+        "advance"
+      ],
+      "description": "発売直前おまたせしました",
+      "title": "わくわく7",
+      "page": 116
+    },
+    {
+      "identifier": "A5463",
+      "category": [
+        "strategy"
+      ],
+      "description": "発売前にこれだけは覚えよう!",
+      "title": "ウォーザード",
+      "page": 98
+    },
+    {
+      "identifier": "A5464",
+      "category": [
+        "strategy"
+      ],
+      "description": "「秋」まで死なないために!!",
+      "title": "蒼き狼と白き牝鹿",
+      "page": 170
+    },
+    {
+      "identifier": "A5465",
+      "category": [
+        "strategy"
+      ],
+      "description": "この世で一番熱い!!",
+      "title": "ダンシングアイ",
+      "page": 176
+    },
+    {
+      "identifier": "A5466",
+      "category": [
+        "strategy"
+      ],
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 58
+    },
+    {
+      "identifier": "A5467",
+      "category": [
+        "strategy"
+      ],
+      "title": "レイストーム",
+      "page": 62
+    },
+    {
+      "identifier": "A5468",
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 69
+    },
+    {
+      "identifier": "A5469",
+      "category": [
+        "strategy"
+      ],
+      "title": "ファイターズインパクト",
+      "page": 74
+    },
+    {
+      "identifier": "A5470",
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイトベースボール",
+      "page": 76
+    },
+    {
+      "identifier": "A5471",
+      "category": [
+        "strategy"
+      ],
+      "title": "ブロックサイクル",
+      "page": 80
+    },
+    {
+      "identifier": "A5472",
+      "category": [
+        "strategy"
+      ],
+      "title": "ワインディングヒート",
+      "page": 138
+    },
+    {
+      "identifier": "A5473",
+      "category": [
+        "strategy"
+      ],
+      "title": "ネオ・ボンバーマン",
+      "page": 139
+    },
+    {
+      "identifier": "A5474",
+      "category": [
+        "strategy"
+      ],
+      "title": "鳳凰SUPER TAG BATTLE",
+      "page": 143
+    },
+    {
+      "identifier": "A5475",
+      "category": [
+        "strategy"
+      ],
+      "title": "セガツーリングカーチャンピオンシップ",
+      "page": 180
+    },
+    {
+      "identifier": "A5476",
+      "category": [
+        "strategy"
+      ],
+      "title": "アルペンサーファー",
+      "page": 184
+    },
+    {
+      "identifier": "A5477",
+      "category": [
+        "strategy"
+      ],
+      "title": "クイズ七色ドリームス 虹色町の奇跡",
+      "page": 186
+    },
+    {
+      "identifier": "A5478",
+      "category": [
+        "strategy"
+      ],
+      "title": "対戦とっかえだま",
+      "page": 188
+    },
+    {
+      "identifier": "A5479",
+      "category": [
+        "strategy"
+      ],
+      "title": "アクアジェット",
+      "page": 190
+    },
+    {
+      "identifier": "A5480",
+      "category": [
+        "strategy"
+      ],
+      "title": "ウェーブランナー",
+      "page": 192
+    },
+    {
+      "identifier": "A5481",
+      "category": [
+        "strategy"
+      ],
+      "title": "ギャルズパニック4遊",
+      "page": 194
+    },
+    {
+      "identifier": "A5482",
+      "category": [
+        "strategy"
+      ],
+      "title": "プリクラ大作戦",
+      "page": 198
+    },
+    {
+      "identifier": "A5483",
+      "category": [
+        "advance"
+      ],
+      "title": "雀々しましょ",
+      "page": 201
+    },
+    {
+      "identifier": "A5484",
+      "category": [
+        "advance"
+      ],
+      "title": "マジカルドロップ",
+      "page": 202
+    },
+    {
+      "identifier": "A5485",
+      "category": [
+        "advance"
+      ],
+      "title": "ライデンファイターズ",
+      "page": 204
+    },
+    {
+      "identifier": "A5486",
+      "category": [
+        "advance"
+      ],
+      "title": "MACROSS PLUS",
+      "page": 206
+    },
+    {
+      "identifier": "A5487",
+      "category": [
+        "advance"
+      ],
+      "title": "パズルボブル3",
+      "page": 208
+    },
+    {
+      "identifier": "A5488",
+      "category": [
+        "advance"
+      ],
+      "title": "ファイナルロマンス4",
+      "page": 209
+    },
+    {
+      "identifier": "A5489",
+      "category": [
+        "advance"
+      ],
+      "title": "コナミ新ボード COBRA",
+      "page": 210
+    },
+    {
+      "identifier": "A5490",
+      "category": [
+        "advance"
+      ],
+      "title": "技脳体",
+      "page": 211
+    },
+    {
+      "identifier": "A5491",
+      "category": [
+        "column"
+      ],
+      "title": "対戦アイランド",
+      "page": 86
+    },
+    {
+      "identifier": "A5492",
+      "category": [
+        "column"
+      ],
+      "title": "天使乃あなただて",
+      "page": 87
+    },
+    {
+      "identifier": "A5493",
+      "category": [
+        "column"
+      ],
+      "title": "ガリバー通信",
+      "page": 88
+    },
+    {
+      "identifier": "A5494",
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 89
+    },
+    {
+      "identifier": "A5495",
+      "category": [
+        "column"
+      ],
+      "title": "コンスポ",
+      "page": 110
+    },
+    {
+      "identifier": "A5496",
+      "category": [
+        "column"
+      ],
+      "title": "キャサ夫キエリス旅行記",
+      "page": 104
+    },
+    {
+      "identifier": "A5497",
+      "category": [
+        "submission"
+      ],
+      "title": "カラーアイランド",
+      "page": 125
+    },
+    {
+      "identifier": "A5498",
+      "category": [
+        "column"
+      ],
+      "title": "昼屋板",
+      "page": 129
+    },
+    {
+      "identifier": "A5499",
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 130
+    },
+    {
+      "identifier": "A5500",
+      "category": [
+        "column"
+      ],
+      "title": "バスル",
+      "page": 131
+    },
+    {
+      "identifier": "A5501",
+      "category": [
+        "submission"
+      ],
+      "title": "DOHJINコーナー",
+      "page": 132
+    },
+    {
+      "identifier": "A5502",
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 150
+    },
+    {
+      "identifier": "A5503",
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 152
+    },
+    {
+      "identifier": "A5504",
+      "category": [
+        "misc"
+      ],
+      "title": "バックナンバー常備店",
+      "page": 154
+    },
+    {
+      "identifier": "A5505",
+      "category": [
+        "column"
+      ],
+      "title": "揃えるベストスコア2",
+      "page": 156
+    },
+    {
+      "identifier": "A5506",
+      "category": [
+        "column"
+      ],
+      "title": "ハイスコアラーの世界",
+      "page": 164
+    },
+    {
+      "identifier": "A5507",
+      "category": [
+        "submission"
+      ],
+      "title": "KOF'97キャラクター募集",
+      "page": 114
+    },
+    {
+      "identifier": "A5508",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 134
+    },
+    {
+      "identifier": "A5509",
+      "category": [
+        "misc"
+      ],
+      "title": "ミニックゲーメストからのお知らせ",
+      "page": 166
+    },
+    {
+      "identifier": "A5510",
+      "category": [
+        "misc"
+      ],
+      "title": "バーチャファイター3ムック発売のお知らせ",
+      "page": 212
+    },
+    {
+      "identifier": "A5511",
+      "category": [
+        "misc"
+      ],
+      "title": "X-MEN VS.STREET FIGHTERムック発売のお知らせ",
+      "page": 214
+    },
+    {
+      "identifier": "A5512",
+      "category": [
+        "misc"
+      ],
+      "title": "サムライスピリッツ天草降臨ムック発売のお知らせ",
+      "page": 215
+    },
+    {
+      "identifier": "A5513",
+      "category": [
+        "misc"
+      ],
+      "title": "KOF'96ムック発売のお知らせ",
+      "page": 216
+    },
+    {
+      "identifier": "A5514",
+      "category": [
+        "misc"
+      ],
+      "title": "DEAD OR ALIVEムック発売のお知らせ",
+      "page": 217
+    },
+    {
+      "identifier": "A5515",
+      "category": [
+        "misc"
+      ],
+      "title": "レイストームムック&ビデオムック発売のお知らせ",
+      "page": 218
+    },
+    {
+      "identifier": "A5516",
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX・ゲーメストEXムックからのお知らせ",
+      "page": 219
+    },
+    {
+      "identifier": "A5517",
+      "category": [
+        "misc"
+      ],
+      "title": "㊙屋からのお知らせ",
+      "page": 220
+    }
+  ]
+}

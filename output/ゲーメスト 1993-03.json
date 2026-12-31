@@ -19,7 +19,7 @@
       "category": [
         "strategy"
       ],
-      "description": "派手に攻めてセコく奪え!!",
+      "description": "派手に攻めて セコく奪え!!",
       "title": "餓狼伝説2",
       "page": 6
     },
@@ -67,7 +67,7 @@
       "category": [
         "strategy"
       ],
-      "description": "ウィリアムスでチャンピオンを狙え!",
+      "description": "ウィリアムズでチャンピオンを狙え!",
       "title": "F-1グランプリ2",
       "page": 36
     },
@@ -83,8 +83,67 @@
       "category": [
         "strategy"
       ],
+      "description": "グリッドの正しい使い方を教えます",
+      "title": "グリッドシーカー",
+      "page": 67
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "フック",
+      "page": 131
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "得点王",
+      "page": 134
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ビッグファイト",
+      "page": 135
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マッスルボマー／ウルトラ闘魂伝説",
+      "page": 136
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ガンネイル／ダークエッジ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "description": "真面目に追求! コピー基板問題を考える",
       "title": "ストIIダッシュにコピー品が横行!!",
       "page": 44
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "description": "君もドライブゲームを始めてみないか!?",
+      "title": "V.R.講座",
+      "page": 84
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム感覚論文",
+      "page": 88
     },
     {
       "category": [
@@ -109,21 +168,6 @@
     },
     {
       "category": [
-        "strategy"
-      ],
-      "description": "グリッドの正しい使い方を教えます",
-      "title": "グリッドシーカー",
-      "page": 67
-    },
-    {
-      "category": [
-        "comic"
-      ],
-      "title": "コミックゲーメスト",
-      "page": 72
-    },
-    {
-      "category": [
         "column"
       ],
       "title": "コンスポ",
@@ -140,30 +184,14 @@
       "category": [
         "column"
       ],
-      "description": "君もドライブゲームを始めてみないか!?",
-      "title": "V.R.講座",
-      "page": 84
-    },
-    {
-      "category": [
-        "misc"
-      ],
       "title": "パズル",
       "page": 86
     },
     {
       "category": [
-        "column"
-      ],
-      "title": "ゲーム感覚論文",
-      "page": 88
-    },
-    {
-      "category": [
         "comic"
       ],
-      "description": "大評判連載第2弾",
-      "title": "餓狼伝説—新たなる闘い—",
+      "title": "餓狼伝説 —新たなる闘い—",
       "page": 91
     },
     {
@@ -184,7 +212,7 @@
       "category": [
         "column"
       ],
-      "title": "DOUJINコーナー",
+      "title": "DOH JINコーナー",
       "page": 112
     },
     {
@@ -203,7 +231,7 @@
     },
     {
       "category": [
-        "misc"
+        "submission"
       ],
       "title": "ハイスコア",
       "page": 121
@@ -212,46 +240,15 @@
       "category": [
         "submission"
       ],
-      "title": "がんばったゼコーナー",
+      "title": "がんばったぜコーナー",
       "page": 130
     },
     {
       "category": [
-        "review"
+        "comic"
       ],
-      "description": "子供たちを救いだせ!",
-      "title": "フック",
-      "page": 131
-    },
-    {
-      "category": [
-        "review"
-      ],
-      "description": "戦略型シミュレーション・サッカー登場!!",
-      "title": "得点王",
-      "page": 134
-    },
-    {
-      "category": [
-        "review"
-      ],
-      "description": "ブッ倒した連中はオレのモノ!",
-      "title": "ビッグファイト",
-      "page": 135
-    },
-    {
-      "category": [
-        "review"
-      ],
-      "title": "マッスルボマー／ウルトラ闘魂伝説",
-      "page": 136
-    },
-    {
-      "category": [
-        "review"
-      ],
-      "title": "ガンネイル／ダークエッジ",
-      "page": 137
+      "title": "コミックゲーメスト",
+      "page": 72
     },
     {
       "category": [
@@ -264,7 +261,7 @@
       "category": [
         "misc"
       ],
-      "title": "増刊 ギャルズアイランド2",
+      "title": "増刊 ギャラクシーアイランド2",
       "page": 140
     }
   ]

@@ -1,0 +1,425 @@
+{
+  "bib": {
+    "identifier": "RCGSa0000000",
+    "title": "ゲーメスト",
+    "volume": 179,
+    "issued": "1996",
+    "llm-model": "gpt-6-luna"
+  },
+  "article": [
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "新技を含むインスト技公開",
+      "title": "バーチャファイター3",
+      "page": 2
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "夏休みはこのゲームで決まり!",
+      "title": "ザ・キング・オブ・ファイターズ'96",
+      "page": 16
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "稼ぎが熱いぞ!",
+      "title": "レイストーム",
+      "page": 27
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "極めろ!プラズマコンボ",
+      "title": "スターグラディエイター",
+      "page": 113
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "description": "発売までにシステムを理解しろ",
+      "title": "DEAD OR ALIVE",
+      "page": 124
+    },
+    {
+      "category": [
+        "advance"
+      ],
+      "title": "蒼穹紅蓮隊",
+      "page": 130
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "キラキラクラクラ大作戦",
+      "page": 202
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "君はマイキャラを完全に使いこなしているか",
+      "title": "ラストブロンクス",
+      "page": 35
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "サスケ流アタック",
+      "title": "ニンジャマスターズ",
+      "page": 206
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "description": "対戦攻略も大詰め",
+      "title": "闘姫伝承",
+      "page": 210
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ストリートファイターZERO2",
+      "page": 58
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "サイキックフォース",
+      "page": 64
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "D&D シャドーオーバーミスタラ",
+      "page": 70
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バトルガレッガ",
+      "page": 73
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "デカスリート",
+      "page": 82
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーパズルファイターIIX",
+      "page": 85
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "メタルスラッグ",
+      "page": 87
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "エースドライバービクトリーラップ",
+      "page": 90
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ナムコクラシックコレクションvol.2",
+      "page": 93
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ロックマン2 ザ・パワーファイターズ",
+      "page": 214
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ダイナマイト刑事",
+      "page": 218
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ソニック・ザ・ファイターズ",
+      "page": 221
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ソウルエッジVer.II",
+      "page": 224
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "餓狼伝説",
+      "page": 228
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "バーチャロン",
+      "page": 232
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "スーパーGT24h",
+      "page": 234
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ガンブレードNY",
+      "page": 236
+    },
+    {
+      "category": [
+        "strategy"
+      ],
+      "title": "ゼビウス3D/G",
+      "page": 239
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "プロップサイクル",
+      "page": 244
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "マジカル頭脳パワー",
+      "page": 247
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "SIDE BY SIDE",
+      "page": 249
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ダイナマイトベースボール",
+      "page": 246
+    },
+    {
+      "category": [
+        "review"
+      ],
+      "title": "ウェーブランナー",
+      "page": 248
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "天使万魔帖",
+      "page": 104
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "カラーアイランド",
+      "page": 141
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "読者モニターレポート",
+      "page": 148
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "パズル",
+      "page": 152
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "インフォメーション",
+      "page": 174
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "めざせ!ハイスコア",
+      "page": 182
+    },
+    {
+      "category": [
+        "submission"
+      ],
+      "title": "ゲーメストアイランド",
+      "page": 105
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "㊙風雲板",
+      "page": 145
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DOHJIコーナー",
+      "page": 150
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "DISC BOX",
+      "page": 172
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "ゲーム業界論文",
+      "page": 176
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "プレゼント",
+      "page": 196
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "キャサ夫のどんな感じ",
+      "page": 77
+    },
+    {
+      "category": [
+        "column"
+      ],
+      "title": "対戦アイランド",
+      "page": 154
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「K.O.F.'96」ムック発売のお知らせ",
+      "page": 34
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZERO2攻略本発売のお知らせ",
+      "page": 78
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ときめきメモリアルキャンペーンのお知らせ",
+      "page": 127
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "SNK「ネオジオセレクションズ」限定版コレクション発売のお知らせ",
+      "page": 140
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEXムック発売のお知らせ",
+      "page": 138
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストEX、郵便局発売のお知らせ",
+      "page": 139
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ゲーメストワールドからのお知らせ",
+      "page": 173
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ミニゲームゲーメストからのお知らせ",
+      "page": 180
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ストリートファイターZERO2大会ビデオ発売のお知らせ",
+      "page": 243
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "ギャルズアイランドからのお知らせ",
+      "page": 137
+    },
+    {
+      "category": [
+        "misc"
+      ],
+      "title": "「ゼカポリス(仮)」増刊発売のお知らせ",
+      "page": 250
+    }
+  ]
+}

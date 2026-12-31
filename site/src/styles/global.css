@@ -125,7 +125,31 @@ h2 { font-size: 1.25rem; margin: 1.8rem 0 0; }
 
 .volume { font-variant-numeric: tabular-nums; }
 
-.article-list a { grid-template-columns: 3.2rem 4.5rem 1fr; align-items: baseline; }
+.article-list a { grid-template-columns: 4.6rem 2.4rem 1fr auto; align-items: start; }
+
+.article-list .entry { display: flex; flex-direction: column; gap: 0.1rem; }
+
+.meta-list {
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.meta-list div {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 0.8rem;
+}
+
+.meta-list dt {
+  margin: 0;
+  color: #6b6258;
+}
+
+.meta-list dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
 
 @media (max-width: 640px) {
   .issue-list a.issue-row, .heading-row {
@@ -140,7 +164,17 @@ h2 { font-size: 1.25rem; margin: 1.8rem 0 0; }
   color: #6b6258;
 }
 
-.title { font-weight: 600; }
+.title { font-weight: 700; }
+
+h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1 .volume {
+  font-weight: 600;
+  font-size: 0.72em;
+}
 
 .back { margin-top: 1.6rem; }
 

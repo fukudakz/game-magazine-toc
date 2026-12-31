@@ -15,12 +15,12 @@ const base = import.meta.env.BASE_URL;
       <li>
         <a class="issue-row" href={`${base}id/${series.identifier}/`}>
           <span class="issue-left">
+            <span class="id">{series.identifier}</span>
             <span class="kind">雑誌</span>
             <span class="title">{series.name}{series.alternateName && ` / ${series.alternateName}`}</span>
           </span>
           <span class="issue-right">
             <span>{issuesBySeries(series.identifier).length}号</span>
-            <span class="id">{series.identifier}</span>
           </span>
         </a>
       </li>
@@ -38,6 +38,7 @@ const base = import.meta.env.BASE_URL;
             <li>
               <a class="issue-row" href={`${base}id/${issue.identifier}/`}>
                 <span class="issue-left">
+                  <span class="id">{issue.identifier}</span>
                   <span class="kind">各号</span>
                   <span class="title">{seriesById(issue.seriesId)?.name ?? issue.title}</span>
                   <span class="volume">{issue.volumeLabel}</span>
@@ -45,7 +46,6 @@ const base = import.meta.env.BASE_URL;
                 <span class="issue-right">
                   <span>{issue.issued}</span>
                   <span>{issue.articles.length}記事</span>
-                  <span class="id">{issue.identifier}</span>
                 </span>
               </a>
             </li>
